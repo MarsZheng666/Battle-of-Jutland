@@ -1,0 +1,92 @@
+# 发射时段 GMT 起|止|发射舰|目标|记载距离 km（空为未采用）|证据|校勘。时段内的弹着、复射、方位跟踪及细分秒均为重建。
+14:28|14:31|galatea|b109||C D G2|德方鱼雷艇，目标序号为推演
+14:29|14:32|phaeton|b110||C G2|随领舰还击
+14:34|14:40|elbing|galatea||C G2|击中英方轻巡洋舰
+14:39|14:49|galatea|elbing||C H3 G2|侦察舰接触
+15:48|16:10|lutzow|lion||C D S G5|开战主对手
+15:48|16:09|derfflinger|princessroyal|15|C D G5|开火初距，约 15 时 52 分跨射
+15:48|16:26|seydlitz|queenmary||C M G5|玛丽女王号沉没前
+15:48|16:18|moltke|tiger||C S G5|初期多次取得命中
+15:48|16:02|vondertann|indefatigable||C N A G5|致命交战
+15:48|16:13|lion|lutzow||C D G5|狮号中部受创后仍作战
+15:49|16:02|princessroyal|lutzow||C D G5|早期火力分配混乱
+15:49|16:26|queenmary|seydlitz||C D G6|对射
+15:50|16:05|tiger|moltke||C D G5|对射
+15:50|16:01|newzealand|moltke||C D G5|开头合击
+15:49|16:02|indefatigable|vondertann||C D A G5|队尾交战
+15:58|16:02|barham|frankfurt|16.46|C G5|德国轻巡洋舰，具体目标不确定
+16:03|16:17|princessroyal|derfflinger||C D G6|调整目标
+16:08|16:28|barham|vondertann|17.37|C D G6|战史估计 19,000 码。先导舰在远距离开火
+16:10|16:27|valiant|vondertann||C D G6|远程支援
+16:13|16:25|warspite|moltke||C D G6|射击时段约数
+16:15|16:25|malaya|moltke||C D G6|分队最后进入射程
+16:16|16:20|nestor|v27||C D G6|鱼雷艇交锋
+16:16|16:22|s36|nomad||C D G6|轻舰混战，个舰对应推演
+16:17|16:20|nicator|v29||C D G6|轻舰混战，个舰对应推演
+16:18|16:26|derfflinger|queenmary||C M G6|转火与致命弹归属存在不同判断
+16:29|16:40|lion|lutzow|12|C S G7|约数，舍尔记 16 时 20 分两军战巡约 12 千米
+16:32|16:43|tiger|moltke||C H5 G7|转向前
+16:37|16:46|southampton|stettin||C D H5|侦察警戒线
+16:48|16:54|konig|lion||C D G8|德方战列舰远程追击
+16:52|17:09|grosserkurfurst|barham||C G8 G9|向后续重舰射击，单舰对应推演
+16:55|17:14|konig|malaya||C D G9|追击英国后卫
+16:56|17:12|lutzow|lion||C S G9|追逐向北的战巡
+17:01|17:06|kaiser|nomad||C S G8|瘫痪英驱逐舰，发射舰为推演
+17:03|17:28|warspite|konig||C D G9|后卫对射
+17:06|17:22|malaya|grosserkurfurst||C D G9|后卫对射
+17:09|17:20|barham|derfflinger||C D G9|第五分队追击战
+17:12|17:27|markgraf|warspite||C G9|向英国战列舰分队射击
+17:20|17:26|helgoland|nestor||C S G9|德方主力驶过，发射舰为推演
+17:35|17:55|lion|lutzow||C G10|再度接触
+17:38|17:53|frankfurt|chester||C G10|追击切斯特号
+17:38|17:52|chester|frankfurt||C D G10|边退边战
+17:40|17:51|pillau|chester||C G10|第二侦察集群炮战
+17:53|17:58|invincible|wiesbaden||C H9 G11|德国轻巡洋舰随后失速
+17:54|17:59|inflexible|pillau||C G11|胡德的战列巡洋舰加入
+18:02|18:08|regensburg|shark||C D G11|轻舰近战，个舰对应推演
+18:14|18:19|defence|wiesbaden||C D H10|装甲巡洋舰靠近失速敌舰
+18:14|18:19|warrior|wiesbaden||C D G12|跟随防御号
+18:17|18:20|lutzow|defence||C D G12|多舰集中射击
+18:18|18:20|derfflinger|defence||C S G13|命中归属不作确定
+18:18|18:24|konig|warrior||C H10|重炮近距离接触
+18:19|18:26|markgraf|warspite||C D G13|处于操舵故障的英舰
+18:20|18:30|invincible|lutzow||C D V G14|德舰水下破口
+18:21|18:31|indomitable|derfflinger||C H10 G14|胡德分队压制
+18:24|18:33|inflexible|lutzow||C H10 G14|胡德分队压制
+18:25|18:33|marlborough|wiesbaden||C D H10|对漂流德舰开火
+18:28|18:30|lutzow|invincible||C V G14|雾幕裂开
+18:28|18:30|derfflinger|invincible||C V G14|中部炮塔附近被击中
+18:29|18:35|ironduke|konig||C D J G15|英方旗舰集中射击德国前卫
+18:29|18:34|benbow|grosserkurfurst||C J H10|英国战列线交叉火力，目标重建
+18:30|18:35|orion|markgraf||C J H10|视线间断，目标重建
+18:31|18:36|konig|ironduke||C G15|德国前卫还击，单舰对应推演
+18:47|18:53|marlborough|wiesbaden||C H10 G19|重新接触
+19:00|19:03|s54|shark||C D|对失速驱逐舰的最后攻击
+19:08|19:16|marlborough|grosserkurfurst||C D G23|负伤后继续战斗
+19:10|19:19|revenge|derfflinger||C F G23|后部炮塔被击时段
+19:11|19:18|colossus|derfflinger||C H12|英国战列线接敌
+19:11|19:18|derfflinger|colossus||C D G23|掩护舰队
+19:12|19:19|seydlitz|revenge||C S G23|掩护舰队，目标对应有疑
+19:13|19:18|ironduke|konig||C J G23|再次向德方先导射击
+19:15|19:22|benbow|s35||C DD G24|转火鱼雷艇，具体命中舰不详
+19:18|19:28|calliope|v48||C H12 G25|轻舰拦截，个舰对应推演
+20:19|20:32|lion|derfflinger||C G30 H14|最后的暮光交战
+20:20|20:33|tiger|seydlitz||C G30|暮色中火力零散
+20:21|20:31|derfflinger|lion||C G30|掩护撤退
+20:23|20:29|inflexible|schleswigholstein||C S G30|德国老式战列舰遭射击，发射舰不详
+22:01|22:07|castor|hamburg||C G33|最初夜间接触，误认频繁
+22:01|22:07|hamburg|castor||C G33|近距离炮战
+22:15|22:23|southampton|frauenlob||C D H15|轻巡洋舰混战
+22:15|22:24|dublin|stuttgart||C D H15|近距离冲突，配对推演
+22:15|22:23|frauenlob|southampton||C D G34|探照灯下交战
+22:16|22:23|stettin|southampton||C G34|混战
+23:30|23:36|westfalen|tipperary||C DD H15|德国前卫与英第 4 区舰队
+23:30|23:34|tipperary|westfalen||C DD G35|近距离反击
+23:32|23:36|nassau|spitfire||C DD G35|近距离擦撞
+23:42|23:47|spitfire|rostock||C DD G35|个舰对应推演
+23:55|00:00|westfalen|fortune||C DD G35|英驱逐舰群遭集中射击
+00:04|00:09|thuringen|blackprince||C S G35|装甲巡洋舰闯入战列线
+00:05|00:09|ostfriesland|blackprince||C S G35|集中射击
+00:20|00:25|westfalen|ardent||C DD G35|夜间近战
+02:05|02:12|hessen|faulknor||C DD G35|第 12 区舰队袭击
+02:34|02:38|schleswigholstein|turbulent||C DD H15|失去接触前的炮击，具体目标存疑

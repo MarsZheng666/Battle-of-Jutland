@@ -1,0 +1,11 @@
+node_modules/
+dist/
+output/research/
+output/cache/
+output/tmp/
+.playwright-cli/
+__pycache__/
+*.tmp
+*.log
+*.dat
+.vite/

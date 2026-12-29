@@ -1,0 +1,45 @@
+# 代号 | 编制 | 战术指挥 | 运动组 | 舰艇名录。星号为本节的指挥舰。指挥与舰长分列
+B1|第2战列舰分队 · 第1支队|Thomas Jerram|grand|*kinggeorgev ajax centurion erin
+B2|第2战列舰分队 · 第2支队|Arthur Leveson|grand|*orion monarch conqueror thunderer
+B3|大舰队旗舰与第4战列舰分队 · 第3支队|John Jellicoe / Alexander Duff|grand|*ironduke royaloak *superb canada
+B4|第4战列舰分队 · 第4支队|Doveton Sturdee|grand|*benbow bellerophon temeraire vanguard
+B5|第1战列舰分队 · 第5支队|Ernest Gaunt|grand|*colossus collingwood neptune stvincent
+B6|第1战列舰分队 · 第6支队|Cecil Burney|grand|*marlborough revenge hercules agincourt
+BC0|战列巡洋舰队旗舰|David Beatty|beatty|*lion
+BC1|第1战列巡洋舰分队|Osmond Brock|beatty|*princessroyal queenmary tiger
+BC2|第2战列巡洋舰分队|William Pakenham|beatty|*newzealand indefatigable
+BC3|第3战列巡洋舰分队|Horace Hood|hood|*invincible inflexible indomitable
+BS5|第5战列舰分队|Hugh Evan-Thomas|evan|*barham valiant warspite malaya
+A1|第1巡洋舰分队|Robert Arbuthnot|arbuthnot|*defence warrior dukeofedinburgh blackprince
+A2|第2巡洋舰分队|Herbert Heath|heath|*minotaur hampshire cochrane shannon
+L1|第1轻巡洋舰分队|Edwyn Alexander-Sinclair|galatea|*galatea phaeton inconstant cordelia
+L2|第2轻巡洋舰分队|William Goodenough|goodenough|*southampton birmingham nottingham dublin
+L3|第3轻巡洋舰分队|Trevylyan Napier|falmouth|*falmouth yarmouth birkenhead gloucester
+L4|第4轻巡洋舰分队|Charles Le Mesurier|calliope|*calliope constance comus caroline royalist
+LS|大舰队信号中继舰|John Jellicoe|relay|boadicea active blanche bellona
+LH|第3战列巡洋舰分队 · 配属巡洋舰|Horace Hood|hoodscreen|canterbury chester
+DS|大舰队直属舰艇|John Jellicoe|relay|abdiel oak
+D1|第1驱逐舰区舰队|Charles D. Roper|fearless|*fearless defender acheron ariel attack hydra badger lizard goshawk lapwing
+D4|第4驱逐舰区舰队|Charles J. Wintour|tipperary|*tipperary spitfire sparrowhawk garland contest *broke porpoise unity achates ambuscade ardent fortune
+D4H|第4驱逐舰区舰队 · 配属胡德|Horace Hood|shark|shark ophelia christopher acasta
+D4G|第4驱逐舰区舰队 · 第8组|John Jellicoe|g8|owl hardy mischief midge
+D9|第9、10驱逐舰区舰队 · 哈里奇支队|Malcolm Goldsmith|lydiard|*lydiard liberty landrail moorsom laurel morris
+D11|第11驱逐舰区舰队|James Hawksley|castor|*castor ossory martial magic minion mystic mons mandate michael *kempenfelt marne milbrook manners moon mounsey morningstar
+D12|第12驱逐舰区舰队|Anselan J. B. Stirling|faulknor|*faulknor obedient mindful marvel onslaught maenad narwhal nessus noble *marksman opal nonsuch menace munster maryrose
+D13|第13驱逐舰区舰队|James U. Farie|champion|*champion obdurate nerissa termagant moresby nestor nomad nicator onslow narborough pelican petard turbulent
+AV|战列巡洋舰队 · 水上飞机母舰|David Beatty|engadine|engadine
+G3|第3战列舰分队 · 第5、6支队|Paul Behncke / Hermann Nordmann|scheer|*konig grosserkurfurst kronprinz markgraf *kaiser prinzregentluitpold kaiserin
+GF|公海舰队旗舰|Reinhard Scheer|scheer|*friedrichdergrosse
+G1|第1战列舰分队 · 第1、2支队|Ehrhard Schmidt / Walter Engelhardt|scheer|*ostfriesland thuringen helgoland oldenburg *posen rheinland nassau westfalen
+G2|第2战列舰分队 · 第3、4支队|Franz Mauve / Gottfried von Dalwigk|scheer|*deutschland hessen pommern *hannover schlesien schleswigholstein
+R1|第1侦察集群|Franz Hipper|hipper|*lutzow derfflinger seydlitz moltke vondertann
+R2|第2侦察集群|Friedrich Boedicker|scouts|*frankfurt elbing pillau wiesbaden
+R4|第4侦察集群|Ludwig von Reuter|reuter|*stettin munchen frauenlob stuttgart hamburg
+T0|第一、第二鱼雷艇指挥官座舰|Andreas Michelsen / Paul Heinrich|leaders|*rostock *regensburg
+T1|第1鱼雷艇区舰队 · 第1半队|Conrad Albrecht|t1|*g39 g40 g38 s32
+T2|第2鱼雷艇区舰队|Heinrich Schuur|t2|*b98 g101 g102 b112 b97 b109 b110 b111 g103 g104
+T3|第3鱼雷艇区舰队|Wilhelm Hollmann|t3|*s53 v71 v73 g88 v48 s54 g42
+T5|第5鱼雷艇区舰队|Oskar Heinecke|t5|*g11 v2 v4 v6 v1 v3 g8 v5 g7 g9 g10
+T6|第6鱼雷艇区舰队|Max Schultz|t6|*g41 v44 g87 g86 v69 v45 v46 s50 g37
+T7|第7鱼雷艇区舰队|Gottlieb von Koch|t7|*s24 s15 s17 s20 s16 s18 s19 s23 v189
+T9|第9鱼雷艇区舰队|Herbert Goehle|t9|*v28 v27 v26 s36 s51 s52 v30 s34 s33 v29 s35

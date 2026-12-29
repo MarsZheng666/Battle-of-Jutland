@@ -1,0 +1,2158 @@
+{
+  "engadine": {
+    "name": "Engadine",
+    "captain": "Charles Gwillim Robinson",
+    "commission": 1914,
+    "completed": 1911,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Engadine_(1911)",
+    "hits": null
+  },
+  "castor": {
+    "name": "Castor",
+    "captain": "J. R. P. Hawksley",
+    "commission": 1915,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Castor_(1915)",
+    "hits": [
+      10,
+      null
+    ]
+  },
+  "kinggeorgev": {
+    "name": "King George V",
+    "captain": "Frederick Field",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_King_George_V_(1911)",
+    "hits": null
+  },
+  "ajax": {
+    "name": "Ajax",
+    "captain": "George Henry Baird",
+    "commission": 1913,
+    "completed": 1913,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Ajax_(1912)",
+    "hits": null
+  },
+  "centurion": {
+    "name": "Centurion",
+    "captain": "Michael Culme-Seymour",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Centurion_(1911)",
+    "hits": null
+  },
+  "erin": {
+    "name": "Erin",
+    "captain": "the Hon. Victor Stanley",
+    "commission": 1914,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Erin",
+    "hits": null
+  },
+  "orion": {
+    "name": "Orion",
+    "captain": "Oliver Backhouse",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Orion_(1910)",
+    "hits": null
+  },
+  "monarch": {
+    "name": "Monarch",
+    "captain": "George Borrett",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Monarch_(1911)",
+    "hits": null
+  },
+  "conqueror": {
+    "name": "Conqueror",
+    "captain": "Hugh Tothill",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Conqueror_(1911)",
+    "hits": null
+  },
+  "thunderer": {
+    "name": "Thunderer",
+    "captain": "James Fergusson",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Thunderer_(1911)",
+    "hits": null
+  },
+  "ironduke": {
+    "name": "Iron Duke",
+    "captain": "Frederic Charles Dreyer",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Iron_Duke_(1912)",
+    "hits": null
+  },
+  "royaloak": {
+    "name": "Royal Oak",
+    "captain": "Crawford Maclachlan",
+    "commission": 1916,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Royal_Oak_(08)",
+    "hits": null
+  },
+  "superb": {
+    "name": "Superb",
+    "captain": "Edmond Hyde Parker",
+    "commission": 1909,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Superb_(1907)",
+    "hits": null
+  },
+  "canada": {
+    "name": "Canada",
+    "captain": "William Nicholson",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/Chilean_battleship_Almirante_Latorre",
+    "hits": null
+  },
+  "benbow": {
+    "name": "Benbow",
+    "captain": "Henry Wise Parker",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Benbow_(1913)",
+    "hits": null
+  },
+  "bellerophon": {
+    "name": "Bellerophon",
+    "captain": "Edward Francis Bruen",
+    "commission": 1909,
+    "completed": 1909,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Bellerophon_(1907)",
+    "hits": null
+  },
+  "temeraire": {
+    "name": "Temeraire",
+    "captain": "Edwin Veale Underhill",
+    "commission": 1909,
+    "completed": 1909,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Temeraire_(1907)",
+    "hits": null
+  },
+  "vanguard": {
+    "name": "Vanguard",
+    "captain": "James Douglas Dick",
+    "commission": 1910,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Vanguard_(1909)",
+    "hits": null
+  },
+  "colossus": {
+    "name": "Colossus",
+    "captain": "Dudley Pound",
+    "commission": 1911,
+    "completed": 1911,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Colossus_(1910)",
+    "hits": [
+      2,
+      null
+    ]
+  },
+  "collingwood": {
+    "name": "Collingwood",
+    "captain": "James Clement Ley",
+    "commission": 1910,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Collingwood_(1908)",
+    "hits": null
+  },
+  "stvincent": {
+    "name": "St. Vincent",
+    "captain": "William Wordsworth Fisher",
+    "commission": 1910,
+    "completed": 1909,
+    "reference": "https://en.wikipedia.org/wiki/HMS_St_Vincent_(1908)",
+    "hits": null
+  },
+  "neptune": {
+    "name": "Neptune",
+    "captain": "Vivian Bernard",
+    "commission": 1911,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Neptune_(1909)",
+    "hits": null
+  },
+  "marlborough": {
+    "name": "Marlborough",
+    "captain": "George Parish Ross",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Marlborough_(1912)",
+    "hits": null
+  },
+  "revenge": {
+    "name": "Revenge",
+    "captain": "Edward Buxton Kiddle",
+    "commission": 1916,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Revenge_(06)",
+    "hits": null
+  },
+  "hercules": {
+    "name": "Hercules",
+    "captain": "Lewis Clinton-Baker",
+    "commission": 1911,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Hercules_(1910)",
+    "hits": null
+  },
+  "agincourt": {
+    "name": "Agincourt",
+    "captain": "Henry Montagu Doughty",
+    "commission": 1914,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Agincourt_(1913)",
+    "hits": null
+  },
+  "defence": {
+    "name": "Defence",
+    "captain": "Stanley Venn Ellis",
+    "commission": 1909,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Defence_(1907)",
+    "hits": null
+  },
+  "warrior": {
+    "name": "Warrior",
+    "captain": "Vincent Barkly Molteno",
+    "commission": 1906,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Warrior_(1905)",
+    "hits": null
+  },
+  "dukeofedinburgh": {
+    "name": "Duke of Edinburgh",
+    "captain": "Henry Blackett",
+    "commission": null,
+    "completed": 1906,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Duke_of_Edinburgh",
+    "hits": null
+  },
+  "blackprince": {
+    "name": "Black Prince",
+    "captain": "Thomas Parry Bonham",
+    "commission": 1906,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Black_Prince_(1904)",
+    "hits": null
+  },
+  "minotaur": {
+    "name": "Minotaur",
+    "captain": "Arthur Cloudesley Shovel Hughes D'Aeth",
+    "commission": 1908,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Minotaur_(1906)",
+    "hits": null
+  },
+  "hampshire": {
+    "name": "Hampshire",
+    "captain": "Herbert John Savill",
+    "commission": null,
+    "completed": 1905,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Hampshire_(1903)",
+    "hits": null
+  },
+  "shannon": {
+    "name": "Shannon",
+    "captain": "John Saumarez Dumaresq",
+    "commission": 1908,
+    "completed": 1907,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Shannon_(1906)",
+    "hits": null
+  },
+  "cochrane": {
+    "name": "Cochrane",
+    "captain": "Eustace La Trobe Leatham",
+    "commission": null,
+    "completed": 1907,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Cochrane_(1905)",
+    "hits": null
+  },
+  "calliope": {
+    "name": "Calliope",
+    "captain": "Charles Edward Le Mesurier",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Calliope_(1914)",
+    "hits": null
+  },
+  "constance": {
+    "name": "Constance",
+    "captain": "Cyril Samuel Townsend",
+    "commission": 1916,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Constance_(1915)",
+    "hits": null
+  },
+  "comus": {
+    "name": "Comus",
+    "captain": "Alan Hotham",
+    "commission": 1915,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Comus_(1914)",
+    "hits": null
+  },
+  "caroline": {
+    "name": "Caroline",
+    "captain": "Henry Crooke",
+    "commission": 1914,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Caroline_(1914)",
+    "hits": null
+  },
+  "royalist": {
+    "name": "Royalist",
+    "captain": "the Hon. Herbert Meade",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Royalist_(1915)",
+    "hits": null
+  },
+  "boadicea": {
+    "name": "Boadicea",
+    "captain": "Louis Charles Stirling Woollcombe",
+    "commission": null,
+    "completed": 1909,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Boadicea_(1908)",
+    "hits": null
+  },
+  "active": {
+    "name": "Active",
+    "captain": "Percy Withers",
+    "commission": 1911,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Active_(1911)",
+    "hits": null
+  },
+  "blanche": {
+    "name": "Blanche",
+    "captain": "John Casement",
+    "commission": null,
+    "completed": 1910,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Blanche_(1909)",
+    "hits": null
+  },
+  "bellona": {
+    "name": "Bellona",
+    "captain": "Arthur Brandreth Scott Dutton",
+    "commission": null,
+    "completed": 1910,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Bellona_(1909)",
+    "hits": null
+  },
+  "abdiel": {
+    "name": "Abdiel",
+    "captain": "Berwick Curtis",
+    "commission": 1916,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Abdiel_(1915)",
+    "hits": null
+  },
+  "oak": {
+    "name": "Oak",
+    "captain": "Douglas Faviell",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Oak_(1912)",
+    "hits": null
+  },
+  "tipperary": {
+    "name": "Tipperary",
+    "captain": "Charles John Wintour",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Tipperary",
+    "hits": null
+  },
+  "spitfire": {
+    "name": "Spitfire",
+    "captain": "Clarence Walter Eyre Trelawney",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Spitfire_(1912)",
+    "hits": [
+      null,
+      2
+    ]
+  },
+  "sparrowhawk": {
+    "name": "Sparrowhawk",
+    "captain": "Sydney Hopkins",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Sparrowhawk_(1912)",
+    "hits": null
+  },
+  "garland": {
+    "name": "Garland",
+    "captain": "Reginald Stannus Goff",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Garland_(1913)",
+    "hits": null
+  },
+  "contest": {
+    "name": "Contest",
+    "captain": "Ernald Gilbert Hoskins Master",
+    "commission": null,
+    "completed": 1913,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Contest_(1913)",
+    "hits": null
+  },
+  "broke": {
+    "name": "Broke",
+    "captain": "Walter Lingen Allen",
+    "commission": 1914,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Broke_(1914)",
+    "hits": [
+      null,
+      9
+    ]
+  },
+  "porpoise": {
+    "name": "Porpoise",
+    "captain": "Hugh Davenport Colville",
+    "commission": null,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Porpoise_(1913)",
+    "hits": [
+      null,
+      2
+    ]
+  },
+  "unity": {
+    "name": "Unity",
+    "captain": "Arthur Macaulay Lecky",
+    "commission": null,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Unity_(1913)",
+    "hits": null
+  },
+  "achates": {
+    "name": "Achates",
+    "captain": "Reginald Becher Caldwell Hutchinson",
+    "commission": null,
+    "completed": 1913,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Achates_(1912)",
+    "hits": null
+  },
+  "ambuscade": {
+    "name": "Ambuscade",
+    "captain": "Gordon Alston Coles",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Ambuscade_(1913)",
+    "hits": null
+  },
+  "ardent": {
+    "name": "Ardent",
+    "captain": "Arthur Marsden",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Ardent_(1913)",
+    "hits": null
+  },
+  "fortune": {
+    "name": "Fortune",
+    "captain": "Frank Goodrich Terry",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Fortune_(1913)",
+    "hits": null
+  },
+  "ossory": {
+    "name": "Ossory",
+    "captain": "Harold Victor Dundas",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Ossory_(1915)",
+    "hits": null
+  },
+  "martial": {
+    "name": "Martial",
+    "captain": "Julian Harrison",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "magic": {
+    "name": "Magic",
+    "captain": "Gerald Charles Wynter",
+    "commission": 1916,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Magic_(1915)",
+    "hits": null
+  },
+  "minion": {
+    "name": "Minion",
+    "captain": "Henry Clive Rawlings",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Minion",
+    "hits": null
+  },
+  "mystic": {
+    "name": "Mystic",
+    "captain": "Claud Finlinson Allsup",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Mystic_(1915)",
+    "hits": null
+  },
+  "mons": {
+    "name": "Mons",
+    "captain": "Robert Makin",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Mons_(1915)",
+    "hits": null
+  },
+  "mandate": {
+    "name": "Mandate",
+    "captain": "Edward McConnell Wyndham Lawrie",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Mandate_(1915)",
+    "hits": null
+  },
+  "michael": {
+    "name": "Michael",
+    "captain": "Claude Lindsay Bate",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Michael",
+    "hits": null
+  },
+  "kempenfelt": {
+    "name": "Kempenfelt",
+    "captain": "Harold Ernest Sulivan",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Kempenfelt_(1915)",
+    "hits": null
+  },
+  "marne": {
+    "name": "Marne",
+    "captain": "George Bibby Hartford",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Marne_(1915)",
+    "hits": null
+  },
+  "milbrook": {
+    "name": "Milbrook",
+    "captain": "Charles Granville Naylor",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Milbrook_(1915)",
+    "hits": null
+  },
+  "manners": {
+    "name": "Manners",
+    "captain": "Gerald Harrison",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Manners_(1915)",
+    "hits": null
+  },
+  "moon": {
+    "name": "Moon",
+    "captain": "William Dion Irvin",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Moon_(1915)",
+    "hits": null
+  },
+  "mounsey": {
+    "name": "Mounsey",
+    "captain": "Ralph Vincent Eyre",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Mounsey_(1915)",
+    "hits": null
+  },
+  "morningstar": {
+    "name": "Morning Star",
+    "captain": "Hugh Undecimus Fletcher",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Morning_Star_(1915)",
+    "hits": null
+  },
+  "faulknor": {
+    "name": "Faulknor",
+    "captain": "Anselan John Buchanan Stirling",
+    "commission": null,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Faulknor_(1914)",
+    "hits": null
+  },
+  "obedient": {
+    "name": "Obedient",
+    "captain": "George William McOran Campbell",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Obedient_(1916)",
+    "hits": null
+  },
+  "mindful": {
+    "name": "Mindful",
+    "captain": "John Jackson Cuthbert Ridley",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Mindful",
+    "hits": null
+  },
+  "marvel": {
+    "name": "Marvel",
+    "captain": "Reginald Watkins Grubb",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Marvel",
+    "hits": null
+  },
+  "onslaught": {
+    "name": "Onslaught",
+    "captain": "Arthur Gerald Onslow",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Onslaught_(1915)",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "maenad": {
+    "name": "Maenad",
+    "captain": "John Pelham Champion",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Maenad_(1915)",
+    "hits": null
+  },
+  "narwhal": {
+    "name": "Narwhal",
+    "captain": "Henry Victor Hudson",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Narwhal_(1915)",
+    "hits": null
+  },
+  "nessus": {
+    "name": "Nessus",
+    "captain": "Eric Quentin Carter",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "noble": {
+    "name": "Noble",
+    "captain": "Henry Percy Boxer",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Noble_(1915)",
+    "hits": null
+  },
+  "marksman": {
+    "name": "Marksman",
+    "captain": "Norton Allen Sulivan",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Marksman_(1915)",
+    "hits": null
+  },
+  "opal": {
+    "name": "Opal",
+    "captain": "Charles Geoffrey Coleridge Sumner",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Opal_(1915)",
+    "hits": null
+  },
+  "nonsuch": {
+    "name": "Nonsuch",
+    "captain": "Herbert Inglis Nigel Lyon",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Nonsuch_(1915)",
+    "hits": null
+  },
+  "menace": {
+    "name": "Menace",
+    "captain": "Charles Astley Poignand",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Menace",
+    "hits": null
+  },
+  "munster": {
+    "name": "Munster",
+    "captain": "Spencer Francis Russell",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Munster",
+    "hits": null
+  },
+  "maryrose": {
+    "name": "Mary Rose",
+    "captain": "Edwin Anderson Homan",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Mary_Rose_(1915)",
+    "hits": null
+  },
+  "owl": {
+    "name": "Owl",
+    "captain": "Robert Gerald Hamond",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Owl_(1913)",
+    "hits": null
+  },
+  "hardy": {
+    "name": "Hardy",
+    "captain": "Richard Anthony Aston Plowden",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Hardy_(1912)",
+    "hits": null
+  },
+  "mischief": {
+    "name": "Mischief",
+    "captain": "the Hon. Cyril Augustus Ward",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "midge": {
+    "name": "Midge",
+    "captain": "James Robert Carnegie Cavendish",
+    "commission": null,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Midge",
+    "hits": null
+  },
+  "invincible": {
+    "name": "Invincible",
+    "captain": "Arthur Lindesay Cay",
+    "commission": 1909,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Invincible_(1907)",
+    "hits": null
+  },
+  "inflexible": {
+    "name": "Inflexible",
+    "captain": "Edward Heaton-Ellis",
+    "commission": 1908,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Inflexible_(1907)",
+    "hits": null
+  },
+  "indomitable": {
+    "name": "Indomitable",
+    "captain": "Francis William Kennedy",
+    "commission": 1908,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Indomitable_(1907)",
+    "hits": null
+  },
+  "canterbury": {
+    "name": "Canterbury",
+    "captain": "Percy Royds",
+    "commission": 1916,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Canterbury_(1915)",
+    "hits": null
+  },
+  "chester": {
+    "name": "Chester",
+    "captain": "Robert Neale Lawson",
+    "commission": 1916,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Chester_(1915)",
+    "hits": [
+      null,
+      17
+    ]
+  },
+  "shark": {
+    "name": "Shark",
+    "captain": "Loftus William Jones",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Shark_(1912)",
+    "hits": null
+  },
+  "ophelia": {
+    "name": "Ophelia",
+    "captain": "Lewis Gonne Eyre Crabbe",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Ophelia",
+    "hits": null
+  },
+  "christopher": {
+    "name": "Christopher",
+    "captain": "Fairfax Moresby Kerr",
+    "commission": null,
+    "completed": 1912,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Christopher",
+    "hits": null
+  },
+  "acasta": {
+    "name": "Acasta",
+    "captain": "John Ouchterlony Barron",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Acasta_(1912)",
+    "hits": [
+      null,
+      2
+    ]
+  },
+  "lion": {
+    "name": "Lion",
+    "captain": "Alfred Ernle Montacute Chatfield",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Lion_(1910)",
+    "hits": [
+      12,
+      null
+    ]
+  },
+  "princessroyal": {
+    "name": "Princess Royal",
+    "captain": "Walter Cowan",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Princess_Royal_(1911)",
+    "hits": [
+      6,
+      null
+    ]
+  },
+  "queenmary": {
+    "name": "Queen Mary",
+    "captain": "Cecil Prowse",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Queen_Mary",
+    "hits": null
+  },
+  "tiger": {
+    "name": "Tiger",
+    "captain": "Henry Bertram Pelly",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Tiger_(1913)",
+    "hits": [
+      10,
+      null
+    ]
+  },
+  "newzealand": {
+    "name": "New Zealand",
+    "captain": "John Green",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_New_Zealand_(1911)",
+    "hits": [
+      1,
+      null
+    ]
+  },
+  "indefatigable": {
+    "name": "Indefatigable",
+    "captain": "Charles Fitzgerald Sowerby",
+    "commission": 1911,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Indefatigable_(1909)",
+    "hits": null
+  },
+  "galatea": {
+    "name": "Galatea",
+    "captain": "Edwyn Alexander-Sinclair",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Galatea_(1914)",
+    "hits": null
+  },
+  "phaeton": {
+    "name": "Phaeton",
+    "captain": "John Cameron",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Phaeton_(1914)",
+    "hits": null
+  },
+  "inconstant": {
+    "name": "Inconstant",
+    "captain": "Bertram Thesiger",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Inconstant_(1914)",
+    "hits": null
+  },
+  "cordelia": {
+    "name": "Cordelia",
+    "captain": "Tufton Beamish",
+    "commission": 1915,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Cordelia_(1914)",
+    "hits": null
+  },
+  "southampton": {
+    "name": "Southampton",
+    "captain": "William Goodenough",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Southampton_(1912)",
+    "hits": [
+      null,
+      18
+    ]
+  },
+  "birmingham": {
+    "name": "Birmingham",
+    "captain": "Arthur Duff",
+    "commission": 1914,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Birmingham_(1913)",
+    "hits": null
+  },
+  "nottingham": {
+    "name": "Nottingham",
+    "captain": "Charles Blois Miller",
+    "commission": null,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Nottingham_(1913)",
+    "hits": null
+  },
+  "dublin": {
+    "name": "Dublin",
+    "captain": "Albert Charles Scott",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Dublin_(1912)",
+    "hits": [
+      null,
+      8
+    ]
+  },
+  "falmouth": {
+    "name": "Falmouth",
+    "captain": "John Douglas Edwards",
+    "commission": 1911,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Falmouth_(1910)",
+    "hits": null
+  },
+  "yarmouth": {
+    "name": "Yarmouth",
+    "captain": "Thomas Drummond Pratt",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Yarmouth_(1911)",
+    "hits": null
+  },
+  "birkenhead": {
+    "name": "Birkenhead",
+    "captain": "Edward Reeves",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Birkenhead_(1915)",
+    "hits": null
+  },
+  "gloucester": {
+    "name": "Gloucester",
+    "captain": "William Frederick Blunt",
+    "commission": 1910,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Gloucester_(1909)",
+    "hits": null
+  },
+  "champion": {
+    "name": "Champion",
+    "captain": "James Uchtred Farie",
+    "commission": 1915,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Champion_(1915)",
+    "hits": null
+  },
+  "obdurate": {
+    "name": "Obdurate",
+    "captain": "Cecil Henry Hulton Sams",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Obdurate_(1916)",
+    "hits": null
+  },
+  "nerissa": {
+    "name": "Nerissa",
+    "captain": "Montague George Bentinck Legge",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Nerissa_(1916)",
+    "hits": null
+  },
+  "termagant": {
+    "name": "Termagant",
+    "captain": "Cuthbert Patrick Blake",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "moresby": {
+    "name": "Moresby",
+    "captain": "Roger Vincent Alison",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Moresby",
+    "hits": null
+  },
+  "nestor": {
+    "name": "Nestor",
+    "captain": "the Hon. Edward Bingham",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Nestor_(1915)",
+    "hits": null
+  },
+  "nomad": {
+    "name": "Nomad",
+    "captain": "Paul Whitfield",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Nomad",
+    "hits": null
+  },
+  "nicator": {
+    "name": "Nicator",
+    "captain": "Jack Ernest Albert Mocatta",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Nicator",
+    "hits": null
+  },
+  "onslow": {
+    "name": "Onslow",
+    "captain": "John Tovey",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Onslow_(1916)",
+    "hits": [
+      null,
+      5
+    ]
+  },
+  "narborough": {
+    "name": "Narborough",
+    "captain": "Geoffrey Corlett",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Narborough_(1916)",
+    "hits": null
+  },
+  "pelican": {
+    "name": "Pelican",
+    "captain": "Kenneth Adair Beattie",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Pelican_(1916)",
+    "hits": null
+  },
+  "petard": {
+    "name": "Petard",
+    "captain": "Evelyn Thomson",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Petard_(1916)",
+    "hits": [
+      null,
+      3
+    ]
+  },
+  "turbulent": {
+    "name": "Turbulent",
+    "captain": "Dudley Stuart",
+    "commission": null,
+    "completed": 1916,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Turbulent_(1916)",
+    "hits": null
+  },
+  "lydiard": {
+    "name": "Lydiard",
+    "captain": "Malcolm Lennon Goldsmith",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Lydiard_(1914)",
+    "hits": null
+  },
+  "liberty": {
+    "name": "Liberty",
+    "captain": "Philip Wilfred Sidney King",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Liberty_(1913)",
+    "hits": null
+  },
+  "landrail": {
+    "name": "Landrail",
+    "captain": "Francis Edward Henry Graham Hobart",
+    "commission": null,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Landrail_(1914)",
+    "hits": null
+  },
+  "moorsom": {
+    "name": "Moorsom",
+    "captain": "John Coombe Hodgson",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Moorsom_(1914)",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "laurel": {
+    "name": "Laurel",
+    "captain": "Henry Dawson Crawford Stanistreet",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Laurel_(1913)",
+    "hits": null
+  },
+  "morris": {
+    "name": "Morris",
+    "captain": "Edward Sidney Graham",
+    "commission": null,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Morris",
+    "hits": null
+  },
+  "barham": {
+    "name": "Barham",
+    "captain": "Arthur William Craig",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Barham_(04)",
+    "hits": [
+      6,
+      null
+    ]
+  },
+  "valiant": {
+    "name": "Valiant",
+    "captain": "Maurice Woollcombe",
+    "commission": 1916,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Valiant_(1914)",
+    "hits": null
+  },
+  "warspite": {
+    "name": "Warspite",
+    "captain": "Edward Montgomery Phillpotts",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Warspite_(03)",
+    "hits": [
+      13,
+      null
+    ]
+  },
+  "malaya": {
+    "name": "Malaya",
+    "captain": "the Hon. Algernon Boyle",
+    "commission": 1916,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Malaya",
+    "hits": [
+      7,
+      null
+    ]
+  },
+  "fearless": {
+    "name": "Fearless",
+    "captain": "Charles Donnison Roper",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Fearless_(1912)",
+    "hits": null
+  },
+  "defender": {
+    "name": "Defender",
+    "captain": "Laurence Reynolds Palmer",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Defender_(1911)",
+    "hits": [
+      1,
+      null
+    ]
+  },
+  "acheron": {
+    "name": "Acheron",
+    "captain": "Charles Ramsey",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Acheron_(1911)",
+    "hits": null
+  },
+  "ariel": {
+    "name": "Ariel",
+    "captain": "Arthur Grendon Tippet",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Ariel_(1911)",
+    "hits": null
+  },
+  "attack": {
+    "name": "Attack",
+    "captain": "Charles Herbert Neill James",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Attack_(1911)",
+    "hits": null
+  },
+  "hydra": {
+    "name": "Hydra",
+    "captain": "Francis George Glossop",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Hydra_(1912)",
+    "hits": null
+  },
+  "badger": {
+    "name": "Badger",
+    "captain": "Charles Albert Fremantle",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Badger_(1911)",
+    "hits": null
+  },
+  "lizard": {
+    "name": "Lizard",
+    "captain": "Edward Brooke",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Lizard_(1911)",
+    "hits": null
+  },
+  "goshawk": {
+    "name": "Goshawk",
+    "captain": "Dashwood Fowler Moir",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Goshawk_(1911)",
+    "hits": null
+  },
+  "lapwing": {
+    "name": "Lapwing",
+    "captain": "Alexander Hugh Gye",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/HMS_Lapwing_(1911)",
+    "hits": null
+  },
+  "konig": {
+    "name": "König",
+    "captain": "Friedrich Brüninghaus",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_K%C3%B6nig",
+    "hits": [
+      10,
+      null
+    ]
+  },
+  "grosserkurfurst": {
+    "name": "Großer Kurfürst",
+    "captain": "Ernst Goette",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Grosser_Kurf%C3%BCrst_(1913)",
+    "hits": [
+      8,
+      null
+    ]
+  },
+  "kronprinz": {
+    "name": "Kronprinz",
+    "captain": "Constanz Feldt",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Kronprinz_(1914)",
+    "hits": null
+  },
+  "markgraf": {
+    "name": "Markgraf",
+    "captain": "Karl Seiferling",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Markgraf",
+    "hits": [
+      5,
+      null
+    ]
+  },
+  "kaiser": {
+    "name": "Kaiser",
+    "captain": "Walter Freiherr von Keyserlingk",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Kaiser_(1911)",
+    "hits": [
+      2,
+      null
+    ]
+  },
+  "prinzregentluitpold": {
+    "name": "Prinzregent Luitpold",
+    "captain": "Karl Heuser",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Prinzregent_Luitpold",
+    "hits": null
+  },
+  "kaiserin": {
+    "name": "Kaiserin",
+    "captain": "Karl Sievers",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Kaiserin",
+    "hits": null
+  },
+  "friedrichdergrosse": {
+    "name": "Friedrich der Große",
+    "captain": "Theodor Fuchs",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Friedrich_der_Grosse_(1911)",
+    "hits": null
+  },
+  "ostfriesland": {
+    "name": "Ostfriesland",
+    "captain": "Ernst-Oldwig von Natzmer",
+    "commission": 1911,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Ostfriesland",
+    "hits": null
+  },
+  "thuringen": {
+    "name": "Thüringen",
+    "captain": "Hans Küsel",
+    "commission": 1911,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Th%C3%BCringen",
+    "hits": null
+  },
+  "helgoland": {
+    "name": "Helgoland",
+    "captain": "Friedrich von Kameke",
+    "commission": 1911,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Helgoland_(1909)",
+    "hits": [
+      1,
+      null
+    ]
+  },
+  "oldenburg": {
+    "name": "Oldenburg",
+    "captain": "Wilhelm Höpfner",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Oldenburg_(1910)",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "posen": {
+    "name": "Posen",
+    "captain": "Richard Lange",
+    "commission": 1910,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Posen",
+    "hits": null
+  },
+  "rheinland": {
+    "name": "Rheinland",
+    "captain": "Heinrich Rohardt",
+    "commission": 1910,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Rheinland",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "nassau": {
+    "name": "Nassau",
+    "captain": "Robert Kühne",
+    "commission": 1909,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Nassau",
+    "hits": [
+      null,
+      2
+    ]
+  },
+  "westfalen": {
+    "name": "Westfalen",
+    "captain": "Johannes Redlich",
+    "commission": 1909,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Westfalen",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "deutschland": {
+    "name": "Deutschland",
+    "captain": "Hugo Meurer",
+    "commission": 1906,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Deutschland_(1904)",
+    "hits": null
+  },
+  "hessen": {
+    "name": "Hessen",
+    "captain": "Rudolf Bartels",
+    "commission": 1905,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Hessen",
+    "hits": null
+  },
+  "pommern": {
+    "name": "Pommern",
+    "captain": "Siegfried Bölken",
+    "commission": 1907,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Pommern",
+    "hits": [
+      1,
+      null
+    ]
+  },
+  "hannover": {
+    "name": "Hannover",
+    "captain": "Wilhelm Heine",
+    "commission": 1907,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Hannover",
+    "hits": null
+  },
+  "schlesien": {
+    "name": "Schlesien",
+    "captain": "Friedrich Behncke",
+    "commission": 1908,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Schlesien",
+    "hits": null
+  },
+  "schleswigholstein": {
+    "name": "Schleswig-Holstein",
+    "captain": "Eduard Varrentrapp",
+    "commission": 1908,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein",
+    "hits": [
+      1,
+      null
+    ]
+  },
+  "stettin": {
+    "name": "Stettin",
+    "captain": "Friedrich Rebensburg",
+    "commission": 1907,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Stettin",
+    "hits": [
+      null,
+      2
+    ]
+  },
+  "munchen": {
+    "name": "München",
+    "captain": "Oscar Böcker",
+    "commission": 1905,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_M%C3%BCnchen",
+    "hits": [
+      null,
+      5
+    ]
+  },
+  "frauenlob": {
+    "name": "Frauenlob",
+    "captain": "Georg Hoffman",
+    "commission": 1903,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Frauenlob_(1902)",
+    "hits": null
+  },
+  "stuttgart": {
+    "name": "Stuttgart",
+    "captain": "Max Hagedorn",
+    "commission": 1908,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Stuttgart",
+    "hits": null
+  },
+  "hamburg": {
+    "name": "Hamburg",
+    "captain": "Gerhard von Gaudecker",
+    "commission": 1904,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Hamburg",
+    "hits": [
+      null,
+      4
+    ]
+  },
+  "rostock": {
+    "name": "Rostock",
+    "captain": "Otto Feldmann",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Rostock",
+    "hits": null
+  },
+  "g39": {
+    "name": "G39",
+    "captain": "Franz-Ferdinand von Loefen",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G39",
+    "hits": null
+  },
+  "g40": {
+    "name": "G40",
+    "captain": "Richard Beitzen",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G40",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "g38": {
+    "name": "G38",
+    "captain": "Hermann Metger",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G38",
+    "hits": null
+  },
+  "s32": {
+    "name": "S32",
+    "captain": "Hermann Froelich",
+    "commission": null,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S32_(1914)",
+    "hits": [
+      null,
+      3
+    ]
+  },
+  "s53": {
+    "name": "S53",
+    "captain": "Friedrich Götting",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S53_(1915)",
+    "hits": null
+  },
+  "v71": {
+    "name": "V71",
+    "captain": "Friedrich Ulrich",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "v73": {
+    "name": "V73",
+    "captain": "Martin Delbrück",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "g88": {
+    "name": "G88",
+    "captain": "Hans Scabell",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "v48": {
+    "name": "V48",
+    "captain": "Friedrich Eckoldt",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V48",
+    "hits": null
+  },
+  "s54": {
+    "name": "S54",
+    "captain": "Otto Karlowa",
+    "commission": 1916,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S54_(1915)",
+    "hits": null
+  },
+  "g42": {
+    "name": "G42",
+    "captain": "Bernd von Arnim",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G42",
+    "hits": null
+  },
+  "g11": {
+    "name": "G11",
+    "captain": "Adolf Müller",
+    "commission": null,
+    "completed": 1912,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G11",
+    "hits": null
+  },
+  "v2": {
+    "name": "V2",
+    "captain": "Gerhard Hoefer",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V2",
+    "hits": null
+  },
+  "v4": {
+    "name": "V4",
+    "captain": "Armin Barop",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V4",
+    "hits": null
+  },
+  "v6": {
+    "name": "V6",
+    "captain": "Hans Behrendt",
+    "commission": null,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V6_(1913)",
+    "hits": null
+  },
+  "v1": {
+    "name": "V1",
+    "captain": "Hans Röthig",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V1",
+    "hits": null
+  },
+  "v3": {
+    "name": "V3",
+    "captain": "Manfred von Killinger",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V3",
+    "hits": null
+  },
+  "g8": {
+    "name": "G8",
+    "captain": "Ernst Rodenberg",
+    "commission": null,
+    "completed": 1912,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G8",
+    "hits": null
+  },
+  "v5": {
+    "name": "V5",
+    "captain": "Paul Tils",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V5_(1913)",
+    "hits": null
+  },
+  "g7": {
+    "name": "G7",
+    "captain": "Johannes Weinecke",
+    "commission": null,
+    "completed": 1912,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G7",
+    "hits": null
+  },
+  "g9": {
+    "name": "G9",
+    "captain": "Hans Anschütz",
+    "commission": null,
+    "completed": 1912,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G9",
+    "hits": null
+  },
+  "g10": {
+    "name": "G10",
+    "captain": "Waldemar Haumann",
+    "commission": null,
+    "completed": 1912,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G10",
+    "hits": null
+  },
+  "s24": {
+    "name": "S24",
+    "captain": "Max Fink",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S24_(1913)",
+    "hits": null
+  },
+  "s15": {
+    "name": "S15",
+    "captain": "Christian Schmidt",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S15_(1912)",
+    "hits": null
+  },
+  "s17": {
+    "name": "S17",
+    "captain": "Hans-Joachim von Puttkammer",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S17_(1912)",
+    "hits": null
+  },
+  "s20": {
+    "name": "S20",
+    "captain": "Albert Benecke",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S20_(1912)",
+    "hits": null
+  },
+  "s16": {
+    "name": "S16",
+    "captain": "Walter Loeffler",
+    "commission": 1912,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S16_(1912)",
+    "hits": null
+  },
+  "s18": {
+    "name": "S18",
+    "captain": "Bruno Haushalter",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S18_(1912)",
+    "hits": null
+  },
+  "s19": {
+    "name": "S19",
+    "captain": "Georg Reimer",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S19_(1912)",
+    "hits": null
+  },
+  "s23": {
+    "name": "S23",
+    "captain": "Arthur von Killinger",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S23_(1913)",
+    "hits": null
+  },
+  "v189": {
+    "name": "V189",
+    "captain": "Wilhelm Keil",
+    "commission": null,
+    "completed": 1911,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V189",
+    "hits": null
+  },
+  "lutzow": {
+    "name": "Lützow",
+    "captain": "Victor Harder",
+    "commission": 1916,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_L%C3%BCtzow",
+    "hits": [
+      24,
+      null
+    ]
+  },
+  "derfflinger": {
+    "name": "Derfflinger",
+    "captain": "Johannes Hartog",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Derfflinger",
+    "hits": [
+      17,
+      9
+    ]
+  },
+  "seydlitz": {
+    "name": "Seydlitz",
+    "captain": "Moritz von Egidy",
+    "commission": 1913,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Seydlitz",
+    "hits": [
+      21,
+      2
+    ]
+  },
+  "moltke": {
+    "name": "Moltke",
+    "captain": "Johannes von Karpf",
+    "commission": 1911,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Moltke",
+    "hits": [
+      4,
+      null
+    ]
+  },
+  "vondertann": {
+    "name": "Von der Tann",
+    "captain": "Hans Zenker",
+    "commission": 1910,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Von_der_Tann",
+    "hits": [
+      4,
+      null
+    ]
+  },
+  "frankfurt": {
+    "name": "Frankfurt",
+    "captain": "Thilo von Trotha",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Frankfurt",
+    "hits": [
+      null,
+      3
+    ]
+  },
+  "elbing": {
+    "name": "Elbing",
+    "captain": "Rudolf Madlung",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Elbing",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "pillau": {
+    "name": "Pillau",
+    "captain": "Konrad Mommsen",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Pillau",
+    "hits": [
+      1,
+      null
+    ]
+  },
+  "wiesbaden": {
+    "name": "Wiesbaden",
+    "captain": "Fritz Reiß",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Wiesbaden",
+    "hits": null
+  },
+  "regensburg": {
+    "name": "Regensburg",
+    "captain": "Bruno Heuberer",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_Regensburg",
+    "hits": null
+  },
+  "b98": {
+    "name": "B98",
+    "captain": "Theodor Hengstenberg",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "g101": {
+    "name": "G101",
+    "captain": "Rudolf Schulte",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "g102": {
+    "name": "G102",
+    "captain": "von Barendorff",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G102",
+    "hits": null
+  },
+  "b112": {
+    "name": "B112",
+    "captain": "Carl August Claussen",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "b97": {
+    "name": "B97",
+    "captain": "Leo Riedel",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "b109": {
+    "name": "B109",
+    "captain": "Victor Hahndorff",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "b110": {
+    "name": "B110",
+    "captain": "August Vollheim",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "b111": {
+    "name": "B111",
+    "captain": "Heinrich Schickhardt",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "g103": {
+    "name": "G103",
+    "captain": "Fritz Spiess",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "g104": {
+    "name": "G104",
+    "captain": "Georg von Bartenwerffer",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "g41": {
+    "name": "G41",
+    "captain": "Hermann Boehm",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G41",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "v44": {
+    "name": "V44",
+    "captain": "Karl von Holleuffer",
+    "commission": null,
+    "completed": 1915,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V44",
+    "hits": null
+  },
+  "g87": {
+    "name": "G87",
+    "captain": "Siegfried Karstens",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "g86": {
+    "name": "G86",
+    "captain": "Kurt Grimm",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "v69": {
+    "name": "V69",
+    "captain": "Robert Stecher",
+    "commission": null,
+    "completed": null,
+    "reference": null,
+    "hits": null
+  },
+  "v45": {
+    "name": "V45",
+    "captain": "Martin Laßmann",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V45",
+    "hits": null
+  },
+  "v46": {
+    "name": "V46",
+    "captain": "Bruno Krumhaar",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V46",
+    "hits": null
+  },
+  "s50": {
+    "name": "S50",
+    "captain": "Philipp Recke",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S50",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "g37": {
+    "name": "G37",
+    "captain": "Wolf von Trotha",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_G37",
+    "hits": null
+  },
+  "v28": {
+    "name": "V28",
+    "captain": "Otto Lenssen",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V28",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "v27": {
+    "name": "V27",
+    "captain": "Hartmut Buddecke",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V27",
+    "hits": [
+      null,
+      2
+    ]
+  },
+  "v26": {
+    "name": "V26",
+    "captain": "Hans Köhler",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V26",
+    "hits": null
+  },
+  "s36": {
+    "name": "S36",
+    "captain": "Franz Fischer",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S36",
+    "hits": null
+  },
+  "s51": {
+    "name": "S51",
+    "captain": "Werner Dette",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S51_(1915)",
+    "hits": [
+      null,
+      1
+    ]
+  },
+  "s52": {
+    "name": "S52",
+    "captain": "Wilhelm Ehrentraut",
+    "commission": 1915,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S52_(1915)",
+    "hits": null
+  },
+  "v30": {
+    "name": "V30",
+    "captain": "Ernst Wolf",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V30",
+    "hits": null
+  },
+  "s34": {
+    "name": "S34",
+    "captain": "Otto Andersen",
+    "commission": null,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S34",
+    "hits": null
+  },
+  "s33": {
+    "name": "S33",
+    "captain": "Waldemar von Münch",
+    "commission": null,
+    "completed": 1914,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S33",
+    "hits": null
+  },
+  "v29": {
+    "name": "V29",
+    "captain": "Erich Steinbrinck",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_V29",
+    "hits": [
+      1,
+      null
+    ]
+  },
+  "s35": {
+    "name": "S35",
+    "captain": "Friedrich Ihn",
+    "commission": 1914,
+    "completed": null,
+    "reference": "https://en.wikipedia.org/wiki/SMS_S35",
+    "hits": null
+  }
+}

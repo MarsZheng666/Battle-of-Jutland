@@ -1,0 +1,77 @@
+# 舰级代号|简称|类别|全长m|宽m|吃水约m|排水量约公吨|节|主炮管数|口径mm|副炮及鱼雷（选录）|主装甲带最大mm（-为无舷带或不适用）|烟囱数|布局|舰名ID
+KGV|乔治五世|BB|182.1|27.2|8.7|25830|21|10|343|16 × 102 mm · 3 × 533 mm 鱼雷管|305|2|ABQXY|kinggeorgev ajax centurion
+Erin|爱尔兰|BB|170.5|27.7|8.7|23130|21|10|343|16 × 152 mm · 4 × 533 mm 鱼雷管|305|2|ABQXY|erin
+Orion|猎户座|BB|177.1|27|8.4|22560|21|10|343|16 × 102 mm · 3 × 533 mm 鱼雷管|305|2|ABQXY|orion monarch conqueror thunderer
+IronDuke|铁公爵|BB|189.8|27.4|9|25401|21.25|10|343|12 × 152 mm · 4 × 533 mm 鱼雷管|305|2|ABQXY|ironduke benbow marlborough
+Revenge|复仇|BB|189.2|27|9.3|28450|21|8|381|14 × 152 mm · 4 × 533 mm 鱼雷管|330|1|ABXY|royaloak revenge
+Bellerophon|柏勒洛丰|BB|160.3|25.1|8.2|19100|21|10|305|16 × 102 mm · 3 × 457 mm 鱼雷管|254|2|APQXY|bellerophon superb temeraire
+Canada|加拿大|BB|201.4|28|8.8|29080|22.75|10|356|16 × 152 mm · 4 × 533 mm 鱼雷管|229|2|ABQXY|canada
+StVincent|圣文森特|BB|163.4|25.6|8.5|19900|21|10|305|20 × 102 mm · 3 × 457 mm 鱼雷管|254|2|APQXY|stvincent collingwood vanguard
+Colossus|巨人|BB|166.3|26|8.2|20350|21|10|305|16 × 102 mm · 3 × 533 mm 鱼雷管|279|2|AEFXY|colossus hercules
+Neptune|海王星|BB|166.4|25.9|8.5|19980|21|10|305|16 × 102 mm · 3 × 457 mm 鱼雷管|254|2|AEFXY|neptune
+Agincourt|阿金库尔|BB|204.7|27.1|9.1|28300|22|14|305|20 × 152 mm · 3 × 533 mm 鱼雷管|229|2|ABCDEFG|agincourt
+QE|伊丽莎白女王|BB|196.2|27.6|9.3|27940|24|8|381|12 × 152 mm · 4 × 533 mm 鱼雷管|330|2|ABXY|barham valiant warspite malaya
+Lion|狮|BC|213.4|27|9.9|26690|27.5|8|343|16 × 102 mm · 2 × 533 mm 鱼雷管|229|3|ABQY|lion princessroyal
+QueenMary|玛丽女王|BC|213.4|27.2|9.9|27200|28|8|343|102 mm 速射炮 · 2 × 533 mm 鱼雷管|229|3|ABQY|queenmary
+Tiger|虎|BC|214.6|27.6|9.9|28960|28|8|343|12 × 152 mm · 4 × 533 mm 鱼雷管|229|3|ABTY|tiger
+Invincible|无敌|BC|172.8|23.9|9.1|17530|25.5|8|305|102 mm 速射炮 · 457 mm 鱼雷管|152|3|APQY|invincible indomitable inflexible
+Indefatigable|不倦|BC|179.8|24.4|9.1|18800|25|8|305|102 mm 速射炮 · 2 × 533 mm 鱼雷管|152|3|APQY|indefatigable newzealand
+Konig|国王|BB|175.4|29.5|9.2|25796|21|10|305|14 × 150 mm · 5 × 500 mm 鱼雷管|350|2|ABQXY|konig grosserkurfurst kronprinz markgraf
+Kaiser|皇帝|BB|172.4|29|9.1|24724|21|10|305|14 × 150 mm · 5 × 500 mm 鱼雷管|350|2|AEFXY|kaiser kaiserin prinzregentluitpold friedrichdergrosse
+Helgoland|黑尔戈兰|BB|167.2|28.5|8.9|22808|20.5|12|305|14 × 150 mm · 6 × 500 mm 鱼雷管|300|3|HEX|ostfriesland thuringen helgoland oldenburg
+Nassau|拿骚|BB|146.1|26.9|8.9|18873|19|12|280|12 × 150 mm · 6 × 450 mm 鱼雷管|300|2|HEX|posen rheinland nassau westfalen
+Deutschland|德意志|PD|127.6|22.2|8.2|13191|18|4|280|14 × 170 mm · 6 × 450 mm 鱼雷管|240|3|AY|deutschland pommern hannover schlesien schleswigholstein
+Braunschweig|不伦瑞克|PD|127.7|22.2|8.1|13208|18|4|280|14 × 170 mm · 6 × 450 mm 鱼雷管|250|3|AY|hessen
+Derfflinger|德弗林格|BC|210.4|29|9.2|26600|26.5|8|305|12 × 150 mm · 4 × 500 mm 鱼雷管|300|2|ABXY|derfflinger
+Lutzow|德弗林格|BC|210.4|29|9.2|26741|26.4|8|305|14 × 150 mm · 4 × 600 mm 鱼雷管|300|2|ABXY|lutzow
+Seydlitz|塞德利茨|BC|200.6|28.5|9.3|24988|26.5|10|280|12 × 150 mm · 4 × 500 mm 鱼雷管|300|2|AEFXY|seydlitz
+Moltke|毛奇|BC|186.6|29.4|9.2|22979|25.5|10|280|12 × 150 mm · 4 × 500 mm 鱼雷管|270|2|AEFXY|moltke
+VonDerTann|冯·德·坦恩|BC|171.7|26.6|9.2|19370|24.8|8|280|10 × 150 mm · 4 × 450 mm 鱼雷管|250|2|APQY|vondertann
+Minotaur|弥诺陶洛斯|CA|158.2|22.7|7.9|14830|23|4|234|10 × 190 mm · 457 mm 鱼雷管|152|4|AY|defence minotaur shannon
+Warrior|武士|CA|154|22.4|8.2|12790|23|6|234|4 × 190 mm · 457 mm 鱼雷管|152|4|AC6|warrior cochrane
+Edinburgh|爱丁堡公爵|CA|154|22.4|8.2|12790|23|6|234|10 × 152 mm · 457 mm 鱼雷管|152|4|AC6|blackprince dukeofedinburgh
+Devonshire|德文郡|CA|144.3|20.9|7.3|11020|22|4|190|6 × 152 mm · 457 mm 鱼雷管|152|4|AC4|hampshire
+Arethusa|阿瑞图萨|CL|132.9|11.9|4.6|3556|28.5|2|152|6 × 102 mm · 533 mm 鱼雷管|76|3|CL|galatea phaeton inconstant royalist
+Caroline|卡罗琳|CL|136|12.6|4.9|4300|28.5|2|152|8 × 102 mm · 533 mm 鱼雷管|76|3|C1|caroline comus cordelia
+Calliope|卡利俄佩|CL|135.9|12.6|4.5|4280|28.5|2|152|8 × 102 mm · 533 mm 鱼雷管|76|2|C1|calliope champion
+Cambrian|坎布里安|CL|135.9|12.6|4.5|4380|28.5|3|152|6 × 102 mm · 533 mm 鱼雷管|76|2|CL|constance castor canterbury
+Chatham|城镇 · 查塔姆|CL|139.1|14.9|4.9|5486|25.5|8|152|457 mm 鱼雷管|51|4|CL|southampton dublin
+Birmingham|城镇 · 伯明翰|CL|139.3|15.2|4.9|5537|25.5|9|152|533 mm 鱼雷管|76|4|CL|birmingham nottingham
+Birkenhead|城镇 · 伯肯黑德|CL|139.1|15.2|4.9|5260|25.5|10|140|533 mm 鱼雷管|76|3|CL|chester birkenhead
+Weymouth|城镇 · 韦茅斯|CL|138.1|14.5|4.7|5335|25|8|152|533 mm 鱼雷管|-|4|CL|falmouth yarmouth
+Bristol|城镇 · 布里斯托尔|CL|138.1|14.3|4.7|4880|25|2|152|10 × 102 mm · 457 mm 鱼雷管|-|4|CL|gloucester
+Boadicea|布狄卡|CL|123.4|12.5|4.3|3400|25|6|102|457 mm 鱼雷管|-|2|CL|boadicea bellona
+Blonde|金发女郎|CL|123.4|12.5|4.4|3400|25|10|102|533 mm 鱼雷管|-|2|CL|blanche
+Active|主动|CL|123.4|12.6|4.3|3390|25|10|102|533 mm 鱼雷管|-|2|CL|active fearless
+Wiesbaden|威斯巴登|CL|145.3|13.9|5.8|5180|27.5|8|150|500 mm 鱼雷管|60|3|CL|frankfurt wiesbaden
+Pillau|皮劳|CL|135.3|13.6|5.98|4390|27.5|8|150|500 mm 鱼雷管|-|3|CL|elbing pillau
+Graudenz|格劳登茨|CL|142.7|13.8|5.8|4912|27.5|12|105|500 mm 鱼雷管|60|3|CL|regensburg
+Karlsruhe|卡尔斯鲁厄|CL|142.2|13.7|5.4|4900|27.5|12|105|500 mm 鱼雷管|60|3|CL|rostock
+Konigsberg|柯尼斯堡|CL|115.3|13.2|5.3|3814|24|10|105|450 mm 鱼雷管|-|3|CL|stettin stuttgart
+Bremen|不来梅|CL|111.1|13.3|5.6|3278|22|10|105|450 mm 鱼雷管|-|3|CL|hamburg munchen
+Gazelle|瞪羚|CL|105|12.4|5.4|2706|21.5|10|105|450 mm 鱼雷管|-|2|CL|frauenlob
+Engadine|恩加丁|AV|98.5|12.5|4.2|2600|21.5|4|76|水上飞机及吊机|-|2|AV|engadine
+Faulknor|福克纳|DL|100.97|9.9|3.6|1770|30|6|102|4 × 533 mm 鱼雷管|-|4|DL|faulknor broke tipperary
+Marksman|神射手|DL|99|9.7|3|1460|34|4|102|4 × 533 mm 鱼雷管|-|4|DL|marksman kempenfelt
+Abdiel|阿卜迪尔（神射手改）|ML|99|9.7|3|1460|34|2|102|快速布雷设备|-|4|DL|abdiel
+Acasta|阿卡斯塔 K|DD|81.5|8.2|3.2|1089|29|3|102|2 × 533 mm 鱼雷管|-|3|DD|spitfire sparrowhawk garland contest porpoise unity achates ambuscade ardent fortune owl hardy midge shark christopher acasta
+Acheron|阿刻戎 I|DD|75|7.8|2.7|790|27|2|102|76 mm 速射炮 · 2 × 533 mm 鱼雷管|-|2|DD|defender acheron ariel attack hydra badger lizard goshawk lapwing oak
+Laforey|拉福里 L|DD|81.9|8.4|3.2|980|29|3|102|4 × 533 mm 鱼雷管|-|2|DD|lydiard liberty landrail laurel
+Talisman|护符|DD|94.5|8.7|3.1|1114|32|5|102|4 × 533 mm 鱼雷管|-|3|DD|turbulent termagant
+M|海军部 M|DD|83.3|8.2|2.7|1025|34|3|102|4 × 533 mm 鱼雷管|-|3|DD|ossory martial magic minion mystic mons mandate michael marne milbrook manners obedient mindful marvel onslaught maenad narwhal nessus noble opal nonsuch menace munster maryrose mischief ophelia obdurate moresby nestor nomad nicator onslow narborough pelican petard moorsom morris
+Yarrow|亚罗 M|DD|82.75|8.1|2.7|900|35|3|102|4 × 533 mm 鱼雷管|-|2|DD|moon mounsey morningstar nerissa
+V1|V1|TB|71.1|7.6|3.1|697|32|2|88|4 × 500 mm 鱼雷管|-|2|TB|v1 v2 v3 v4 v5 v6
+G7|V1（G7 批次）|TB|71.5|7.6|3.2|719|32|2|88|4 × 500 mm 鱼雷管|-|2|TB|g7 g8 g9 g10 g11
+S13|V1（S13 批次）|TB|71.5|7.4|3.1|695|32.5|2|88|4 × 500 mm 鱼雷管|-|2|TB|s15 s16 s17 s18 s19 s20 s23 s24
+V189|S138（V186 批次）|TB|73.9|7.9|3.1|666|32|2|88|4 × 500 mm 鱼雷管|-|2|TB|v189
+V25|V25|TB|78.5|8.3|3.6|812|33.5|3|88|6 × 500 mm 鱼雷管|-|2|TB|v26 v27 v28 v29 v30
+S31|S31|TB|79.6|8.33|3.64|802|33.5|3|88|6 × 500 mm 鱼雷管|-|2|TB|s32 s33 s34 s35 s36
+G37|G37|TB|79.5|8.3|3.5|822|33.5|3|88|6 × 500 mm 鱼雷管|-|2|TB|g37 g38 g39 g40
+V43|V43|TB|79.6|8.32|3.6|852|34.5|3|88|6 × 500 mm 鱼雷管|-|2|TB|v44 v45 v46
+S49|S49|TB|79.6|8.33|3.6|847|34|3|88|6 × 500 mm 鱼雷管|-|2|TB|s50 s51 s52 s53 s54
+V67|V67|TB|82|8.3|3.6|924|34|3|88|6 × 500 mm 鱼雷管|-|2|TB|v69 v71 v73
+G85|G85|TB|82.5|8.3|3.6|960|34|3|88|6 × 500 mm 鱼雷管|-|2|TB|g86 g87 g88
+B97|B97|TB|98|9.35|3.8|1374|36|4|105|6 × 500 mm 鱼雷管|-|3|DL|b97 b98 b109 b110 b111 b112
+G101|G101|TB|95.3|9.47|3.8|1116|33.5|4|88|6 × 500 mm 鱼雷管|-|3|DL|g101 g102 g103 g104
+G41|V25（G41 批次）|TB|83|8.4|3.4|1147|33.5|3|88|6 × 500 mm 鱼雷管|-|2|TB|g41 g42
+V48|V25（V48 批次）|TB|83.1|8.3|3.4|1188|33.5|3|88|6 × 500 mm 鱼雷管|-|2|TB|v48
