@@ -1,0 +1,314 @@
+{
+  "0": {
+    "issues": [],
+    "ready": 975,
+    "info": {
+      "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "devicePixelRatio": 1,
+      "hardwareConcurrency": 32,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "script": "http://127.0.0.1:1921/assets/index-j0BOT5ET.js",
+      "domMs": 44.100000001490116,
+      "netMB": 10.274036
+    },
+    "before": {
+      "t": -15500,
+      "mode": "director",
+      "level": 2,
+      "ratio": 1,
+      "focus": "lion",
+      "visible": true,
+      "lost": false,
+      "day": "1916.05.30",
+      "clock": "19:41:40",
+      "shipSpeed": "0.0 节　089°",
+      "event": 1,
+      "chapter": 1,
+      "head": "驶离锚地",
+      "shot": "1:0:lion",
+      "map": true,
+      "run": false,
+      "speed": 1800,
+      "sheet": "",
+      "control": "",
+      "sound": false,
+      "msg": ""
+    },
+    "test": {
+      "cuts": [
+        {
+          "shot": "1:0:lion",
+          "elapsed": 6.899999998509884,
+          "t": -15350.24,
+          "d": 6.899999998509884
+        },
+        {
+          "shot": "1:1:lion",
+          "elapsed": 2682.89999999851,
+          "t": -11687.599999999942,
+          "d": 650.6999999992549
+        },
+        {
+          "shot": "2:0:ironduke",
+          "elapsed": 6000.199999999255,
+          "t": -5398.579999999845,
+          "d": 58.400000002235174
+        }
+      ],
+      "lost": [
+        {
+          "shot": "1:1:lion",
+          "elapsed": 2682.89999999851,
+          "t": -11687.599999999942,
+          "d": 650.6999999992549
+        },
+        {
+          "shot": "1:1:lion",
+          "elapsed": 3969,
+          "t": -9048.439999999882,
+          "d": 55.400000002235174
+        },
+        {
+          "shot": "1:1:lion",
+          "elapsed": 5488.199999999255,
+          "t": -6598.639999999852,
+          "d": 212.69999999925494
+        },
+        {
+          "shot": "2:0:ironduke",
+          "elapsed": 6000.199999999255,
+          "t": -5398.579999999845,
+          "d": 58.400000002235174
+        }
+      ],
+      "frames": 776,
+      "elapsed": 6400.699999999255,
+      "fps": 121.23673973160597
+    }
+  },
+  "1": {
+    "issues": [],
+    "ready": 859,
+    "info": {
+      "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "devicePixelRatio": 1,
+      "hardwareConcurrency": 32,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "script": "http://127.0.0.1:1921/assets/index-j0BOT5ET.js",
+      "domMs": 41.099999997764826,
+      "netMB": 10.274036
+    },
+    "before": {
+      "t": -15500,
+      "mode": "director",
+      "level": 2,
+      "ratio": 1,
+      "focus": "lion",
+      "visible": true,
+      "lost": false,
+      "day": "1916.05.30",
+      "clock": "19:41:40",
+      "shipSpeed": "0.0 节　089°",
+      "event": 1,
+      "chapter": 1,
+      "head": "驶离锚地",
+      "shot": "1:0:lion",
+      "map": true,
+      "run": false,
+      "speed": 1800,
+      "sheet": "",
+      "control": "",
+      "sound": false,
+      "msg": ""
+    },
+    "test": {
+      "cuts": [
+        {
+          "shot": "1:0:lion",
+          "elapsed": 5.300000000745058,
+          "t": -15373.639999997318,
+          "d": 5.300000000745058
+        },
+        {
+          "shot": "1:1:lion",
+          "elapsed": 2606.39999999851,
+          "t": -11698.39999999726,
+          "d": 569.8000000007451
+        },
+        {
+          "shot": "2:0:ironduke",
+          "elapsed": 5926.699999999255,
+          "t": -5396.95999999716,
+          "d": 56.100000001490116
+        }
+      ],
+      "lost": [
+        {
+          "shot": "1:1:lion",
+          "elapsed": 2606.39999999851,
+          "t": -11698.39999999726,
+          "d": 569.8000000007451
+        },
+        {
+          "shot": "1:1:lion",
+          "elapsed": 3894.89999999851,
+          "t": -9046.999999997202,
+          "d": 52.80000000074506
+        },
+        {
+          "shot": "1:1:lion",
+          "elapsed": 5411.39999999851,
+          "t": -6596.839999997168,
+          "d": 206.69999999925494
+        },
+        {
+          "shot": "2:0:ironduke",
+          "elapsed": 5926.699999999255,
+          "t": -5396.95999999716,
+          "d": 56.100000001490116
+        }
+      ],
+      "frames": 792,
+      "elapsed": 6408.599999997765,
+      "fps": 123.58393408861158
+    }
+  },
+  "2": {
+    "issues": [],
+    "ready": 836,
+    "info": {
+      "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "devicePixelRatio": 1,
+      "hardwareConcurrency": 32,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "script": "http://127.0.0.1:1921/assets/index-j0BOT5ET.js",
+      "domMs": 39.899999998509884,
+      "netMB": 10.274036
+    },
+    "before": {
+      "t": -15500,
+      "mode": "director",
+      "level": 2,
+      "ratio": 1,
+      "focus": "lion",
+      "visible": true,
+      "lost": false,
+      "day": "1916.05.30",
+      "clock": "19:41:40",
+      "shipSpeed": "0.0 节　089°",
+      "event": 1,
+      "chapter": 1,
+      "head": "驶离锚地",
+      "shot": "1:0:lion",
+      "map": true,
+      "run": false,
+      "speed": 1800,
+      "sheet": "",
+      "control": "",
+      "sound": false,
+      "msg": ""
+    },
+    "test": {
+      "cuts": [
+        {
+          "shot": "1:0:lion",
+          "elapsed": 4,
+          "t": -15395.41999999866,
+          "d": 4
+        },
+        {
+          "shot": "1:1:lion",
+          "elapsed": 2617.699999999255,
+          "t": -11695.5199999986,
+          "d": 567.5
+        },
+        {
+          "shot": "2:0:ironduke",
+          "elapsed": 5938.5,
+          "t": -5393.719999998489,
+          "d": 55
+        }
+      ],
+      "lost": [
+        {
+          "shot": "1:1:lion",
+          "elapsed": 2617.699999999255,
+          "t": -11695.5199999986,
+          "d": 567.5
+        },
+        {
+          "shot": "1:1:lion",
+          "elapsed": 3912.699999999255,
+          "t": -9043.759999998538,
+          "d": 57.600000001490116
+        },
+        {
+          "shot": "1:1:lion",
+          "elapsed": 5419,
+          "t": -6593.9599999984985,
+          "d": 201.69999999925494
+        },
+        {
+          "shot": "2:0:ironduke",
+          "elapsed": 5938.5,
+          "t": -5393.719999998489,
+          "d": 55
+        }
+      ],
+      "frames": 794,
+      "elapsed": 6404.89999999851,
+      "fps": 123.96758731599006
+    },
+    "cpu16x": [
+      {
+        "t": 72421.91059999999,
+        "fps": 5.837711617046115,
+        "level": 2,
+        "ratio": 0.885,
+        "visible": 86
+      },
+      {
+        "t": 72423.5495,
+        "fps": 6.750168754218859,
+        "level": 2,
+        "ratio": 0.77,
+        "visible": 86
+      },
+      {
+        "t": 72425.18149999999,
+        "fps": 6.8245410496144085,
+        "level": 1,
+        "ratio": 0.8553999999999999,
+        "visible": 86
+      },
+      {
+        "t": 72426.88979999998,
+        "fps": 6.645990252547635,
+        "level": 1,
+        "ratio": 0.7473,
+        "visible": 86
+      },
+      {
+        "t": 72428.59129999997,
+        "fps": 7.2727272727272725,
+        "level": 0,
+        "ratio": 0.6916,
+        "visible": 86
+      },
+      {
+        "t": 72430.25799999996,
+        "fps": 9.221820245442288,
+        "level": 0,
+        "ratio": 0.6042000000000001,
+        "visible": 86
+      },
+      {
+        "t": 72431.87609999995,
+        "fps": 9.175607001693963,
+        "level": 0,
+        "ratio": 0.5168,
+        "visible": 86
+      }
+    ]
+  }
+}

@@ -1,0 +1,7518 @@
+{
+  "err": [],
+  "log": [],
+  "visited": [
+    [
+      "opening-play",
+      {
+        "t": 56889.30749999963,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": true,
+        "rate": 1,
+        "stats": {
+          "calls": 32,
+          "triangles": 289989,
+          "geometries": 18,
+          "onscreen": 1
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "mix",
+      {
+        "t": 56889.32829999963,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 32,
+          "triangles": 289989,
+          "geometries": 18,
+          "onscreen": 1
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "hit-q",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 312739,
+          "geometries": 52,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "notes",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 312739,
+          "geometries": 52,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "mode-follow",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "follow",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 41,
+          "triangles": 317593,
+          "geometries": 52,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "mode-bridge",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "bridge",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 29,
+          "triangles": 290047,
+          "geometries": 54,
+          "onscreen": 4
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "mode-sea",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "sea",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 40,
+          "triangles": 346379,
+          "geometries": 55,
+          "onscreen": 12
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "princessroyal",
+            1
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "mode-aerial",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "aerial",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 35,
+          "triangles": 292843,
+          "geometries": 56,
+          "onscreen": 2
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "princessroyal",
+            2
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "mode-free",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "free",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 298705,
+          "geometries": 57,
+          "onscreen": 3
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "princessroyal",
+            2
+          ],
+          [
+            "queenmary",
+            2
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "mode-strategy",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "strategy",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 298705,
+          "geometries": 57,
+          "onscreen": 3
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "princessroyal",
+            2
+          ],
+          [
+            "queenmary",
+            2
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "mode-tactical",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "tactical",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 298705,
+          "geometries": 57,
+          "onscreen": 3
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "princessroyal",
+            2
+          ],
+          [
+            "queenmary",
+            2
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "mode-command",
+      {
+        "t": 57600,
+        "ship": "lutzow",
+        "id": 19,
+        "mode": "command",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 298705,
+          "geometries": 57,
+          "onscreen": 3
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "princessroyal",
+            2
+          ],
+          [
+            "queenmary",
+            2
+          ]
+        ],
+        "caption": "希佩尔"
+      }
+    ],
+    [
+      "mode-director",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 312739,
+          "geometries": 57,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "all-layers",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 312739,
+          "geometries": 57,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "setting",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 312739,
+          "geometries": 57,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "guide",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 312739,
+          "geometries": 57,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "clean",
+      {
+        "t": 57600,
+        "ship": "lion",
+        "id": 19,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 38,
+          "triangles": 314169,
+          "geometries": 57,
+          "onscreen": 12
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "princessroyal",
+            1
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": ""
+      }
+    ],
+    [
+      "chapters",
+      {
+        "t": 66240,
+        "ship": "invincible",
+        "id": 41,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 101,
+          "triangles": 456837,
+          "geometries": 89,
+          "onscreen": 19
+        },
+        "visible": [
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            0
+          ],
+          [
+            "indomitable",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "g41",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "v69",
+            3
+          ],
+          [
+            "v45",
+            3
+          ],
+          [
+            "v46",
+            3
+          ],
+          [
+            "s50",
+            3
+          ]
+        ],
+        "caption": "横在敌人前方"
+      }
+    ],
+    [
+      "event43",
+      {
+        "t": 66600,
+        "ship": "invincible",
+        "id": 43,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 92,
+          "triangles": 374543,
+          "geometries": 98,
+          "onscreen": 29
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "pelican",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "g41",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "v69",
+            3
+          ],
+          [
+            "v45",
+            3
+          ],
+          [
+            "v46",
+            3
+          ],
+          [
+            "s50",
+            3
+          ],
+          [
+            "g37",
+            3
+          ]
+        ],
+        "caption": "横在敌人前方"
+      }
+    ],
+    [
+      "intro",
+      {
+        "t": -22685.448051917734,
+        "ship": "ironduke",
+        "id": 0,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 92,
+          "triangles": 374543,
+          "geometries": 98,
+          "onscreen": 29
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "pelican",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "g41",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "v69",
+            3
+          ],
+          [
+            "v45",
+            3
+          ],
+          [
+            "v46",
+            3
+          ],
+          [
+            "s50",
+            3
+          ],
+          [
+            "g37",
+            3
+          ]
+        ],
+        "caption": "北海的封锁"
+      }
+    ],
+    [
+      "history-method",
+      {
+        "t": -22685.448051917734,
+        "ship": "ironduke",
+        "id": 0,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 92,
+          "triangles": 374543,
+          "geometries": 98,
+          "onscreen": 29
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "pelican",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "g41",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "v69",
+            3
+          ],
+          [
+            "v45",
+            3
+          ],
+          [
+            "v46",
+            3
+          ],
+          [
+            "s50",
+            3
+          ],
+          [
+            "g37",
+            3
+          ]
+        ],
+        "caption": "北海的封锁"
+      }
+    ],
+    [
+      "history-losses",
+      {
+        "t": -22685.448051917734,
+        "ship": "ironduke",
+        "id": 0,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 92,
+          "triangles": 374543,
+          "geometries": 98,
+          "onscreen": 29
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "pelican",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "g41",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "v69",
+            3
+          ],
+          [
+            "v45",
+            3
+          ],
+          [
+            "v46",
+            3
+          ],
+          [
+            "s50",
+            3
+          ],
+          [
+            "g37",
+            3
+          ]
+        ],
+        "caption": "北海的封锁"
+      }
+    ],
+    [
+      "history-sources",
+      {
+        "t": -22685.448051917734,
+        "ship": "ironduke",
+        "id": 0,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 92,
+          "triangles": 374543,
+          "geometries": 98,
+          "onscreen": 29
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "pelican",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "g41",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "v69",
+            3
+          ],
+          [
+            "v45",
+            3
+          ],
+          [
+            "v46",
+            3
+          ],
+          [
+            "s50",
+            3
+          ],
+          [
+            "g37",
+            3
+          ]
+        ],
+        "caption": "北海的封锁"
+      }
+    ],
+    [
+      "history-data",
+      {
+        "t": -22685.448051917734,
+        "ship": "ironduke",
+        "id": 0,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 92,
+          "triangles": 374543,
+          "geometries": 98,
+          "onscreen": 29
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "pelican",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "g41",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "v69",
+            3
+          ],
+          [
+            "v45",
+            3
+          ],
+          [
+            "v46",
+            3
+          ],
+          [
+            "s50",
+            3
+          ],
+          [
+            "g37",
+            3
+          ]
+        ],
+        "caption": "北海的封锁"
+      }
+    ],
+    [
+      "photo",
+      {
+        "t": 56884.245,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 44,
+          "triangles": 319653,
+          "geometries": 98,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            2
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "map-pin",
+      {
+        "t": 56884.245,
+        "ship": "lion",
+        "id": 16,
+        "mode": "tactical",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 44,
+          "triangles": 319653,
+          "geometries": 98,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            2
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "follow-duke",
+      {
+        "t": 56884.245,
+        "ship": "ironduke",
+        "id": 16,
+        "mode": "follow",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 68,
+          "triangles": 348143,
+          "geometries": 117,
+          "onscreen": 16
+        },
+        "visible": [
+          [
+            "ironduke",
+            0
+          ],
+          [
+            "benbow",
+            2
+          ],
+          [
+            "bellerophon",
+            2
+          ],
+          [
+            "temeraire",
+            2
+          ],
+          [
+            "vanguard",
+            2
+          ],
+          [
+            "colossus",
+            2
+          ],
+          [
+            "collingwood",
+            2
+          ],
+          [
+            "neptune",
+            2
+          ],
+          [
+            "stvincent",
+            2
+          ],
+          [
+            "revenge",
+            3
+          ],
+          [
+            "hercules",
+            3
+          ],
+          [
+            "agincourt",
+            3
+          ],
+          [
+            "owl",
+            3
+          ],
+          [
+            "hardy",
+            3
+          ],
+          [
+            "mischief",
+            3
+          ],
+          [
+            "midge",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "rail-23",
+      {
+        "t": 59505.60052184648,
+        "ship": "petard",
+        "id": 25,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 105,
+          "triangles": 424070,
+          "geometries": 189,
+          "onscreen": 65
+        },
+        "visible": [
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nestor",
+            2
+          ],
+          [
+            "nicator",
+            2
+          ],
+          [
+            "onslow",
+            2
+          ],
+          [
+            "narborough",
+            2
+          ],
+          [
+            "pelican",
+            2
+          ],
+          [
+            "petard",
+            0
+          ],
+          [
+            "konig",
+            3
+          ],
+          [
+            "grosserkurfurst",
+            3
+          ],
+          [
+            "kronprinz",
+            3
+          ],
+          [
+            "markgraf",
+            3
+          ],
+          [
+            "kaiser",
+            3
+          ],
+          [
+            "prinzregentluitpold",
+            3
+          ],
+          [
+            "kaiserin",
+            3
+          ],
+          [
+            "friedrichdergrosse",
+            3
+          ],
+          [
+            "ostfriesland",
+            3
+          ],
+          [
+            "thuringen",
+            3
+          ],
+          [
+            "helgoland",
+            3
+          ],
+          [
+            "oldenburg",
+            3
+          ],
+          [
+            "posen",
+            3
+          ],
+          [
+            "rheinland",
+            3
+          ],
+          [
+            "nassau",
+            3
+          ],
+          [
+            "westfalen",
+            3
+          ],
+          [
+            "deutschland",
+            3
+          ],
+          [
+            "hessen",
+            3
+          ],
+          [
+            "pommern",
+            3
+          ],
+          [
+            "hannover",
+            3
+          ],
+          [
+            "schlesien",
+            3
+          ],
+          [
+            "schleswigholstein",
+            3
+          ],
+          [
+            "rostock",
+            3
+          ],
+          [
+            "s53",
+            3
+          ],
+          [
+            "v71",
+            3
+          ],
+          [
+            "v73",
+            3
+          ],
+          [
+            "g88",
+            3
+          ],
+          [
+            "v48",
+            3
+          ],
+          [
+            "s54",
+            3
+          ],
+          [
+            "g42",
+            3
+          ],
+          [
+            "g11",
+            3
+          ],
+          [
+            "v2",
+            3
+          ],
+          [
+            "v4",
+            3
+          ],
+          [
+            "v6",
+            3
+          ],
+          [
+            "v1",
+            3
+          ],
+          [
+            "v3",
+            3
+          ],
+          [
+            "g8",
+            3
+          ],
+          [
+            "v5",
+            3
+          ],
+          [
+            "g7",
+            3
+          ],
+          [
+            "g9",
+            3
+          ],
+          [
+            "g10",
+            3
+          ],
+          [
+            "s24",
+            3
+          ],
+          [
+            "s15",
+            3
+          ],
+          [
+            "s17",
+            3
+          ],
+          [
+            "s20",
+            3
+          ],
+          [
+            "s16",
+            3
+          ],
+          [
+            "s18",
+            3
+          ],
+          [
+            "s19",
+            3
+          ],
+          [
+            "s23",
+            3
+          ],
+          [
+            "v189",
+            3
+          ],
+          [
+            "v28",
+            3
+          ],
+          [
+            "v26",
+            2
+          ],
+          [
+            "s36",
+            2
+          ],
+          [
+            "s34",
+            0
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "rail-34",
+      {
+        "t": 87155.64003093411,
+        "ship": "warrior",
+        "id": 68,
+        "mode": "director",
+        "day": "夜间",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 70,
+          "triangles": 305611,
+          "geometries": 287,
+          "onscreen": 2
+        },
+        "visible": [
+          [
+            "warrior",
+            0
+          ],
+          [
+            "engadine",
+            1
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "rail-84",
+      {
+        "t": 51600,
+        "ship": "galatea",
+        "id": 8,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 77,
+          "triangles": 373359,
+          "geometries": 337,
+          "onscreen": 43
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "princessroyal",
+            3
+          ],
+          [
+            "queenmary",
+            3
+          ],
+          [
+            "tiger",
+            3
+          ],
+          [
+            "newzealand",
+            3
+          ],
+          [
+            "indefatigable",
+            3
+          ],
+          [
+            "galatea",
+            0
+          ],
+          [
+            "phaeton",
+            1
+          ],
+          [
+            "inconstant",
+            2
+          ],
+          [
+            "cordelia",
+            2
+          ],
+          [
+            "falmouth",
+            3
+          ],
+          [
+            "yarmouth",
+            3
+          ],
+          [
+            "birkenhead",
+            3
+          ],
+          [
+            "gloucester",
+            3
+          ],
+          [
+            "fearless",
+            3
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "laurel",
+            3
+          ],
+          [
+            "morris",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nestor",
+            3
+          ],
+          [
+            "nomad",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "onslow",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "pelican",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "turbulent",
+            3
+          ]
+        ],
+        "caption": "海平线上的商船"
+      }
+    ],
+    [
+      "rail-11",
+      {
+        "t": 59505.60052184648,
+        "ship": "petard",
+        "id": 25,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 105,
+          "triangles": 424070,
+          "geometries": 364,
+          "onscreen": 65
+        },
+        "visible": [
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nestor",
+            2
+          ],
+          [
+            "nicator",
+            2
+          ],
+          [
+            "onslow",
+            2
+          ],
+          [
+            "narborough",
+            2
+          ],
+          [
+            "pelican",
+            2
+          ],
+          [
+            "petard",
+            0
+          ],
+          [
+            "konig",
+            3
+          ],
+          [
+            "grosserkurfurst",
+            3
+          ],
+          [
+            "kronprinz",
+            3
+          ],
+          [
+            "markgraf",
+            3
+          ],
+          [
+            "kaiser",
+            3
+          ],
+          [
+            "prinzregentluitpold",
+            3
+          ],
+          [
+            "kaiserin",
+            3
+          ],
+          [
+            "friedrichdergrosse",
+            3
+          ],
+          [
+            "ostfriesland",
+            3
+          ],
+          [
+            "thuringen",
+            3
+          ],
+          [
+            "helgoland",
+            3
+          ],
+          [
+            "oldenburg",
+            3
+          ],
+          [
+            "posen",
+            3
+          ],
+          [
+            "rheinland",
+            3
+          ],
+          [
+            "nassau",
+            3
+          ],
+          [
+            "westfalen",
+            3
+          ],
+          [
+            "deutschland",
+            3
+          ],
+          [
+            "hessen",
+            3
+          ],
+          [
+            "pommern",
+            3
+          ],
+          [
+            "hannover",
+            3
+          ],
+          [
+            "schlesien",
+            3
+          ],
+          [
+            "schleswigholstein",
+            3
+          ],
+          [
+            "rostock",
+            3
+          ],
+          [
+            "s53",
+            3
+          ],
+          [
+            "v71",
+            3
+          ],
+          [
+            "v73",
+            3
+          ],
+          [
+            "g88",
+            3
+          ],
+          [
+            "v48",
+            3
+          ],
+          [
+            "s54",
+            3
+          ],
+          [
+            "g42",
+            3
+          ],
+          [
+            "g11",
+            3
+          ],
+          [
+            "v2",
+            3
+          ],
+          [
+            "v4",
+            3
+          ],
+          [
+            "v6",
+            3
+          ],
+          [
+            "v1",
+            3
+          ],
+          [
+            "v3",
+            3
+          ],
+          [
+            "g8",
+            3
+          ],
+          [
+            "v5",
+            3
+          ],
+          [
+            "g7",
+            3
+          ],
+          [
+            "g9",
+            3
+          ],
+          [
+            "g10",
+            3
+          ],
+          [
+            "s24",
+            3
+          ],
+          [
+            "s15",
+            3
+          ],
+          [
+            "s17",
+            3
+          ],
+          [
+            "s20",
+            3
+          ],
+          [
+            "s16",
+            3
+          ],
+          [
+            "s18",
+            3
+          ],
+          [
+            "s19",
+            3
+          ],
+          [
+            "s23",
+            3
+          ],
+          [
+            "v189",
+            3
+          ],
+          [
+            "v28",
+            3
+          ],
+          [
+            "v26",
+            2
+          ],
+          [
+            "s36",
+            2
+          ],
+          [
+            "s34",
+            0
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "ev20-0",
+      {
+        "t": 57720,
+        "ship": "indefatigable",
+        "id": 20,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 234.1139343604739,
+        "stats": {
+          "calls": 44,
+          "triangles": 308310,
+          "geometries": 376,
+          "onscreen": 6
+        },
+        "visible": [
+          [
+            "indefatigable",
+            0
+          ],
+          [
+            "falmouth",
+            2
+          ],
+          [
+            "yarmouth",
+            2
+          ],
+          [
+            "birkenhead",
+            2
+          ],
+          [
+            "gloucester",
+            2
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "ev20-3",
+      {
+        "t": 57729.74250000001,
+        "ship": "indefatigable",
+        "id": 20,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 44,
+          "triangles": 308286,
+          "geometries": 109,
+          "onscreen": 6
+        },
+        "visible": [
+          [
+            "indefatigable",
+            0
+          ],
+          [
+            "falmouth",
+            2
+          ],
+          [
+            "yarmouth",
+            2
+          ],
+          [
+            "birkenhead",
+            2
+          ],
+          [
+            "gloucester",
+            2
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "ev20-39",
+      {
+        "t": 57765.47100000006,
+        "ship": "indefatigable",
+        "id": 20,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 59,
+          "triangles": 319790,
+          "geometries": 118,
+          "onscreen": 5
+        },
+        "visible": [
+          [
+            "indefatigable",
+            0
+          ],
+          [
+            "falmouth",
+            1
+          ],
+          [
+            "yarmouth",
+            2
+          ],
+          [
+            "birkenhead",
+            2
+          ],
+          [
+            "gloucester",
+            2
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "ev20-88",
+      {
+        "t": 57814.951500000134,
+        "ship": "newzealand",
+        "id": 20,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 47,
+          "triangles": 321291,
+          "geometries": 135,
+          "onscreen": 14
+        },
+        "visible": [
+          [
+            "lion",
+            2
+          ],
+          [
+            "princessroyal",
+            2
+          ],
+          [
+            "queenmary",
+            2
+          ],
+          [
+            "tiger",
+            2
+          ],
+          [
+            "newzealand",
+            0
+          ],
+          [
+            "fearless",
+            3
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "ev24-0",
+      {
+        "t": 59160,
+        "ship": "queenmary",
+        "id": 24,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 53,
+          "triangles": 345112,
+          "geometries": 153,
+          "onscreen": 9
+        },
+        "visible": [
+          [
+            "queenmary",
+            0
+          ],
+          [
+            "tiger",
+            1
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "ev24-3",
+      {
+        "t": 59169.849000000046,
+        "ship": "queenmary",
+        "id": 24,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 53,
+          "triangles": 344570,
+          "geometries": 153,
+          "onscreen": 9
+        },
+        "visible": [
+          [
+            "queenmary",
+            0
+          ],
+          [
+            "tiger",
+            1
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "ev24-33",
+      {
+        "t": 59199.64050000008,
+        "ship": "queenmary",
+        "id": 24,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.33612937345458,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 60,
+          "triangles": 355003,
+          "geometries": 153,
+          "onscreen": 9
+        },
+        "visible": [
+          [
+            "queenmary",
+            0
+          ],
+          [
+            "tiger",
+            1
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "ev24-75",
+      {
+        "t": 59241.936000000125,
+        "ship": "princessroyal",
+        "id": 24,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 140.23976475910473,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 50,
+          "triangles": 328623,
+          "geometries": 171,
+          "onscreen": 2
+        },
+        "visible": [
+          [
+            "lion",
+            1
+          ],
+          [
+            "princessroyal",
+            0
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "ev43-0",
+      {
+        "t": 66600,
+        "ship": "invincible",
+        "id": 43,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 140.23976475910473,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 92,
+          "triangles": 374543,
+          "geometries": 189,
+          "onscreen": 29
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "pelican",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "g41",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "v69",
+            3
+          ],
+          [
+            "v45",
+            3
+          ],
+          [
+            "v46",
+            3
+          ],
+          [
+            "s50",
+            3
+          ],
+          [
+            "g37",
+            3
+          ]
+        ],
+        "caption": "横在敌人前方"
+      }
+    ],
+    [
+      "ev43-3",
+      {
+        "t": 66610.1444999997,
+        "ship": "invincible",
+        "id": 43,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 140.23976475910473,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 92,
+          "triangles": 380768,
+          "geometries": 189,
+          "onscreen": 32
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "princessroyal",
+            3
+          ],
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            1
+          ],
+          [
+            "indomitable",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "laurel",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "pelican",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "g41",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "v69",
+            3
+          ],
+          [
+            "v45",
+            3
+          ],
+          [
+            "v46",
+            3
+          ],
+          [
+            "s50",
+            3
+          ],
+          [
+            "g37",
+            3
+          ]
+        ],
+        "caption": "横在敌人前方"
+      }
+    ],
+    [
+      "ev43-48",
+      {
+        "t": 66654.41549999833,
+        "ship": "invincible",
+        "id": 43,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.99879372738224,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 94,
+          "triangles": 399253,
+          "geometries": 192,
+          "onscreen": 22
+        },
+        "visible": [
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            1
+          ],
+          [
+            "indomitable",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "s50",
+            3
+          ]
+        ],
+        "caption": "横在敌人前方"
+      }
+    ],
+    [
+      "ev43-109",
+      {
+        "t": 66715.87499999646,
+        "ship": "inflexible",
+        "id": 43,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 141.7429128543579,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 40,
+          "triangles": 377415,
+          "geometries": 137,
+          "onscreen": 7
+        },
+        "visible": [
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            0
+          ],
+          [
+            "indomitable",
+            0
+          ],
+          [
+            "galatea",
+            3
+          ],
+          [
+            "phaeton",
+            3
+          ],
+          [
+            "inconstant",
+            3
+          ],
+          [
+            "cordelia",
+            3
+          ]
+        ],
+        "caption": "横在敌人前方"
+      }
+    ],
+    [
+      "ev44-0",
+      {
+        "t": 66780,
+        "ship": "friedrichdergrosse",
+        "id": 44,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 141.7429128543579,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 58,
+          "triangles": 337163,
+          "geometries": 149,
+          "onscreen": 15
+        },
+        "visible": [
+          [
+            "blackprince",
+            2
+          ],
+          [
+            "friedrichdergrosse",
+            0
+          ],
+          [
+            "ostfriesland",
+            1
+          ],
+          [
+            "stettin",
+            3
+          ],
+          [
+            "munchen",
+            3
+          ],
+          [
+            "frauenlob",
+            3
+          ],
+          [
+            "stuttgart",
+            3
+          ],
+          [
+            "hamburg",
+            3
+          ],
+          [
+            "g11",
+            3
+          ],
+          [
+            "v2",
+            3
+          ],
+          [
+            "v4",
+            3
+          ],
+          [
+            "v1",
+            3
+          ],
+          [
+            "v3",
+            3
+          ],
+          [
+            "g7",
+            3
+          ],
+          [
+            "g9",
+            3
+          ]
+        ],
+        "caption": "舍尔的两次回转"
+      }
+    ],
+    [
+      "ev44-3",
+      {
+        "t": 66790.67999999969,
+        "ship": "friedrichdergrosse",
+        "id": 44,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 141.7429128543579,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 53,
+          "triangles": 296941,
+          "geometries": 149,
+          "onscreen": 8
+        },
+        "visible": [
+          [
+            "blackprince",
+            2
+          ],
+          [
+            "engadine",
+            3
+          ],
+          [
+            "friedrichdergrosse",
+            0
+          ],
+          [
+            "stettin",
+            3
+          ],
+          [
+            "munchen",
+            3
+          ],
+          [
+            "frauenlob",
+            3
+          ],
+          [
+            "stuttgart",
+            3
+          ],
+          [
+            "hamburg",
+            3
+          ]
+        ],
+        "caption": "舍尔的两次回转"
+      }
+    ],
+    [
+      "ev44-79",
+      {
+        "t": 66865.99199999736,
+        "ship": "friedrichdergrosse",
+        "id": 44,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.99879372738303,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 133,
+          "triangles": 490710,
+          "geometries": 175,
+          "onscreen": 50
+        },
+        "visible": [
+          [
+            "kinggeorgev",
+            3
+          ],
+          [
+            "ajax",
+            3
+          ],
+          [
+            "centurion",
+            3
+          ],
+          [
+            "erin",
+            3
+          ],
+          [
+            "orion",
+            3
+          ],
+          [
+            "monarch",
+            3
+          ],
+          [
+            "conqueror",
+            3
+          ],
+          [
+            "thunderer",
+            3
+          ],
+          [
+            "ironduke",
+            3
+          ],
+          [
+            "royaloak",
+            3
+          ],
+          [
+            "superb",
+            3
+          ],
+          [
+            "canada",
+            3
+          ],
+          [
+            "benbow",
+            3
+          ],
+          [
+            "bellerophon",
+            3
+          ],
+          [
+            "temeraire",
+            3
+          ],
+          [
+            "vanguard",
+            3
+          ],
+          [
+            "colossus",
+            3
+          ],
+          [
+            "collingwood",
+            3
+          ],
+          [
+            "neptune",
+            3
+          ],
+          [
+            "stvincent",
+            3
+          ],
+          [
+            "marlborough",
+            3
+          ],
+          [
+            "revenge",
+            3
+          ],
+          [
+            "hercules",
+            3
+          ],
+          [
+            "agincourt",
+            3
+          ],
+          [
+            "barham",
+            3
+          ],
+          [
+            "valiant",
+            3
+          ],
+          [
+            "boadicea",
+            3
+          ],
+          [
+            "active",
+            3
+          ],
+          [
+            "blanche",
+            3
+          ],
+          [
+            "abdiel",
+            3
+          ],
+          [
+            "oak",
+            3
+          ],
+          [
+            "faulknor",
+            3
+          ],
+          [
+            "obedient",
+            3
+          ],
+          [
+            "mindful",
+            3
+          ],
+          [
+            "marvel",
+            3
+          ],
+          [
+            "onslaught",
+            3
+          ],
+          [
+            "maenad",
+            3
+          ],
+          [
+            "narwhal",
+            3
+          ],
+          [
+            "nessus",
+            3
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            3
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ],
+          [
+            "kaiser",
+            2
+          ],
+          [
+            "prinzregentluitpold",
+            1
+          ],
+          [
+            "kaiserin",
+            1
+          ],
+          [
+            "friedrichdergrosse",
+            0
+          ]
+        ],
+        "caption": "舍尔的两次回转"
+      }
+    ],
+    [
+      "ev44-179",
+      {
+        "t": 66963.80549999433,
+        "ship": "friedrichdergrosse",
+        "id": 44,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 138,
+          "triangles": 488906,
+          "geometries": 180,
+          "onscreen": 48
+        },
+        "visible": [
+          [
+            "kinggeorgev",
+            3
+          ],
+          [
+            "ajax",
+            3
+          ],
+          [
+            "centurion",
+            3
+          ],
+          [
+            "erin",
+            3
+          ],
+          [
+            "orion",
+            3
+          ],
+          [
+            "monarch",
+            3
+          ],
+          [
+            "conqueror",
+            3
+          ],
+          [
+            "thunderer",
+            3
+          ],
+          [
+            "ironduke",
+            3
+          ],
+          [
+            "royaloak",
+            3
+          ],
+          [
+            "superb",
+            3
+          ],
+          [
+            "canada",
+            3
+          ],
+          [
+            "benbow",
+            3
+          ],
+          [
+            "bellerophon",
+            3
+          ],
+          [
+            "temeraire",
+            3
+          ],
+          [
+            "vanguard",
+            3
+          ],
+          [
+            "colossus",
+            3
+          ],
+          [
+            "collingwood",
+            3
+          ],
+          [
+            "neptune",
+            3
+          ],
+          [
+            "stvincent",
+            3
+          ],
+          [
+            "marlborough",
+            3
+          ],
+          [
+            "revenge",
+            3
+          ],
+          [
+            "hercules",
+            3
+          ],
+          [
+            "agincourt",
+            3
+          ],
+          [
+            "boadicea",
+            3
+          ],
+          [
+            "active",
+            3
+          ],
+          [
+            "abdiel",
+            3
+          ],
+          [
+            "oak",
+            3
+          ],
+          [
+            "faulknor",
+            3
+          ],
+          [
+            "obedient",
+            3
+          ],
+          [
+            "mindful",
+            3
+          ],
+          [
+            "marvel",
+            3
+          ],
+          [
+            "onslaught",
+            3
+          ],
+          [
+            "maenad",
+            3
+          ],
+          [
+            "narwhal",
+            3
+          ],
+          [
+            "nessus",
+            3
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            3
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ],
+          [
+            "markgraf",
+            2
+          ],
+          [
+            "kaiser",
+            2
+          ],
+          [
+            "prinzregentluitpold",
+            1
+          ],
+          [
+            "kaiserin",
+            1
+          ],
+          [
+            "friedrichdergrosse",
+            0
+          ]
+        ],
+        "caption": "舍尔的两次回转"
+      }
+    ],
+    [
+      "ev57-0",
+      {
+        "t": 72420,
+        "ship": "inflexible",
+        "id": 57,
+        "mode": "director",
+        "day": "暮光",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 127,
+          "triangles": 545132,
+          "geometries": 180,
+          "onscreen": 86
+        },
+        "visible": [
+          [
+            "kinggeorgev",
+            3
+          ],
+          [
+            "ajax",
+            3
+          ],
+          [
+            "centurion",
+            3
+          ],
+          [
+            "erin",
+            3
+          ],
+          [
+            "orion",
+            3
+          ],
+          [
+            "monarch",
+            3
+          ],
+          [
+            "conqueror",
+            3
+          ],
+          [
+            "thunderer",
+            3
+          ],
+          [
+            "ironduke",
+            3
+          ],
+          [
+            "royaloak",
+            3
+          ],
+          [
+            "superb",
+            3
+          ],
+          [
+            "canada",
+            3
+          ],
+          [
+            "benbow",
+            3
+          ],
+          [
+            "bellerophon",
+            3
+          ],
+          [
+            "temeraire",
+            3
+          ],
+          [
+            "vanguard",
+            3
+          ],
+          [
+            "colossus",
+            3
+          ],
+          [
+            "collingwood",
+            3
+          ],
+          [
+            "neptune",
+            3
+          ],
+          [
+            "stvincent",
+            3
+          ],
+          [
+            "marlborough",
+            3
+          ],
+          [
+            "revenge",
+            3
+          ],
+          [
+            "hercules",
+            3
+          ],
+          [
+            "agincourt",
+            3
+          ],
+          [
+            "inflexible",
+            0
+          ],
+          [
+            "indomitable",
+            1
+          ],
+          [
+            "dukeofedinburgh",
+            3
+          ],
+          [
+            "calliope",
+            3
+          ],
+          [
+            "constance",
+            3
+          ],
+          [
+            "comus",
+            3
+          ],
+          [
+            "caroline",
+            3
+          ],
+          [
+            "royalist",
+            3
+          ],
+          [
+            "boadicea",
+            3
+          ],
+          [
+            "active",
+            3
+          ],
+          [
+            "blanche",
+            3
+          ],
+          [
+            "bellona",
+            3
+          ],
+          [
+            "abdiel",
+            3
+          ],
+          [
+            "oak",
+            3
+          ],
+          [
+            "tipperary",
+            3
+          ],
+          [
+            "spitfire",
+            3
+          ],
+          [
+            "sparrowhawk",
+            3
+          ],
+          [
+            "garland",
+            3
+          ],
+          [
+            "contest",
+            3
+          ],
+          [
+            "broke",
+            3
+          ],
+          [
+            "porpoise",
+            3
+          ],
+          [
+            "unity",
+            3
+          ],
+          [
+            "achates",
+            3
+          ],
+          [
+            "ambuscade",
+            3
+          ],
+          [
+            "ardent",
+            3
+          ],
+          [
+            "fortune",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "owl",
+            3
+          ],
+          [
+            "hardy",
+            3
+          ],
+          [
+            "mischief",
+            3
+          ],
+          [
+            "midge",
+            3
+          ],
+          [
+            "castor",
+            3
+          ],
+          [
+            "ossory",
+            3
+          ],
+          [
+            "martial",
+            3
+          ],
+          [
+            "magic",
+            3
+          ],
+          [
+            "minion",
+            3
+          ],
+          [
+            "mystic",
+            3
+          ],
+          [
+            "mons",
+            3
+          ],
+          [
+            "mandate",
+            3
+          ],
+          [
+            "michael",
+            3
+          ],
+          [
+            "kempenfelt",
+            3
+          ],
+          [
+            "marne",
+            3
+          ],
+          [
+            "milbrook",
+            3
+          ],
+          [
+            "manners",
+            3
+          ],
+          [
+            "moon",
+            3
+          ],
+          [
+            "mounsey",
+            3
+          ],
+          [
+            "morningstar",
+            3
+          ],
+          [
+            "faulknor",
+            3
+          ],
+          [
+            "obedient",
+            3
+          ],
+          [
+            "mindful",
+            3
+          ],
+          [
+            "marvel",
+            3
+          ],
+          [
+            "onslaught",
+            3
+          ],
+          [
+            "maenad",
+            3
+          ],
+          [
+            "narwhal",
+            3
+          ],
+          [
+            "nessus",
+            3
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            3
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ]
+        ],
+        "caption": "最后的暮光"
+      }
+    ],
+    [
+      "ev57-3",
+      {
+        "t": 72429.10799999973,
+        "ship": "inflexible",
+        "id": 57,
+        "mode": "director",
+        "day": "暮光",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 127,
+          "triangles": 545100,
+          "geometries": 180,
+          "onscreen": 86
+        },
+        "visible": [
+          [
+            "kinggeorgev",
+            3
+          ],
+          [
+            "ajax",
+            3
+          ],
+          [
+            "centurion",
+            3
+          ],
+          [
+            "erin",
+            3
+          ],
+          [
+            "orion",
+            3
+          ],
+          [
+            "monarch",
+            3
+          ],
+          [
+            "conqueror",
+            3
+          ],
+          [
+            "thunderer",
+            3
+          ],
+          [
+            "ironduke",
+            3
+          ],
+          [
+            "royaloak",
+            3
+          ],
+          [
+            "superb",
+            3
+          ],
+          [
+            "canada",
+            3
+          ],
+          [
+            "benbow",
+            3
+          ],
+          [
+            "bellerophon",
+            3
+          ],
+          [
+            "temeraire",
+            3
+          ],
+          [
+            "vanguard",
+            3
+          ],
+          [
+            "colossus",
+            3
+          ],
+          [
+            "collingwood",
+            3
+          ],
+          [
+            "neptune",
+            3
+          ],
+          [
+            "stvincent",
+            3
+          ],
+          [
+            "marlborough",
+            3
+          ],
+          [
+            "revenge",
+            3
+          ],
+          [
+            "hercules",
+            3
+          ],
+          [
+            "agincourt",
+            3
+          ],
+          [
+            "inflexible",
+            0
+          ],
+          [
+            "indomitable",
+            1
+          ],
+          [
+            "dukeofedinburgh",
+            3
+          ],
+          [
+            "calliope",
+            3
+          ],
+          [
+            "constance",
+            3
+          ],
+          [
+            "comus",
+            3
+          ],
+          [
+            "caroline",
+            3
+          ],
+          [
+            "royalist",
+            3
+          ],
+          [
+            "boadicea",
+            3
+          ],
+          [
+            "active",
+            3
+          ],
+          [
+            "blanche",
+            3
+          ],
+          [
+            "bellona",
+            3
+          ],
+          [
+            "abdiel",
+            3
+          ],
+          [
+            "oak",
+            3
+          ],
+          [
+            "tipperary",
+            3
+          ],
+          [
+            "spitfire",
+            3
+          ],
+          [
+            "sparrowhawk",
+            3
+          ],
+          [
+            "garland",
+            3
+          ],
+          [
+            "contest",
+            3
+          ],
+          [
+            "broke",
+            3
+          ],
+          [
+            "porpoise",
+            3
+          ],
+          [
+            "unity",
+            3
+          ],
+          [
+            "achates",
+            3
+          ],
+          [
+            "ambuscade",
+            3
+          ],
+          [
+            "ardent",
+            3
+          ],
+          [
+            "fortune",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "owl",
+            3
+          ],
+          [
+            "hardy",
+            3
+          ],
+          [
+            "mischief",
+            3
+          ],
+          [
+            "midge",
+            3
+          ],
+          [
+            "castor",
+            3
+          ],
+          [
+            "ossory",
+            3
+          ],
+          [
+            "martial",
+            3
+          ],
+          [
+            "magic",
+            3
+          ],
+          [
+            "minion",
+            3
+          ],
+          [
+            "mystic",
+            3
+          ],
+          [
+            "mons",
+            3
+          ],
+          [
+            "mandate",
+            3
+          ],
+          [
+            "michael",
+            3
+          ],
+          [
+            "kempenfelt",
+            3
+          ],
+          [
+            "marne",
+            3
+          ],
+          [
+            "milbrook",
+            3
+          ],
+          [
+            "manners",
+            3
+          ],
+          [
+            "moon",
+            3
+          ],
+          [
+            "mounsey",
+            3
+          ],
+          [
+            "morningstar",
+            3
+          ],
+          [
+            "faulknor",
+            3
+          ],
+          [
+            "obedient",
+            3
+          ],
+          [
+            "mindful",
+            3
+          ],
+          [
+            "marvel",
+            3
+          ],
+          [
+            "onslaught",
+            3
+          ],
+          [
+            "maenad",
+            3
+          ],
+          [
+            "narwhal",
+            3
+          ],
+          [
+            "nessus",
+            3
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            3
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ]
+        ],
+        "caption": "最后的暮光"
+      }
+    ],
+    [
+      "ev57-11",
+      {
+        "t": 72437.23349999948,
+        "ship": "inflexible",
+        "id": 57,
+        "mode": "director",
+        "day": "暮光",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 127,
+          "triangles": 547385,
+          "geometries": 180,
+          "onscreen": 87
+        },
+        "visible": [
+          [
+            "kinggeorgev",
+            3
+          ],
+          [
+            "ajax",
+            3
+          ],
+          [
+            "centurion",
+            3
+          ],
+          [
+            "erin",
+            3
+          ],
+          [
+            "orion",
+            3
+          ],
+          [
+            "monarch",
+            3
+          ],
+          [
+            "conqueror",
+            3
+          ],
+          [
+            "thunderer",
+            3
+          ],
+          [
+            "ironduke",
+            3
+          ],
+          [
+            "royaloak",
+            3
+          ],
+          [
+            "superb",
+            3
+          ],
+          [
+            "canada",
+            3
+          ],
+          [
+            "benbow",
+            3
+          ],
+          [
+            "bellerophon",
+            3
+          ],
+          [
+            "temeraire",
+            3
+          ],
+          [
+            "vanguard",
+            3
+          ],
+          [
+            "colossus",
+            3
+          ],
+          [
+            "collingwood",
+            3
+          ],
+          [
+            "neptune",
+            3
+          ],
+          [
+            "stvincent",
+            3
+          ],
+          [
+            "marlborough",
+            3
+          ],
+          [
+            "revenge",
+            3
+          ],
+          [
+            "hercules",
+            3
+          ],
+          [
+            "agincourt",
+            3
+          ],
+          [
+            "inflexible",
+            0
+          ],
+          [
+            "indomitable",
+            1
+          ],
+          [
+            "dukeofedinburgh",
+            3
+          ],
+          [
+            "calliope",
+            3
+          ],
+          [
+            "constance",
+            3
+          ],
+          [
+            "comus",
+            3
+          ],
+          [
+            "caroline",
+            3
+          ],
+          [
+            "royalist",
+            3
+          ],
+          [
+            "boadicea",
+            3
+          ],
+          [
+            "active",
+            3
+          ],
+          [
+            "blanche",
+            3
+          ],
+          [
+            "bellona",
+            3
+          ],
+          [
+            "abdiel",
+            3
+          ],
+          [
+            "oak",
+            3
+          ],
+          [
+            "tipperary",
+            3
+          ],
+          [
+            "spitfire",
+            3
+          ],
+          [
+            "sparrowhawk",
+            3
+          ],
+          [
+            "garland",
+            3
+          ],
+          [
+            "contest",
+            3
+          ],
+          [
+            "broke",
+            3
+          ],
+          [
+            "porpoise",
+            3
+          ],
+          [
+            "unity",
+            3
+          ],
+          [
+            "achates",
+            3
+          ],
+          [
+            "ambuscade",
+            3
+          ],
+          [
+            "ardent",
+            3
+          ],
+          [
+            "fortune",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "owl",
+            3
+          ],
+          [
+            "hardy",
+            3
+          ],
+          [
+            "mischief",
+            3
+          ],
+          [
+            "midge",
+            3
+          ],
+          [
+            "castor",
+            3
+          ],
+          [
+            "ossory",
+            3
+          ],
+          [
+            "martial",
+            3
+          ],
+          [
+            "magic",
+            3
+          ],
+          [
+            "minion",
+            3
+          ],
+          [
+            "mystic",
+            3
+          ],
+          [
+            "mons",
+            3
+          ],
+          [
+            "mandate",
+            3
+          ],
+          [
+            "michael",
+            3
+          ],
+          [
+            "kempenfelt",
+            3
+          ],
+          [
+            "marne",
+            3
+          ],
+          [
+            "milbrook",
+            3
+          ],
+          [
+            "manners",
+            3
+          ],
+          [
+            "moon",
+            3
+          ],
+          [
+            "mounsey",
+            3
+          ],
+          [
+            "morningstar",
+            3
+          ],
+          [
+            "faulknor",
+            3
+          ],
+          [
+            "obedient",
+            3
+          ],
+          [
+            "mindful",
+            3
+          ],
+          [
+            "marvel",
+            3
+          ],
+          [
+            "onslaught",
+            3
+          ],
+          [
+            "maenad",
+            3
+          ],
+          [
+            "narwhal",
+            3
+          ],
+          [
+            "nessus",
+            3
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            3
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ]
+        ],
+        "caption": "最后的暮光"
+      }
+    ],
+    [
+      "ev57-24",
+      {
+        "t": 72450.25649999909,
+        "ship": "inflexible",
+        "id": 57,
+        "mode": "director",
+        "day": "暮光",
+        "level": 2,
+        "ratio": 1,
+        "fps": 142.90034779970748,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 127,
+          "triangles": 547407,
+          "geometries": 180,
+          "onscreen": 87
+        },
+        "visible": [
+          [
+            "kinggeorgev",
+            3
+          ],
+          [
+            "ajax",
+            3
+          ],
+          [
+            "centurion",
+            3
+          ],
+          [
+            "erin",
+            3
+          ],
+          [
+            "orion",
+            3
+          ],
+          [
+            "monarch",
+            3
+          ],
+          [
+            "conqueror",
+            3
+          ],
+          [
+            "thunderer",
+            3
+          ],
+          [
+            "ironduke",
+            3
+          ],
+          [
+            "royaloak",
+            3
+          ],
+          [
+            "superb",
+            3
+          ],
+          [
+            "canada",
+            3
+          ],
+          [
+            "benbow",
+            3
+          ],
+          [
+            "bellerophon",
+            3
+          ],
+          [
+            "temeraire",
+            3
+          ],
+          [
+            "vanguard",
+            3
+          ],
+          [
+            "colossus",
+            3
+          ],
+          [
+            "collingwood",
+            3
+          ],
+          [
+            "neptune",
+            3
+          ],
+          [
+            "stvincent",
+            3
+          ],
+          [
+            "marlborough",
+            3
+          ],
+          [
+            "revenge",
+            3
+          ],
+          [
+            "hercules",
+            3
+          ],
+          [
+            "agincourt",
+            3
+          ],
+          [
+            "inflexible",
+            0
+          ],
+          [
+            "indomitable",
+            1
+          ],
+          [
+            "dukeofedinburgh",
+            3
+          ],
+          [
+            "calliope",
+            3
+          ],
+          [
+            "constance",
+            3
+          ],
+          [
+            "comus",
+            3
+          ],
+          [
+            "caroline",
+            3
+          ],
+          [
+            "royalist",
+            3
+          ],
+          [
+            "boadicea",
+            3
+          ],
+          [
+            "active",
+            3
+          ],
+          [
+            "blanche",
+            3
+          ],
+          [
+            "bellona",
+            3
+          ],
+          [
+            "abdiel",
+            3
+          ],
+          [
+            "oak",
+            3
+          ],
+          [
+            "tipperary",
+            3
+          ],
+          [
+            "spitfire",
+            3
+          ],
+          [
+            "sparrowhawk",
+            3
+          ],
+          [
+            "garland",
+            3
+          ],
+          [
+            "contest",
+            3
+          ],
+          [
+            "broke",
+            3
+          ],
+          [
+            "porpoise",
+            3
+          ],
+          [
+            "unity",
+            3
+          ],
+          [
+            "achates",
+            3
+          ],
+          [
+            "ambuscade",
+            3
+          ],
+          [
+            "ardent",
+            3
+          ],
+          [
+            "fortune",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "owl",
+            3
+          ],
+          [
+            "hardy",
+            3
+          ],
+          [
+            "mischief",
+            3
+          ],
+          [
+            "midge",
+            3
+          ],
+          [
+            "castor",
+            3
+          ],
+          [
+            "ossory",
+            3
+          ],
+          [
+            "martial",
+            3
+          ],
+          [
+            "magic",
+            3
+          ],
+          [
+            "minion",
+            3
+          ],
+          [
+            "mystic",
+            3
+          ],
+          [
+            "mons",
+            3
+          ],
+          [
+            "mandate",
+            3
+          ],
+          [
+            "michael",
+            3
+          ],
+          [
+            "kempenfelt",
+            3
+          ],
+          [
+            "marne",
+            3
+          ],
+          [
+            "milbrook",
+            3
+          ],
+          [
+            "manners",
+            3
+          ],
+          [
+            "moon",
+            3
+          ],
+          [
+            "mounsey",
+            3
+          ],
+          [
+            "morningstar",
+            3
+          ],
+          [
+            "faulknor",
+            3
+          ],
+          [
+            "obedient",
+            3
+          ],
+          [
+            "mindful",
+            3
+          ],
+          [
+            "marvel",
+            3
+          ],
+          [
+            "onslaught",
+            3
+          ],
+          [
+            "maenad",
+            3
+          ],
+          [
+            "narwhal",
+            3
+          ],
+          [
+            "nessus",
+            3
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            3
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ]
+        ],
+        "caption": "最后的暮光"
+      }
+    ],
+    [
+      "ev63-0",
+      {
+        "t": 80100,
+        "ship": "southampton",
+        "id": 63,
+        "mode": "director",
+        "day": "夜间",
+        "level": 2,
+        "ratio": 1,
+        "fps": 142.90034779970748,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 65,
+          "triangles": 263671,
+          "geometries": 198,
+          "onscreen": 7
+        },
+        "visible": [
+          [
+            "galatea",
+            3
+          ],
+          [
+            "phaeton",
+            3
+          ],
+          [
+            "inconstant",
+            3
+          ],
+          [
+            "cordelia",
+            2
+          ],
+          [
+            "southampton",
+            0
+          ],
+          [
+            "nassau",
+            3
+          ],
+          [
+            "westfalen",
+            3
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "ev63-3",
+      {
+        "t": 80108.38049999972,
+        "ship": "southampton",
+        "id": 63,
+        "mode": "director",
+        "day": "夜间",
+        "level": 2,
+        "ratio": 1,
+        "fps": 142.90034779970748,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 66,
+          "triangles": 268117,
+          "geometries": 198,
+          "onscreen": 8
+        },
+        "visible": [
+          [
+            "galatea",
+            3
+          ],
+          [
+            "phaeton",
+            3
+          ],
+          [
+            "inconstant",
+            3
+          ],
+          [
+            "cordelia",
+            2
+          ],
+          [
+            "southampton",
+            0
+          ],
+          [
+            "rheinland",
+            3
+          ],
+          [
+            "nassau",
+            3
+          ],
+          [
+            "westfalen",
+            3
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "ev63-12",
+      {
+        "t": 80117.23799999944,
+        "ship": "southampton",
+        "id": 63,
+        "mode": "director",
+        "day": "夜间",
+        "level": 2,
+        "ratio": 1,
+        "fps": 142.90034779970748,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 64,
+          "triangles": 271797,
+          "geometries": 198,
+          "onscreen": 9
+        },
+        "visible": [
+          [
+            "galatea",
+            3
+          ],
+          [
+            "phaeton",
+            3
+          ],
+          [
+            "inconstant",
+            3
+          ],
+          [
+            "cordelia",
+            2
+          ],
+          [
+            "southampton",
+            0
+          ],
+          [
+            "posen",
+            3
+          ],
+          [
+            "rheinland",
+            3
+          ],
+          [
+            "nassau",
+            3
+          ],
+          [
+            "westfalen",
+            3
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "ev63-27",
+      {
+        "t": 80132.23499999898,
+        "ship": "southampton",
+        "id": 63,
+        "mode": "director",
+        "day": "夜间",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.65643429616503,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 66,
+          "triangles": 272127,
+          "geometries": 198,
+          "onscreen": 9
+        },
+        "visible": [
+          [
+            "galatea",
+            3
+          ],
+          [
+            "phaeton",
+            3
+          ],
+          [
+            "inconstant",
+            3
+          ],
+          [
+            "cordelia",
+            2
+          ],
+          [
+            "southampton",
+            0
+          ],
+          [
+            "posen",
+            3
+          ],
+          [
+            "rheinland",
+            3
+          ],
+          [
+            "nassau",
+            3
+          ],
+          [
+            "westfalen",
+            3
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "ev72-0",
+      {
+        "t": 94200,
+        "ship": "pommern",
+        "id": 72,
+        "mode": "director",
+        "day": "拂晓",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.65643429616503,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 31,
+          "triangles": 296428,
+          "geometries": 134,
+          "onscreen": 15
+        },
+        "visible": [
+          [
+            "marvel",
+            2
+          ],
+          [
+            "onslaught",
+            2
+          ],
+          [
+            "maenad",
+            2
+          ],
+          [
+            "narwhal",
+            3
+          ],
+          [
+            "nessus",
+            3
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            3
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ],
+          [
+            "pommern",
+            0
+          ],
+          [
+            "g7",
+            3
+          ],
+          [
+            "g10",
+            3
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "ev72-3",
+      {
+        "t": 94209.52499999969,
+        "ship": "pommern",
+        "id": 72,
+        "mode": "director",
+        "day": "拂晓",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.65643429616503,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 31,
+          "triangles": 297278,
+          "geometries": 134,
+          "onscreen": 15
+        },
+        "visible": [
+          [
+            "onslaught",
+            2
+          ],
+          [
+            "maenad",
+            2
+          ],
+          [
+            "narwhal",
+            3
+          ],
+          [
+            "nessus",
+            3
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            3
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ],
+          [
+            "pommern",
+            0
+          ],
+          [
+            "hannover",
+            1
+          ],
+          [
+            "g7",
+            3
+          ],
+          [
+            "g10",
+            3
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "ev72-16",
+      {
+        "t": 94222.0259999993,
+        "ship": "pommern",
+        "id": 72,
+        "mode": "director",
+        "day": "拂晓",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.41252079246064,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 31,
+          "triangles": 290514,
+          "geometries": 134,
+          "onscreen": 15
+        },
+        "visible": [
+          [
+            "maenad",
+            2
+          ],
+          [
+            "narwhal",
+            2
+          ],
+          [
+            "nessus",
+            2
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            3
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ],
+          [
+            "pommern",
+            0
+          ],
+          [
+            "hannover",
+            1
+          ],
+          [
+            "g7",
+            3
+          ],
+          [
+            "g9",
+            3
+          ],
+          [
+            "g10",
+            3
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "ev72-36",
+      {
+        "t": 94241.92199999868,
+        "ship": "pommern",
+        "id": 72,
+        "mode": "director",
+        "day": "拂晓",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": true,
+        "rate": 15,
+        "stats": {
+          "calls": 39,
+          "triangles": 323224,
+          "geometries": 139,
+          "onscreen": 15
+        },
+        "visible": [
+          [
+            "maenad",
+            2
+          ],
+          [
+            "narwhal",
+            2
+          ],
+          [
+            "nessus",
+            2
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            2
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ],
+          [
+            "pommern",
+            0
+          ],
+          [
+            "hannover",
+            1
+          ],
+          [
+            "g7",
+            3
+          ],
+          [
+            "g9",
+            3
+          ],
+          [
+            "g10",
+            3
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "ev12-0",
+      {
+        "t": 54480,
+        "ship": "engadine",
+        "id": 12,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 31,
+          "triangles": 216382,
+          "geometries": 148,
+          "onscreen": 1
+        },
+        "visible": [
+          [
+            "engadine",
+            0
+          ]
+        ],
+        "caption": "海平线上的商船"
+      }
+    ],
+    [
+      "ev22-0",
+      {
+        "t": 58500,
+        "ship": "nestor",
+        "id": 22,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 86,
+          "triangles": 346639,
+          "geometries": 162,
+          "onscreen": 37
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "princessroyal",
+            3
+          ],
+          [
+            "queenmary",
+            3
+          ],
+          [
+            "tiger",
+            3
+          ],
+          [
+            "newzealand",
+            3
+          ],
+          [
+            "barham",
+            3
+          ],
+          [
+            "valiant",
+            3
+          ],
+          [
+            "warspite",
+            3
+          ],
+          [
+            "malaya",
+            3
+          ],
+          [
+            "falmouth",
+            3
+          ],
+          [
+            "yarmouth",
+            3
+          ],
+          [
+            "birkenhead",
+            3
+          ],
+          [
+            "gloucester",
+            3
+          ],
+          [
+            "fearless",
+            3
+          ],
+          [
+            "defender",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "laurel",
+            3
+          ],
+          [
+            "morris",
+            3
+          ],
+          [
+            "nestor",
+            0
+          ],
+          [
+            "nomad",
+            1
+          ],
+          [
+            "onslow",
+            2
+          ],
+          [
+            "narborough",
+            2
+          ],
+          [
+            "pelican",
+            2
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "turbulent",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "火焰穿过炮塔"
+      }
+    ],
+    [
+      "ev27-0",
+      {
+        "t": 60000,
+        "ship": "lion",
+        "id": 27,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 89,
+          "triangles": 406481,
+          "geometries": 181,
+          "onscreen": 26
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "princessroyal",
+            1
+          ],
+          [
+            "southampton",
+            3
+          ],
+          [
+            "birmingham",
+            3
+          ],
+          [
+            "nottingham",
+            3
+          ],
+          [
+            "dublin",
+            3
+          ],
+          [
+            "liberty",
+            2
+          ],
+          [
+            "landrail",
+            2
+          ],
+          [
+            "moorsom",
+            2
+          ],
+          [
+            "laurel",
+            2
+          ],
+          [
+            "morris",
+            3
+          ],
+          [
+            "champion",
+            2
+          ],
+          [
+            "obdurate",
+            2
+          ],
+          [
+            "moresby",
+            2
+          ],
+          [
+            "nomad",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "turbulent",
+            3
+          ],
+          [
+            "vondertann",
+            3
+          ],
+          [
+            "regensburg",
+            3
+          ],
+          [
+            "g38",
+            3
+          ],
+          [
+            "s32",
+            3
+          ],
+          [
+            "b98",
+            3
+          ],
+          [
+            "g101",
+            3
+          ],
+          [
+            "g102",
+            3
+          ],
+          [
+            "s33",
+            3
+          ],
+          [
+            "s35",
+            3
+          ]
+        ],
+        "caption": "南方出现桅影"
+      }
+    ],
+    [
+      "ev36-0",
+      {
+        "t": 64800,
+        "ship": "ironduke",
+        "id": 36,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 89,
+          "triangles": 406481,
+          "geometries": 181,
+          "onscreen": 26
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "princessroyal",
+            1
+          ],
+          [
+            "southampton",
+            3
+          ],
+          [
+            "birmingham",
+            3
+          ],
+          [
+            "nottingham",
+            3
+          ],
+          [
+            "dublin",
+            3
+          ],
+          [
+            "liberty",
+            2
+          ],
+          [
+            "landrail",
+            2
+          ],
+          [
+            "moorsom",
+            2
+          ],
+          [
+            "laurel",
+            2
+          ],
+          [
+            "morris",
+            3
+          ],
+          [
+            "champion",
+            2
+          ],
+          [
+            "obdurate",
+            2
+          ],
+          [
+            "moresby",
+            2
+          ],
+          [
+            "nomad",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "turbulent",
+            3
+          ],
+          [
+            "vondertann",
+            3
+          ],
+          [
+            "regensburg",
+            3
+          ],
+          [
+            "g38",
+            3
+          ],
+          [
+            "s32",
+            3
+          ],
+          [
+            "b98",
+            3
+          ],
+          [
+            "g101",
+            3
+          ],
+          [
+            "g102",
+            3
+          ],
+          [
+            "s33",
+            3
+          ],
+          [
+            "s35",
+            3
+          ]
+        ],
+        "caption": "六列展开"
+      }
+    ],
+    [
+      "ev39-0",
+      {
+        "t": 65940,
+        "ship": "warspite",
+        "id": 39,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 68,
+          "triangles": 356999,
+          "geometries": 202,
+          "onscreen": 9
+        },
+        "visible": [
+          [
+            "stvincent",
+            2
+          ],
+          [
+            "marlborough",
+            2
+          ],
+          [
+            "revenge",
+            2
+          ],
+          [
+            "hercules",
+            2
+          ],
+          [
+            "agincourt",
+            2
+          ],
+          [
+            "barham",
+            1
+          ],
+          [
+            "valiant",
+            2
+          ],
+          [
+            "warspite",
+            0
+          ],
+          [
+            "malaya",
+            2
+          ]
+        ],
+        "caption": "六列展开"
+      }
+    ],
+    [
+      "ev51-0",
+      {
+        "t": 69180,
+        "ship": "derfflinger",
+        "id": 51,
+        "mode": "director",
+        "day": "黄昏",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 47,
+          "triangles": 314423,
+          "geometries": 211,
+          "onscreen": 14
+        },
+        "visible": [
+          [
+            "barham",
+            3
+          ],
+          [
+            "valiant",
+            3
+          ],
+          [
+            "malaya",
+            3
+          ],
+          [
+            "bellona",
+            3
+          ],
+          [
+            "contest",
+            3
+          ],
+          [
+            "broke",
+            3
+          ],
+          [
+            "porpoise",
+            3
+          ],
+          [
+            "unity",
+            3
+          ],
+          [
+            "achates",
+            3
+          ],
+          [
+            "ambuscade",
+            3
+          ],
+          [
+            "ardent",
+            3
+          ],
+          [
+            "fortune",
+            3
+          ],
+          [
+            "derfflinger",
+            0
+          ],
+          [
+            "wiesbaden",
+            3
+          ]
+        ],
+        "caption": "掩护撤退"
+      }
+    ],
+    [
+      "ev53-0",
+      {
+        "t": 69600,
+        "ship": "s35",
+        "id": 53,
+        "mode": "director",
+        "day": "黄昏",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 55,
+          "triangles": 271495,
+          "geometries": 219,
+          "onscreen": 25
+        },
+        "visible": [
+          [
+            "benbow",
+            3
+          ],
+          [
+            "bellerophon",
+            3
+          ],
+          [
+            "temeraire",
+            3
+          ],
+          [
+            "vanguard",
+            3
+          ],
+          [
+            "colossus",
+            3
+          ],
+          [
+            "collingwood",
+            3
+          ],
+          [
+            "neptune",
+            3
+          ],
+          [
+            "stvincent",
+            3
+          ],
+          [
+            "marlborough",
+            3
+          ],
+          [
+            "revenge",
+            3
+          ],
+          [
+            "hercules",
+            3
+          ],
+          [
+            "agincourt",
+            3
+          ],
+          [
+            "invincible",
+            3
+          ],
+          [
+            "onslaught",
+            3
+          ],
+          [
+            "maenad",
+            3
+          ],
+          [
+            "narwhal",
+            3
+          ],
+          [
+            "nessus",
+            3
+          ],
+          [
+            "noble",
+            3
+          ],
+          [
+            "marksman",
+            3
+          ],
+          [
+            "opal",
+            3
+          ],
+          [
+            "nonsuch",
+            3
+          ],
+          [
+            "menace",
+            3
+          ],
+          [
+            "munster",
+            3
+          ],
+          [
+            "maryrose",
+            3
+          ],
+          [
+            "s35",
+            0
+          ]
+        ],
+        "caption": "掩护撤退"
+      }
+    ],
+    [
+      "ev68-0",
+      {
+        "t": 86400,
+        "ship": "blackprince",
+        "id": 68,
+        "mode": "director",
+        "day": "夜间",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 93,
+          "triangles": 380882,
+          "geometries": 248,
+          "onscreen": 23
+        },
+        "visible": [
+          [
+            "blackprince",
+            0
+          ],
+          [
+            "tipperary",
+            3
+          ],
+          [
+            "kaiserin",
+            2
+          ],
+          [
+            "friedrichdergrosse",
+            2
+          ],
+          [
+            "ostfriesland",
+            2
+          ],
+          [
+            "thuringen",
+            2
+          ],
+          [
+            "helgoland",
+            2
+          ],
+          [
+            "oldenburg",
+            2
+          ],
+          [
+            "posen",
+            2
+          ],
+          [
+            "rheinland",
+            1
+          ],
+          [
+            "hamburg",
+            2
+          ],
+          [
+            "rostock",
+            3
+          ],
+          [
+            "g11",
+            3
+          ],
+          [
+            "v2",
+            3
+          ],
+          [
+            "v4",
+            3
+          ],
+          [
+            "v6",
+            3
+          ],
+          [
+            "v1",
+            3
+          ],
+          [
+            "v3",
+            3
+          ],
+          [
+            "g8",
+            3
+          ],
+          [
+            "v5",
+            3
+          ],
+          [
+            "g7",
+            3
+          ],
+          [
+            "g9",
+            3
+          ],
+          [
+            "g10",
+            3
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "ev70-0",
+      {
+        "t": 92700,
+        "ship": "lutzow",
+        "id": 70,
+        "mode": "director",
+        "day": "夜间",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 33,
+          "triangles": 274965,
+          "geometries": 258,
+          "onscreen": 2
+        },
+        "visible": [
+          [
+            "lutzow",
+            0
+          ],
+          [
+            "g40",
+            2
+          ]
+        ],
+        "caption": "暗夜交错"
+      }
+    ],
+    [
+      "ev74-0",
+      {
+        "t": 95940,
+        "ship": "kinggeorgev",
+        "id": 74,
+        "mode": "director",
+        "day": "拂晓",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 135,
+          "triangles": 493494,
+          "geometries": 297,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "kinggeorgev",
+            0
+          ],
+          [
+            "ajax",
+            1
+          ],
+          [
+            "centurion",
+            1
+          ],
+          [
+            "erin",
+            1
+          ],
+          [
+            "orion",
+            1
+          ],
+          [
+            "monarch",
+            1
+          ],
+          [
+            "calliope",
+            2
+          ],
+          [
+            "constance",
+            2
+          ],
+          [
+            "comus",
+            2
+          ],
+          [
+            "caroline",
+            3
+          ],
+          [
+            "royalist",
+            3
+          ]
+        ],
+        "caption": "穿过霍恩礁"
+      }
+    ],
+    [
+      "ev80-0",
+      {
+        "t": 129600,
+        "ship": "ironduke",
+        "id": 80,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 144.00965090854226,
+        "running": false,
+        "rate": 15,
+        "stats": {
+          "calls": 189,
+          "triangles": 967786,
+          "geometries": 347,
+          "onscreen": 47
+        },
+        "visible": [
+          [
+            "centurion",
+            1
+          ],
+          [
+            "conqueror",
+            1
+          ],
+          [
+            "thunderer",
+            0
+          ],
+          [
+            "ironduke",
+            0
+          ],
+          [
+            "royaloak",
+            0
+          ],
+          [
+            "superb",
+            0
+          ],
+          [
+            "canada",
+            0
+          ],
+          [
+            "lion",
+            3
+          ],
+          [
+            "princessroyal",
+            3
+          ],
+          [
+            "tiger",
+            3
+          ],
+          [
+            "newzealand",
+            3
+          ],
+          [
+            "inflexible",
+            3
+          ],
+          [
+            "indomitable",
+            3
+          ],
+          [
+            "minotaur",
+            3
+          ],
+          [
+            "hampshire",
+            3
+          ],
+          [
+            "cochrane",
+            3
+          ],
+          [
+            "shannon",
+            3
+          ],
+          [
+            "galatea",
+            3
+          ],
+          [
+            "phaeton",
+            3
+          ],
+          [
+            "inconstant",
+            3
+          ],
+          [
+            "cordelia",
+            3
+          ],
+          [
+            "falmouth",
+            3
+          ],
+          [
+            "yarmouth",
+            3
+          ],
+          [
+            "birkenhead",
+            3
+          ],
+          [
+            "gloucester",
+            3
+          ],
+          [
+            "canterbury",
+            3
+          ],
+          [
+            "chester",
+            3
+          ],
+          [
+            "fearless",
+            3
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "lapwing",
+            3
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "owl",
+            3
+          ],
+          [
+            "hardy",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "laurel",
+            3
+          ],
+          [
+            "morris",
+            3
+          ]
+        ],
+        "caption": "留在北海的人"
+      }
+    ]
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "normal": {
+    "issues": [],
+    "ready": 1692,
+    "info": {
+      "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "devicePixelRatio": 1,
+      "hardwareConcurrency": 32,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "script": "http://127.0.0.1:1921/assets/index-j0BOT5ET.js",
+      "domMs": 39.899999998509884,
+      "netMB": 9.972112
+    },
+    "result": {
+      "ms": 33730.5,
+      "frames": 4842,
+      "fps": 143.54960643927603,
+      "cuts": [
+        {
+          "shot": "0:0:ironduke",
+          "t": -22752.17052320998,
+          "dt": 101.69999999925494,
+          "ms": 101.69999999925494,
+          "map": true
+        },
+        {
+          "shot": "1:0:lion",
+          "t": -17999.90874945577,
+          "dt": 8.200000002980232,
+          "ms": 20398.400000002235,
+          "map": true
+        },
+        {
+          "shot": "1:1:lion",
+          "t": -11698.084999766548,
+          "dt": 26.900000002235174,
+          "ms": 31625.900000002235,
+          "map": false
+        }
+      ],
+      "lost": [
+        {
+          "shot": "0:0:ironduke",
+          "t": -22752.17052320998,
+          "dt": 101.69999999925494,
+          "ms": 101.69999999925494,
+          "map": true
+        }
+      ],
+      "speed": "guide"
+    },
+    "after": {
+      "t": -10503.21,
+      "mode": "director",
+      "level": 2,
+      "ratio": 1,
+      "focus": "lion",
+      "visible": true,
+      "lost": false,
+      "day": "1916.05.30",
+      "clock": "21:04:56",
+      "shipSpeed": "0.0 节　089°",
+      "event": 1,
+      "chapter": 1,
+      "head": "驶离锚地",
+      "shot": "1:1:lion",
+      "map": false,
+      "run": true,
+      "speed": "guide",
+      "sheet": "",
+      "control": "",
+      "sound": true,
+      "msg": ""
+    }
+  },
+  "deep": {
+    "issues": [],
+    "ready": 713,
+    "info": {
+      "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "devicePixelRatio": 1,
+      "hardwareConcurrency": 32,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "script": "http://127.0.0.1:1921/assets/index-j0BOT5ET.js",
+      "domMs": 43.899999998509884,
+      "netMB": 10.274036
+    },
+    "result": {
+      "ms": 5842.39999999851,
+      "frames": 755,
+      "fps": 129.22771463785304,
+      "cuts": [
+        {
+          "shot": "1:0:lion",
+          "t": -13463.341876763045,
+          "dt": 4.699999999254942,
+          "ms": 4.699999999254942,
+          "map": true
+        },
+        {
+          "shot": "1:1:lion",
+          "t": -11698.579342813016,
+          "dt": 605.8000000007451,
+          "ms": 3740.300000000745,
+          "map": false
+        }
+      ],
+      "lost": [
+        {
+          "shot": "1:1:lion",
+          "t": -11698.579342813016,
+          "dt": 605.8000000007451,
+          "ms": 3740.300000000745,
+          "map": false
+        }
+      ],
+      "speed": "guide"
+    },
+    "after": {
+      "t": -10386.196,
+      "mode": "director",
+      "level": 2,
+      "ratio": 1,
+      "focus": "lion",
+      "visible": true,
+      "lost": false,
+      "day": "1916.05.30",
+      "clock": "21:06:53",
+      "shipSpeed": "0.0 节　089°",
+      "event": 1,
+      "chapter": 1,
+      "head": "驶离锚地",
+      "shot": "1:1:lion",
+      "map": false,
+      "run": true,
+      "speed": "guide",
+      "sheet": "",
+      "control": "",
+      "sound": true,
+      "msg": ""
+    }
+  }
+}

@@ -17,3 +17,10 @@ output/playwright/test-*
 output/playwright/.session/
 *.zip
 output/releases/
+# External browser evidence is preserved separately in the deliverable workspace.
+output/playwright/v*/**/*.jpg
+output/playwright/v*/**/*.png
+output/playwright/v*/**/*.webp
+output/playwright/v*/**/*.webm
+output/playwright/v*/**/*.mp4
+output/playwright/v*/**/*.wav

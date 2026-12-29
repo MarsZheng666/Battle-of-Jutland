@@ -1,0 +1,118 @@
+{
+  "err": [],
+  "log": [],
+  "visited": [
+    [
+      "lion-disabled--50",
+      {
+        "t": 57652.52763411075,
+        "ship": "lion",
+        "id": 19,
+        "mode": "follow",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 32,
+          "triangles": 289987,
+          "geometries": 18,
+          "onscreen": 1
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "lion-disabled-231",
+      {
+        "t": 57652.808634110756,
+        "ship": "lion",
+        "id": 19,
+        "mode": "follow",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 32,
+          "triangles": 290131,
+          "geometries": 18,
+          "onscreen": 1
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "lion-disabled-385",
+      {
+        "t": 57652.96263411076,
+        "ship": "lion",
+        "id": 19,
+        "mode": "follow",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 32,
+          "triangles": 290267,
+          "geometries": 18,
+          "onscreen": 1
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "lion-disabled-518",
+      {
+        "t": 57653.09563411075,
+        "ship": "lion",
+        "id": 19,
+        "mode": "follow",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 32,
+          "triangles": 290269,
+          "geometries": 18,
+          "onscreen": 1
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ]
+  ]
+}

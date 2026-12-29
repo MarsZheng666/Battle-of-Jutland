@@ -1,0 +1,43 @@
+{
+  "version": "159.0.8154.113",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "sequence": 81,
+  "controls": [
+    [
+      "#fullscreen",
+      true,
+      ""
+    ],
+    [
+      "#fullscreen",
+      false,
+      ""
+    ],
+    [
+      "#clean",
+      false,
+      "显示界面\nH"
+    ],
+    [
+      "#return",
+      false,
+      ""
+    ]
+  ],
+  "console": "无已记录输出",
+  "tts": {
+    "speaking": true,
+    "voices": [
+      "Microsoft Huihui - Chinese (Simplified, PRC)",
+      "Microsoft Kangkang - Chinese (Simplified, PRC)",
+      "Microsoft Yaoyao - Chinese (Simplified, PRC)"
+    ]
+  },
+  "roi": {
+    "left": 500,
+    "top": 250,
+    "width": 1100,
+    "height": 540,
+    "equal": true
+  }
+}

@@ -1,0 +1,2457 @@
+{
+  "browser": "159.0.8154.113",
+  "url": "http://127.0.0.1:1921/",
+  "version": "68d202b",
+  "events": [
+    {
+      "key": "load",
+      "d": {
+        "ready": 1665,
+        "hardware": {
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "sea": true,
+          "count": 250,
+          "viewOpts": [
+            "sim",
+            "mode",
+            "focus",
+            "tour",
+            "cues",
+            "losses",
+            "width",
+            "height",
+            "keys",
+            "shot",
+            "manual",
+            "freeTarget",
+            "freeDistance",
+            "freeAzimuth",
+            "freeHeight",
+            "transition"
+          ],
+          "chapters": 16,
+          "events": 81,
+          "links": 90,
+          "photos": 107,
+          "hasSameClass": 168,
+          "speech": {}
+        }
+      }
+    },
+    {
+      "key": "silence",
+      "d": {
+        "peakRms": {
+          "out": 0,
+          "ambient": 0.028975265412485008,
+          "music": 0.007902369463434011,
+          "action": 0
+        },
+        "enabled": true,
+        "running": false,
+        "shots": 0
+      }
+    },
+    {
+      "key": "playing",
+      "d": {
+        "peakRms": {
+          "out": 0.16875164373660187,
+          "ambient": 0.024345586568467147,
+          "music": 0.00791598528507614,
+          "action": 0.1712774045696927
+        },
+        "enabled": true,
+        "running": true,
+        "shots": 1
+      }
+    },
+    {
+      "key": "muted",
+      "d": {
+        "peakRms": {
+          "out": 0,
+          "ambient": 0.027691508734912273,
+          "music": 0.007435828727522512,
+          "action": 0
+        },
+        "enabled": false,
+        "running": true,
+        "shots": 1
+      }
+    },
+    {
+      "key": "next-0",
+      "d": {
+        "id": 0,
+        "t": -22800,
+        "c": 0,
+        "title": "封锁线两端",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "Z",
+          "DH"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "0:0:ironduke",
+        "detail": true,
+        "speed": "0.0 节　073°",
+        "clock": "17:40:00"
+      }
+    },
+    {
+      "key": "next-1",
+      "d": {
+        "id": 1,
+        "t": -18000,
+        "c": 1,
+        "title": "截获的出击信号",
+        "timed": true,
+        "refs": [
+          "C",
+          "J",
+          "Z"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "1:0:lion",
+        "detail": true,
+        "speed": "0.0 节　089°",
+        "clock": "19:00:00"
+      }
+    },
+    {
+      "key": "next-2",
+      "d": {
+        "id": 2,
+        "t": -5400,
+        "c": 1,
+        "title": "主力分路出海",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "J"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "2:0:ironduke",
+        "detail": true,
+        "speed": "1.6 节　068°",
+        "clock": "22:30:00"
+      }
+    },
+    {
+      "key": "next-3",
+      "d": {
+        "id": 3,
+        "t": 3600,
+        "c": 1,
+        "title": "希佩尔先行",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "Z"
+        ],
+        "missing": [],
+        "focus": "lutzow",
+        "shot": "3:0:lutzow",
+        "detail": true,
+        "speed": "0.2 节　356°",
+        "clock": "01:00:00"
+      }
+    },
+    {
+      "key": "next-4",
+      "d": {
+        "id": 4,
+        "t": 9000,
+        "c": 1,
+        "title": "公海舰队跟进",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "Z"
+        ],
+        "missing": [],
+        "focus": "friedrichdergrosse",
+        "shot": "4:0:friedrichdergrosse",
+        "detail": true,
+        "speed": "0.1 节　336°",
+        "clock": "02:30:00"
+      }
+    },
+    {
+      "key": "next-5",
+      "d": {
+        "id": 5,
+        "t": 14400,
+        "c": 1,
+        "title": "未能截住的舰队",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "G1"
+        ],
+        "missing": [],
+        "focus": "galatea",
+        "shot": "5:0:galatea",
+        "detail": true,
+        "speed": "18.8 节　073°",
+        "clock": "04:00:00"
+      }
+    },
+    {
+      "key": "next-6",
+      "d": {
+        "id": 6,
+        "t": 45000,
+        "c": 1,
+        "title": "有矛盾的情报",
+        "timed": true,
+        "refs": [
+          "C",
+          "J",
+          "Z"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "6:0:ironduke",
+        "detail": true,
+        "speed": "14.8 节　112°",
+        "clock": "12:30:00"
+      }
+    },
+    {
+      "key": "next-7",
+      "d": {
+        "id": 7,
+        "t": 50400,
+        "c": 1,
+        "title": "两处会合点",
+        "timed": true,
+        "refs": [
+          "C",
+          "H1",
+          "J"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "7:0:lion",
+        "detail": true,
+        "speed": "16.5 节　096°",
+        "clock": "14:00:00"
+      }
+    },
+    {
+      "key": "next-8",
+      "d": {
+        "id": 8,
+        "t": 51600,
+        "c": 2,
+        "title": "一艘丹麦商船",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "G2",
+          "H3",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "galatea",
+        "shot": "8:0:galatea",
+        "detail": true,
+        "speed": "15.7 节　103°",
+        "clock": "14:20:00"
+      }
+    },
+    {
+      "key": "next-9",
+      "d": {
+        "id": 9,
+        "t": 52080,
+        "c": 2,
+        "title": "第一声炮响",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "S",
+          "G2"
+        ],
+        "missing": [],
+        "focus": "galatea",
+        "shot": "9:0:galatea",
+        "detail": true,
+        "speed": "13.7 节　135°",
+        "clock": "14:28:00"
+      }
+    },
+    {
+      "key": "next-10",
+      "d": {
+        "id": 10,
+        "t": 52320,
+        "c": 2,
+        "title": "转向信号拉开队形",
+        "timed": true,
+        "refs": [
+          "C",
+          "J",
+          "H4"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "10:0:lion",
+        "detail": true,
+        "speed": "16.8 节　355°",
+        "clock": "14:32:00"
+      }
+    },
+    {
+      "key": "next-11",
+      "d": {
+        "id": 11,
+        "t": 52560,
+        "c": 2,
+        "title": "埃尔宾号还击",
+        "timed": true,
+        "refs": [
+          "C",
+          "G2",
+          "U"
+        ],
+        "missing": [],
+        "focus": "elbing",
+        "shot": "11:0:elbing",
+        "detail": true,
+        "speed": "12.2 节　301°",
+        "clock": "14:36:00"
+      }
+    },
+    {
+      "key": "next-12",
+      "d": {
+        "id": 12,
+        "t": 54480,
+        "c": 2,
+        "title": "海面上的侦察机",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "I"
+        ],
+        "missing": [],
+        "focus": "engadine",
+        "shot": "12:0:engadine",
+        "detail": true,
+        "speed": "2.0 节　285°",
+        "clock": "15:08:00"
+      }
+    },
+    {
+      "key": "next-13",
+      "d": {
+        "id": 13,
+        "t": 55320,
+        "c": 3,
+        "title": "德国前卫先看见敌人",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "H3",
+          "G4"
+        ],
+        "missing": [],
+        "focus": "lutzow",
+        "shot": "13:0:lutzow",
+        "detail": true,
+        "speed": "19.9 节　157°",
+        "clock": "15:22:00"
+      }
+    },
+    {
+      "key": "next-14",
+      "d": {
+        "id": 14,
+        "t": 56040,
+        "c": 3,
+        "title": "六艘对五艘",
+        "timed": true,
+        "refs": [
+          "C",
+          "H3",
+          "G4"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "14:0:lion",
+        "detail": true,
+        "speed": "27.3 节　134°",
+        "clock": "15:34:00"
+      }
+    },
+    {
+      "key": "next-15",
+      "d": {
+        "id": 15,
+        "t": 56700,
+        "c": 3,
+        "title": "测距仪里的灰影",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "H6",
+          "G4"
+        ],
+        "missing": [],
+        "focus": "derfflinger",
+        "shot": "15:0:derfflinger",
+        "detail": true,
+        "speed": "26.2 节　156°",
+        "clock": "15:45:00"
+      }
+    },
+    {
+      "key": "next-16",
+      "d": {
+        "id": 16,
+        "t": 56880,
+        "c": 4,
+        "title": "第一轮重炮齐射",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "Q",
+          "G5",
+          "H6"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "16:0:lion",
+        "detail": true,
+        "speed": "26.6 节　142°",
+        "clock": "15:48:00"
+      }
+    },
+    {
+      "key": "next-17",
+      "d": {
+        "id": 17,
+        "t": 57120,
+        "c": 4,
+        "title": "跨射",
+        "timed": true,
+        "refs": [
+          "C",
+          "F",
+          "G5"
+        ],
+        "missing": [],
+        "focus": "derfflinger",
+        "shot": "17:0:derfflinger",
+        "detail": true,
+        "speed": "26.1 节　177°",
+        "clock": "15:52:00"
+      }
+    },
+    {
+      "key": "next-18",
+      "d": {
+        "id": 18,
+        "t": 57480,
+        "c": 4,
+        "title": "追赶中的重炮",
+        "timed": true,
+        "refs": [
+          "C",
+          "G5",
+          "H5"
+        ],
+        "missing": [],
+        "focus": "barham",
+        "shot": "18:0:barham",
+        "detail": true,
+        "speed": "23.3 节　140°",
+        "clock": "15:58:00"
+      }
+    },
+    {
+      "key": "next-19",
+      "d": {
+        "id": 19,
+        "t": 57600,
+        "c": 4,
+        "title": "狮号的 Q 炮塔",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "G5"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "19:0:lion",
+        "detail": true,
+        "speed": "25.1 节　158°",
+        "clock": "16:00:00"
+      }
+    },
+    {
+      "key": "next-20",
+      "d": {
+        "id": 20,
+        "t": 57720,
+        "c": 5,
+        "title": "不倦号脱离纵队",
+        "timed": true,
+        "refs": [
+          "N",
+          "A",
+          "C",
+          "G5",
+          "H5",
+          "WM1"
+        ],
+        "missing": [],
+        "focus": "indefatigable",
+        "shot": "lossindefatigableloss",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "16:02:00"
+      }
+    },
+    {
+      "key": "next-21",
+      "d": {
+        "id": 21,
+        "t": 58080,
+        "c": 5,
+        "title": "三百八十一毫米舰炮",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "G6"
+        ],
+        "missing": [],
+        "focus": "barham",
+        "shot": "21:0:barham",
+        "detail": true,
+        "speed": "23.5 节　156°",
+        "clock": "16:08:00"
+      }
+    },
+    {
+      "key": "next-22",
+      "d": {
+        "id": 22,
+        "t": 58500,
+        "c": 5,
+        "title": "驱逐舰穿入两线之间",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "G6",
+          "H5"
+        ],
+        "missing": [],
+        "focus": "nestor",
+        "shot": "22:0:nestor",
+        "detail": true,
+        "speed": "24.6 节　140°",
+        "clock": "16:15:00"
+      }
+    },
+    {
+      "key": "next-23",
+      "d": {
+        "id": 23,
+        "t": 58860,
+        "c": 5,
+        "title": "火力汇向一艘舰",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "M",
+          "G6"
+        ],
+        "missing": [],
+        "focus": "seydlitz",
+        "shot": "23:0:seydlitz",
+        "detail": true,
+        "speed": "25.3 节　156°",
+        "clock": "16:21:00"
+      }
+    },
+    {
+      "key": "next-24",
+      "d": {
+        "id": 24,
+        "t": 59160,
+        "c": 5,
+        "title": "玛丽女王号爆炸",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "M",
+          "A",
+          "G6",
+          "WM2"
+        ],
+        "missing": [],
+        "focus": "queenmary",
+        "shot": "lossqueenmaryloss",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "16:26:00"
+      }
+    },
+    {
+      "key": "next-25",
+      "d": {
+        "id": 25,
+        "t": 59400,
+        "c": 5,
+        "title": "撤退水道被切断",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "S",
+          "G7"
+        ],
+        "missing": [],
+        "focus": "petard",
+        "shot": "25:0:petard",
+        "detail": true,
+        "speed": "13.5 节　165°",
+        "clock": "16:30:00"
+      }
+    },
+    {
+      "key": "next-26",
+      "d": {
+        "id": 26,
+        "t": 59580,
+        "c": 6,
+        "title": "主力就在东南",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "S",
+          "H7",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "southampton",
+        "shot": "26:0:southampton",
+        "detail": true,
+        "speed": "23.3 节　154°",
+        "clock": "16:33:00"
+      }
+    },
+    {
+      "key": "next-27",
+      "d": {
+        "id": 27,
+        "t": 60000,
+        "c": 6,
+        "title": "贝蒂下令掉头",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "S",
+          "H7",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "27:0:lion",
+        "detail": true,
+        "speed": "19.9 节　159°",
+        "clock": "16:40:00"
+      }
+    },
+    {
+      "key": "next-28",
+      "d": {
+        "id": 28,
+        "t": 60420,
+        "c": 6,
+        "title": "旗舰收到报告",
+        "timed": true,
+        "refs": [
+          "C",
+          "J",
+          "D",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "28:0:ironduke",
+        "detail": true,
+        "speed": "19.8 节　125°",
+        "clock": "16:47:00"
+      }
+    },
+    {
+      "key": "next-29",
+      "d": {
+        "id": 29,
+        "t": 60480,
+        "c": 6,
+        "title": "国王号进入炮战",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "S",
+          "G8"
+        ],
+        "missing": [],
+        "focus": "konig",
+        "shot": "29:0:konig",
+        "detail": true,
+        "speed": "14.3 节　305°",
+        "clock": "16:48:00"
+      }
+    },
+    {
+      "key": "next-30",
+      "d": {
+        "id": 30,
+        "t": 60900,
+        "c": 7,
+        "title": "分队在炮火下转向",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "G8",
+          "G9"
+        ],
+        "missing": [],
+        "focus": "warspite",
+        "shot": "30:0:warspite",
+        "detail": true,
+        "speed": "19.4 节　164°",
+        "clock": "16:55:00"
+      }
+    },
+    {
+      "key": "next-31",
+      "d": {
+        "id": 31,
+        "t": 61020,
+        "c": 7,
+        "title": "塞德利茨号进水",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "G8"
+        ],
+        "missing": [],
+        "focus": "seydlitz",
+        "shot": "31:0:seydlitz",
+        "detail": true,
+        "speed": "26.3 节　338°",
+        "clock": "16:57:00"
+      }
+    },
+    {
+      "key": "next-32",
+      "d": {
+        "id": 32,
+        "t": 61500,
+        "c": 7,
+        "title": "失速的小舰",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "S",
+          "G8"
+        ],
+        "missing": [],
+        "focus": "nomad",
+        "shot": "lossnomadhit",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "17:05:00"
+      }
+    },
+    {
+      "key": "next-33",
+      "d": {
+        "id": 33,
+        "t": 62400,
+        "c": 7,
+        "title": "看得见却打不到",
+        "timed": true,
+        "refs": [
+          "C",
+          "G9",
+          "H8"
+        ],
+        "missing": [],
+        "focus": "malaya",
+        "shot": "33:0:malaya",
+        "detail": true,
+        "speed": "21.0 节　321°",
+        "clock": "17:20:00"
+      }
+    },
+    {
+      "key": "next-34",
+      "d": {
+        "id": 34,
+        "t": 63480,
+        "c": 7,
+        "title": "切斯特号撞上前卫",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "G10"
+        ],
+        "missing": [],
+        "focus": "chester",
+        "shot": "34:0:chester",
+        "detail": true,
+        "speed": "8.8 节　148°",
+        "clock": "17:38:00"
+      }
+    },
+    {
+      "key": "next-35",
+      "d": {
+        "id": 35,
+        "t": 64560,
+        "c": 7,
+        "title": "威斯巴登号失去动力",
+        "timed": true,
+        "refs": [
+          "C",
+          "G11",
+          "H9"
+        ],
+        "missing": [],
+        "focus": "wiesbaden",
+        "shot": "35:0:wiesbaden",
+        "detail": true,
+        "speed": "7.9 节　277°",
+        "clock": "17:56:00"
+      }
+    },
+    {
+      "key": "next-36",
+      "d": {
+        "id": 36,
+        "t": 64800,
+        "c": 8,
+        "title": "六列战舰驶来",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "J",
+          "H10"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "36:0:ironduke",
+        "detail": true,
+        "speed": "17.9 节　122°",
+        "clock": "18:00:00"
+      }
+    },
+    {
+      "key": "next-37",
+      "d": {
+        "id": 37,
+        "t": 65640,
+        "c": 8,
+        "title": "迟来的方位",
+        "timed": true,
+        "refs": [
+          "C",
+          "J",
+          "D",
+          "H10",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "37:0:lion",
+        "detail": true,
+        "speed": "24.8 节　110°",
+        "clock": "18:14:00"
+      }
+    },
+    {
+      "key": "next-38",
+      "d": {
+        "id": 38,
+        "t": 65700,
+        "c": 8,
+        "title": "向左翼展开",
+        "timed": true,
+        "refs": [
+          "C",
+          "J",
+          "H10",
+          "GB",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "kinggeorgev",
+        "shot": "38:0:kinggeorgev",
+        "detail": true,
+        "speed": "18.4 节　117°",
+        "clock": "18:15:00"
+      }
+    },
+    {
+      "key": "next-39",
+      "d": {
+        "id": 39,
+        "t": 65940,
+        "c": 8,
+        "title": "厌战号绕圈",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "G12"
+        ],
+        "missing": [],
+        "focus": "warspite",
+        "shot": "39:0:warspite",
+        "detail": true,
+        "speed": "15.2 节　141°",
+        "clock": "18:19:00"
+      }
+    },
+    {
+      "key": "next-40",
+      "d": {
+        "id": 40,
+        "t": 66000,
+        "c": 8,
+        "title": "防御号突入交火区",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "GB",
+          "G13"
+        ],
+        "missing": [],
+        "focus": "defence",
+        "shot": "lossdefenceloss",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "18:20:00"
+      }
+    },
+    {
+      "key": "next-41",
+      "d": {
+        "id": 41,
+        "t": 66240,
+        "c": 9,
+        "title": "胡德赶到",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "V",
+          "G13"
+        ],
+        "missing": [],
+        "focus": "invincible",
+        "shot": "41:0:invincible",
+        "detail": true,
+        "speed": "11.6 节　030°",
+        "clock": "18:24:00"
+      }
+    },
+    {
+      "key": "next-42",
+      "d": {
+        "id": 42,
+        "t": 66540,
+        "c": 9,
+        "title": "一道横向火网",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "J",
+          "G14"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "42:0:ironduke",
+        "detail": true,
+        "speed": "13.4 节　072°",
+        "clock": "18:29:00"
+      }
+    },
+    {
+      "key": "next-43",
+      "d": {
+        "id": 43,
+        "t": 66600,
+        "c": 9,
+        "title": "无敌号断裂",
+        "timed": true,
+        "refs": [
+          "C",
+          "V",
+          "W",
+          "GB",
+          "G15"
+        ],
+        "missing": [],
+        "focus": "invincible",
+        "shot": "lossinvincibleloss",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "18:30:00"
+      }
+    },
+    {
+      "key": "next-44",
+      "d": {
+        "id": 44,
+        "t": 66780,
+        "c": 10,
+        "title": "首次战斗回转",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "G15",
+          "G16",
+          "GB",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "friedrichdergrosse",
+        "shot": "44:0:friedrichdergrosse",
+        "detail": true,
+        "speed": "15.2 节　044°",
+        "clock": "18:33:00"
+      }
+    },
+    {
+      "key": "next-45",
+      "d": {
+        "id": 45,
+        "t": 67200,
+        "c": 10,
+        "title": "烟雾吞没了敌人",
+        "timed": true,
+        "refs": [
+          "C",
+          "W",
+          "G17",
+          "H11"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "45:0:lion",
+        "detail": true,
+        "speed": "24.8 节　111°",
+        "clock": "18:40:00"
+      }
+    },
+    {
+      "key": "next-46",
+      "d": {
+        "id": 46,
+        "t": 67680,
+        "c": 10,
+        "title": "旗舰掉队",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "LZ",
+          "G18",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "lutzow",
+        "shot": "46:0:lutzow",
+        "detail": true,
+        "speed": "11.5 节　237°",
+        "clock": "18:48:00"
+      }
+    },
+    {
+      "key": "next-47",
+      "d": {
+        "id": 47,
+        "t": 68040,
+        "c": 10,
+        "title": "马尔伯勒号中雷",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "G19"
+        ],
+        "missing": [],
+        "focus": "marlborough",
+        "shot": "47:0:marlborough",
+        "detail": true,
+        "speed": "17.7 节　112°",
+        "clock": "18:54:00"
+      }
+    },
+    {
+      "key": "next-48",
+      "d": {
+        "id": 48,
+        "t": 68100,
+        "c": 10,
+        "title": "舍尔再向东",
+        "timed": true,
+        "refs": [
+          "S",
+          "C",
+          "G20",
+          "GB",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "friedrichdergrosse",
+        "shot": "48:0:friedrichdergrosse",
+        "detail": true,
+        "speed": "15.1 节　223°",
+        "clock": "18:55:00"
+      }
+    },
+    {
+      "key": "next-49",
+      "d": {
+        "id": 49,
+        "t": 68520,
+        "c": 10,
+        "title": "鲨鱼号最后的抵抗",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "G21"
+        ],
+        "missing": [],
+        "focus": "shark",
+        "shot": "losssharkhit",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "19:02:00"
+      }
+    },
+    {
+      "key": "next-50",
+      "d": {
+        "id": 50,
+        "t": 69000,
+        "c": 10,
+        "title": "再次落入战列线前方",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "G22",
+          "G23",
+          "H12"
+        ],
+        "missing": [],
+        "focus": "konig",
+        "shot": "50:0:konig",
+        "detail": true,
+        "speed": "15.5 节　034°",
+        "clock": "19:10:00"
+      }
+    },
+    {
+      "key": "next-51",
+      "d": {
+        "id": 51,
+        "t": 69180,
+        "c": 11,
+        "title": "战列巡洋舰掩护",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "F",
+          "G23"
+        ],
+        "missing": [],
+        "focus": "derfflinger",
+        "shot": "51:0:derfflinger",
+        "detail": true,
+        "speed": "16.6 节　076°",
+        "clock": "19:13:00"
+      }
+    },
+    {
+      "key": "next-52",
+      "d": {
+        "id": 52,
+        "t": 69420,
+        "c": 11,
+        "title": "第三次战斗回转",
+        "timed": true,
+        "refs": [
+          "S",
+          "C",
+          "G24",
+          "GB",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "friedrichdergrosse",
+        "shot": "52:0:friedrichdergrosse",
+        "detail": true,
+        "speed": "15.1 节　044°",
+        "clock": "19:17:00"
+      }
+    },
+    {
+      "key": "next-53",
+      "d": {
+        "id": 53,
+        "t": 69600,
+        "c": 11,
+        "title": "鱼雷艇冲入火网",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "G24",
+          "G25",
+          "DD"
+        ],
+        "missing": [],
+        "focus": "s35",
+        "shot": "losss35hit",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "19:20:00"
+      }
+    },
+    {
+      "key": "next-54",
+      "d": {
+        "id": 54,
+        "t": 69780,
+        "c": 11,
+        "title": "杰利科向外规避",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "J",
+          "G25",
+          "H13"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "54:0:ironduke",
+        "detail": true,
+        "speed": "17.5 节　148°",
+        "clock": "19:23:00"
+      }
+    },
+    {
+      "key": "next-55",
+      "d": {
+        "id": 55,
+        "t": 70500,
+        "c": 11,
+        "title": "掩护中的拖缆",
+        "timed": true,
+        "refs": [
+          "D",
+          "C",
+          "G27"
+        ],
+        "missing": [],
+        "focus": "defender",
+        "shot": "55:0:defender",
+        "detail": true,
+        "speed": "3.4 节　301°",
+        "clock": "19:35:00"
+      }
+    },
+    {
+      "key": "next-56",
+      "d": {
+        "id": 56,
+        "t": 71700,
+        "c": 12,
+        "title": "向西寻找舍尔",
+        "timed": true,
+        "refs": [
+          "C",
+          "H14",
+          "G29"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "56:0:lion",
+        "detail": true,
+        "speed": "19.8 节　230°",
+        "clock": "19:55:00"
+      }
+    },
+    {
+      "key": "next-57",
+      "d": {
+        "id": 57,
+        "t": 72420,
+        "c": 12,
+        "title": "落日",
+        "timed": true,
+        "refs": [
+          "C",
+          "H14",
+          "G29"
+        ],
+        "missing": [],
+        "focus": "inflexible",
+        "shot": "57:0:inflexible",
+        "detail": true,
+        "speed": "23.8 节　244°",
+        "clock": "20:07:00"
+      }
+    },
+    {
+      "key": "next-58",
+      "d": {
+        "id": 58,
+        "t": 73140,
+        "c": 12,
+        "title": "最后的重炮对射",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "G30",
+          "H14"
+        ],
+        "missing": [],
+        "focus": "lion",
+        "shot": "58:0:lion",
+        "detail": true,
+        "speed": "19.4 节　241°",
+        "clock": "20:19:00"
+      }
+    },
+    {
+      "key": "next-59",
+      "d": {
+        "id": 59,
+        "t": 74100,
+        "c": 12,
+        "title": "逐渐隐去的战列线",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "G31"
+        ],
+        "missing": [],
+        "focus": "schleswigholstein",
+        "shot": "59:0:schleswigholstein",
+        "detail": true,
+        "speed": "17.0 节　216°",
+        "clock": "20:35:00"
+      }
+    },
+    {
+      "key": "next-60",
+      "d": {
+        "id": 60,
+        "t": 75600,
+        "c": 12,
+        "title": "两位指挥官的夜战选择",
+        "timed": true,
+        "refs": [
+          "C",
+          "J",
+          "S",
+          "GB",
+          "H15"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "60:0:ironduke",
+        "detail": true,
+        "speed": "18.7 节　182°",
+        "clock": "21:00:00"
+      }
+    },
+    {
+      "key": "next-61",
+      "d": {
+        "id": 61,
+        "t": 77040,
+        "c": 12,
+        "title": "让驱逐舰殿后",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "H15",
+          "G32"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "61:0:ironduke",
+        "detail": true,
+        "speed": "14.5 节　122°",
+        "clock": "21:24:00"
+      }
+    },
+    {
+      "key": "next-62",
+      "d": {
+        "id": 62,
+        "t": 79200,
+        "c": 13,
+        "title": "敌我识别",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "DD",
+          "G33"
+        ],
+        "missing": [],
+        "focus": "castor",
+        "shot": "62:0:castor",
+        "detail": true,
+        "speed": "17.1 节　196°",
+        "clock": "22:00:00"
+      }
+    },
+    {
+      "key": "next-63",
+      "d": {
+        "id": 63,
+        "t": 80100,
+        "c": 13,
+        "title": "探照灯下的轻巡洋舰",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "H15",
+          "G34"
+        ],
+        "missing": [],
+        "focus": "southampton",
+        "shot": "63:0:southampton",
+        "detail": true,
+        "speed": "11.7 节　161°",
+        "clock": "22:15:00"
+      }
+    },
+    {
+      "key": "next-64",
+      "d": {
+        "id": 64,
+        "t": 80580,
+        "c": 13,
+        "title": "近距离雷击",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "GB",
+          "G34"
+        ],
+        "missing": [],
+        "focus": "frauenlob",
+        "shot": "lossfrauenlobhit",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "22:23:00"
+      }
+    },
+    {
+      "key": "next-65",
+      "d": {
+        "id": 65,
+        "t": 83100,
+        "c": 13,
+        "title": "没有拼合的情报",
+        "timed": true,
+        "refs": [
+          "C",
+          "J",
+          "D",
+          "SG31"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "65:0:ironduke",
+        "detail": true,
+        "speed": "16.0 节　172°",
+        "clock": "23:05:00"
+      }
+    },
+    {
+      "key": "next-66",
+      "d": {
+        "id": 66,
+        "t": 84600,
+        "c": 13,
+        "title": "第 4 区舰队迎敌",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "DD",
+          "H15"
+        ],
+        "missing": [],
+        "focus": "tipperary",
+        "shot": "66:0:tipperary",
+        "detail": true,
+        "speed": "13.0 节　147°",
+        "clock": "23:30:00"
+      }
+    },
+    {
+      "key": "next-67",
+      "d": {
+        "id": 67,
+        "t": 85200,
+        "c": 13,
+        "title": "航路交叉",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "G35"
+        ],
+        "missing": [],
+        "focus": "elbing",
+        "shot": "67:0:elbing",
+        "detail": true,
+        "speed": "14.4 节　116°",
+        "clock": "23:40:00"
+      }
+    },
+    {
+      "key": "next-68",
+      "d": {
+        "id": 68,
+        "t": 86400,
+        "c": 13,
+        "title": "误入德国战列线",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "S",
+          "GB",
+          "G35"
+        ],
+        "missing": [],
+        "focus": "blackprince",
+        "shot": "68:0:blackprince",
+        "detail": true,
+        "speed": "9.5 节　123°",
+        "clock": "00:00:00"
+      }
+    },
+    {
+      "key": "next-69",
+      "d": {
+        "id": 69,
+        "t": 87900,
+        "c": 13,
+        "title": "穿过英国舰尾",
+        "timed": true,
+        "refs": [
+          "C",
+          "DD",
+          "G35",
+          "H15"
+        ],
+        "missing": [],
+        "focus": "ardent",
+        "shot": "lossardenthit",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "00:25:00"
+      }
+    },
+    {
+      "key": "next-70",
+      "d": {
+        "id": 70,
+        "t": 92700,
+        "c": 13,
+        "title": "吕措夫号弃舰",
+        "timed": true,
+        "refs": [
+          "LZ",
+          "S",
+          "GB",
+          "H15"
+        ],
+        "missing": [],
+        "focus": "lutzow",
+        "shot": "70:0:lutzow",
+        "detail": true,
+        "speed": "0.5 节　275°",
+        "clock": "01:45:00"
+      }
+    },
+    {
+      "key": "next-71",
+      "d": {
+        "id": 71,
+        "t": 93600,
+        "c": 13,
+        "title": "第 12 区舰队的机会",
+        "timed": true,
+        "refs": [
+          "DD",
+          "C",
+          "D",
+          "H15"
+        ],
+        "missing": [],
+        "focus": "tipperary",
+        "shot": "losstipperaryhit",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "02:00:00"
+      }
+    },
+    {
+      "key": "next-72",
+      "d": {
+        "id": 72,
+        "t": 94200,
+        "c": 13,
+        "title": "波美拉尼亚号爆炸",
+        "timed": true,
+        "refs": [
+          "DD",
+          "A",
+          "C",
+          "GB"
+        ],
+        "missing": [],
+        "focus": "pommern",
+        "shot": "losspommernloss",
+        "detail": true,
+        "speed": "",
+        "clock": "02:10:00"
+      }
+    },
+    {
+      "key": "next-73",
+      "d": {
+        "id": 73,
+        "t": 94500,
+        "c": 13,
+        "title": "V4 舰艏爆炸",
+        "timed": true,
+        "refs": [
+          "A",
+          "C",
+          "G35"
+        ],
+        "missing": [],
+        "focus": "v4",
+        "shot": "lossv4hit",
+        "detail": true,
+        "speed": "",
+        "clock": "02:15:00"
+      }
+    },
+    {
+      "key": "next-74",
+      "d": {
+        "id": 74,
+        "t": 95940,
+        "c": 14,
+        "title": "英国舰队向北搜索",
+        "timed": true,
+        "refs": [
+          "C",
+          "DD",
+          "H17",
+          "G35"
+        ],
+        "missing": [],
+        "focus": "kinggeorgev",
+        "shot": "74:0:kinggeorgev",
+        "detail": true,
+        "speed": "13.3 节　190°",
+        "clock": "02:39:00"
+      }
+    },
+    {
+      "key": "next-75",
+      "d": {
+        "id": 75,
+        "t": 99000,
+        "c": 14,
+        "title": "霍恩礁外",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "H18",
+          "G36"
+        ],
+        "missing": [],
+        "focus": "westfalen",
+        "shot": "75:0:westfalen",
+        "detail": true,
+        "speed": "13.0 节　102°",
+        "clock": "03:30:00"
+      }
+    },
+    {
+      "key": "next-76",
+      "d": {
+        "id": 76,
+        "t": 102300,
+        "c": 14,
+        "title": "没有回港的巡洋舰",
+        "timed": true,
+        "refs": [
+          "C",
+          "GB",
+          "G36"
+        ],
+        "missing": [],
+        "focus": "rostock",
+        "shot": "lossrostockhit",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "04:25:00"
+      }
+    },
+    {
+      "key": "next-77",
+      "d": {
+        "id": 77,
+        "t": 105600,
+        "c": 14,
+        "title": "归途中的水雷",
+        "timed": true,
+        "refs": [
+          "C",
+          "S",
+          "G36"
+        ],
+        "missing": [],
+        "focus": "ostfriesland",
+        "shot": "77:0:ostfriesland",
+        "detail": true,
+        "speed": "16.2 节　171°",
+        "clock": "05:20:00"
+      }
+    },
+    {
+      "key": "next-78",
+      "d": {
+        "id": 78,
+        "t": 111600,
+        "c": 14,
+        "title": "拖缆断开以后",
+        "timed": true,
+        "refs": [
+          "C",
+          "D",
+          "I",
+          "H18"
+        ],
+        "missing": [],
+        "focus": "sparrowhawk",
+        "shot": "losssparrowhawkhit",
+        "detail": true,
+        "speed": "正在沉没",
+        "clock": "07:00:00"
+      }
+    },
+    {
+      "key": "next-79",
+      "d": {
+        "id": 79,
+        "t": 122400,
+        "c": 14,
+        "title": "北海只剩残骸",
+        "timed": true,
+        "refs": [
+          "C",
+          "J",
+          "H18"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "79:0:ironduke",
+        "detail": true,
+        "speed": "16.0 节　303°",
+        "clock": "10:00:00"
+      }
+    },
+    {
+      "key": "next-80",
+      "d": {
+        "id": 80,
+        "t": 129600,
+        "c": 15,
+        "title": "谁赢得了日德兰",
+        "timed": true,
+        "refs": [
+          "Z",
+          "R",
+          "I",
+          "DH",
+          "C"
+        ],
+        "missing": [],
+        "focus": "ironduke",
+        "shot": "80:0:ironduke",
+        "detail": true,
+        "speed": "2.5 节　295°",
+        "clock": "12:00:00"
+      }
+    },
+    {
+      "key": "end-81",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 129600,
+        "ev": 80,
+        "step": 1,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -132823.25,
+          16956.810546875,
+          -1.1283932994612296,
+          2.536296098348577,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "80:0:ironduke",
+        "hour": "12:00:00",
+        "speed": "2.5 节　295°",
+        "active": ""
+      }
+    },
+    {
+      "key": "scale-boxes-1920",
+      "d": {
+        "subject": [
+          63.359375,
+          857.65625,
+          552.59375,
+          913.6875
+        ],
+        "scale": [
+          61.44,
+          885
+        ],
+        "ticks": [
+          [
+            "5.30",
+            628.578125,
+            662.90625,
+            "14px"
+          ],
+          [
+            "14:00",
+            701.4140625,
+            744.3359375,
+            "14px"
+          ],
+          [
+            "15:00",
+            769.0078125,
+            811.9296875,
+            "14px"
+          ],
+          [
+            "16:00",
+            884.9140625,
+            927.8359375,
+            "14px"
+          ],
+          [
+            "17:00",
+            1023.6328125,
+            1066.5546875,
+            "14px"
+          ],
+          [
+            "18:00",
+            1093.2578125,
+            1136.1796875,
+            "14px"
+          ],
+          [
+            "19:00",
+            1230.7265625,
+            1273.6484375,
+            "14px"
+          ],
+          [
+            "20:00",
+            1314.1796875,
+            1357.1015625,
+            "14px"
+          ],
+          [
+            "22:00",
+            1385.5859375,
+            1428.5078125,
+            "14px"
+          ],
+          [
+            "6.01",
+            1486.2734375,
+            1520.6015625,
+            "14px"
+          ],
+          [
+            "02:00",
+            1561.8515625,
+            1604.7734375,
+            "14px"
+          ],
+          [
+            "12:00",
+            1633.40625,
+            1676.328125,
+            "14px"
+          ]
+        ],
+        "cameraScale": 0.01978021978021978,
+        "navFont": "17px",
+        "copyFont": "19px"
+      }
+    },
+    {
+      "key": "scale-boxes-2560",
+      "d": {
+        "subject": [
+          84.46875,
+          1186.703125,
+          614.203125,
+          1242.734375
+        ],
+        "scale": [
+          81.92,
+          1245
+        ],
+        "ticks": [
+          [
+            "5.30",
+            720.296875,
+            754.625,
+            "14px"
+          ],
+          [
+            "14:00",
+            838.4140625,
+            881.3359375,
+            "14px"
+          ],
+          [
+            "15:00",
+            938.4921875,
+            981.4140625,
+            "14px"
+          ],
+          [
+            "16:00",
+            1110.0703125,
+            1152.9921875,
+            "14px"
+          ],
+          [
+            "17:00",
+            1315.4296875,
+            1358.3515625,
+            "14px"
+          ],
+          [
+            "18:00",
+            1418.5078125,
+            1461.4296875,
+            "14px"
+          ],
+          [
+            "19:00",
+            1622.0078125,
+            1664.9296875,
+            "14px"
+          ],
+          [
+            "20:00",
+            1745.5234375,
+            1788.4453125,
+            "14px"
+          ],
+          [
+            "22:00",
+            1851.2421875,
+            1894.1640625,
+            "14px"
+          ],
+          [
+            "6.01",
+            1998.2421875,
+            2032.5703125,
+            "14px"
+          ],
+          [
+            "02:00",
+            2112.1640625,
+            2155.0859375,
+            "14px"
+          ],
+          [
+            "12:00",
+            2228.40625,
+            2271.328125,
+            "14px"
+          ]
+        ],
+        "cameraScale": 0.026373626373626374,
+        "navFont": "17px",
+        "copyFont": "19px"
+      }
+    },
+    {
+      "key": "scale-boxes-3840",
+      "d": {
+        "subject": [
+          94,
+          1895.96875,
+          623.734375,
+          1952
+        ],
+        "scale": [
+          122.88,
+          1965
+        ],
+        "ticks": [
+          [
+            "5.30",
+            724.71875,
+            759.046875,
+            "14px"
+          ],
+          [
+            "14:00",
+            957.2421875,
+            1000.1640625,
+            "14px"
+          ],
+          [
+            "15:00",
+            1139.3203125,
+            1182.2421875,
+            "14px"
+          ],
+          [
+            "16:00",
+            1451.5390625,
+            1494.4609375,
+            "14px"
+          ],
+          [
+            "17:00",
+            1825.1796875,
+            1868.1015625,
+            "14px"
+          ],
+          [
+            "18:00",
+            2012.7421875,
+            2055.6640625,
+            "14px"
+          ],
+          [
+            "19:00",
+            2383.0234375,
+            2425.9453125,
+            "14px"
+          ],
+          [
+            "20:00",
+            2607.7734375,
+            2650.6953125,
+            "14px"
+          ],
+          [
+            "22:00",
+            2800.1328125,
+            2843.0546875,
+            "14px"
+          ],
+          [
+            "6.01",
+            3064.0703125,
+            3098.3984375,
+            "14px"
+          ],
+          [
+            "02:00",
+            3274.8984375,
+            3317.8203125,
+            "14px"
+          ],
+          [
+            "12:00",
+            3503.984375,
+            3546.90625,
+            "14px"
+          ]
+        ],
+        "cameraScale": 0.03956043956043956,
+        "navFont": "17px",
+        "copyFont": "19px"
+      }
+    },
+    {
+      "key": "scale-boxes-1366",
+      "d": {
+        "subject": [
+          45.0625,
+          613.75,
+          437.640625,
+          659
+        ],
+        "scale": [
+          43.712,
+          573
+        ],
+        "ticks": [
+          [
+            "5.30",
+            505.5625,
+            531.015625,
+            "10.3816px"
+          ],
+          [
+            "14:00",
+            548.1953125,
+            580.0234375,
+            "10.3816px"
+          ],
+          [
+            "15:00",
+            590.1796875,
+            622.0078125,
+            "10.3816px"
+          ],
+          [
+            "16:00",
+            662.1484375,
+            693.9765625,
+            "10.3816px"
+          ],
+          [
+            "17:00",
+            748.2890625,
+            780.1171875,
+            "10.3816px"
+          ],
+          [
+            "18:00",
+            791.5234375,
+            823.3515625,
+            "10.3816px"
+          ],
+          [
+            "19:00",
+            876.8984375,
+            908.7265625,
+            "10.3816px"
+          ],
+          [
+            "20:00",
+            928.7109375,
+            960.5390625,
+            "10.3816px"
+          ],
+          [
+            "22:00",
+            973.0546875,
+            1004.8828125,
+            "10.3816px"
+          ],
+          [
+            "6.01",
+            1036.1015625,
+            1061.5546875,
+            "10.3816px"
+          ],
+          [
+            "02:00",
+            1082.5078125,
+            1114.3359375,
+            "10.3816px"
+          ],
+          [
+            "12:00",
+            1124.359375,
+            1156.1875,
+            "10.3816px"
+          ]
+        ],
+        "cameraScale": 0.014065934065934066,
+        "navFont": "14px",
+        "copyFont": "13.5px"
+      }
+    },
+    {
+      "key": "scale-boxes-390",
+      "d": {
+        "subject": [
+          18,
+          627.203125,
+          244.59375,
+          665
+        ],
+        "scale": [
+          22,
+          649
+        ],
+        "ticks": [
+          [
+            "5.30",
+            20,
+            42.078125,
+            "9px"
+          ],
+          [
+            "16:00",
+            99,
+            126.59375,
+            "9px"
+          ],
+          [
+            "18:00",
+            168.59375,
+            196.1875,
+            "9px"
+          ],
+          [
+            "20:00",
+            242.390625,
+            269.984375,
+            "9px"
+          ],
+          [
+            "6.01",
+            301.2109375,
+            323.2890625,
+            "9px"
+          ],
+          [
+            "12:00",
+            342.40625,
+            370,
+            "9px"
+          ]
+        ],
+        "cameraScale": 0.00655307994757536,
+        "navFont": "13px",
+        "copyFont": "13px"
+      }
+    },
+    {
+      "key": "load",
+      "d": {
+        "ready": 189,
+        "hardware": {
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "sea": false,
+          "count": 250,
+          "viewOpts": [
+            "sim",
+            "mode",
+            "focus",
+            "tour",
+            "cues",
+            "losses",
+            "width",
+            "height",
+            "keys",
+            "shot",
+            "manual",
+            "freeTarget",
+            "freeDistance",
+            "freeAzimuth",
+            "freeHeight",
+            "transition"
+          ],
+          "chapters": 16,
+          "events": 81,
+          "links": 90,
+          "photos": 107,
+          "hasSameClass": 168,
+          "speech": {}
+        }
+      }
+    },
+    {
+      "key": "webgl-fallback",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "webgl-views",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "view",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "view"
+      }
+    },
+    {
+      "key": "webgl-archive",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "subject",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "dismiss"
+      }
+    }
+  ],
+  "console": []
+}

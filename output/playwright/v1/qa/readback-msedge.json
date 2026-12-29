@@ -1,0 +1,569 @@
+{
+  "time": "2026-12-29T18:04:54.630Z",
+  "browser": "159.0.4402.78",
+  "sessions": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "q": -1,
+      "t": 56884.245,
+      "result": {
+        "fps": 143.99,
+        "p50": 6.9,
+        "p95": 7.8,
+        "p99": 8.3,
+        "max": 12.7,
+        "ms": 5403,
+        "frames": 778,
+        "meanReadMs": 1.411,
+        "colors": 242,
+        "r": [
+          {
+            "time": 3272,
+            "fps": 0,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              1920,
+              1080
+            ],
+            "draw": {
+              "calls": 44,
+              "triangles": 321693,
+              "geometries": 18,
+              "onscreen": 12
+            }
+          },
+          {
+            "time": 4272.60000000149,
+            "fps": 137.20316622691294,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              1920,
+              1080
+            ],
+            "draw": {
+              "calls": 44,
+              "triangles": 323157,
+              "geometries": 18,
+              "onscreen": 13
+            }
+          },
+          {
+            "time": 5278.199999999255,
+            "fps": 143.99879372738243,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              1920,
+              1080
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 290005,
+              "geometries": 18,
+              "onscreen": 1
+            }
+          },
+          {
+            "time": 6278.300000000745,
+            "fps": 143.99879372738243,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              1920,
+              1080
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 290001,
+              "geometries": 18,
+              "onscreen": 1
+            }
+          },
+          {
+            "time": 7285,
+            "fps": 143.99879372738232,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              1920,
+              1080
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 289989,
+              "geometries": 18,
+              "onscreen": 1
+            }
+          },
+          {
+            "time": 8285.699999999255,
+            "fps": 144.00965090854254,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              1920,
+              1080
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 289997,
+              "geometries": 18,
+              "onscreen": 1
+            }
+          }
+        ]
+      },
+      "after": {
+        "t": 56890.398,
+        "mode": "director",
+        "level": 2,
+        "ratio": 1,
+        "focus": "lion",
+        "visible": true,
+        "lost": false,
+        "day": "1916.05.31",
+        "clock": "15:48:10",
+        "shipSpeed": "26.7 节　142°",
+        "event": 16,
+        "chapter": 4,
+        "head": "向南奔驶",
+        "shot": "16:1:lion",
+        "map": false,
+        "run": false,
+        "speed": 1,
+        "sheet": "",
+        "control": "",
+        "sound": true,
+        "msg": ""
+      }
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "q": -1,
+      "t": 59160,
+      "result": {
+        "fps": 144.02,
+        "p50": 7,
+        "p95": 7.9,
+        "p99": 8.4,
+        "max": 10,
+        "ms": 5402.199999999255,
+        "frames": 778,
+        "meanReadMs": 2.754,
+        "colors": 272,
+        "r": [
+          {
+            "time": 9476,
+            "fps": 144.00965090854254,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              2560,
+              1440
+            ],
+            "draw": {
+              "calls": 53,
+              "triangles": 345564,
+              "geometries": 36,
+              "onscreen": 9
+            }
+          },
+          {
+            "time": 10481.699999999255,
+            "fps": 144.47806353992797,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              2560,
+              1440
+            ],
+            "draw": {
+              "calls": 53,
+              "triangles": 345488,
+              "geometries": 36,
+              "onscreen": 9
+            }
+          },
+          {
+            "time": 11482.300000000745,
+            "fps": 143.99879372738243,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              2560,
+              1440
+            ],
+            "draw": {
+              "calls": 53,
+              "triangles": 345528,
+              "geometries": 36,
+              "onscreen": 9
+            }
+          },
+          {
+            "time": 12483.699999999255,
+            "fps": 143.99879372738243,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              2560,
+              1440
+            ],
+            "draw": {
+              "calls": 53,
+              "triangles": 345530,
+              "geometries": 36,
+              "onscreen": 9
+            }
+          },
+          {
+            "time": 13489.199999999255,
+            "fps": 143.99879372738224,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              2560,
+              1440
+            ],
+            "draw": {
+              "calls": 53,
+              "triangles": 345310,
+              "geometries": 36,
+              "onscreen": 9
+            }
+          },
+          {
+            "time": 14489.300000000745,
+            "fps": 143.99879372738243,
+            "ratio": 1,
+            "quality": 2,
+            "pixels": [
+              2560,
+              1440
+            ],
+            "draw": {
+              "calls": 53,
+              "triangles": 345224,
+              "geometries": 36,
+              "onscreen": 9
+            }
+          }
+        ]
+      },
+      "after": {
+        "t": 59166.086,
+        "mode": "director",
+        "level": 2,
+        "ratio": 1,
+        "focus": "queenmary",
+        "visible": true,
+        "lost": false,
+        "day": "1916.05.31",
+        "clock": "16:26:06",
+        "shipSpeed": "正在沉没",
+        "event": 24,
+        "chapter": 5,
+        "head": "火焰穿过炮塔",
+        "shot": "lossqueenmaryloss",
+        "map": false,
+        "run": false,
+        "speed": 1,
+        "sheet": "",
+        "control": "",
+        "sound": true,
+        "msg": ""
+      }
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "q": -1,
+      "t": 56884.245,
+      "result": {
+        "fps": 137.89,
+        "p50": 7.1,
+        "p95": 9.1,
+        "p99": 10.5,
+        "max": 14.4,
+        "ms": 5402.70000000298,
+        "frames": 745,
+        "meanReadMs": 4.144,
+        "colors": 263,
+        "r": [
+          {
+            "time": 15662.39999999851,
+            "fps": 143.99879372738243,
+            "ratio": 0.8833333333333333,
+            "quality": 2,
+            "pixels": [
+              3392,
+              1908
+            ],
+            "draw": {
+              "calls": 44,
+              "triangles": 321643,
+              "geometries": 36,
+              "onscreen": 12
+            }
+          },
+          {
+            "time": 16664.60000000149,
+            "fps": 131.72751223198813,
+            "ratio": 0.8833333333333333,
+            "quality": 2,
+            "pixels": [
+              3392,
+              1908
+            ],
+            "draw": {
+              "calls": 44,
+              "triangles": 323173,
+              "geometries": 36,
+              "onscreen": 13
+            }
+          },
+          {
+            "time": 17670.800000000745,
+            "fps": 139.475271411339,
+            "ratio": 0.8833333333333333,
+            "quality": 2,
+            "pixels": [
+              3392,
+              1908
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 289999,
+              "geometries": 36,
+              "onscreen": 1
+            }
+          },
+          {
+            "time": 18674.60000000149,
+            "fps": 139.475271411339,
+            "ratio": 0.8833333333333333,
+            "quality": 2,
+            "pixels": [
+              3392,
+              1908
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 290003,
+              "geometries": 36,
+              "onscreen": 1
+            }
+          },
+          {
+            "time": 19677.800000000745,
+            "fps": 141.74771921887967,
+            "ratio": 0.8833333333333333,
+            "quality": 2,
+            "pixels": [
+              3392,
+              1908
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 289993,
+              "geometries": 36,
+              "onscreen": 1
+            }
+          },
+          {
+            "time": 20678.800000000745,
+            "fps": 137.95702977761024,
+            "ratio": 0.8833333333333333,
+            "quality": 2,
+            "pixels": [
+              3392,
+              1908
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 289991,
+              "geometries": 36,
+              "onscreen": 1
+            }
+          }
+        ]
+      },
+      "after": {
+        "t": 56890.344,
+        "mode": "director",
+        "level": 2,
+        "ratio": 0.8833333333333333,
+        "focus": "lion",
+        "visible": true,
+        "lost": false,
+        "day": "1916.05.31",
+        "clock": "15:48:10",
+        "shipSpeed": "26.7 节　142°",
+        "event": 16,
+        "chapter": 4,
+        "head": "向南奔驶",
+        "shot": "16:1:lion",
+        "map": false,
+        "run": false,
+        "speed": 1,
+        "sheet": "",
+        "control": "",
+        "sound": true,
+        "msg": ""
+      }
+    },
+    {
+      "width": 3840,
+      "height": 2160,
+      "q": 3,
+      "t": 56884.245,
+      "result": {
+        "fps": 134.98,
+        "p50": 7.4,
+        "p95": 8.5,
+        "p99": 9.2,
+        "max": 10.4,
+        "ms": 5400.800000000745,
+        "frames": 729,
+        "meanReadMs": 4.976,
+        "colors": 299,
+        "r": [
+          {
+            "time": 21850.89999999851,
+            "fps": 137.95702977761024,
+            "ratio": 1.14,
+            "quality": 3,
+            "pixels": [
+              4377,
+              2462
+            ],
+            "draw": {
+              "calls": 44,
+              "triangles": 441171,
+              "geometries": 36,
+              "onscreen": 12
+            }
+          },
+          {
+            "time": 22858,
+            "fps": 139.06734184853207,
+            "ratio": 1.14,
+            "quality": 3,
+            "pixels": [
+              4377,
+              2462
+            ],
+            "draw": {
+              "calls": 44,
+              "triangles": 442701,
+              "geometries": 36,
+              "onscreen": 13
+            }
+          },
+          {
+            "time": 23858.199999999255,
+            "fps": 136.45958986730986,
+            "ratio": 1.14,
+            "quality": 3,
+            "pixels": [
+              4377,
+              2462
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 406479,
+              "geometries": 36,
+              "onscreen": 1
+            }
+          },
+          {
+            "time": 24859.89999999851,
+            "fps": 136.45958986730986,
+            "ratio": 1.14,
+            "quality": 3,
+            "pixels": [
+              4377,
+              2462
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 406491,
+              "geometries": 36,
+              "onscreen": 1
+            }
+          },
+          {
+            "time": 25865.89999999851,
+            "fps": 137.97783306944137,
+            "ratio": 1.14,
+            "quality": 3,
+            "pixels": [
+              4377,
+              2462
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 406479,
+              "geometries": 36,
+              "onscreen": 1
+            }
+          },
+          {
+            "time": 26872.199999999255,
+            "fps": 136.45958986731023,
+            "ratio": 1.14,
+            "quality": 3,
+            "pixels": [
+              4377,
+              2462
+            ],
+            "draw": {
+              "calls": 32,
+              "triangles": 406477,
+              "geometries": 36,
+              "onscreen": 1
+            }
+          }
+        ]
+      },
+      "after": {
+        "t": 56890.325,
+        "mode": "director",
+        "level": 3,
+        "ratio": 1.14,
+        "focus": "lion",
+        "visible": true,
+        "lost": false,
+        "day": "1916.05.31",
+        "clock": "15:48:10",
+        "shipSpeed": "26.7 节　142°",
+        "event": 16,
+        "chapter": 4,
+        "head": "向南奔驶",
+        "shot": "16:1:lion",
+        "map": false,
+        "run": false,
+        "speed": 1,
+        "sheet": "",
+        "control": "",
+        "sound": true,
+        "msg": ""
+      }
+    }
+  ],
+  "issues": [],
+  "ready": 2386,
+  "info": {
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0",
+    "devicePixelRatio": 1,
+    "hardwareConcurrency": 32,
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "script": "http://127.0.0.1:1921/assets/index-j0BOT5ET.js",
+    "domMs": 49,
+    "netMB": 9.972112
+  }
+}

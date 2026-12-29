@@ -1,0 +1,871 @@
+{
+  "browser": "159.0.8154.113",
+  "url": "http://127.0.0.1:1921/",
+  "version": "68d202b",
+  "events": [
+    {
+      "key": "load",
+      "d": {
+        "ready": 1725,
+        "hardware": {
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "sea": true,
+          "count": 250,
+          "viewOpts": [
+            "sim",
+            "mode",
+            "focus",
+            "tour",
+            "cues",
+            "losses",
+            "width",
+            "height",
+            "keys",
+            "shot",
+            "manual",
+            "freeTarget",
+            "freeDistance",
+            "freeAzimuth",
+            "freeHeight",
+            "transition"
+          ],
+          "chapters": 16,
+          "events": 81,
+          "links": 90,
+          "photos": 107,
+          "hasSameClass": 168,
+          "speech": {}
+        }
+      }
+    },
+    {
+      "key": "1080-turn",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "elapsedMs": 3600.39999999851,
+        "displayedTime": 3.6041999978770036,
+        "steps": 518,
+        "start": 66780.20979999992,
+        "last": 66783.8139999978,
+        "quality": -1,
+        "Hud": "144 FPS　高 100%　56 次绘制　303k 三角形",
+        "raf": {
+          "fps": 143.99688655380425,
+          "p95": 7.099999999999454,
+          "longest": 7.199999999999818,
+          "over17": 0,
+          "over34": 0
+        },
+        "wall": {
+          "fps": 144.0249124173725,
+          "p95": 7.5,
+          "longest": 8.400000002235174,
+          "over17": 0,
+          "over34": 0
+        },
+        "trace": [
+          [
+            66780.21669999992,
+            "44:0:friedrichdergrosse",
+            2,
+            1,
+            1920,
+            1080,
+            57,
+            322924,
+            false
+          ],
+          [
+            66780.71679999963,
+            "44:0:friedrichdergrosse",
+            2,
+            1,
+            1920,
+            1080,
+            57,
+            322854,
+            false
+          ],
+          [
+            66781.2167999993,
+            "44:0:friedrichdergrosse",
+            2,
+            1,
+            1920,
+            1080,
+            56,
+            308627,
+            false
+          ],
+          [
+            66781.71669999897,
+            "44:0:friedrichdergrosse",
+            2,
+            1,
+            1920,
+            1080,
+            56,
+            306781,
+            false
+          ],
+          [
+            66782.21669999872,
+            "44:0:friedrichdergrosse",
+            2,
+            1,
+            1920,
+            1080,
+            56,
+            304897,
+            false
+          ],
+          [
+            66782.71679999842,
+            "44:0:friedrichdergrosse",
+            2,
+            1,
+            1920,
+            1080,
+            56,
+            304895,
+            false
+          ],
+          [
+            66783.21679999813,
+            "44:0:friedrichdergrosse",
+            2,
+            1,
+            1920,
+            1080,
+            56,
+            304893,
+            false
+          ],
+          [
+            66783.71689999786,
+            "44:0:friedrichdergrosse",
+            2,
+            1,
+            1920,
+            1080,
+            56,
+            303047,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "key": "perf-1080-turn",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 66783.9737999977,
+        "ev": 44,
+        "step": 1,
+        "mode": "director",
+        "focus": "friedrichdergrosse",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -8175.999050208112,
+          7241.228955516476,
+          0.8053598239746457,
+          15.077631155662447,
+          null,
+          false,
+          false
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "44:0:friedrichdergrosse",
+        "hour": "18:33:03",
+        "speed": "15.1 节　046°",
+        "active": "play"
+      }
+    },
+    {
+      "key": "1440-explosion",
+      "d": {
+        "view": [
+          2560,
+          1440
+        ],
+        "elapsedMs": 3602.2000000029802,
+        "displayedTime": 3.6040999998294865,
+        "steps": 518,
+        "start": 59160.11269999999,
+        "last": 59163.71679999982,
+        "quality": -1,
+        "Hud": "144 FPS　高 100%　53 次绘制　346k 三角形",
+        "raf": {
+          "fps": 143.99688655380427,
+          "p95": 7.099999999998545,
+          "longest": 7.200000000000728,
+          "over17": 0,
+          "over34": 0
+        },
+        "wall": {
+          "fps": 144.00889630247428,
+          "p95": 7.5,
+          "longest": 8,
+          "over17": 0,
+          "over34": 0
+        },
+        "trace": [
+          [
+            59160.11949999999,
+            "lossqueenmaryloss",
+            2,
+            1,
+            2560,
+            1440,
+            53,
+            345234,
+            false
+          ],
+          [
+            59160.61949999997,
+            "lossqueenmaryloss",
+            2,
+            1,
+            2560,
+            1440,
+            53,
+            345550,
+            false
+          ],
+          [
+            59161.11959999995,
+            "lossqueenmaryloss",
+            2,
+            1,
+            2560,
+            1440,
+            53,
+            345560,
+            false
+          ],
+          [
+            59161.61959999992,
+            "lossqueenmaryloss",
+            2,
+            1,
+            2560,
+            1440,
+            53,
+            345486,
+            false
+          ],
+          [
+            59162.1195999999,
+            "lossqueenmaryloss",
+            2,
+            1,
+            2560,
+            1440,
+            53,
+            345424,
+            false
+          ],
+          [
+            59162.619599999896,
+            "lossqueenmaryloss",
+            2,
+            1,
+            2560,
+            1440,
+            53,
+            345534,
+            false
+          ],
+          [
+            59163.11959999985,
+            "lossqueenmaryloss",
+            2,
+            1,
+            2560,
+            1440,
+            53,
+            345580,
+            false
+          ],
+          [
+            59163.61969999982,
+            "lossqueenmaryloss",
+            2,
+            1,
+            2560,
+            1440,
+            53,
+            345542,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "key": "perf-1440-explosion",
+      "d": {
+        "view": [
+          2560,
+          1440
+        ],
+        "t": 59163.87649999981,
+        "ev": 24,
+        "step": 1,
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12066.140460664092,
+          31357.36344290593,
+          2.718511425422751,
+          9.67429638984181,
+          {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:26:03",
+        "speed": "正在沉没",
+        "active": "play"
+      }
+    },
+    {
+      "key": "2160-explosion",
+      "d": {
+        "view": [
+          3840,
+          2160
+        ],
+        "elapsedMs": 3602.800000000745,
+        "displayedTime": 3.604099999771279,
+        "steps": 518,
+        "start": 59160.106999999996,
+        "last": 59163.71109999977,
+        "quality": -1,
+        "Hud": "144 FPS　高 88%　53 次绘制　346k 三角形",
+        "raf": {
+          "fps": 144.000889580785,
+          "p95": 7.099999999998545,
+          "longest": 7.200000000000728,
+          "over17": 0,
+          "over34": 0
+        },
+        "wall": {
+          "fps": 144.00489283042504,
+          "p95": 7.5,
+          "longest": 9,
+          "over17": 0,
+          "over34": 0
+        },
+        "trace": [
+          [
+            59160.1139,
+            "lossqueenmaryloss",
+            2,
+            0.8833333333333333,
+            3392,
+            1908,
+            53,
+            345230,
+            false
+          ],
+          [
+            59160.61389999998,
+            "lossqueenmaryloss",
+            2,
+            0.8833333333333333,
+            3392,
+            1908,
+            53,
+            345544,
+            false
+          ],
+          [
+            59161.11399999993,
+            "lossqueenmaryloss",
+            2,
+            0.8833333333333333,
+            3392,
+            1908,
+            53,
+            345558,
+            false
+          ],
+          [
+            59161.61389999989,
+            "lossqueenmaryloss",
+            2,
+            0.8833333333333333,
+            3392,
+            1908,
+            53,
+            345490,
+            false
+          ],
+          [
+            59162.11399999985,
+            "lossqueenmaryloss",
+            2,
+            0.8833333333333333,
+            3392,
+            1908,
+            53,
+            345432,
+            false
+          ],
+          [
+            59162.61399999982,
+            "lossqueenmaryloss",
+            2,
+            0.8833333333333333,
+            3392,
+            1908,
+            53,
+            345536,
+            false
+          ],
+          [
+            59163.1138999998,
+            "lossqueenmaryloss",
+            2,
+            0.8833333333333333,
+            3392,
+            1908,
+            53,
+            345582,
+            false
+          ],
+          [
+            59163.61389999977,
+            "lossqueenmaryloss",
+            2,
+            0.8833333333333333,
+            3392,
+            1908,
+            53,
+            345544,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "key": "perf-2160-explosion",
+      "d": {
+        "view": [
+          3840,
+          2160
+        ],
+        "t": 59163.87779999975,
+        "ev": 24,
+        "step": 1,
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12066.13780436018,
+          31357.36934221475,
+          2.7185107727083193,
+          9.673715967778154,
+          {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:26:03",
+        "speed": "正在沉没",
+        "active": "play"
+      }
+    },
+    {
+      "key": "2160-max",
+      "d": {
+        "view": [
+          3840,
+          2160
+        ],
+        "elapsedMs": 3607.300000000745,
+        "displayedTime": 3.604199999856064,
+        "steps": 462,
+        "start": 59160.105800000005,
+        "last": 59163.70999999986,
+        "quality": 3,
+        "Hud": "140 FPS　极高 114%　56 次绘制　467k 三角形",
+        "raf": {
+          "fps": 128.43322584232178,
+          "p95": 13.900000000001455,
+          "longest": 14,
+          "over17": 0,
+          "over34": 0
+        },
+        "wall": {
+          "fps": 128.2478347768685,
+          "p95": 11.400000002235174,
+          "longest": 16.100000001490116,
+          "over17": 0,
+          "over34": 0
+        },
+        "trace": [
+          [
+            59160.1128,
+            "lossqueenmaryloss",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466268,
+            false
+          ],
+          [
+            59160.61280000001,
+            "lossqueenmaryloss",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466588,
+            false
+          ],
+          [
+            59161.11279999997,
+            "lossqueenmaryloss",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466600,
+            false
+          ],
+          [
+            59161.61289999995,
+            "lossqueenmaryloss",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466530,
+            false
+          ],
+          [
+            59162.11979999992,
+            "lossqueenmaryloss",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466464,
+            false
+          ],
+          [
+            59162.64079999989,
+            "lossqueenmaryloss",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466568,
+            false
+          ],
+          [
+            59163.39759999987,
+            "lossqueenmaryloss",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466652,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "key": "perf-2160-max",
+      "d": {
+        "view": [
+          3840,
+          2160
+        ],
+        "t": 59163.88369999986,
+        "ev": 24,
+        "step": 1,
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12066.125750780744,
+          31357.39611153276,
+          2.718507809757914,
+          9.671081983523722,
+          {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:26:03",
+        "speed": "正在沉没",
+        "active": "play"
+      }
+    },
+    {
+      "key": "2160-map",
+      "d": {
+        "view": [
+          3840,
+          2160
+        ],
+        "elapsedMs": 3602.199999999255,
+        "displayedTime": 3.60429999808548,
+        "steps": 515,
+        "start": 66932.10629999994,
+        "last": 66935.71059999803,
+        "quality": 3,
+        "Hud": "143 FPS　海图",
+        "raf": {
+          "fps": 143.16292775136912,
+          "p95": 7.099999999998545,
+          "longest": 14,
+          "over17": 0,
+          "over34": 0
+        },
+        "wall": {
+          "fps": 143.1430318527693,
+          "p95": 8.5,
+          "longest": 11.899999998509884,
+          "over17": 0,
+          "over34": 0
+        },
+        "trace": [
+          [
+            66932.11329999994,
+            "tactical:queenmary",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466554,
+            true
+          ],
+          [
+            66932.61329999966,
+            "tactical:queenmary",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466554,
+            true
+          ],
+          [
+            66933.11329999936,
+            "tactical:queenmary",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466554,
+            true
+          ],
+          [
+            66933.61329999908,
+            "tactical:queenmary",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466554,
+            true
+          ],
+          [
+            66934.11329999885,
+            "tactical:queenmary",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466554,
+            true
+          ],
+          [
+            66934.62029999858,
+            "tactical:queenmary",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466554,
+            true
+          ],
+          [
+            66935.1341999983,
+            "tactical:queenmary",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466554,
+            true
+          ],
+          [
+            66935.63409999806,
+            "tactical:queenmary",
+            3,
+            1.14,
+            4377,
+            2462,
+            56,
+            466554,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "key": "perf-2160-map",
+      "d": {
+        "view": [
+          3840,
+          2160
+        ],
+        "t": 66935.88409999794,
+        "ev": 44,
+        "step": 1,
+        "mode": "tactical",
+        "focus": "queenmary",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -12031.5888671875,
+          31429.322265625,
+          2.684725522994995,
+          0,
+          {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          true,
+          true
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:queenmary",
+        "hour": "18:35:35",
+        "speed": "已沉没",
+        "active": "play"
+      }
+    }
+  ],
+  "console": []
+}

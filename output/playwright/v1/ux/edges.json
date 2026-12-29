@@ -1,0 +1,664 @@
+{
+  "browser": "159.0.8154.113",
+  "url": "http://127.0.0.1:1921/",
+  "version": "68d202b",
+  "events": [
+    {
+      "key": "load",
+      "d": {
+        "ready": 1844,
+        "hardware": {
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "sea": true,
+          "count": 250,
+          "viewOpts": [
+            "sim",
+            "mode",
+            "focus",
+            "tour",
+            "cues",
+            "losses",
+            "width",
+            "height",
+            "keys",
+            "shot",
+            "manual",
+            "freeTarget",
+            "freeDistance",
+            "freeAzimuth",
+            "freeHeight",
+            "transition"
+          ],
+          "chapters": 16,
+          "events": 81,
+          "links": 90,
+          "photos": 107,
+          "hasSameClass": 168,
+          "speech": {}
+        }
+      }
+    },
+    {
+      "key": "shortcut-C",
+      "d": {
+        "focus": [
+          "",
+          null,
+          false
+        ],
+        "popup": "chapters"
+      }
+    },
+    {
+      "key": "after-Tab",
+      "d": {
+        "focus": [
+          "",
+          "home",
+          false
+        ],
+        "popup": "chapters"
+      }
+    },
+    {
+      "key": "keyboard-chapters",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "chapters",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "map-queen-from-lion",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59160,
+        "ev": 24,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -11444.542075713149,
+          32687.337433363675,
+          2.6860981778765667,
+          23.486896966796625,
+          {
+            "ship": "lion",
+            "time": 57600,
+            "kind": "turret",
+            "desc": "Q 炮塔中弹，炮塔停用",
+            "refs": [
+              "C",
+              "D",
+              "G5"
+            ],
+            "at": -0.09,
+            "power": 0.77,
+            "style": "flash",
+            "duration": 360,
+            "disabled": [
+              "Q"
+            ]
+          },
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "16:26:00",
+        "speed": "23.5 节　154°",
+        "active": ""
+      }
+    },
+    {
+      "key": "film-qm",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59160,
+        "ev": 24,
+        "step": "guide",
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12074.775390625,
+          31338.138671875,
+          2.72025550222543,
+          11.48969112944199,
+          {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:26:00",
+        "speed": "正在沉没",
+        "active": "nav-film"
+      }
+    },
+    {
+      "key": "map-after-sinking",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 66932,
+        "ev": 44,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "queenmary",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -12031.5888671875,
+          31429.322265625,
+          2.684725522994995,
+          0,
+          {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          true,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:queenmary",
+        "hour": "18:35:32",
+        "speed": "已沉没",
+        "active": "recenter"
+      }
+    },
+    {
+      "key": "film-current",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 66932,
+        "ev": 44,
+        "step": "guide",
+        "mode": "director",
+        "focus": "friedrichdergrosse",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -7495.07695836159,
+          7627.096243039731,
+          3.423637366811632,
+          14.87226260417112,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "44:1:friedrichdergrosse",
+        "hour": "18:35:32",
+        "speed": "14.9 节　196°",
+        "active": "nav-film"
+      }
+    },
+    {
+      "key": "map-current",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 66932,
+        "ev": 44,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "friedrichdergrosse",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -7495.07695836159,
+          7627.096243039731,
+          3.423637366811632,
+          14.87226260417112,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:friedrichdergrosse",
+        "hour": "18:35:32",
+        "speed": "14.9 节　196°",
+        "active": "nav-map"
+      }
+    },
+    {
+      "key": "last-held-false",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 129600,
+        "ev": 80,
+        "step": 1,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -132823.25,
+          16956.810546875,
+          -1.1283932994612296,
+          2.536296098348577,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "80:0:ironduke",
+        "hour": "12:00:00",
+        "speed": "2.5 节　295°",
+        "active": ""
+      }
+    },
+    {
+      "key": "last-released-false",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 129600,
+        "ev": 80,
+        "step": 1,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -132823.25,
+          16956.810546875,
+          -1.1283932994612296,
+          2.536296098348577,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "80:0:ironduke",
+        "hour": "12:00:00",
+        "speed": "2.5 节　295°",
+        "active": ""
+      }
+    },
+    {
+      "key": "last-held-true",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 129600,
+        "ev": 80,
+        "step": 1,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -132823.25,
+          16956.810546875,
+          -1.1283932994612296,
+          2.536296098348577,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "80:0:ironduke",
+        "hour": "12:00:00",
+        "speed": "2.5 节　295°",
+        "active": "play"
+      }
+    },
+    {
+      "key": "last-released-true",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": -22799.75229999999,
+        "ev": 0,
+        "step": 1,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -538126.875,
+          -208851.515625,
+          1.28229558467865,
+          8.432753325863934e-12,
+          null,
+          false,
+          false
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "0:0:ironduke",
+        "hour": "17:40:00",
+        "speed": "0.0 节　073°",
+        "active": "play"
+      }
+    },
+    {
+      "key": "consecutive-71",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 93600,
+        "ev": 71,
+        "step": 1,
+        "mode": "director",
+        "focus": "tipperary",
+        "mapping": false,
+        "weather": "夜间",
+        "ship": [
+          -6336.216429137111,
+          119002.40716449654,
+          2.511032819747925,
+          0.20714578453853363,
+          {
+            "ship": "tipperary",
+            "time": 93600,
+            "kind": "lost",
+            "desc": "燃烧数小时后沉没",
+            "refs": [
+              "C",
+              "DD",
+              "G35"
+            ],
+            "at": 0.15,
+            "power": 0.54,
+            "style": "flood",
+            "duration": 172,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "losstipperaryhit",
+        "hour": "02:00:00",
+        "speed": "正在沉没",
+        "active": ""
+      }
+    },
+    {
+      "key": "consecutive-72",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 94200,
+        "ev": 72,
+        "step": 1,
+        "mode": "director",
+        "focus": "pommern",
+        "mapping": false,
+        "weather": "拂晓",
+        "ship": [
+          43197.328125,
+          159986.5,
+          2.257538737810905,
+          6.662438452097369,
+          {
+            "ship": "pommern",
+            "time": 94200,
+            "kind": "lost",
+            "desc": "鱼雷引爆弹药，舰体断裂",
+            "refs": [
+              "DD",
+              "C",
+              "A",
+              "GB"
+            ],
+            "at": 0.12,
+            "power": 1,
+            "style": "magazine",
+            "duration": 58,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "losspommernloss",
+        "hour": "02:10:00",
+        "speed": "",
+        "active": "next"
+      }
+    },
+    {
+      "key": "consecutive-73",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 94500,
+        "ev": 73,
+        "step": 1,
+        "mode": "director",
+        "focus": "v4",
+        "mapping": false,
+        "weather": "拂晓",
+        "ship": [
+          44640.34375,
+          167520.34375,
+          2.2555012761407776,
+          6.724574893213275,
+          {
+            "ship": "v4",
+            "time": 94500,
+            "kind": "lost",
+            "desc": "舰艏爆炸后弃艇，原因有争议",
+            "refs": [
+              "A",
+              "C"
+            ],
+            "at": 0.72,
+            "power": 0.63,
+            "style": "bow",
+            "duration": 270,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossv4hit",
+        "hour": "02:15:00",
+        "speed": "",
+        "active": "next"
+      }
+    },
+    {
+      "key": "narrow-hidden",
+      "d": {
+        "view": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 1,
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "narrow-enabled",
+      "d": [
+        [
+          "wind",
+          true,
+          "none"
+        ],
+        [
+          "orders",
+          true,
+          "none"
+        ]
+      ]
+    }
+  ],
+  "console": []
+}

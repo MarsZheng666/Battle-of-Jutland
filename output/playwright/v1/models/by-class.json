@@ -1,0 +1,1499 @@
+{
+  "KGV": {
+    "key": "KGV",
+    "n": 3,
+    "hasIntersection": 3,
+    "geomSignatures": [
+      "e66b6fa58fa52adc",
+      "a87504a6d8500f0c"
+    ],
+    "members": [
+      "kinggeorgev",
+      "ajax",
+      "centurion"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "16 × 102 mm · 3 × 533 mm 鱼雷管",
+    "secondaryActual": 16,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Erin": {
+    "key": "Erin",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "b66c657f9b4a7bc0"
+    ],
+    "members": [
+      "erin"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "16 × 152 mm · 4 × 533 mm 鱼雷管",
+    "secondaryActual": 16,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Orion": {
+    "key": "Orion",
+    "n": 4,
+    "hasIntersection": 4,
+    "geomSignatures": [
+      "3c1722cdc3f2558a",
+      "c761d50467c3aebc"
+    ],
+    "members": [
+      "orion",
+      "monarch",
+      "conqueror",
+      "thunderer"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "16 × 102 mm · 3 × 533 mm 鱼雷管",
+    "secondaryActual": 16,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "IronDuke": {
+    "key": "IronDuke",
+    "n": 3,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "7651f9c3612aaff4",
+      "c2876297b037405b"
+    ],
+    "members": [
+      "ironduke",
+      "benbow",
+      "marlborough"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "12 × 152 mm · 4 × 533 mm 鱼雷管",
+    "secondaryActual": 12,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Revenge": {
+    "key": "Revenge",
+    "n": 2,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "cd0ffc67d71b7d78"
+    ],
+    "members": [
+      "royaloak",
+      "revenge"
+    ],
+    "mainBarrels": 8,
+    "stacks": 1,
+    "secondaryText": "14 × 152 mm · 4 × 533 mm 鱼雷管",
+    "secondaryActual": 14,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Bellerophon": {
+    "key": "Bellerophon",
+    "n": 3,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "b38cbbc2c68389cf",
+      "7ccfc9f97e6fb3a0"
+    ],
+    "members": [
+      "superb",
+      "bellerophon",
+      "temeraire"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "16 × 102 mm · 3 × 457 mm 鱼雷管",
+    "secondaryActual": 16,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Canada": {
+    "key": "Canada",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "bfdde00daf5ed130"
+    ],
+    "members": [
+      "canada"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "16 × 152 mm · 4 × 533 mm 鱼雷管",
+    "secondaryActual": 16,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "StVincent": {
+    "key": "StVincent",
+    "n": 3,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "6b20a99c4b41bbbd"
+    ],
+    "members": [
+      "vanguard",
+      "collingwood",
+      "stvincent"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "20 × 102 mm · 3 × 457 mm 鱼雷管",
+    "secondaryActual": 20,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Colossus": {
+    "key": "Colossus",
+    "n": 2,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "5029e4464566d271",
+      "e800454eb3069eba"
+    ],
+    "members": [
+      "colossus",
+      "hercules"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "16 × 102 mm · 3 × 533 mm 鱼雷管",
+    "secondaryActual": 19,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Neptune": {
+    "key": "Neptune",
+    "n": 1,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "b5d326ebc4d9853e"
+    ],
+    "members": [
+      "neptune"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "16 × 102 mm · 3 × 457 mm 鱼雷管",
+    "secondaryActual": 19,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Agincourt": {
+    "key": "Agincourt",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "785539c7ba75bd3c"
+    ],
+    "members": [
+      "agincourt"
+    ],
+    "mainBarrels": 14,
+    "stacks": 2,
+    "secondaryText": "20 × 152 mm · 3 × 533 mm 鱼雷管",
+    "secondaryActual": 20,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Lion": {
+    "key": "Lion",
+    "n": 2,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "61915e9be24f139f",
+      "3729a2d5a4af42a8"
+    ],
+    "members": [
+      "lion",
+      "princessroyal"
+    ],
+    "mainBarrels": 8,
+    "stacks": 3,
+    "secondaryText": "16 × 102 mm · 2 × 533 mm 鱼雷管",
+    "secondaryActual": 16,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "QueenMary": {
+    "key": "QueenMary",
+    "n": 1,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "f93c1eff3e14f2a3"
+    ],
+    "members": [
+      "queenmary"
+    ],
+    "mainBarrels": 8,
+    "stacks": 3,
+    "secondaryText": "102 mm 速射炮 · 2 × 533 mm 鱼雷管",
+    "secondaryActual": 16,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Tiger": {
+    "key": "Tiger",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "86727c5d6ae694d9"
+    ],
+    "members": [
+      "tiger"
+    ],
+    "mainBarrels": 8,
+    "stacks": 3,
+    "secondaryText": "12 × 152 mm · 4 × 533 mm 鱼雷管",
+    "secondaryActual": 12,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Indefatigable": {
+    "key": "Indefatigable",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "a68eda3563c2c650",
+      "da28ff51894d706e"
+    ],
+    "members": [
+      "newzealand",
+      "indefatigable"
+    ],
+    "mainBarrels": 8,
+    "stacks": 3,
+    "secondaryText": "102 mm 速射炮 · 2 × 533 mm 鱼雷管",
+    "secondaryActual": 16,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Invincible": {
+    "key": "Invincible",
+    "n": 3,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "6a88fed10318eef0",
+      "fe0f5c146f031ce0"
+    ],
+    "members": [
+      "invincible",
+      "inflexible",
+      "indomitable"
+    ],
+    "mainBarrels": 8,
+    "stacks": 3,
+    "secondaryText": "102 mm 速射炮 · 457 mm 鱼雷管",
+    "secondaryActual": 16,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "QE": {
+    "key": "QE",
+    "n": 4,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "e980dc66632a4c4d",
+      "cd3b1bc8f2849b96"
+    ],
+    "members": [
+      "barham",
+      "valiant",
+      "warspite",
+      "malaya"
+    ],
+    "mainBarrels": 8,
+    "stacks": 2,
+    "secondaryText": "12 × 152 mm · 4 × 533 mm 鱼雷管",
+    "secondaryActual": 12,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Minotaur": {
+    "key": "Minotaur",
+    "n": 3,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "736529c146a7b6f5",
+      "1efb492b4bc661c6"
+    ],
+    "members": [
+      "defence",
+      "minotaur",
+      "shannon"
+    ],
+    "mainBarrels": 4,
+    "stacks": 4,
+    "secondaryText": "10 × 190 mm · 457 mm 鱼雷管",
+    "secondaryActual": 10,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Warrior": {
+    "key": "Warrior",
+    "n": 2,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "211e42b772a7f3c7"
+    ],
+    "members": [
+      "warrior",
+      "cochrane"
+    ],
+    "mainBarrels": 6,
+    "stacks": 4,
+    "secondaryText": "4 × 190 mm · 457 mm 鱼雷管",
+    "secondaryActual": 4,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Edinburgh": {
+    "key": "Edinburgh",
+    "n": 2,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "f6ef1f5d77bc704b"
+    ],
+    "members": [
+      "dukeofedinburgh",
+      "blackprince"
+    ],
+    "mainBarrels": 6,
+    "stacks": 4,
+    "secondaryText": "10 × 152 mm · 457 mm 鱼雷管",
+    "secondaryActual": 4,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Devonshire": {
+    "key": "Devonshire",
+    "n": 1,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "b2638501e4f870f2"
+    ],
+    "members": [
+      "hampshire"
+    ],
+    "mainBarrels": 4,
+    "stacks": 4,
+    "secondaryText": "6 × 152 mm · 457 mm 鱼雷管",
+    "secondaryActual": 6,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Arethusa": {
+    "key": "Arethusa",
+    "n": 4,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "4abbd63297c15f9c",
+      "a6968064f00fa24d"
+    ],
+    "members": [
+      "galatea",
+      "phaeton",
+      "inconstant",
+      "royalist"
+    ],
+    "mainBarrels": 2,
+    "stacks": 3,
+    "secondaryText": "6 × 102 mm · 533 mm 鱼雷管",
+    "secondaryActual": 6,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Caroline": {
+    "key": "Caroline",
+    "n": 3,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "2676cab5b41fd380"
+    ],
+    "members": [
+      "cordelia",
+      "comus",
+      "caroline"
+    ],
+    "mainBarrels": 2,
+    "stacks": 3,
+    "secondaryText": "8 × 102 mm · 533 mm 鱼雷管",
+    "secondaryActual": 6,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Chatham": {
+    "key": "Chatham",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "831798294761439e",
+      "b69004777c44f207"
+    ],
+    "members": [
+      "southampton",
+      "dublin"
+    ],
+    "mainBarrels": 8,
+    "stacks": 4,
+    "secondaryText": "457 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Birmingham": {
+    "key": "Birmingham",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "67bd767eadde3e29"
+    ],
+    "members": [
+      "birmingham",
+      "nottingham"
+    ],
+    "mainBarrels": 9,
+    "stacks": 4,
+    "secondaryText": "533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Weymouth": {
+    "key": "Weymouth",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "9e79bac6c7d216ed",
+      "80cd7c854310b291"
+    ],
+    "members": [
+      "falmouth",
+      "yarmouth"
+    ],
+    "mainBarrels": 8,
+    "stacks": 4,
+    "secondaryText": "533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Birkenhead": {
+    "key": "Birkenhead",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "5839304f9b4f5b0e"
+    ],
+    "members": [
+      "birkenhead",
+      "chester"
+    ],
+    "mainBarrels": 10,
+    "stacks": 3,
+    "secondaryText": "533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Bristol": {
+    "key": "Bristol",
+    "n": 1,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "c700266176d64ac9"
+    ],
+    "members": [
+      "gloucester"
+    ],
+    "mainBarrels": 2,
+    "stacks": 4,
+    "secondaryText": "10 × 102 mm · 457 mm 鱼雷管",
+    "secondaryActual": 6,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Calliope": {
+    "key": "Calliope",
+    "n": 2,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "04197b9de6bd7429"
+    ],
+    "members": [
+      "calliope",
+      "champion"
+    ],
+    "mainBarrels": 2,
+    "stacks": 2,
+    "secondaryText": "8 × 102 mm · 533 mm 鱼雷管",
+    "secondaryActual": 6,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Cambrian": {
+    "key": "Cambrian",
+    "n": 3,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "63bfa473571ef908",
+      "c9bd3ba62213f3e9"
+    ],
+    "members": [
+      "constance",
+      "canterbury",
+      "castor"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "6 × 102 mm · 533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Boadicea": {
+    "key": "Boadicea",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "53a9614446cce89c"
+    ],
+    "members": [
+      "boadicea",
+      "bellona"
+    ],
+    "mainBarrels": 6,
+    "stacks": 2,
+    "secondaryText": "457 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Active": {
+    "key": "Active",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "297804bf25f486bf",
+      "3822eeea9e36c784"
+    ],
+    "members": [
+      "active",
+      "fearless"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Blonde": {
+    "key": "Blonde",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "2491f6b262eac0c5"
+    ],
+    "members": [
+      "blanche"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Abdiel": {
+    "key": "Abdiel",
+    "n": 1,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "da037c6ea7b135d8"
+    ],
+    "members": [
+      "abdiel"
+    ],
+    "mainBarrels": 2,
+    "stacks": 4,
+    "secondaryText": "快速布雷设备",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": null
+  },
+  "Acheron": {
+    "key": "Acheron",
+    "n": 10,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "a5019c2eeb865ff1"
+    ],
+    "members": [
+      "oak",
+      "defender",
+      "acheron",
+      "ariel",
+      "attack",
+      "hydra",
+      "badger",
+      "lizard",
+      "goshawk",
+      "lapwing"
+    ],
+    "mainBarrels": 2,
+    "stacks": 2,
+    "secondaryText": "76 mm 速射炮 · 2 × 533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 2
+  },
+  "Faulknor": {
+    "key": "Faulknor",
+    "n": 3,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "32d7f70633069ac1"
+    ],
+    "members": [
+      "tipperary",
+      "broke",
+      "faulknor"
+    ],
+    "mainBarrels": 6,
+    "stacks": 4,
+    "secondaryText": "4 × 533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 4
+  },
+  "Acasta": {
+    "key": "Acasta",
+    "n": 16,
+    "hasIntersection": 16,
+    "geomSignatures": [
+      "48232a753477c30c"
+    ],
+    "members": [
+      "spitfire",
+      "sparrowhawk",
+      "garland",
+      "contest",
+      "porpoise",
+      "unity",
+      "achates",
+      "ambuscade",
+      "ardent",
+      "fortune",
+      "shark",
+      "christopher",
+      "acasta",
+      "owl",
+      "hardy",
+      "midge"
+    ],
+    "mainBarrels": 3,
+    "stacks": 3,
+    "secondaryText": "2 × 533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 2
+  },
+  "M": {
+    "key": "M",
+    "n": 37,
+    "hasIntersection": 37,
+    "geomSignatures": [
+      "098ed821a58343a9"
+    ],
+    "members": [
+      "ophelia",
+      "mischief",
+      "moorsom",
+      "morris",
+      "ossory",
+      "martial",
+      "magic",
+      "minion",
+      "mystic",
+      "mons",
+      "mandate",
+      "michael",
+      "marne",
+      "milbrook",
+      "manners",
+      "obedient",
+      "mindful",
+      "marvel",
+      "onslaught",
+      "maenad",
+      "narwhal",
+      "nessus",
+      "noble",
+      "opal",
+      "nonsuch",
+      "menace",
+      "munster",
+      "maryrose",
+      "obdurate",
+      "moresby",
+      "nestor",
+      "nomad",
+      "nicator",
+      "onslow",
+      "narborough",
+      "pelican",
+      "petard"
+    ],
+    "mainBarrels": 3,
+    "stacks": 3,
+    "secondaryText": "4 × 533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 4
+  },
+  "Laforey": {
+    "key": "Laforey",
+    "n": 4,
+    "hasIntersection": 4,
+    "geomSignatures": [
+      "d7d8ddcf73430f9a",
+      "2fb893c9acdcf0e0"
+    ],
+    "members": [
+      "lydiard",
+      "liberty",
+      "landrail",
+      "laurel"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "4 × 533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 4
+  },
+  "Marksman": {
+    "key": "Marksman",
+    "n": 2,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "2bef95f5233ae43f"
+    ],
+    "members": [
+      "kempenfelt",
+      "marksman"
+    ],
+    "mainBarrels": 4,
+    "stacks": 4,
+    "secondaryText": "4 × 533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 4
+  },
+  "Yarrow": {
+    "key": "Yarrow",
+    "n": 4,
+    "hasIntersection": 4,
+    "geomSignatures": [
+      "cf460893ad24fc52"
+    ],
+    "members": [
+      "moon",
+      "mounsey",
+      "morningstar",
+      "nerissa"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "4 × 533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 4
+  },
+  "Talisman": {
+    "key": "Talisman",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "2f74b6002ad220d7"
+    ],
+    "members": [
+      "termagant",
+      "turbulent"
+    ],
+    "mainBarrels": 5,
+    "stacks": 3,
+    "secondaryText": "4 × 533 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 4
+  },
+  "Engadine": {
+    "key": "Engadine",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "fa50cff4385b22d0"
+    ],
+    "members": [
+      "engadine"
+    ],
+    "mainBarrels": 4,
+    "stacks": 2,
+    "secondaryText": "水上飞机及吊机",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Konig": {
+    "key": "Konig",
+    "n": 4,
+    "hasIntersection": 4,
+    "geomSignatures": [
+      "e1cbb447a2107c21",
+      "02dead4af8a3a600"
+    ],
+    "members": [
+      "konig",
+      "grosserkurfurst",
+      "kronprinz",
+      "markgraf"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "14 × 150 mm · 5 × 500 mm 鱼雷管",
+    "secondaryActual": 14,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Kaiser": {
+    "key": "Kaiser",
+    "n": 4,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "3cb80e36f19c9171",
+      "71c62df907683e19",
+      "28405919426fe33d"
+    ],
+    "members": [
+      "kaiser",
+      "prinzregentluitpold",
+      "kaiserin",
+      "friedrichdergrosse"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "14 × 150 mm · 5 × 500 mm 鱼雷管",
+    "secondaryActual": null,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Helgoland": {
+    "key": "Helgoland",
+    "n": 4,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "dc07997fb2b9f946",
+      "249e26c35561371a"
+    ],
+    "members": [
+      "ostfriesland",
+      "thuringen",
+      "helgoland",
+      "oldenburg"
+    ],
+    "mainBarrels": 12,
+    "stacks": 3,
+    "secondaryText": "14 × 150 mm · 6 × 500 mm 鱼雷管",
+    "secondaryActual": null,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Nassau": {
+    "key": "Nassau",
+    "n": 4,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "da8792730abeac7d",
+      "e96f9af63b369bc0"
+    ],
+    "members": [
+      "posen",
+      "rheinland",
+      "nassau",
+      "westfalen"
+    ],
+    "mainBarrels": 12,
+    "stacks": 2,
+    "secondaryText": "12 × 150 mm · 6 × 450 mm 鱼雷管",
+    "secondaryActual": null,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Deutschland": {
+    "key": "Deutschland",
+    "n": 5,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "6a48012504ed2dea",
+      "5939cdda67546bc1"
+    ],
+    "members": [
+      "deutschland",
+      "pommern",
+      "hannover",
+      "schlesien",
+      "schleswigholstein"
+    ],
+    "mainBarrels": 4,
+    "stacks": 3,
+    "secondaryText": "14 × 170 mm · 6 × 450 mm 鱼雷管",
+    "secondaryActual": null,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Braunschweig": {
+    "key": "Braunschweig",
+    "n": 1,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "1e35163f72e7078b"
+    ],
+    "members": [
+      "hessen"
+    ],
+    "mainBarrels": 4,
+    "stacks": 3,
+    "secondaryText": "14 × 170 mm · 6 × 450 mm 鱼雷管",
+    "secondaryActual": null,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Lutzow": {
+    "key": "Lutzow",
+    "n": 1,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "9159da0ee6991b20"
+    ],
+    "members": [
+      "lutzow"
+    ],
+    "mainBarrels": 8,
+    "stacks": 2,
+    "secondaryText": "14 × 150 mm · 4 × 600 mm 鱼雷管",
+    "secondaryActual": null,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Derfflinger": {
+    "key": "Derfflinger",
+    "n": 1,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "412a1d9257e0cb27"
+    ],
+    "members": [
+      "derfflinger"
+    ],
+    "mainBarrels": 8,
+    "stacks": 2,
+    "secondaryText": "12 × 150 mm · 4 × 500 mm 鱼雷管",
+    "secondaryActual": null,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Seydlitz": {
+    "key": "Seydlitz",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "343f653b02a2a3bf"
+    ],
+    "members": [
+      "seydlitz"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "12 × 150 mm · 4 × 500 mm 鱼雷管",
+    "secondaryActual": null,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Moltke": {
+    "key": "Moltke",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "31103e7c27f704c1"
+    ],
+    "members": [
+      "moltke"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "12 × 150 mm · 4 × 500 mm 鱼雷管",
+    "secondaryActual": null,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "VonDerTann": {
+    "key": "VonDerTann",
+    "n": 1,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "e228b39c459dd2eb"
+    ],
+    "members": [
+      "vondertann"
+    ],
+    "mainBarrels": 8,
+    "stacks": 2,
+    "secondaryText": "10 × 150 mm · 4 × 450 mm 鱼雷管",
+    "secondaryActual": null,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Wiesbaden": {
+    "key": "Wiesbaden",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "97ddc3594b365347",
+      "6856df959153b951"
+    ],
+    "members": [
+      "frankfurt",
+      "wiesbaden"
+    ],
+    "mainBarrels": 8,
+    "stacks": 3,
+    "secondaryText": "500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Pillau": {
+    "key": "Pillau",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "007dce4018cc33b4"
+    ],
+    "members": [
+      "elbing",
+      "pillau"
+    ],
+    "mainBarrels": 8,
+    "stacks": 3,
+    "secondaryText": "500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Konigsberg": {
+    "key": "Konigsberg",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "380a282145ebb8ac",
+      "887d17fad6b6984a"
+    ],
+    "members": [
+      "stettin",
+      "stuttgart"
+    ],
+    "mainBarrels": 10,
+    "stacks": 3,
+    "secondaryText": "450 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Bremen": {
+    "key": "Bremen",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "321b125f1f26963a"
+    ],
+    "members": [
+      "munchen",
+      "hamburg"
+    ],
+    "mainBarrels": 10,
+    "stacks": 3,
+    "secondaryText": "450 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Gazelle": {
+    "key": "Gazelle",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "3f2ef0eee07a39e2"
+    ],
+    "members": [
+      "frauenlob"
+    ],
+    "mainBarrels": 10,
+    "stacks": 2,
+    "secondaryText": "450 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Karlsruhe": {
+    "key": "Karlsruhe",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "b8dfb2374d45f556"
+    ],
+    "members": [
+      "rostock"
+    ],
+    "mainBarrels": 12,
+    "stacks": 3,
+    "secondaryText": "500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "Graudenz": {
+    "key": "Graudenz",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "b579a901e839c05a"
+    ],
+    "members": [
+      "regensburg"
+    ],
+    "mainBarrels": 12,
+    "stacks": 3,
+    "secondaryText": "500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": null,
+    "torpedoDeclared": null
+  },
+  "G37": {
+    "key": "G37",
+    "n": 4,
+    "hasIntersection": 4,
+    "geomSignatures": [
+      "1e46b28c249d02ba",
+      "54c12e55f2f39663"
+    ],
+    "members": [
+      "g39",
+      "g40",
+      "g38",
+      "g37"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  },
+  "S31": {
+    "key": "S31",
+    "n": 5,
+    "hasIntersection": 5,
+    "geomSignatures": [
+      "7208385a00286298"
+    ],
+    "members": [
+      "s32",
+      "s36",
+      "s34",
+      "s33",
+      "s35"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  },
+  "B97": {
+    "key": "B97",
+    "n": 6,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "a0609a374b56d6d0",
+      "e6ea8217da0df550"
+    ],
+    "members": [
+      "b98",
+      "b112",
+      "b97",
+      "b109",
+      "b110",
+      "b111"
+    ],
+    "mainBarrels": 4,
+    "stacks": 3,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  },
+  "G101": {
+    "key": "G101",
+    "n": 4,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "561365e34ca3f1ef"
+    ],
+    "members": [
+      "g101",
+      "g102",
+      "g103",
+      "g104"
+    ],
+    "mainBarrels": 4,
+    "stacks": 3,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  },
+  "S49": {
+    "key": "S49",
+    "n": 5,
+    "hasIntersection": 5,
+    "geomSignatures": [
+      "142ad9287fbe11c8",
+      "648e35cb335ac9a1"
+    ],
+    "members": [
+      "s53",
+      "s54",
+      "s50",
+      "s51",
+      "s52"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  },
+  "V67": {
+    "key": "V67",
+    "n": 3,
+    "hasIntersection": 3,
+    "geomSignatures": [
+      "b379a44047126757"
+    ],
+    "members": [
+      "v71",
+      "v73",
+      "v69"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  },
+  "G85": {
+    "key": "G85",
+    "n": 3,
+    "hasIntersection": 3,
+    "geomSignatures": [
+      "e222dc0368aa82df"
+    ],
+    "members": [
+      "g88",
+      "g87",
+      "g86"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  },
+  "V48": {
+    "key": "V48",
+    "n": 1,
+    "hasIntersection": 1,
+    "geomSignatures": [
+      "4ef67736c17ff580"
+    ],
+    "members": [
+      "v48"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  },
+  "G41": {
+    "key": "G41",
+    "n": 2,
+    "hasIntersection": 2,
+    "geomSignatures": [
+      "3d90f3046f557552",
+      "d52e3b4670c11967"
+    ],
+    "members": [
+      "g42",
+      "g41"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  },
+  "G7": {
+    "key": "G7",
+    "n": 5,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "b298dc1f455473fe",
+      "3dadd5732f723f7d"
+    ],
+    "members": [
+      "g11",
+      "g8",
+      "g7",
+      "g9",
+      "g10"
+    ],
+    "mainBarrels": 2,
+    "stacks": 2,
+    "secondaryText": "4 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 4
+  },
+  "V1": {
+    "key": "V1",
+    "n": 6,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "8739e3c81b1e0ea2"
+    ],
+    "members": [
+      "v2",
+      "v4",
+      "v6",
+      "v1",
+      "v3",
+      "v5"
+    ],
+    "mainBarrels": 2,
+    "stacks": 2,
+    "secondaryText": "4 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 4
+  },
+  "V43": {
+    "key": "V43",
+    "n": 3,
+    "hasIntersection": 3,
+    "geomSignatures": [
+      "a1a9169f161a5a2d"
+    ],
+    "members": [
+      "v44",
+      "v45",
+      "v46"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  },
+  "S13": {
+    "key": "S13",
+    "n": 8,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "e2e1c58721652397",
+      "74b05ac30a75ca5e"
+    ],
+    "members": [
+      "s24",
+      "s15",
+      "s17",
+      "s20",
+      "s16",
+      "s18",
+      "s19",
+      "s23"
+    ],
+    "mainBarrels": 2,
+    "stacks": 2,
+    "secondaryText": "4 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 4
+  },
+  "V189": {
+    "key": "V189",
+    "n": 1,
+    "hasIntersection": 0,
+    "geomSignatures": [
+      "c3d7042fe5d4ab79"
+    ],
+    "members": [
+      "v189"
+    ],
+    "mainBarrels": 2,
+    "stacks": 2,
+    "secondaryText": "4 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 4
+  },
+  "V25": {
+    "key": "V25",
+    "n": 5,
+    "hasIntersection": 5,
+    "geomSignatures": [
+      "28a5c417354c0b32",
+      "c63c30c29704fdf5"
+    ],
+    "members": [
+      "v28",
+      "v27",
+      "v26",
+      "v30",
+      "v29"
+    ],
+    "mainBarrels": 3,
+    "stacks": 2,
+    "secondaryText": "6 × 500 mm 鱼雷管",
+    "secondaryActual": 0,
+    "torpedoActual": 4,
+    "torpedoDeclared": 6
+  }
+}

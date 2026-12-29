@@ -1,0 +1,746 @@
+{
+  "err": [],
+  "log": [],
+  "visited": [
+    [
+      "lion-screws",
+      {
+        "t": 56884.245,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 44,
+          "triangles": 319653,
+          "geometries": 18,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            2
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "warspite-screws",
+      {
+        "t": 56884.245,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 44,
+          "triangles": 319653,
+          "geometries": 18,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            2
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "lutzow-screws",
+      {
+        "t": 56884.245,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 44,
+          "triangles": 319653,
+          "geometries": 18,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            2
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "derfflinger-screws",
+      {
+        "t": 56884.245,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 44,
+          "triangles": 319653,
+          "geometries": 18,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            2
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "seydlitz-screws",
+      {
+        "t": 56884.245,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 44,
+          "triangles": 319653,
+          "geometries": 18,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            2
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "defence-screws",
+      {
+        "t": 56884.245,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 44,
+          "triangles": 319653,
+          "geometries": 18,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            2
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "friedrichdergrosse-screws",
+      {
+        "t": 56884.245,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 44,
+          "triangles": 319653,
+          "geometries": 18,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            2
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "prinzregentluitpold-screws",
+      {
+        "t": 56884.245,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 0,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 44,
+          "triangles": 319653,
+          "geometries": 18,
+          "onscreen": 11
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ],
+          [
+            "fearless",
+            2
+          ],
+          [
+            "defender",
+            2
+          ],
+          [
+            "acheron",
+            3
+          ],
+          [
+            "ariel",
+            3
+          ],
+          [
+            "attack",
+            3
+          ],
+          [
+            "hydra",
+            3
+          ],
+          [
+            "badger",
+            3
+          ],
+          [
+            "lizard",
+            3
+          ],
+          [
+            "goshawk",
+            3
+          ],
+          [
+            "engadine",
+            3
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "display2560",
+      {
+        "t": 56887.90499999974,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 32,
+          "triangles": 290005,
+          "geometries": 18,
+          "onscreen": 1
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "display3840",
+      {
+        "t": 56887.79429999977,
+        "ship": "lion",
+        "id": 16,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 32,
+          "triangles": 289997,
+          "geometries": 18,
+          "onscreen": 1
+        },
+        "visible": [
+          [
+            "lion",
+            0
+          ]
+        ],
+        "caption": "向南奔驶"
+      }
+    ],
+    [
+      "display1920",
+      {
+        "t": 66602.23249999598,
+        "ship": "invincible",
+        "id": 43,
+        "mode": "director",
+        "day": "午后",
+        "level": 2,
+        "ratio": 1,
+        "fps": 143.98793818318885,
+        "running": false,
+        "rate": 1,
+        "stats": {
+          "calls": 92,
+          "triangles": 374819,
+          "geometries": 50,
+          "onscreen": 29
+        },
+        "visible": [
+          [
+            "lion",
+            3
+          ],
+          [
+            "invincible",
+            0
+          ],
+          [
+            "inflexible",
+            1
+          ],
+          [
+            "canterbury",
+            2
+          ],
+          [
+            "ophelia",
+            3
+          ],
+          [
+            "christopher",
+            3
+          ],
+          [
+            "acasta",
+            3
+          ],
+          [
+            "lydiard",
+            3
+          ],
+          [
+            "liberty",
+            3
+          ],
+          [
+            "landrail",
+            3
+          ],
+          [
+            "moorsom",
+            3
+          ],
+          [
+            "champion",
+            3
+          ],
+          [
+            "obdurate",
+            3
+          ],
+          [
+            "nerissa",
+            3
+          ],
+          [
+            "termagant",
+            3
+          ],
+          [
+            "moresby",
+            3
+          ],
+          [
+            "nicator",
+            3
+          ],
+          [
+            "narborough",
+            3
+          ],
+          [
+            "pelican",
+            3
+          ],
+          [
+            "petard",
+            3
+          ],
+          [
+            "g41",
+            3
+          ],
+          [
+            "v44",
+            3
+          ],
+          [
+            "g87",
+            3
+          ],
+          [
+            "g86",
+            3
+          ],
+          [
+            "v69",
+            3
+          ],
+          [
+            "v45",
+            3
+          ],
+          [
+            "v46",
+            3
+          ],
+          [
+            "s50",
+            3
+          ],
+          [
+            "g37",
+            3
+          ]
+        ],
+        "caption": "横在敌人前方"
+      }
+    ]
+  ]
+}

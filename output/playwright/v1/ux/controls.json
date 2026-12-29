@@ -1,0 +1,2881 @@
+{
+  "browser": "159.0.8154.113",
+  "url": "http://127.0.0.1:1921/",
+  "version": "68d202b",
+  "events": [
+    {
+      "key": "load",
+      "d": {
+        "ready": 1661,
+        "hardware": {
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "sea": true,
+          "count": 250,
+          "viewOpts": [
+            "sim",
+            "mode",
+            "focus",
+            "tour",
+            "cues",
+            "losses",
+            "width",
+            "height",
+            "keys",
+            "shot",
+            "manual",
+            "freeTarget",
+            "freeDistance",
+            "freeAzimuth",
+            "freeHeight",
+            "transition"
+          ],
+          "chapters": 16,
+          "events": 81,
+          "links": 90,
+          "photos": 107,
+          "hasSameClass": 168,
+          "speech": {}
+        }
+      }
+    },
+    {
+      "key": "fullscreen",
+      "d": true
+    },
+    {
+      "key": "exit-fullscreen",
+      "d": false
+    },
+    {
+      "key": "clean",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": true,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "clean-return",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "sound",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "sound",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "sound"
+      }
+    },
+    {
+      "key": "sound-mixed",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "sound",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "mix",
+      "d": {
+        "enabled": true,
+        "running": false,
+        "ctx": "running",
+        "buffer": [
+          "impact",
+          "column",
+          "heavy",
+          "turbine",
+          "spray",
+          "north-sea"
+        ],
+        "levels": {
+          "music": 29,
+          "ambient": 41,
+          "action": 51,
+          "voice": 0
+        },
+        "voice": "Microsoft Huihui - Chinese (Simplified, PRC)",
+        "loops": [
+          "music",
+          "spray",
+          "turbine",
+          "wind",
+          "fire",
+          "flood"
+        ],
+        "listening": true,
+        "activeSounds": 0,
+        "shots": 0,
+        "speaking": false
+      }
+    },
+    {
+      "key": "mix-playing",
+      "d": {
+        "enabled": true,
+        "running": true,
+        "ctx": "running",
+        "buffer": [
+          "impact",
+          "column",
+          "heavy",
+          "turbine",
+          "spray",
+          "north-sea"
+        ],
+        "levels": {
+          "music": 29,
+          "ambient": 41,
+          "action": 51,
+          "voice": 0
+        },
+        "voice": "Microsoft Huihui - Chinese (Simplified, PRC)",
+        "loops": [
+          "music",
+          "spray",
+          "turbine",
+          "wind",
+          "fire",
+          "flood"
+        ],
+        "listening": true,
+        "activeSounds": 2,
+        "shots": 1,
+        "speaking": false
+      }
+    },
+    {
+      "key": "muted",
+      "d": {
+        "enabled": false,
+        "running": true,
+        "ctx": "running",
+        "buffer": [
+          "impact",
+          "column",
+          "heavy",
+          "turbine",
+          "spray",
+          "north-sea"
+        ],
+        "levels": {
+          "music": 29,
+          "ambient": 41,
+          "action": 51,
+          "voice": 0
+        },
+        "voice": "Microsoft Huihui - Chinese (Simplified, PRC)",
+        "loops": [
+          "music",
+          "spray",
+          "turbine",
+          "wind",
+          "fire",
+          "flood"
+        ],
+        "listening": true,
+        "activeSounds": 0,
+        "shots": 1,
+        "speaking": false
+      }
+    },
+    {
+      "key": "prefs",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "settings",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "settings"
+      }
+    },
+    {
+      "key": "guide",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "guide",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "dismiss"
+      }
+    },
+    {
+      "key": "quality-0",
+      "d": [
+        0,
+        0,
+        0.76
+      ]
+    },
+    {
+      "key": "quality-1",
+      "d": [
+        1,
+        1,
+        0.94
+      ]
+    },
+    {
+      "key": "quality-2",
+      "d": [
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "key": "quality-3",
+      "d": [
+        3,
+        3,
+        1.14
+      ]
+    },
+    {
+      "key": "quality--1",
+      "d": [
+        -1,
+        2,
+        1
+      ]
+    },
+    {
+      "key": "subtitle-on",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "subtitle-off",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "panel",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "speed-options",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "speed",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "speed"
+      }
+    },
+    {
+      "key": "setRate-0.25",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 0.25,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-0.5",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 0.5,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-1",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 1,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-5",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 5,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-15",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 15,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-30",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 30,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-60",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 60,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-120",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 120,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-300",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 300,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-600",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 600,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-1800",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 1800,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "setRate-guide",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "slow-motion",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59157,
+        "ev": 23,
+        "step": 60,
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12082.478528885245,
+          31320.92754517746,
+          2.7212284407238365,
+          12.937177069613915,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:25:57",
+        "speed": "12.9 节　156°",
+        "active": "play"
+      }
+    },
+    {
+      "key": "slow-check",
+      "d": [
+        0,
+        true,
+        60
+      ]
+    },
+    {
+      "key": "invalid-time",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 60,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "calendar",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "time--22800",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": -22800,
+        "ev": 0,
+        "step": 60,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -538126.875,
+          -208851.515625,
+          1.28229558467865,
+          8.43345313619546e-12,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "0:0:ironduke",
+        "hour": "17:40:00",
+        "speed": "0.0 节　073°",
+        "active": ""
+      }
+    },
+    {
+      "key": "time-1",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 1,
+        "ev": 2,
+        "step": 60,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "夜间",
+        "ship": [
+          -507400.1576187184,
+          -190059.92450394513,
+          1.933541238098276,
+          14.385166474582443,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "2:1:ironduke",
+        "hour": "00:00:01",
+        "speed": "14.4 节　111°",
+        "active": ""
+      }
+    },
+    {
+      "key": "time-59162",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59162,
+        "ev": 24,
+        "step": 60,
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12070.139405371518,
+          31348.471356683047,
+          2.7194037600299406,
+          10.531949237496471,
+          {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:26:02",
+        "speed": "正在沉没",
+        "active": ""
+      }
+    },
+    {
+      "key": "time-92700",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 92700,
+        "ev": 70,
+        "step": 60,
+        "mode": "director",
+        "focus": "lutzow",
+        "mapping": false,
+        "weather": "夜间",
+        "ship": [
+          -7296.712148100138,
+          83969.94181412458,
+          -1.4837647676467896,
+          0.47469016292693533,
+          {
+            "ship": "lutzow",
+            "time": 92700,
+            "kind": "abandon",
+            "desc": "舰艏深陷，弃舰撤员",
+            "refs": [
+              "LZ",
+              "GB",
+              "S"
+            ],
+            "at": 0.78,
+            "power": 0.72,
+            "style": "waterline",
+            "duration": 1200,
+            "disabled": []
+          },
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "70:0:lutzow",
+        "hour": "01:45:00",
+        "speed": "0.5 节　275°",
+        "active": ""
+      }
+    },
+    {
+      "key": "time-129600",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 129600,
+        "ev": 80,
+        "step": 60,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -132823.25,
+          16956.810546875,
+          -1.1283932994612296,
+          2.536296098348577,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "80:0:ironduke",
+        "hour": "12:00:00",
+        "speed": "2.5 节　295°",
+        "active": ""
+      }
+    },
+    {
+      "key": "back",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 129585,
+        "ev": 79,
+        "step": 60,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -132806.21525266767,
+          16964.995259404182,
+          -1.1310049435638996,
+          2.449114687455501,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "79:1:ironduke",
+        "hour": "11:59:45",
+        "speed": "2.4 节　295°",
+        "active": "back"
+      }
+    },
+    {
+      "key": "forward",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 129600,
+        "ev": 80,
+        "step": 60,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -132823.25,
+          16956.810546875,
+          -1.1283932994612296,
+          2.536296098348577,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "80:0:ironduke",
+        "hour": "12:00:00",
+        "speed": "2.5 节　295°",
+        "active": "forward"
+      }
+    },
+    {
+      "key": "prev",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 122400,
+        "ev": 79,
+        "step": 60,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "上午",
+        "ship": [
+          -76602.62939904786,
+          44528.63853994751,
+          -0.998104870481532,
+          15.954241867678736,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "79:0:ironduke",
+        "hour": "10:00:00",
+        "speed": "16.0 节　303°",
+        "active": "previous"
+      }
+    },
+    {
+      "key": "next",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 129600,
+        "ev": 80,
+        "step": 60,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -132823.25,
+          16956.810546875,
+          -1.1283932994612296,
+          2.536296098348577,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "80:0:ironduke",
+        "hour": "12:00:00",
+        "speed": "2.5 节　295°",
+        "active": ""
+      }
+    },
+    {
+      "key": "chapter-menu",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 60,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "chapters",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "chapters"
+      }
+    },
+    {
+      "key": "prologue-start",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": -22739.224022640006,
+        "ev": 0,
+        "step": "guide",
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -538126.8750000002,
+          -208851.51562500012,
+          1.28229558467865,
+          8.262399652871368e-12,
+          null,
+          false,
+          false
+        ],
+        "running": true,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "0:0:ironduke",
+        "hour": "17:41:00",
+        "speed": "0.0 节　073°",
+        "active": ""
+      }
+    },
+    {
+      "key": "view-menu",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "view",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "view"
+      }
+    },
+    {
+      "key": "view-aerial",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "aerial",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "aerial:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "view-follow",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "follow",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "follow:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "view-bridge",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "bridge",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "bridge:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "view-sea",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "sea",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "sea:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "view-free",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "free",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "free:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "view-strategy",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "strategy",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "strategy:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "view-tactical",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "view-command",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "command",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -86425.6325920326,
+          -58239.414313531925,
+          2.2384384392945567,
+          20.0903481588042,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "command:ironduke",
+        "hour": "15:48:04",
+        "speed": "20.1 节　128°",
+        "active": ""
+      }
+    },
+    {
+      "key": "view-director",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "takeover",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "free",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "free:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "restored",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "enhance",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": true,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "enhance"
+      }
+    },
+    {
+      "key": "real",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "real"
+      }
+    },
+    {
+      "key": "layer-menu",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "layers",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "layers"
+      }
+    },
+    {
+      "key": "layer-name",
+      "d": [
+        false,
+        true
+      ]
+    },
+    {
+      "key": "layer-country",
+      "d": [
+        true,
+        true
+      ]
+    },
+    {
+      "key": "layer-unit",
+      "d": [
+        true,
+        true
+      ]
+    },
+    {
+      "key": "layer-track",
+      "d": [
+        false,
+        true
+      ]
+    },
+    {
+      "key": "layer-heading",
+      "d": [
+        true,
+        true
+      ]
+    },
+    {
+      "key": "layer-speed",
+      "d": [
+        true,
+        true
+      ]
+    },
+    {
+      "key": "layer-aim",
+      "d": [
+        false,
+        true
+      ]
+    },
+    {
+      "key": "layer-distance",
+      "d": [
+        false,
+        true
+      ]
+    },
+    {
+      "key": "layer-reach",
+      "d": [
+        true,
+        true
+      ]
+    },
+    {
+      "key": "layer-fish",
+      "d": [
+        false,
+        true
+      ]
+    },
+    {
+      "key": "layer-sight",
+      "d": [
+        true,
+        true
+      ]
+    },
+    {
+      "key": "layer-wind",
+      "d": [
+        false,
+        true
+      ]
+    },
+    {
+      "key": "layer-grid",
+      "d": [
+        false,
+        true
+      ]
+    },
+    {
+      "key": "layer-rose",
+      "d": [
+        false,
+        true
+      ]
+    },
+    {
+      "key": "layer-orders",
+      "d": [
+        true,
+        true
+      ]
+    },
+    {
+      "key": "layer-event",
+      "d": [
+        true,
+        true
+      ]
+    },
+    {
+      "key": "all-layers",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": true,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "map-default",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "nav-map"
+      }
+    },
+    {
+      "key": "map-zoom-in",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "zoomIn"
+      }
+    },
+    {
+      "key": "map-pan",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "map-reset",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "recenter"
+      }
+    },
+    {
+      "key": "map-hover",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "recenter"
+      }
+    },
+    {
+      "key": "map-click",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "tactical",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "subject",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "tactical:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "dismiss"
+      }
+    },
+    {
+      "key": "command-jellicoe",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "command",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -86425.6325920326,
+          -58239.414313531925,
+          2.2384384392945567,
+          20.0903481588042,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "command:ironduke",
+        "hour": "15:48:04",
+        "speed": "20.1 节　128°",
+        "active": ""
+      }
+    },
+    {
+      "key": "intel-jellicoe",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "command",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -86425.6325920326,
+          -58239.414313531925,
+          2.2384384392945567,
+          20.0903481588042,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "command",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "command:ironduke",
+        "hour": "15:48:04",
+        "speed": "20.1 节　128°",
+        "active": "dismiss"
+      }
+    },
+    {
+      "key": "command-beatty",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "command",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "beatty",
+        "shot": "command:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "intel-beatty",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "command",
+        "focus": "lion",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "command",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "beatty",
+        "shot": "command:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "dismiss"
+      }
+    },
+    {
+      "key": "command-scheer",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "command",
+        "focus": "friedrichdergrosse",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          24481.386858988484,
+          67720.28245911389,
+          -0.5060981207510844,
+          15.259166870596406,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "scheer",
+        "shot": "command:friedrichdergrosse",
+        "hour": "15:48:04",
+        "speed": "15.3 节　331°",
+        "active": ""
+      }
+    },
+    {
+      "key": "intel-scheer",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "command",
+        "focus": "friedrichdergrosse",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          24481.386858988484,
+          67720.28245911389,
+          -0.5060981207510844,
+          15.259166870596406,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "command",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "scheer",
+        "shot": "command:friedrichdergrosse",
+        "hour": "15:48:04",
+        "speed": "15.3 节　331°",
+        "active": "dismiss"
+      }
+    },
+    {
+      "key": "command-hipper",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "command",
+        "focus": "lutzow",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -11343.367122899283,
+          -992.3364311974055,
+          2.9720397457076473,
+          26.156433421264964,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "hipper",
+        "shot": "command:lutzow",
+        "hour": "15:48:04",
+        "speed": "26.2 节　170°",
+        "active": ""
+      }
+    },
+    {
+      "key": "intel-hipper",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "command",
+        "focus": "lutzow",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -11343.367122899283,
+          -992.3364311974055,
+          2.9720397457076473,
+          26.156433421264964,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "command",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "hipper",
+        "shot": "command:lutzow",
+        "hour": "15:48:04",
+        "speed": "26.2 节　170°",
+        "active": "dismiss"
+      }
+    },
+    {
+      "key": "opponent-in-command",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "command",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -86425.6325920326,
+          -58239.414313531925,
+          2.2384384392945567,
+          20.0903481588042,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "subject",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "command:ironduke",
+        "hour": "15:48:04",
+        "speed": "20.1 节　128°",
+        "active": "dismiss"
+      }
+    },
+    {
+      "key": "ship-hover",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "nav-film"
+      }
+    },
+    {
+      "key": "ship-click",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "subject",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": "dismiss"
+      }
+    },
+    {
+      "key": "tab-from-chapter",
+      "d": [
+        "nav-film",
+        "<button type=\"button\" data-act=\"film\" id=\"nav-film\" class=\"active\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" "
+      ]
+    },
+    {
+      "key": "settings-tab",
+      "d": [
+        "",
+        "<button class=\"\" data-act=\"guide\" data-key=\"\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"roun"
+      ]
+    },
+    {
+      "key": "arrow",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56899.245,
+        "ev": 16,
+        "step": "guide",
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23360.988021710597,
+          6166.4242980185045,
+          2.47145229809962,
+          26.711933324460414,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:1:lion",
+        "hour": "15:48:19",
+        "speed": "26.7 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "shift-arrow",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 57199.245,
+        "ev": 17,
+        "step": "guide",
+        "mode": "director",
+        "focus": "derfflinger",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -11057.19011913899,
+          2362.508195097617,
+          2.976735458051626,
+          24.83721985372807,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "17:0:derfflinger",
+        "hour": "15:53:19",
+        "speed": "24.8 节　171°",
+        "active": ""
+      }
+    },
+    {
+      "key": "home",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": -22800,
+        "ev": 0,
+        "step": "guide",
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -538126.875,
+          -208851.515625,
+          1.28229558467865,
+          8.43345313619546e-12,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "0:0:ironduke",
+        "hour": "17:40:00",
+        "speed": "0.0 节　073°",
+        "active": ""
+      }
+    },
+    {
+      "key": "end",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 129600,
+        "ev": 80,
+        "step": "guide",
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -132823.25,
+          16956.810546875,
+          -1.1283932994612296,
+          2.536296098348577,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": null,
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "80:0:ironduke",
+        "hour": "12:00:00",
+        "speed": "2.5 节　295°",
+        "active": ""
+      }
+    }
+  ],
+  "console": []
+}

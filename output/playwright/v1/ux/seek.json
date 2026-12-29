@@ -1,0 +1,1199 @@
+{
+  "browser": "159.0.8154.113",
+  "url": "http://127.0.0.1:1921/",
+  "version": "68d202b",
+  "events": [
+    {
+      "key": "load",
+      "d": {
+        "ready": 1628,
+        "hardware": {
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "sea": true,
+          "count": 250,
+          "viewOpts": [
+            "sim",
+            "mode",
+            "focus",
+            "tour",
+            "cues",
+            "losses",
+            "width",
+            "height",
+            "keys",
+            "shot",
+            "manual",
+            "freeTarget",
+            "freeDistance",
+            "freeAzimuth",
+            "freeHeight",
+            "transition"
+          ],
+          "chapters": 16,
+          "events": 81,
+          "links": 90,
+          "photos": 107,
+          "hasSameClass": 168,
+          "speech": {}
+        }
+      }
+    },
+    {
+      "key": "stuck-0",
+      "d": {
+        "ms": 4328,
+        "t": 59157,
+        "rate": 0,
+        "selected": 60,
+        "slow": true,
+        "running": true,
+        "at": "16:25:57"
+      }
+    },
+    {
+      "key": "stuck-0",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59157,
+        "ev": 23,
+        "step": 60,
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12082.478528885245,
+          31320.92754517746,
+          2.7212284407238365,
+          12.937177069613915,
+          null,
+          false,
+          false
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:25:57",
+        "speed": "12.9 节　156°",
+        "active": "play"
+      }
+    },
+    {
+      "key": "stuck-1",
+      "d": {
+        "ms": 5805,
+        "t": 59157,
+        "rate": 0,
+        "selected": 60,
+        "slow": true,
+        "running": true,
+        "at": "16:25:57"
+      }
+    },
+    {
+      "key": "stuck-1",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59157,
+        "ev": 23,
+        "step": 60,
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12082.478528885245,
+          31320.92754517746,
+          2.7212284407238365,
+          12.937177069613915,
+          null,
+          false,
+          false
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:25:57",
+        "speed": "12.9 节　156°",
+        "active": "play"
+      }
+    },
+    {
+      "key": "stuck-2",
+      "d": {
+        "ms": 8333,
+        "t": 59157,
+        "rate": 0,
+        "selected": 60,
+        "slow": true,
+        "running": true,
+        "at": "16:25:57"
+      }
+    },
+    {
+      "key": "stuck-2",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59157,
+        "ev": 23,
+        "step": 60,
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12082.478528885245,
+          31320.92754517746,
+          2.7212284407238365,
+          12.937177069613915,
+          null,
+          false,
+          false
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:25:57",
+        "speed": "12.9 节　156°",
+        "active": "play"
+      }
+    },
+    {
+      "key": "recovered",
+      "d": {
+        "ms": 10075,
+        "t": 59198.00399999992,
+        "rate": 60,
+        "selected": 60,
+        "slow": false,
+        "running": true,
+        "at": "16:26:38",
+        "damage": "lost"
+      }
+    },
+    {
+      "key": "compare-time-56884",
+      "d": {
+        "match": true,
+        "mismatched": [],
+        "before": [
+          "lion",
+          -23489.96538340908,
+          6001.7887103405865,
+          2.4826140471265337,
+          26.636978735408093,
+          0.002546368671170142,
+          0.0007718432611733619,
+          -0.12984402385727337,
+          false,
+          false,
+          null,
+          "lutzow",
+          0
+        ],
+        "after": [
+          "lion",
+          -23489.96538340908,
+          6001.7887103405865,
+          2.4826140471265337,
+          26.636978735408093,
+          0.002546368671170142,
+          0.0007718432611733619,
+          -0.12984402385727337,
+          false,
+          false,
+          null,
+          "lutzow",
+          0
+        ],
+        "beforeWeather": {
+          "time": 56884,
+          "sun": {
+            "x": -0.8286818938278772,
+            "y": 0.5403215539825827,
+            "z": 0.1460785307418237,
+            "altitude": 32.70553110111618,
+            "azimuth": -1.7452819162080857
+          },
+          "light": 1,
+          "blueHour": 1,
+          "warm": 0,
+          "period": "午后",
+          "wind": 5.017683272900587,
+          "windSpeed": 2.6307191802769214,
+          "flowX": 0.9537585372295349,
+          "flowZ": 0.30057387222075355,
+          "visibility": 15912.230913494512,
+          "cloud": 0.6704388454325275,
+          "swell": 0.8282446182698902
+        },
+        "afterWeather": {
+          "time": 56884,
+          "sun": {
+            "x": -0.8286818938278772,
+            "y": 0.5403215539825827,
+            "z": 0.1460785307418237,
+            "altitude": 32.70553110111618,
+            "azimuth": -1.7452819162080857
+          },
+          "light": 1,
+          "blueHour": 1,
+          "warm": 0,
+          "period": "午后",
+          "wind": 5.017683272900587,
+          "windSpeed": 2.6307191802769214,
+          "flowX": 0.9537585372295349,
+          "flowZ": 0.30057387222075355,
+          "visibility": 15912.230913494512,
+          "cloud": 0.6704388454325275,
+          "swell": 0.8282446182698902
+        }
+      }
+    },
+    {
+      "key": "compare-time-59162",
+      "d": {
+        "match": true,
+        "mismatched": [],
+        "before": [
+          "queenmary",
+          -12070.139405371518,
+          31348.471356683047,
+          2.7194037600299406,
+          10.531949237496471,
+          -0.006690071916821818,
+          -0.0018660716011660748,
+          0.04760370916395415,
+          false,
+          true,
+          "lost",
+          null,
+          1
+        ],
+        "after": [
+          "queenmary",
+          -12070.139405371518,
+          31348.471356683047,
+          2.7194037600299406,
+          10.531949237496471,
+          -0.006690071916821818,
+          -0.0018660716011660748,
+          0.04760370916395415,
+          false,
+          true,
+          "lost",
+          null,
+          1
+        ],
+        "beforeWeather": {
+          "time": 59162,
+          "sun": {
+            "x": -0.8870000663198069,
+            "y": 0.461223772834536,
+            "z": 0.022439111411429624,
+            "altitude": 27.46610355735616,
+            "azimuth": -1.5960886883922598
+          },
+          "light": 1,
+          "blueHour": 1,
+          "warm": 0,
+          "period": "午后",
+          "wind": 5.5735658363907445,
+          "windSpeed": 3.2864488083660186,
+          "flowX": 0.6515451449884853,
+          "flowZ": 0.7586098628688752,
+          "visibility": 14038.717690382804,
+          "cloud": 0.6798064115480861,
+          "swell": 0.7907743538076561
+        },
+        "afterWeather": {
+          "time": 59162,
+          "sun": {
+            "x": -0.8870000663198069,
+            "y": 0.461223772834536,
+            "z": 0.022439111411429624,
+            "altitude": 27.46610355735616,
+            "azimuth": -1.5960886883922598
+          },
+          "light": 1,
+          "blueHour": 1,
+          "warm": 0,
+          "period": "午后",
+          "wind": 5.5735658363907445,
+          "windSpeed": 3.2864488083660186,
+          "flowX": 0.6515451449884853,
+          "flowZ": 0.7586098628688752,
+          "visibility": 14038.717690382804,
+          "cloud": 0.6798064115480861,
+          "swell": 0.7907743538076561
+        }
+      }
+    },
+    {
+      "key": "compare-time-59236",
+      "d": {
+        "match": true,
+        "mismatched": [],
+        "before": [
+          "queenmary",
+          -12031.412828122082,
+          31429.908702871056,
+          2.684725522994995,
+          0.04970501260143226,
+          -0.007451244742634979,
+          0.003438413650152879,
+          -0.010454274308642004,
+          true,
+          true,
+          "lost",
+          null,
+          1
+        ],
+        "after": [
+          "queenmary",
+          -12031.412828122082,
+          31429.908702871056,
+          2.684725522994995,
+          0.04970501260143226,
+          -0.007451244742634979,
+          0.003438413650152879,
+          -0.010454274308642004,
+          true,
+          true,
+          "lost",
+          null,
+          1
+        ],
+        "beforeWeather": {
+          "time": 59236,
+          "sun": {
+            "x": -0.8884522883939612,
+            "y": 0.458598791066739,
+            "z": 0.018430411814689407,
+            "altitude": 27.296726952170626,
+            "azimuth": -1.591537754350069
+          },
+          "light": 1,
+          "blueHour": 1,
+          "warm": 0,
+          "period": "午后",
+          "wind": 5.579500038917693,
+          "windSpeed": 3.2934489063571672,
+          "flowX": 0.6470319548753732,
+          "flowZ": 0.7624628839295411,
+          "visibility": 14018.717410408093,
+          "cloud": 0.6799064129479596,
+          "swell": 0.7903743482081619
+        },
+        "afterWeather": {
+          "time": 59236,
+          "sun": {
+            "x": -0.8884522883939612,
+            "y": 0.458598791066739,
+            "z": 0.018430411814689407,
+            "altitude": 27.296726952170626,
+            "azimuth": -1.591537754350069
+          },
+          "light": 1,
+          "blueHour": 1,
+          "warm": 0,
+          "period": "午后",
+          "wind": 5.579500038917693,
+          "windSpeed": 3.2934489063571672,
+          "flowX": 0.6470319548753732,
+          "flowZ": 0.7624628839295411,
+          "visibility": 14018.717410408093,
+          "cloud": 0.6799064129479596,
+          "swell": 0.7903743482081619
+        }
+      }
+    },
+    {
+      "key": "compare-time-66626",
+      "d": {
+        "match": true,
+        "mismatched": [],
+        "before": [
+          "invincible",
+          9350.249231149257,
+          -7033.067055745512,
+          1.0356443530998884,
+          1.2779783369700795,
+          -0.0032655268097390878,
+          -0.0031677453778709247,
+          0.07224487945676278,
+          false,
+          true,
+          "lost",
+          null,
+          1
+        ],
+        "after": [
+          "invincible",
+          9350.249231149257,
+          -7033.067055745512,
+          1.0356443530998884,
+          1.2779783369700795,
+          -0.0032655268097390878,
+          -0.0031677453778709247,
+          0.07224487945676278,
+          false,
+          true,
+          "lost",
+          null,
+          1
+        ],
+        "beforeWeather": {
+          "time": 66626,
+          "sun": {
+            "x": -0.898462307492054,
+            "y": 0.1879142174634452,
+            "z": -0.39680439625986347,
+            "altitude": 10.831085273023165,
+            "azimuth": -1.154909300858045
+          },
+          "light": 1,
+          "blueHour": 1,
+          "warm": 0.36828904361271897,
+          "period": "午后",
+          "wind": 4.517016953834317,
+          "windSpeed": 2.7,
+          "flowX": 0.9809755153653209,
+          "flowZ": -0.1941314973252488,
+          "visibility": 10722.402977498314,
+          "cloud": 0.7658698387188413,
+          "swell": 0.65
+        },
+        "afterWeather": {
+          "time": 66626,
+          "sun": {
+            "x": -0.898462307492054,
+            "y": 0.1879142174634452,
+            "z": -0.39680439625986347,
+            "altitude": 10.831085273023165,
+            "azimuth": -1.154909300858045
+          },
+          "light": 1,
+          "blueHour": 1,
+          "warm": 0.36828904361271897,
+          "period": "午后",
+          "wind": 4.517016953834317,
+          "windSpeed": 2.7,
+          "flowX": 0.9809755153653209,
+          "flowZ": -0.1941314973252488,
+          "visibility": 10722.402977498314,
+          "cloud": 0.7658698387188413,
+          "swell": 0.65
+        }
+      }
+    },
+    {
+      "key": "compare-time-72420",
+      "d": {
+        "match": true,
+        "mismatched": [],
+        "before": [
+          "inflexible",
+          -8168.911764461691,
+          33282.57428790237,
+          -2.0274151520180186,
+          23.77558367468943,
+          -0.010296868856813045,
+          0.0012400342262893639,
+          -0.24157959053710978,
+          false,
+          false,
+          null,
+          null,
+          0
+        ],
+        "after": [
+          "inflexible",
+          -8168.911764461691,
+          33282.57428790237,
+          -2.0274151520180186,
+          23.77558367468943,
+          -0.010296868856813045,
+          0.0012400342262893639,
+          -0.24157959053710978,
+          false,
+          false,
+          null,
+          null,
+          0
+        ],
+        "beforeWeather": {
+          "time": 72420,
+          "sun": {
+            "x": -0.728345093299612,
+            "y": -0.003081048784383811,
+            "z": -0.685203569900776,
+            "altitude": -0.1765313711178357,
+            "azimuth": -0.8159087053930879
+          },
+          "light": 0.4852909389996073,
+          "blueHour": 1,
+          "warm": 0.9414760647895142,
+          "period": "暮光",
+          "wind": 3.99681186822659,
+          "windSpeed": 3.7999610018797947,
+          "flowX": 0.7547147507052316,
+          "flowZ": -0.6560530809834979,
+          "visibility": 11400.045155718131,
+          "cloud": 0.7000024630391708,
+          "swell": 0.7999958949347152
+        },
+        "afterWeather": {
+          "time": 72420,
+          "sun": {
+            "x": -0.728345093299612,
+            "y": -0.003081048784383811,
+            "z": -0.685203569900776,
+            "altitude": -0.1765313711178357,
+            "azimuth": -0.8159087053930879
+          },
+          "light": 0.4852909389996073,
+          "blueHour": 1,
+          "warm": 0.9414760647895142,
+          "period": "暮光",
+          "wind": 3.99681186822659,
+          "windSpeed": 3.7999610018797947,
+          "flowX": 0.7547147507052316,
+          "flowZ": -0.6560530809834979,
+          "visibility": 11400.045155718131,
+          "cloud": 0.7000024630391708,
+          "swell": 0.7999958949347152
+        }
+      }
+    },
+    {
+      "key": "compare-time-86408",
+      "d": {
+        "match": true,
+        "mismatched": [],
+        "before": [
+          "blackprince",
+          3323.342991149841,
+          124810.5521735139,
+          2.1463153286168426,
+          9.45861288298003,
+          0.002203541217520387,
+          0.000785946481762795,
+          -0.3099418608453797,
+          false,
+          false,
+          null,
+          null,
+          0
+        ],
+        "after": [
+          "blackprince",
+          3323.342991149841,
+          124810.5521735139,
+          2.1463153286168426,
+          9.45861288298003,
+          0.002203541217520387,
+          0.000785946481762795,
+          -0.3099418608453797,
+          false,
+          false,
+          null,
+          null,
+          0
+        ],
+        "beforeWeather": {
+          "time": 86408,
+          "sun": {
+            "x": 0.10862540920983121,
+            "y": -0.2070921074154815,
+            "z": -0.9722722764330018,
+            "altitude": -11.951996514178473,
+            "azimuth": 0.11126184471081728
+          },
+          "light": 0,
+          "blueHour": 0,
+          "warm": 0,
+          "period": "夜间",
+          "wind": 3.508500319253529,
+          "windSpeed": 5.369332178594126,
+          "flowX": 0.3587306397182805,
+          "flowZ": -0.9334411219393075,
+          "visibility": 5342.7760937831,
+          "cloud": 0.8424443482161772,
+          "swell": 0.9773330446485315
+        },
+        "afterWeather": {
+          "time": 86408,
+          "sun": {
+            "x": 0.10862540920983121,
+            "y": -0.2070921074154815,
+            "z": -0.9722722764330018,
+            "altitude": -11.951996514178473,
+            "azimuth": 0.11126184471081728
+          },
+          "light": 0,
+          "blueHour": 0,
+          "warm": 0,
+          "period": "夜间",
+          "wind": 3.508500319253529,
+          "windSpeed": 5.369332178594126,
+          "flowX": 0.3587306397182805,
+          "flowZ": -0.9334411219393075,
+          "visibility": 5342.7760937831,
+          "cloud": 0.8424443482161772,
+          "swell": 0.9773330446485315
+        }
+      }
+    },
+    {
+      "key": "rail-to-qm",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59530.400600990215,
+        "ev": 25,
+        "step": 1,
+        "mode": "director",
+        "focus": "v27",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -6321.854489836045,
+          27542.718780778185,
+          3.0487060546875,
+          0.19431093352947512,
+          {
+            "ship": "v27",
+            "time": 59520,
+            "kind": "lost",
+            "desc": "重创弃艇，己方处置",
+            "refs": [
+              "C",
+              "H5",
+              "G7"
+            ],
+            "at": -0.22,
+            "power": 0.5,
+            "style": "scuttle",
+            "duration": 195,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossv27hit",
+        "hour": "16:32:10",
+        "speed": "正在沉没",
+        "active": ""
+      }
+    },
+    {
+      "key": "rail-to-night",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 84052.17172473624,
+        "ev": 65,
+        "step": 1,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": false,
+        "weather": "夜间",
+        "ship": [
+          5555.90260545216,
+          115879.86909182572,
+          2.96346950111568,
+          16.67839460903013,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "65:1:ironduke",
+        "hour": "23:20:52",
+        "speed": "16.7 节　170°",
+        "active": ""
+      }
+    },
+    {
+      "key": "rail-to-qm-restored",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59530.400600990215,
+        "ev": 25,
+        "step": 1,
+        "mode": "director",
+        "focus": "v27",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -6321.854489836045,
+          27542.718780778185,
+          3.0487060546875,
+          0.19431093352947512,
+          {
+            "ship": "v27",
+            "time": 59520,
+            "kind": "lost",
+            "desc": "重创弃艇，己方处置",
+            "refs": [
+              "C",
+              "H5",
+              "G7"
+            ],
+            "at": -0.22,
+            "power": 0.5,
+            "style": "scuttle",
+            "duration": 195,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossv27hit",
+        "hour": "16:32:10",
+        "speed": "正在沉没",
+        "active": ""
+      }
+    },
+    {
+      "key": "drag-compare",
+      "d": {
+        "t1": 59530.400600990215,
+        "t2": 59530.400600990215,
+        "match": true,
+        "count": 250,
+        "example": [
+          "v27",
+          -6321.854489836045,
+          27542.718780778185,
+          3.0487060546875,
+          0.19431093352947512,
+          -0.00891852052551557,
+          -0.0068279960058782825,
+          0.10487024173040399,
+          false,
+          true,
+          "lost",
+          null,
+          2
+        ],
+        "different": []
+      }
+    },
+    {
+      "key": "drag-resume",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 64560.339699999975,
+        "ev": 35,
+        "step": 1,
+        "mode": "director",
+        "focus": "wiesbaden",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -2570.5418391027265,
+          1099.206600993012,
+          -1.441066152664967,
+          7.6157899617300195,
+          {
+            "ship": "wiesbaden",
+            "time": 64560,
+            "kind": "disable",
+            "desc": "动力丧失，此后漂流",
+            "refs": [
+              "C",
+              "H9",
+              "G11"
+            ],
+            "at": 0.06,
+            "power": 0.85,
+            "style": "machinery",
+            "duration": 3650,
+            "disabled": []
+          },
+          false,
+          false
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "35:0:wiesbaden",
+        "hour": "17:56:00",
+        "speed": "7.6 节　277°",
+        "active": "play"
+      }
+    },
+    {
+      "key": "drag-running-to-end",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": -22799.654299999973,
+        "ev": 0,
+        "step": 1,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -538126.875,
+          -208851.515625,
+          1.28229558467865,
+          8.432476458995783e-12,
+          null,
+          false,
+          false
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "0:0:ironduke",
+        "hour": "17:40:00",
+        "speed": "0.0 节　073°",
+        "active": "play"
+      }
+    },
+    {
+      "key": "rail-running-to-end",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": -22799.501499999955,
+        "ev": 0,
+        "step": 1,
+        "mode": "director",
+        "focus": "ironduke",
+        "mapping": true,
+        "weather": "午后",
+        "ship": [
+          -538126.875,
+          -208851.515625,
+          1.28229558467865,
+          8.432044779496194e-12,
+          null,
+          false,
+          false
+        ],
+        "running": true,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "0:0:ironduke",
+        "hour": "17:40:00",
+        "speed": "0.0 节　073°",
+        "active": "play"
+      }
+    },
+    {
+      "key": "voice-end",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "ev": 16,
+        "step": 1,
+        "mode": "director",
+        "focus": "lion",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -23487.909424217505,
+          6004.4428912101785,
+          2.4824365601753944,
+          26.637486444711335,
+          null,
+          false,
+          false
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "sound",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "16:0:lion",
+        "hour": "15:48:04",
+        "speed": "26.6 节　142°",
+        "active": ""
+      }
+    },
+    {
+      "key": "speech",
+      "d": [
+        100,
+        true,
+        "吕措夫号和狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "Microsoft Huihui - Chinese (Simplified, PRC)"
+      ]
+    },
+    {
+      "key": "same-state-first",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 57721,
+        "ev": 20,
+        "step": 1,
+        "mode": "director",
+        "focus": "indefatigable",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -20858.394129188327,
+          9936.147387991727,
+          2.6193886983746366,
+          16.86102099874569,
+          {
+            "ship": "indefatigable",
+            "time": 57720,
+            "kind": "lost",
+            "desc": "舰艉爆炸，继而舰艏爆炸沉没",
+            "refs": [
+              "A",
+              "N",
+              "C",
+              "H5"
+            ],
+            "at": -0.65,
+            "power": 1,
+            "style": "double",
+            "duration": 79,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossindefatigableloss",
+        "hour": "16:02:01",
+        "speed": "正在沉没",
+        "active": ""
+      }
+    },
+    {
+      "key": "same-state-second",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59162,
+        "ev": 24,
+        "step": 1,
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12070.139405371518,
+          31348.471356683047,
+          2.7194037600299406,
+          10.531949237496471,
+          {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:26:02",
+        "speed": "",
+        "active": ""
+      }
+    },
+    {
+      "key": "same-state-third",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 66605,
+        "ev": 43,
+        "step": 1,
+        "mode": "director",
+        "focus": "invincible",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          9323.12567935884,
+          -7015.922232538462,
+          0.9761976025665076,
+          5.058803891115361,
+          {
+            "ship": "invincible",
+            "time": 66600,
+            "kind": "lost",
+            "desc": "中部爆炸断裂，两端在浅水中露出",
+            "refs": [
+              "C",
+              "V",
+              "W",
+              "GB"
+            ],
+            "at": 0.01,
+            "power": 1,
+            "style": "split",
+            "duration": 84,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossinvincibleloss",
+        "hour": "18:30:05",
+        "speed": "",
+        "active": ""
+      }
+    },
+    {
+      "key": "state-repaired",
+      "d": {
+        "view": [
+          1920,
+          1080
+        ],
+        "t": 59162,
+        "ev": 24,
+        "step": 1,
+        "mode": "director",
+        "focus": "queenmary",
+        "mapping": false,
+        "weather": "午后",
+        "ship": [
+          -12070.139405371518,
+          31348.471356683047,
+          2.7194037600299406,
+          10.531949237496471,
+          {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          false,
+          true
+        ],
+        "running": false,
+        "sheet": "",
+        "menu": "",
+        "clean": false,
+        "enhanced": false,
+        "commander": "jellicoe",
+        "shot": "lossqueenmaryloss",
+        "hour": "16:26:02",
+        "speed": "正在沉没",
+        "active": ""
+      }
+    }
+  ],
+  "console": []
+}

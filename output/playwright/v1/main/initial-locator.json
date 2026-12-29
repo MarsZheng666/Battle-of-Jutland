@@ -1,0 +1,724 @@
+{
+  "base": "http://127.0.0.1:1921",
+  "ver": "v1",
+  "started": "2026-12-29T17:41:40.258Z",
+  "errors": [],
+  "tests": [
+    {
+      "name": "Initial North Sea and working graphics",
+      "pass": true
+    },
+    {
+      "name": "Playback, pause, audio unlocked and native context",
+      "pass": true
+    },
+    {
+      "name": "Next and previous event, ±15, play rate, reverse scrub",
+      "pass": true
+    },
+    {
+      "name": "Precise GMT input, calendar change, last and first record",
+      "pass": true
+    },
+    {
+      "name": "Museum catalogue, vessel viewer, rotation, photo and follow",
+      "pass": true
+    },
+    {
+      "name": "History: notes, sources, links, downloads and methods",
+      "pass": true
+    },
+    {
+      "name": "All camera modes, tactical pan and wheel, commander selection",
+      "pass": false,
+      "error": "locator.click: Timeout 3800ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-act=\"mode\"][data-key=\"strategy\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button class=\"\" data-act=\"mode\" data-key=\"strategy\" aria-pressed=\"false\">战略</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    7 × waiting for "
+    },
+    {
+      "name": "Tactical augmentation, all 16 layers, quality, commentary and clean view",
+      "pass": true
+    },
+    {
+      "name": "3D picking, ship pan, manual camera takeover and recovery",
+      "pass": true
+    },
+    {
+      "name": "Time restoration, narrative sequence and diverse effects",
+      "pass": true
+    },
+    {
+      "name": "Window sizes, portrait, desktop 1080/1440/2160",
+      "pass": true
+    },
+    {
+      "name": "Chart-only compatibility mode",
+      "pass": true
+    }
+  ],
+  "notes": [],
+  "screens": [
+    "01-initial",
+    "02-sound",
+    "03-scrub",
+    "04-result",
+    "05-deployment",
+    "06-chapters",
+    "07-register",
+    "08-lutzow",
+    "09-inspect",
+    "10-side",
+    "10-top",
+    "10-three",
+    "11-notes",
+    "12-history-method",
+    "12-history-losses",
+    "12-history-sources",
+    "12-history-data",
+    "13-director",
+    "failure-7",
+    "16-enhanced",
+    "17-layers",
+    "18-settings",
+    "19-subtitles",
+    "20-clean",
+    "21-lion-file",
+    "22-merchant",
+    "22-scouts",
+    "22-salvo",
+    "22-turret",
+    "22-indefatigable",
+    "22-queen-mary",
+    "22-queen-mary-sinks",
+    "22-north",
+    "22-deploy",
+    "22-warspite",
+    "22-defence",
+    "22-invincible",
+    "22-break",
+    "22-wreck",
+    "22-reverse",
+    "22-screen",
+    "22-evade",
+    "22-sunset",
+    "22-twilight",
+    "22-night",
+    "22-prince",
+    "22-pommern",
+    "22-horns",
+    "22-mine",
+    "22-rescue",
+    "22-search",
+    "23-1366x768",
+    "23-1920x1080",
+    "23-2560x1440",
+    "23-3840x2160",
+    "23-1280x720",
+    "23-1024x768",
+    "23-390x844",
+    "24-mobile-detail",
+    "25-mobile-chapters",
+    "26-mobile-chart",
+    "23-360x740",
+    "23-844x390",
+    "23-1600x940",
+    "27-no-webgl"
+  ],
+  "env": {
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "voices": [
+      "Microsoft Huihui - Chinese (Simplified, PRC)",
+      "Microsoft Kangkang - Chinese (Simplified, PRC)",
+      "Microsoft Yaoyao - Chinese (Simplified, PRC)"
+    ],
+    "time": 2410,
+    "game": true
+  },
+  "audio": {
+    "state": "running",
+    "enabled": true,
+    "buffers": [
+      "impact",
+      "column",
+      "heavy",
+      "turbine",
+      "spray",
+      "north-sea"
+    ],
+    "shotCount": 1
+  },
+  "timeline": {
+    "51600": {
+      "mode": "director",
+      "clock": 51600,
+      "running": false,
+      "cue": "van",
+      "ship": "galatea",
+      "stage": 8,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 77,
+        "triangles": 373359,
+        "geometries": 493,
+        "onscreen": 43
+      },
+      "sink": 0,
+      "loses": 0,
+      "enhanced": false
+    },
+    "52120": {
+      "mode": "director",
+      "clock": 52120,
+      "running": false,
+      "cue": "rise",
+      "ship": "galatea",
+      "stage": 9,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 26,
+        "triangles": 256137,
+        "geometries": 493,
+        "onscreen": 2
+      },
+      "sink": 0,
+      "loses": 0,
+      "enhanced": false
+    },
+    "57603": {
+      "mode": "director",
+      "clock": 57603,
+      "running": false,
+      "cue": "gunnery",
+      "ship": "lion",
+      "stage": 19,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 38,
+        "triangles": 312905,
+        "geometries": 493,
+        "onscreen": 11
+      },
+      "sink": 0,
+      "loses": 0,
+      "enhanced": false
+    },
+    "57723": {
+      "mode": "director",
+      "clock": 57723,
+      "running": false,
+      "cue": "loss",
+      "ship": "indefatigable",
+      "stage": 20,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 44,
+        "triangles": 308766,
+        "geometries": 493,
+        "onscreen": 6
+      },
+      "sink": 0.1807159271376098,
+      "loses": 0,
+      "enhanced": false
+    },
+    "59162": {
+      "mode": "director",
+      "clock": 59162,
+      "running": false,
+      "cue": "loss",
+      "ship": "queenmary",
+      "stage": 24,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 53,
+        "triangles": 345446,
+        "geometries": 493,
+        "onscreen": 9
+      },
+      "sink": 0,
+      "loses": 2,
+      "enhanced": false
+    },
+    "59193": {
+      "mode": "director",
+      "clock": 59193,
+      "running": false,
+      "cue": "wideLoss",
+      "ship": "queenmary",
+      "stage": 24,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 58,
+        "triangles": 352137,
+        "geometries": 493,
+        "onscreen": 8
+      },
+      "sink": 12.409346617483676,
+      "loses": 2,
+      "enhanced": false
+    },
+    "60000": {
+      "mode": "director",
+      "clock": 60000,
+      "running": false,
+      "cue": "rise",
+      "ship": "lion",
+      "stage": 27,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 89,
+        "triangles": 406365,
+        "geometries": 494,
+        "onscreen": 26
+      },
+      "sink": 0,
+      "loses": 4,
+      "enhanced": false
+    },
+    "65742": {
+      "mode": "director",
+      "clock": 65742,
+      "running": false,
+      "cue": "column",
+      "ship": "kinggeorgev",
+      "stage": 38,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 95,
+        "triangles": 402573,
+        "geometries": 514,
+        "onscreen": 29
+      },
+      "sink": 0,
+      "loses": 6,
+      "enhanced": false
+    },
+    "65948": {
+      "mode": "director",
+      "clock": 65948,
+      "running": false,
+      "cue": "recon",
+      "ship": "warspite",
+      "stage": 39,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 68,
+        "triangles": 357481,
+        "geometries": 514,
+        "onscreen": 9
+      },
+      "sink": 0,
+      "loses": 6,
+      "enhanced": false
+    },
+    "66009": {
+      "mode": "director",
+      "clock": 66009,
+      "running": false,
+      "cue": "loss",
+      "ship": "defence",
+      "stage": 40,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 109,
+        "triangles": 478345,
+        "geometries": 537,
+        "onscreen": 64
+      },
+      "sink": 0.6409527784734397,
+      "loses": 6,
+      "enhanced": false
+    },
+    "66603": {
+      "mode": "director",
+      "clock": 66603,
+      "running": false,
+      "cue": "loss",
+      "ship": "invincible",
+      "stage": 43,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 92,
+        "triangles": 374891,
+        "geometries": 537,
+        "onscreen": 29
+      },
+      "sink": 0.004147760623734427,
+      "loses": 7,
+      "enhanced": false
+    },
+    "66647": {
+      "mode": "director",
+      "clock": 66647,
+      "running": false,
+      "cue": "wideLoss",
+      "ship": "invincible",
+      "stage": 43,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 81,
+        "triangles": 384063,
+        "geometries": 537,
+        "onscreen": 16
+      },
+      "sink": 41.65907158242651,
+      "loses": 7,
+      "enhanced": false
+    },
+    "66715": {
+      "mode": "director",
+      "clock": 66715,
+      "running": false,
+      "cue": "escape",
+      "ship": "inflexible",
+      "stage": 43,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 40,
+        "triangles": 377541,
+        "geometries": 538,
+        "onscreen": 7
+      },
+      "sink": 0,
+      "loses": 8,
+      "enhanced": false
+    },
+    "66845": {
+      "mode": "director",
+      "clock": 66845,
+      "running": false,
+      "cue": "rise",
+      "ship": "friedrichdergrosse",
+      "stage": 44,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 86,
+        "triangles": 384898,
+        "geometries": 539,
+        "onscreen": 41
+      },
+      "sink": 0,
+      "loses": 8,
+      "enhanced": false
+    },
+    "69446": {
+      "mode": "director",
+      "clock": 69446,
+      "running": false,
+      "cue": "rise",
+      "ship": "friedrichdergrosse",
+      "stage": 52,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "黄昏",
+      "gl": {
+        "calls": 41,
+        "triangles": 272539,
+        "geometries": 539,
+        "onscreen": 2
+      },
+      "sink": 0,
+      "loses": 9,
+      "enhanced": false
+    },
+    "69785": {
+      "mode": "director",
+      "clock": 69785,
+      "running": false,
+      "cue": "column",
+      "ship": "ironduke",
+      "stage": 54,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "黄昏",
+      "gl": {
+        "calls": 97,
+        "triangles": 405212,
+        "geometries": 298,
+        "onscreen": 23
+      },
+      "sink": 0,
+      "loses": 10,
+      "enhanced": false
+    },
+    "72420": {
+      "mode": "director",
+      "clock": 72420,
+      "running": false,
+      "cue": "twilight",
+      "ship": "inflexible",
+      "stage": 57,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "暮光",
+      "gl": {
+        "calls": 127,
+        "triangles": 545108,
+        "geometries": 300,
+        "onscreen": 86
+      },
+      "sink": 0,
+      "loses": 10,
+      "enhanced": false
+    },
+    "75730": {
+      "mode": "director",
+      "clock": 75730,
+      "running": false,
+      "cue": "chart",
+      "ship": "ironduke",
+      "stage": 60,
+      "chart": true,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "暮光",
+      "gl": {
+        "calls": 127,
+        "triangles": 545108,
+        "geometries": 300,
+        "onscreen": 86
+      },
+      "sink": 0,
+      "loses": 11,
+      "enhanced": false
+    },
+    "80171": {
+      "mode": "director",
+      "clock": 80171,
+      "running": false,
+      "cue": "light",
+      "ship": "southampton",
+      "stage": 63,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "夜间",
+      "gl": {
+        "calls": 66,
+        "triangles": 272347,
+        "geometries": 318,
+        "onscreen": 9
+      },
+      "sink": 0,
+      "loses": 11,
+      "enhanced": false
+    },
+    "86581": {
+      "mode": "director",
+      "clock": 86581,
+      "running": false,
+      "cue": "light",
+      "ship": "blackprince",
+      "stage": 68,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "夜间",
+      "gl": {
+        "calls": 129,
+        "triangles": 458421,
+        "geometries": 345,
+        "onscreen": 54
+      },
+      "sink": 0,
+      "loses": 13,
+      "enhanced": false
+    },
+    "94202": {
+      "mode": "director",
+      "clock": 94202,
+      "running": false,
+      "cue": "loss",
+      "ship": "pommern",
+      "stage": 72,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "拂晓",
+      "gl": {
+        "calls": 28,
+        "triangles": 292642,
+        "geometries": 350,
+        "onscreen": 13
+      },
+      "sink": 0,
+      "loses": 17,
+      "enhanced": false
+    },
+    "99720": {
+      "mode": "director",
+      "clock": 99720,
+      "running": false,
+      "cue": "chart",
+      "ship": "westfalen",
+      "stage": 75,
+      "chart": true,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "日出",
+      "gl": {
+        "calls": 28,
+        "triangles": 292642,
+        "geometries": 350,
+        "onscreen": 13
+      },
+      "sink": 0,
+      "loses": 20,
+      "enhanced": false
+    },
+    "105600": {
+      "mode": "director",
+      "clock": 105600,
+      "running": false,
+      "cue": "surface",
+      "ship": "ostfriesland",
+      "stage": 77,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "上午",
+      "gl": {
+        "calls": 52,
+        "triangles": 287444,
+        "geometries": 363,
+        "onscreen": 9
+      },
+      "sink": 0,
+      "loses": 23,
+      "enhanced": false
+    },
+    "111650": {
+      "mode": "director",
+      "clock": 111650,
+      "running": false,
+      "cue": "column",
+      "ship": "engadine",
+      "stage": 78,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "上午",
+      "gl": {
+        "calls": 32,
+        "triangles": 261864,
+        "geometries": 373,
+        "onscreen": 2
+      },
+      "sink": 0,
+      "loses": 23,
+      "enhanced": false
+    },
+    "122477": {
+      "mode": "director",
+      "clock": 122477,
+      "running": false,
+      "cue": "closing",
+      "ship": "ironduke",
+      "stage": 79,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "上午",
+      "gl": {
+        "calls": 72,
+        "triangles": 357228,
+        "geometries": 375,
+        "onscreen": 17
+      },
+      "sink": 0,
+      "loses": 25,
+      "enhanced": false
+    },
+    "56884.245": {
+      "mode": "director",
+      "clock": 56884.245,
+      "running": false,
+      "cue": "opening",
+      "ship": "lion",
+      "stage": 16,
+      "chart": false,
+      "panel": null,
+      "popup": "",
+      "speed": "guide",
+      "period": "午后",
+      "gl": {
+        "calls": 44,
+        "triangles": 319601,
+        "geometries": 493,
+        "onscreen": 11
+      },
+      "sink": 0,
+      "loses": 0,
+      "enhanced": false
+    }
+  },
+  "completed": "2026-12-29T17:42:19.999Z"
+}

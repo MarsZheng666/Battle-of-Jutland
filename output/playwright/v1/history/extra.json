@@ -1,0 +1,741 @@
+{
+  "shots": [
+    {
+      "name": "invincible-live",
+      "t": 66605.38699999952,
+      "focus": "invincible",
+      "ev": "无敌号断裂",
+      "status": "正在沉没",
+      "hdg": 56,
+      "kn": 4.97,
+      "weather": 10845.62746322944,
+      "mode": "director",
+      "archive": "",
+      "copy": "烟雾间露出无敌号的轮廓。德国炮弹击中舰体中部，弹药库爆炸，军舰折成两段。海底很浅，舰艏和舰艉仍伸出水面。"
+    },
+    {
+      "name": "invincible-live2",
+      "t": 66636.15799999858,
+      "focus": "invincible",
+      "ev": "无敌号断裂",
+      "status": "正在沉没",
+      "hdg": 59,
+      "kn": 0.5,
+      "weather": 10657.13432270445,
+      "mode": "director",
+      "archive": "",
+      "copy": "烟雾间露出无敌号的轮廓。德国炮弹击中舰体中部，弹药库爆炸，军舰折成两段。海底很浅，舰艏和舰艉仍伸出水面。"
+    },
+    {
+      "name": "indef-live",
+      "t": 57724.91050000058,
+      "focus": "indefatigable",
+      "ev": "不倦号脱离纵队",
+      "status": "正在沉没",
+      "hdg": 150,
+      "kn": 16.15,
+      "weather": 15242.709279928493,
+      "mode": "director",
+      "archive": "",
+      "copy": "冯·德·坦恩号的射击击中英军队尾。不倦号舰艉受创，偏离航线，前部随即发生另一次猛烈爆炸。后来的海底调查找到了分离的舰艉。"
+    },
+    {
+      "name": "indef-live2",
+      "t": 57755.25400000063,
+      "focus": "indefatigable",
+      "ev": "不倦号脱离纵队",
+      "status": "正在沉没",
+      "hdg": 148,
+      "kn": 12.92,
+      "weather": 15211.83984495316,
+      "mode": "director",
+      "archive": "",
+      "copy": "冯·德·坦恩号的射击击中英军队尾。不倦号舰艉受创，偏离航线，前部随即发生另一次猛烈爆炸。后来的海底调查找到了分离的舰艉。"
+    },
+    {
+      "name": "queen-live",
+      "t": 59164.91400000055,
+      "focus": "queenmary",
+      "ev": "玛丽女王号爆炸",
+      "status": "正在沉没",
+      "hdg": 156,
+      "kn": 9.22,
+      "weather": 14037.80236566654,
+      "mode": "director",
+      "archive": "",
+      "copy": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的虎号必须避开残骸。贝蒂的六艘战列巡洋舰现在只剩四艘。"
+    },
+    {
+      "name": "queen-live2",
+      "t": 59195.37000000061,
+      "focus": "queenmary",
+      "ev": "玛丽女王号爆炸",
+      "status": "正在沉没",
+      "hdg": 154,
+      "kn": 1.2,
+      "weather": 14028.85559433911,
+      "mode": "director",
+      "archive": "",
+      "copy": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的虎号必须避开残骸。贝蒂的六艘战列巡洋舰现在只剩四艘。"
+    },
+    {
+      "name": "blackprince-live",
+      "t": 86944.87199999971,
+      "focus": "blackprince",
+      "ev": "误入德国战列线",
+      "status": "正在沉没",
+      "hdg": 151,
+      "kn": 2.23,
+      "weather": 5368.3118243076715,
+      "mode": "director",
+      "archive": "",
+      "copy": "早已和队伍失散的黑王子号驶近德国战列舰。探照灯突然罩住它，图林根号等舰在近距离开火。这艘装甲巡洋舰很快爆炸沉没。"
+    },
+    {
+      "name": "blackprince-live2",
+      "t": 86975.11649999875,
+      "focus": "blackprince",
+      "ev": "误入德国战列线",
+      "status": "正在沉没",
+      "hdg": 149,
+      "kn": 0.24,
+      "weather": 5369.874991377131,
+      "mode": "director",
+      "archive": "",
+      "copy": "早已和队伍失散的黑王子号驶近德国战列舰。探照灯突然罩住它，图林根号等舰在近距离开火。这艘装甲巡洋舰很快爆炸沉没。"
+    },
+    {
+      "name": "frauenlob-live",
+      "t": 80584.88099999966,
+      "focus": "frauenlob",
+      "ev": "近距离雷击",
+      "status": "正在沉没",
+      "hdg": 150,
+      "kn": 2.94,
+      "weather": 5601.949042120103,
+      "mode": "director",
+      "archive": "",
+      "copy": "南安普敦号发射的鱼雷击中弗劳恩洛布号。德国轻巡洋舰倾覆沉没。南安普敦号的上层建筑也在近战中受到严重破坏。"
+    },
+    {
+      "name": "frauenlob-live2",
+      "t": 80615.12699999871,
+      "focus": "frauenlob",
+      "ev": "近距离雷击",
+      "status": "正在沉没",
+      "hdg": 148,
+      "kn": 0.11,
+      "weather": 5600.399140313789,
+      "mode": "director",
+      "archive": "",
+      "copy": "南安普敦号发射的鱼雷击中弗劳恩洛布号。德国轻巡洋舰倾覆沉没。南安普敦号的上层建筑也在近战中受到严重破坏。"
+    },
+    {
+      "name": "first-shot",
+      "t": 52080,
+      "focus": "galatea",
+      "ev": "第一声炮响",
+      "status": "正在交战",
+      "hdg": 135,
+      "kn": 13.67,
+      "weather": 16549.925925925927,
+      "mode": "tactical",
+      "archive": "",
+      "copy": "加拉蒂亚号向德国鱼雷艇开火。鱼雷艇退向埃尔宾号。无线电把这场小规模接触传给了仍在视距以外的双方主力。"
+    },
+    {
+      "name": "hook",
+      "t": 56880,
+      "focus": "lion",
+      "ev": "第一轮重炮齐射",
+      "status": "正在交战",
+      "hdg": 142,
+      "kn": 26.63,
+      "weather": 15914.062499999998,
+      "mode": "tactical",
+      "archive": "",
+      "copy": "吕措夫号和狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+    },
+    {
+      "name": "deployed",
+      "t": 65820,
+      "focus": "ironduke",
+      "ev": "向左翼展开",
+      "status": "航行中",
+      "hdg": 114,
+      "kn": 18.1,
+      "weather": 11141.185792073367,
+      "mode": "tactical",
+      "archive": "",
+      "copy": "杰利科选择以东侧的乔治五世号为先导。各支队向左转入一条长纵列，争取让更多舷炮对准德国前卫。西侧舰艇要航行最远才能就位。"
+    },
+    {
+      "name": "first-T",
+      "t": 66600,
+      "focus": "ironduke",
+      "ev": "无敌号断裂",
+      "status": "正在交战",
+      "hdg": 74,
+      "kn": 13.52,
+      "weather": 10875.557578516147,
+      "mode": "tactical",
+      "archive": "",
+      "copy": "烟雾间露出无敌号的轮廓。德国炮弹击中舰体中部，弹药库爆炸，军舰折成两段。海底很浅，舰艏和舰艉仍伸出水面。"
+    },
+    {
+      "name": "first-turn",
+      "t": 66840,
+      "focus": "friedrichdergrosse",
+      "ev": "首次战斗回转",
+      "status": "航行中",
+      "hdg": 100,
+      "kn": 14.35,
+      "weather": 9192.45435695142,
+      "mode": "tactical",
+      "archive": "",
+      "copy": "舍尔命令战列舰同时向右掉头。每艘舰都在自己的位置画出半圆，队尾变为前导。舰队不必逐一经过同一个危险的转向点。"
+    },
+    {
+      "name": "wreck-passing",
+      "t": 67200,
+      "focus": "lion",
+      "ev": "烟雾吞没了敌人",
+      "status": "中部炮位药包燃烧，弹药库隔离",
+      "hdg": 111,
+      "kn": 24.8,
+      "weather": 8919.1386411755,
+      "mode": "tactical",
+      "archive": "",
+      "copy": "德国纵队消失在雾幕和煤烟中。英国旗舰没有清楚看见对方怎样转走。贝蒂的舰只从无敌号残段附近驶过，试图重新找到德国舰影。"
+    },
+    {
+      "name": "wreck-seen",
+      "t": 67200,
+      "focus": "lion",
+      "ev": "烟雾吞没了敌人",
+      "status": "中部炮位药包燃烧，弹药库隔离",
+      "hdg": 111,
+      "kn": 24.8,
+      "weather": 8919.1386411755,
+      "mode": "aerial",
+      "archive": "",
+      "copy": "德国纵队消失在雾幕和煤烟中。英国旗舰没有清楚看见对方怎样转走。贝蒂的舰只从无敌号残段附近驶过，试图重新找到德国舰影。"
+    },
+    {
+      "name": "second-T",
+      "t": 69180,
+      "focus": "ironduke",
+      "ev": "战列巡洋舰掩护",
+      "status": "正在交战",
+      "hdg": 159,
+      "kn": 17.47,
+      "weather": 12499.680303646266,
+      "mode": "tactical",
+      "archive": "",
+      "copy": "德国战列巡洋舰奉命向英国阵列推进，吸引炮火。舰艏中弹的浪花和浓烟之间，德弗林格号后部炮塔相继失去作用。"
+    },
+    {
+      "name": "second-range",
+      "t": 69180,
+      "focus": "ironduke",
+      "ev": "战列巡洋舰掩护",
+      "status": "正在交战",
+      "hdg": 159,
+      "kn": 17.47,
+      "weather": 12499.680303646266,
+      "mode": "follow",
+      "archive": "subject",
+      "copy": "德国战列巡洋舰奉命向英国阵列推进，吸引炮火。舰艏中弹的浪花和浓烟之间，德弗林格号后部炮塔相继失去作用。"
+    },
+    {
+      "name": "last-turn",
+      "t": 69540,
+      "focus": "konig",
+      "ev": "第三次战斗回转",
+      "status": "遭英方战列线集中射击",
+      "hdg": 171,
+      "kn": 15.75,
+      "weather": 12464.656038205558,
+      "mode": "tactical",
+      "archive": null,
+      "copy": "德国战列舰第三次集体反转。烟幕、战列巡洋舰和抢到前面的鱼雷艇为大舰遮断了视线。炮战的主动权在英方，脱离接触的机会却落到德方。"
+    },
+    {
+      "name": "evade",
+      "t": 69840,
+      "focus": "ironduke",
+      "ev": "杰利科向外规避",
+      "status": "航行中",
+      "hdg": 142,
+      "kn": 17.74,
+      "weather": 12385.6,
+      "mode": "tactical",
+      "archive": null,
+      "copy": "英国战列线背向鱼雷来向转开，延长来雷追上舰艇的距离。舰队没有遭到这轮雷击的直接重创，却把有利射界也一并让了出去。"
+    },
+    {
+      "name": "night-order",
+      "t": 84600,
+      "focus": "ironduke",
+      "ev": "第 4 区舰队迎敌",
+      "status": "航行中",
+      "hdg": 169,
+      "kn": 17.07,
+      "weather": 5300,
+      "mode": "tactical",
+      "archive": null,
+      "copy": "蒂珀雷里号向不明舰影发出识别信号，却迎来德国舰只的探照灯与近距离炮火。领舰燃起大火。队形瓦解，后续舰艇各自规避。"
+    },
+    {
+      "name": "near-nassau",
+      "t": 84840,
+      "focus": "nassau",
+      "ev": "第 4 区舰队迎敌",
+      "status": "与英国驱逐舰喷火号相撞",
+      "hdg": 160,
+      "kn": 16.22,
+      "weather": 5300.865120894709,
+      "mode": "tactical",
+      "archive": null,
+      "copy": "蒂珀雷里号向不明舰影发出识别信号，却迎来德国舰只的探照灯与近距离炮火。领舰燃起大火。队形瓦解，后续舰艇各自规避。"
+    },
+    {
+      "name": "nassau",
+      "t": 84840,
+      "focus": "nassau",
+      "ev": "第 4 区舰队迎敌",
+      "status": "与英国驱逐舰喷火号相撞",
+      "hdg": 160,
+      "kn": 16.22,
+      "weather": 5300.865120894709,
+      "mode": "aerial",
+      "archive": null,
+      "copy": "蒂珀雷里号向不明舰影发出识别信号，却迎来德国舰只的探照灯与近距离炮火。领舰燃起大火。队形瓦解，后续舰艇各自规避。"
+    },
+    {
+      "name": "near-elbing",
+      "t": 85200,
+      "focus": "elbing",
+      "ev": "航路交叉",
+      "status": "与波森号碰撞后机舱被淹",
+      "hdg": 116,
+      "kn": 14.37,
+      "weather": 5305.247192618771,
+      "mode": "tactical",
+      "archive": null,
+      "copy": "德国舰只转向避开来雷，埃尔宾号与波森号相撞。罗斯托克号也在混战中中雷。两艘轻巡洋舰都失去正常航行能力，最后由己方处置。"
+    },
+    {
+      "name": "map-picked",
+      "t": 85200,
+      "focus": "elbing",
+      "ev": "航路交叉",
+      "status": "与波森号碰撞后机舱被淹",
+      "hdg": 116,
+      "kn": 14.37,
+      "weather": 5305.247192618771,
+      "mode": "tactical",
+      "archive": "subject",
+      "copy": "德国舰只转向避开来雷，埃尔宾号与波森号相撞。罗斯托克号也在混战中中雷。两艘轻巡洋舰都失去正常航行能力，最后由己方处置。"
+    },
+    {
+      "name": "near-broke",
+      "t": 86100,
+      "focus": "broke",
+      "ev": "航路交叉",
+      "status": "受炮击后与友舰碰撞",
+      "hdg": 208,
+      "kn": 0.74,
+      "weather": 5330.297876161688,
+      "mode": "tactical",
+      "archive": null,
+      "copy": "德国舰只转向避开来雷，埃尔宾号与波森号相撞。罗斯托克号也在混战中中雷。两艘轻巡洋舰都失去正常航行能力，最后由己方处置。"
+    },
+    {
+      "name": "night-flash",
+      "t": 86938,
+      "focus": "blackprince",
+      "ev": "误入德国战列线",
+      "status": "航行中",
+      "hdg": 152,
+      "kn": 4.23,
+      "weather": 5367.958336006747,
+      "mode": "follow",
+      "archive": null,
+      "copy": "早已和队伍失散的黑王子号驶近德国战列舰。探照灯突然罩住它，图林根号等舰在近距离开火。这艘装甲巡洋舰很快爆炸沉没。"
+    },
+    {
+      "name": "morning",
+      "t": 97500,
+      "focus": "westfalen",
+      "ev": "英国舰队向北搜索",
+      "status": "航行中",
+      "hdg": 95,
+      "kn": 14.14,
+      "weather": 6843.2554146215025,
+      "mode": "follow",
+      "archive": null,
+      "copy": "黎明渐近，杰利科改变航向寻找德舰。德国主力已经从夜间交叉点向东南远去。最后的驱逐舰接触仍在继续，骚动号也没能归队。"
+    },
+    {
+      "name": "sail",
+      "t": -13200,
+      "focus": "ironduke",
+      "ev": "截获的出击信号",
+      "status": "停泊",
+      "hdg": 73,
+      "kn": 0,
+      "weather": 13871.52777777778,
+      "mode": "strategy",
+      "archive": null,
+      "copy": "英国海军部第 40 室从德方电讯中察觉舰队将有行动。杰利科自斯卡帕湾出动，杰拉姆从克罗马蒂出海，贝蒂从福斯湾接近会合点。"
+    },
+    {
+      "name": "torpedo",
+      "t": 94070,
+      "focus": "faulknor",
+      "ev": "第 12 区舰队的机会",
+      "status": "航行中",
+      "hdg": 13,
+      "kn": 27.86,
+      "weather": 5895.215726151492,
+      "mode": "tactical",
+      "archive": null,
+      "copy": "英国驱逐舰在黑暗中赶上德国纵队。舰影重叠，艇长难以判断航向与距离。福克纳号等舰抢占发射位置，一轮鱼雷向队尾驶去。"
+    },
+    {
+      "name": "towing",
+      "t": 111600,
+      "focus": "engadine",
+      "ev": "拖缆断开以后",
+      "status": "航行中",
+      "hdg": 292,
+      "kn": 3.97,
+      "weather": 9067.507594741975,
+      "mode": "aerial",
+      "archive": null,
+      "copy": "恩加丁号拖带武士号过夜。海况转差，武士号进水已无法控制。母舰靠近接走幸存者，失去动力的巡洋舰被放弃。"
+    },
+    {
+      "name": "onset",
+      "t": 65960,
+      "focus": "warspite",
+      "ev": "厌战号绕圈",
+      "status": "操舵故障，转圈并承受集中射击",
+      "hdg": 162,
+      "kn": 14.72,
+      "weather": 11160.723029689445,
+      "mode": "aerial",
+      "archive": null,
+      "copy": "厌战号的操舵发生故障。它失控转圈，吸引了原本射向武士号的部分火力。这次意外让武士号得以脱离，却使厌战号自身遭到重创。"
+    },
+    {
+      "name": "steering-live",
+      "t": 66108.15800000035,
+      "focus": "warspite",
+      "ev": "防御号突入交火区",
+      "status": "操舵故障，转圈并承受集中射击",
+      "hdg": 45,
+      "kn": 21.4,
+      "weather": 11178.22248268622,
+      "mode": "aerial",
+      "archive": null,
+      "copy": "阿巴思诺特试图攻击失去动力的威斯巴登号。装甲巡洋舰闯到德国重舰近前，防御号被连续命中后爆炸，武士号也遭重创。"
+    },
+    {
+      "name": "defence",
+      "t": 66003,
+      "focus": "defence",
+      "ev": "防御号突入交火区",
+      "status": "正在沉没",
+      "hdg": 207,
+      "kn": 9.4,
+      "weather": 11166.188773503749,
+      "mode": "director",
+      "archive": null,
+      "copy": "阿巴思诺特试图攻击失去动力的威斯巴登号。装甲巡洋舰闯到德国重舰近前，防御号被连续命中后爆炸，武士号也遭重创。"
+    },
+    {
+      "name": "battle",
+      "t": 69180,
+      "focus": "ironduke",
+      "ev": "战列巡洋舰掩护",
+      "status": "正在交战",
+      "hdg": 159,
+      "kn": 17.47,
+      "weather": 12499.680303646266,
+      "command": {
+        "t": 69000,
+        "origin": "重获目标",
+        "content": "重舰从烟幕中再次出现。前队正集中舷侧火力。",
+        "refs": [
+          "C",
+          "J",
+          "H12"
+        ],
+        "signals": [],
+        "where": "konig",
+        "label": "敌前卫",
+        "ttl": 13,
+        "seen": 69000
+      },
+      "mode": "command",
+      "archive": "subject",
+      "copy": "重舰从烟幕中再次出现。前队正集中舷侧火力。"
+    },
+    {
+      "name": "station",
+      "t": 76020,
+      "focus": "ironduke",
+      "ev": "两位指挥官的夜战选择",
+      "status": "航行中",
+      "hdg": 164,
+      "kn": 13.61,
+      "weather": 8775.903977288139,
+      "command": {
+        "t": 75660,
+        "origin": "夜航命令",
+        "content": "命战列舰各支队在保持队形的同时依次转向南。",
+        "refs": [
+          "J",
+          "SG31"
+        ],
+        "signals": [
+          978
+        ],
+        "ttl": 15,
+        "seen": 75660
+      },
+      "mode": "command",
+      "archive": null,
+      "copy": "命战列舰各支队在保持队形的同时依次转向南。"
+    },
+    {
+      "name": "station-beatty",
+      "t": 77040,
+      "focus": "lion",
+      "ev": "让驱逐舰殿后",
+      "status": "中部炮位药包燃烧，弹药库隔离",
+      "hdg": 165,
+      "kn": 14.38,
+      "weather": 8400,
+      "command": {
+        "t": 77040,
+        "origin": "夜间航行",
+        "content": "跟随舰队夜间部署。对敌方主力的航向缺少持续观测。",
+        "refs": [
+          "C",
+          "D",
+          "H15"
+        ],
+        "signals": [],
+        "ttl": 15,
+        "seen": 77040
+      },
+      "mode": "command",
+      "archive": null,
+      "copy": "跟随舰队夜间部署。对敌方主力的航向缺少持续观测。"
+    },
+    {
+      "name": "command-archive",
+      "t": 65639,
+      "focus": "ironduke",
+      "ev": "六列战舰驶来",
+      "status": "航行中",
+      "hdg": 118,
+      "kn": 18.54,
+      "weather": 11113.266418089626,
+      "command": {
+        "t": 65400,
+        "origin": "重复询问",
+        "content": "烟雾和炮声就在前面。再次向贝蒂询问敌方战列舰所在。",
+        "refs": [
+          "J",
+          "SG31"
+        ],
+        "signals": [
+          627
+        ],
+        "ttl": 15,
+        "seen": 65400
+      },
+      "mode": "command",
+      "archive": "subject",
+      "copy": "烟雾和炮声就在前面。再次向贝蒂询问敌方战列舰所在。"
+    },
+    {
+      "name": "picked3D",
+      "t": 56881,
+      "focus": "lion",
+      "ev": "第一轮重炮齐射",
+      "status": "正在交战",
+      "hdg": 142,
+      "kn": 26.63,
+      "weather": 15913.60622846606,
+      "mode": "follow",
+      "archive": "subject",
+      "copy": "吕措夫号和狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+    },
+    {
+      "name": "take-control",
+      "t": 56881,
+      "focus": "lion",
+      "ev": "第一轮重炮齐射",
+      "status": "正在交战",
+      "hdg": 142,
+      "kn": 26.63,
+      "weather": 15913.60622846606,
+      "mode": "free",
+      "archive": null,
+      "copy": "吕措夫号和狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+    },
+    {
+      "name": "restore-director",
+      "t": 56881,
+      "focus": "lion",
+      "ev": "第一轮重炮齐射",
+      "status": "正在交战",
+      "hdg": 142,
+      "kn": 26.63,
+      "weather": 15913.60622846606,
+      "mode": "director",
+      "archive": null,
+      "copy": "吕措夫号和狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+    },
+    {
+      "name": "sound-measured",
+      "t": 56886.98239999966,
+      "focus": "lion",
+      "ev": "第一轮重炮齐射",
+      "status": "正在交战",
+      "hdg": 142,
+      "kn": 26.64,
+      "weather": 15910.854022980804,
+      "mode": "director",
+      "archive": null,
+      "copy": "吕措夫号和狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+    },
+    {
+      "name": "from-log",
+      "t": 57600,
+      "focus": "lion",
+      "ev": "狮号的 Q 炮塔",
+      "status": "Q 炮塔中弹，炮塔停用",
+      "hdg": 158,
+      "kn": 25.09,
+      "weather": 15367.187499999998,
+      "mode": "follow",
+      "archive": null,
+      "copy": "吕措夫号一发重弹击穿狮号中部炮塔。炮塔失去战斗力，传火威胁弹药库。封闭通道和灌水等措施帮助旗舰躲过了更大的灾难。"
+    }
+  ],
+  "errors": [],
+  "queue": [
+    [
+      "speed",
+      0.25,
+      0.25
+    ],
+    [
+      "speed",
+      0.5,
+      0.5
+    ],
+    [
+      "speed",
+      1,
+      1
+    ],
+    [
+      "speed",
+      5,
+      5
+    ],
+    [
+      "speed",
+      15,
+      15
+    ],
+    [
+      "speed",
+      30,
+      30
+    ],
+    [
+      "speed",
+      60,
+      60
+    ],
+    [
+      "speed",
+      120,
+      120
+    ],
+    [
+      "speed",
+      300,
+      300
+    ],
+    [
+      "speed",
+      600,
+      600
+    ],
+    [
+      "speed",
+      1800,
+      1800
+    ],
+    [
+      "speed",
+      "guide",
+      "guide"
+    ],
+    [
+      "./data/battle.json",
+      200,
+      174856
+    ],
+    [
+      "./data/photos.json",
+      200,
+      46780
+    ],
+    [
+      "./data/tracks.bin",
+      200,
+      1923004
+    ],
+    [
+      "./data/trajectory.csv",
+      200,
+      10235093
+    ],
+    [
+      "./data/coast.json",
+      200,
+      544858
+    ],
+    [
+      "./data/intelligence.json",
+      200,
+      26959
+    ]
+  ],
+  "audio": {
+    "state": "running",
+    "files": [
+      "impact",
+      "column",
+      "heavy",
+      "turbine",
+      "spray",
+      "north-sea"
+    ],
+    "voice": "Microsoft Huihui - Chinese (Simplified, PRC)",
+    "sampled": 70,
+    "music": 0.008676855863353398,
+    "ambient": 0.033906095710456566,
+    "action": 0.004129155589597301
+  }
+}

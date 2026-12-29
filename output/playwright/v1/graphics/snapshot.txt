@@ -1,0 +1,42 @@
+- main "日德兰战场"
+- banner:
+  - button "日德兰海战，返回开场镜头": 日德兰海战 Battle of Jutland
+  - navigation "展览分区":
+    - button "战役复现"
+    - button "战术海图"
+    - button "舰艇档案"
+    - button "史料考证"
+  - button "声音控制（M）"
+  - button "观看设置（,）"
+  - button "纯净观赏（H）"
+  - button "全屏（F）"
+- complementary "逐时解说":
+  - text: 第四章
+  - emphasis
+  - text: 15:48 — 16:02
+  - heading "向南奔驶" [level=1]
+  - paragraph: 吕措夫号和狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。
+  - button "事件详解"
+- img "视线方位与真北": N E S W
+- text: 273° 午后 西风 2.6 m/s
+- button "查看狮号档案":
+  - img "英军军旗"
+  - text: 狮号
+  - emphasis: HMS Lion
+  - text: 狮级战列巡洋舰 26.6 节 142°
+- button "电影导演"
+- button "真实比例" [pressed]
+- button "战术增强"
+- button "战术图层（L）"
+- contentinfo "战役播放控制":
+  - text: 1916.05.31 GMT
+  - button "跳转到指定时刻": 15:48:04
+  - button "上一事件（[）"
+  - button "后退 15 秒（←）"
+  - button "播放（空格）"
+  - button "前进 15 秒（→）"
+  - button "下一事件（]）"
+  - button "导览"
+  - slider "战役时间轴，按战况疏密分段": 5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00
+  - button "战役章节"
+- status
