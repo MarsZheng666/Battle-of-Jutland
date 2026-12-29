@@ -1,3 +1,4 @@
+import {bursts,emission}from '../sim/destruction.mjs'
 import {lastWhere,clamp,mix,range,bearing,seed}from '../sim/geo.mjs'
 
 const files=['north-sea','spray','turbine','heavy','impact','column']
@@ -6,7 +7,10 @@ export function acousticEvents(sim){
  const push=(time,p,kind,key,level,pitch,far)=>rows.push({time,x:p.x,z:p.z,kind,key,level,pitch,far})
  for(const v of sim.combat.salvos){
     const m=v.calibre/343
-    push(v.time,v.a,'gun','gun'+v.id,.35+1.44*m,1.36-.392*m+(seed(v.id)-.5)*.135,760+710*m)
+    for(const [i,round]of v.stars.entries()){
+       const level=(.35+1.44*m)/Math.sqrt(v.stars.length)
+       push(round.start,round.muzzle,'gun','gun'+v.id+'.'+i,level,1.36-.392*m+(seed(v.id+i)-.5)*.135,760+710*m)
+    }
     const star=v.stars.find(k=>!k.hit)
     if(star){
        push(star.time,star,'splash','splash'+v.id,.27+.66*m,1.45-.38*m,341)
@@ -14,15 +18,27 @@ export function acousticEvents(sim){
     }
  }
  for(const [j,d]of sim.db.damage.entries()){
-   const p=sim.at(d.ship,d.time)
-   if(d.kind==='lost'){
-     if(['double','forward','split','chain','magazine'].includes(d.style)){
-        push(d.time,p,'blast','blast'+j,2.46,.67,3130)
-        if(d.style==='double'||d.style==='forward')push(d.time+(d.style==='double'?4.74:1.85),p,'blast','blast2'+j,2.15,.75,2220)
-     }else push(d.time,p,'impact','hit'+j,1.23,.76,960)
-     push(d.time+d.duration*.25,p,'break','break'+j,.7,.64,510)
-     push(d.time+d.duration*.61,p,'sink','sink'+j,1.4,.61,691)
-   }else push(d.time,p,'impact','hit'+j,d.power*1.4,.71+.28*seed(j),740)
+   const s=sim.byId[d.ship]
+   const at=(delay=0)=>emission(s,d,{at:d.at,delay})
+   for(const [i,b]of bursts(d).entries()){
+     const p=emission(s,d,b),when=d.time+b.delay,k=b.kind+j+'.'+i
+     if(b.kind==='blast')push(when,p,b.kind,k,2.46*b.gain,i?.75:.67,3130*b.gain)
+     else push(when,p,b.kind,k,Math.max(.28,d.power*1.6)*b.gain,.71+.28*seed(j),740)
+   }
+   if(d.style==='foregone'){
+     push(d.time,at(),'break','tear'+j,1.07,.87,370)
+     push(d.time+32,at(32),'sink','flood'+j,.93,.81,510)
+   }
+   if(d.kind==='lost'&&d.style!=='adrift'){
+     const u=d.duration*.25,v=d.duration*.61
+     push(d.time+u,at(u),'break','break'+j,.7,.64,510)
+     push(d.time+v,at(v),'sink','sink'+j,1.4,.61,691)
+   }
+ }
+ for(const c of sim.db.contacts){
+   const p=emission(sim.byId[c.b],{time:c.time},{at:c.station,delay:0})
+   push(c.time,p,'break','contact'+c.a,1.49,.86,630)
+   push(c.time+.4,p,'splash','spray'+c.a,.88,1.32,410)
  }
  return rows.sort((a,b)=>a.time-b.time)
 }
@@ -42,11 +58,11 @@ export class Sound{
    this.buffers={};this.loops={};this.live={}
    this.listening=false;this.last=null;this.lastShot=null;this.shotCount=0
    // Preload local compressed sound without starting an audio context.
-   this.data=Promise.all(files.map(async id=>{
+   this.data=Promise.allSettled(files.map(async id=>{
       const r=await fetch('./audio/'+id+'.mp3')
       if(!r.ok)throw Error('Audio '+id+' '+r.status)
       return [id,await r.arrayBuffer()]
-   })).catch(()=>null)
+   }))
    this.speech=window.speechSynthesis
    this.speech?.getVoices()
  }
@@ -70,8 +86,13 @@ export class Sound{
            a[j]=state/2147483648
         }
         this.ready=this.data.then(async data=>{
-           if(!data)throw Error('缺少本地声音资源')
-           await Promise.all(data.map(async([k,array])=>{this.buffers[k]=await ctx.decodeAudioData(array)}))
+           const results=await Promise.allSettled(data.map(async r=>{
+             if(r.status==='rejected')throw r.reason
+             const [k,array]=r.value
+             this.buffers[k]=await ctx.decodeAudioData(array)
+           }))
+           const missing=files.filter((_,i)=>results[i].status==='rejected')
+           if(missing.length)this.notify('部分声音资源不可用（'+missing.join('、')+'），其余声部继续播放。')
            this.loop('music',this.buffers['north-sea'],'music',1)
            this.loop('spray',this.buffers.spray,'ambient',.62)
            this.loop('turbine',this.buffers.turbine,'ambient',.4)
@@ -90,11 +111,13 @@ export class Sound{
  }
  loop(id,buffer,bus,level,type,hz){
     const ctx=this.ctx,n=ctx.createBufferSource(),a=ctx.createGain()
-    n.buffer=buffer;n.loop=true
+    n.buffer=buffer||this.noise;n.loop=true
+    // Keep automation targets valid for a missing local stem without playing noise.
+    const silent=!buffer
     let p=n
     if(type){const f=ctx.createBiquadFilter();f.type=type;f.frequency.value=hz;n.connect(f);p=f}
     a.gain.value=level
-    p.connect(a);a.connect(this.live[bus]);n.start(0,id==='fire'?1.925:0)
+    if(!silent){p.connect(a);a.connect(this.live[bus]);n.start(0,id==='fire'?1.925:0)}
     this.loops[id]={gain:a.gain,rate:n.playbackRate}
  }
  adjust(){
@@ -167,10 +190,10 @@ export class Sound{
       this.nextMix=n+.112
       fade(a.wind.gain,.014+.046*fromWind)
       fade(a.spray.gain,.34+v*.39+fromWind*.19)
-      fade(a.turbine.gain,(.31+v*.81)*near*(q.sinking?.1:1))
+      fade(a.turbine.gain,(.31+v*.81)*near*(q.deadMachinery?0:1))
       fade(a.turbine.rate,.57+v*.64)
       fade(a.fire.gain,near*Math.min(.13,q.fires.length*.068))
-      fade(a.flood.gain,near*(q.sinking&&!q.lost?1.13:0))
+      fade(a.flood.gain,near*(q.sinking&&!q.lost?1.13:q.adrift?.41:0))
       fade(a.flood.rate,.61)
       fade(a.music.gain,this.utterance?.55:1)
     }
@@ -216,6 +239,7 @@ export class Sound{
       node.start(n+tail)
     }
     const sample=(key,amp,tone=1,after=0)=>{
+      if(!this.buffers[key])return
       const src=c.createBufferSource(),g=c.createGain()
       src.buffer=this.buffers[key];src.playbackRate.value=e.pitch*tone
       g.gain.value=v*amp;src.connect(g).connect(filter)

@@ -1,28 +1,16 @@
 import * as T from 'three'
 import {hullMaterial} from './steel.mjs'
 import {shipGeometry,geometryKey,disposePlan}from '../models/build.mjs'
-import {trainLimits} from '../models/gunnery.mjs'
+import {gunPose} from '../sim/fire-control.mjs'
 import {arc,smooth,mix,clamp,bearing,range,DEG}from '../sim/geo.mjs'
-import {elevate}from '../sim/combat.mjs'
-import {sample}from '../sim/tracks.mjs'
-const dir=new T.Vector3(),mid=new T.Vector3()
+const attitude=new T.Euler()
 const dummy=new T.Object3D(),vec=new T.Vector3()
-function training(s,turret,t,display){
- if(display)return {angle:turret.home,tilt:3*DEG,kick:0}
- const q=s.state,v=q.salvo
- if(!v||q.disabled.includes(turret.name))return {angle:turret.home,tilt:1.6*DEG,kick:0}
- const aim=arc(v.hdg-q.bearing)
- const target=trainLimits(turret,s.plan,aim)
- const e=smooth(v.window.start-48,v.window.start-2,t)*(1-smooth(v.window.end+5,v.window.end+42,t))
- const angle=turret.home+arc(target.yaw-turret.home)*e
- const tilt=mix(.017,elevate(s.gun,range(v.a,v.b)),e)
- const age=t-v.time,kick=target.fire?smooth(-.022,.168,age)*(1.-smooth(.27,2.28,age))*(s.spec.calibre*.002714):0
- return {angle,tilt,kick}
-}
 export function localPoint(s,base,x,y,z,out=new T.Vector3()){
- const q=s.state,angle=q.bearing
- return out.set(q.x-base.x+Math.sin(angle)*x+Math.cos(angle)*z,y+q.heave-q.sink+x*(q.pitch+q.trim)-z*(q.roll+q.list),
-         q.z-base.z-Math.cos(angle)*x+Math.sin(angle)*z)
+ const q=s.state
+ attitude.set(q.roll+q.list,Math.PI*.5-q.bearing,q.pitch+q.trim,'YZX')
+ out.set(x,y,z).applyEuler(attitude)
+ out.x+=q.x-base.x;out.y+=q.heave-q.sink;out.z+=q.z-base.z
+ return out
 }
 function shipTransform(root,s,base){
  const q=s.state
@@ -52,9 +40,14 @@ export function rig(geometry,mat,s){
    if(display){root.position.set(0,0,0);root.rotation.set(0,0,0)}
    else shipTransform(root,s,base)
    U.centre.value.copy(root.position);U.fore.value.set(Math.sin(q.bearing),-Math.cos(q.bearing))
-   U.fracture.value.set(display?0:q.split,q.fracture*s.plan.h,q.gap,0)
+   U.fracture.value.set(display?0:q.split,display?0:q.fracture*s.plan.h,display?0:q.gap,display||s.loss?.style!=='double'?0:1)
+   U.damageMask.value.set(display?0:q.blast,display?0:q.foregone,display?0:q.stern,0)
+   if(!display&&(q.split||q.blast||q.foregone||q.stern)){
+      root.updateMatrix()
+      U.hullInverse.value.copy(root.matrix).invert()
+   }
    for(const [i,k]of ['scar','scar2'].entries()){
-     const hit=display?null:s.damage.filter(d=>d.time<=t).at(-1-i)
+     const hit=display?null:s.damage.filter(d=>d.time<=t&&d.kind!=='repair'&&d.kind!=='abandon'&&d.style!=='adrift').at(-1-i)
      const sc=U[k].value
      if(hit){
        const local=localPoint(s,base,hit.at*s.plan.h,s.plan.top,0,vec)
@@ -62,7 +55,7 @@ export function rig(geometry,mat,s){
      }else sc.w=0
    }
    for(const {t:g,m,gun}of turrets){
-     const a=training(s,g,t,display)
+     const a=display?{angle:g.home,tilt:3*DEG,kick:0}:gunPose(s,g,t)
      m.rotation.y=-a.angle;gun.rotation.z=a.tilt
      gun.position.x=g.pivot-a.kick
    }
@@ -153,7 +146,7 @@ export class Fleet{
      let level=fraction<2.7?0:fraction<6.35?1:fraction<23?2:3
      if(selected)level=Math.min(level,d>2300?1:0)
      if(q.sinking&&level>1&&d<2400)level=1
-     if(level<=1||q.sinking){
+     if(level<=1||q.sinking||q.blast||q.foregone||q.stern){
        const obj=this.getActor(ship,level)
        obj.root.visible=true
        obj.place(base,sim.time)

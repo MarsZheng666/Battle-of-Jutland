@@ -171,7 +171,7 @@ export function planFor(c,s){
  const [guns,stacks,masts,bridge,step,side,raise,second]=capitalPlans[c.key]||lightPlan(c,s)
  const german=s.fleet==='DE',large=!!capitalPlans[c.key],med=c.type==='CA',twin=large||c.key==='Minotaur'
  const type=large?'heavy':med?'armour':c.type==='AV'?'tender':c.type==='CL'?'cruiser':'torpedo'
- const names=large?({HEX:'ABFCED',AC6:'APQRXY'}[c.layout]||c.layout):'APQRSTUVWXZY'
+ const names=large?({HEX:'ABFCED',AC6:'APQRXY'}[c.layout]||c.layout):'APQRSTUVWZYX'
  const tors=guns.map((v,i)=>{
    const [x,z=0,lvl=0]=Array.isArray(v)?v:[v],aft=x<0
    const home=z?(z<0?-1:1)*(aft?2.28:.86):aft?Math.PI:0

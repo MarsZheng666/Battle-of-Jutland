@@ -322,5 +322,53 @@
     "战斗队形示意图 45C",
     "https://www.naval-history.net/WW1Book-RN3-P45C.jpg",
     "以图上真北、磁北与码标尺核读相对站位。相邻附图采用不同截时和简化方法，不能按同一绝对坐标逐点照录。"
+  ],
+  "NBR34": [
+    "托尼·迪朱利安 · NavWeaps",
+    "英国 13.5 英寸 Mk V",
+    "https://www.navweaps.com/Weapons/WNBR_135-45_mk5.php",
+    "轻、重弹的飞行时间、仰角和炮座速率。采用当时 4crh 弹的射表节点，远距离能否瞄准还受棱镜安装情况限制。"
+  ],
+  "NBR38": [
+    "托尼·迪朱利安 · NavWeaps",
+    "英国 15 英寸 Mk I",
+    "https://www.navweaps.com/Weapons/WNBR_15-42_mk1.php",
+    "取一战期 4crh 穿甲弹数据和未加大仰角的 Mk I 炮座，未用战间期远程弹及大仰角炮座。"
+  ],
+  "NBR30": [
+    "托尼·迪朱利安 · NavWeaps",
+    "英国 12 英寸 Mk X",
+    "https://www.navweaps.com/Weapons/WNBR_12-45_mk10.php",
+    "4crh 弹射表、各炮座回旋速度和翼炮塔射界。无敌号实际炮座混装，按舰上炮座选取参数。"
+  ],
+  "NBR30B": [
+    "托尼·迪朱利安 · NavWeaps",
+    "英国 12 英寸 Mk XI、XI*、XII",
+    "https://www.navweaps.com/Weapons/WNBR_12-50_mk11.php",
+    "4crh 弹射程表、回旋速度以及与跨甲板开火伴随的气浪风险。"
+  ],
+  "NDE30": [
+    "托尼·迪朱利安 · NavWeaps",
+    "德国 30.5 cm SK L/50",
+    "https://www.navweaps.com/Weapons/WNGER_12-50_skc12.php",
+    "舰炮初速、1915 年后提高仰角的射程上限与炮塔转速。具体各舰可用的最大射程未逐舰确证。"
+  ],
+  "NDE28": [
+    "托尼·迪朱利安 · NavWeaps",
+    "德国 28 cm SK L/50",
+    "https://www.navweaps.com/Weapons/WNGER_11-50_skc09.php",
+    "毛奇号、塞德利茨号的炮座、仰角和初速。"
+  ],
+  "NDE28A": [
+    "托尼·迪朱利安 · NavWeaps",
+    "德国 28 cm SK L/45",
+    "https://www.navweaps.com/Weapons/WNGER_11-45_skc07.php",
+    "拿骚级与冯·德·坦恩号的主炮和炮座。德方资料的早期、改装后最大射程有异文。"
+  ],
+  "NDE28B": [
+    "托尼·迪朱利安 · NavWeaps",
+    "德国 28 cm SK L/40",
+    "https://www.navweaps.com/Weapons/WNGER_11-40_skc04.php",
+    "前无畏舰的主炮初速与炮座最大射程，回旋速率缺项，演示按同代装备估计。"
   ]
 }

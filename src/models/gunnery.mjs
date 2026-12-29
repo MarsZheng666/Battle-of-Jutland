@@ -12,17 +12,26 @@ export function emplacement(p,t){
  return {...t,big,bore,k,w,d,h,foot,rim,length,pitchY,separation:t.barrels===2?k*1.83:0,pivot:d*.31}
 }
 export function trainLimits(t,p,desired){
- const a=arc(desired),dir=t.z===0?0:Math.sign(t.z),ab=Math.abs(a)
+ const a=arc(desired),dir=Math.sign(t.z),ab=Math.abs(a)
  if(dir){
-   const cross=dir*a<0,limit=p.key==='Indefatigable'?23:p.key==='Invincible'?11:p.layout==='AEFXY'?17:0
-   if(cross&&limit&&Math.abs(ab-Math.PI/2)<limit*DEG)return {yaw:a,fire:true}
-   return {yaw:dir*clamp(dir*a,14*DEG,166*DEG),fire:dir*a>=14*DEG&&dir*a<=166*DEG}
+   const cross=dir*a<0
+   const wing=p.key==='Indefatigable'||p.key==='Invincible'
+   const span=p.key==='Indefatigable'?21:p.key==='Invincible'?9:
+        p.key==='VonDerTann'?16:p.layout==='AEFXY'?14:0
+   if(cross&&span&&Math.abs(ab-Math.PI/2)<span*DEG)return {yaw:a,fire:true}
+   const lo=(wing?t.name==='P'?40:30:p.large?25:13)*DEG
+   const hi=(wing?t.name==='P'?150:140:p.large?155:166)*DEG
+   return {yaw:dir*clamp(dir*a,lo,hi),fire:dir*a>=lo&&dir*a<=hi}
  }
- if(Math.abs(t.x)<p.length*.175||t.name==='Q'||t.name==='T'||p.key==='Agincourt'&&t.name==='E'){
-   const bearing=clamp(ab,36*DEG,144*DEG)
-   return {yaw:(a>=0?1:-1)*bearing,fire:ab>=36*DEG&&ab<=144*DEG}
+ if((p.large||p.med)&&(Math.abs(t.x)<p.length*.175||t.name==='Q'||t.name==='T'||p.key==='Agincourt'&&t.name==='E')){
+   const bearing=clamp(ab,30*DEG,150*DEG)
+   return {yaw:(a>=0?1:-1)*bearing,fire:ab>=30*DEG&&ab<=150*DEG}
  }
- const angle=t.aft?Math.PI:0,max=(t.lvl?139:132)*DEG
+ if(!p.large&&!p.med&&Math.abs(t.x)<p.length*.244){
+   const bearing=clamp(ab,39*DEG,141*DEG)
+   return {yaw:(a>=0?1:-1)*bearing,fire:ab>=39*DEG&&ab<=141*DEG}
+ }
+ const angle=t.aft?Math.PI:0,max=(p.large?150:137)*DEG
  const delta=arc(a-angle)
  return {yaw:angle+clamp(delta,-max,max),fire:Math.abs(delta)<max}
 }

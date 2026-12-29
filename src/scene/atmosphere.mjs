@@ -20,7 +20,7 @@ export function common(textures){
    uLight:1,uWarm:0,uTwilight:0,uTime:0,uHour:0,uDrift:0,uCover:0,uSwell:.75,uVis:15000,uWind:new T.Vector2(),
    uOrigin:new T.Vector2(),uBasePhase:new T.Vector2(),uDirection:new T.Vector3(),uHor:0,
    uAmbient:new T.Vector3(),uDaylight:new T.Vector3(),uDome:new T.Vector3(),uMist:new T.Vector3(),
-   uShock:[new T.Vector4(),new T.Vector4(),new T.Vector4(),new T.Vector4()],
+   uShock:Array.from({length:4},()=>new T.Vector4(0,0,0,0)),
    uDetail:2,uMode:0,uShadows:0,uMapSize:1024,uMap:new T.Matrix4(),uShade:null,
    uWave: Array.from({length:7},()=>new T.Vector4()),uShowroom:0,
    uSky:textures.sky,uMorning:textures.morning,uCloud:textures.cloud,uNoise:textures.noise,uWater:textures.waves

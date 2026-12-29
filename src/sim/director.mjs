@@ -1,3 +1,4 @@
+import {secondBlast,slowCues}from './destruction.mjs'
 import {Vector3}from 'three'
 import {DEG,TAU,arc,mix,smooth,clamp,lastWhere}from './geo.mjs'
 import {cues,direction,shots}from '../../data/storyboard.mjs'
@@ -16,7 +17,13 @@ export class Tour{
       let t=a
       const dwell=(seconds,duration)=>{const n=Math.min(b,t+seconds);append(t,n,duration);t=n}
       const death=db.damage.find(d=>d.kind==='lost'&&d.ship===event.ship&&Math.abs(d.time-a)<1)
-      if(death){
+      if(death?.style==='double'){
+        dwell(4,6.5)
+        dwell(secondBlast-7,8)
+        dwell(3,2)
+        dwell(4,7)
+        dwell(death.duration-secondBlast-4,12)
+      }else if(death&&death.style!=='adrift'){
         dwell(3.25,6.5)
         dwell(13,7)
         dwell(Math.min(death.duration-16,102),11.5)
@@ -58,7 +65,7 @@ export class Director{
      const loss=sim.byId[q.ship].loss
      return {id:q.ship,start,end,seq,loss}
    })
-   this.losses=sim.db.damage.filter(d=>d.kind==='lost').sort((a,b)=>a.time-b.time)
+   this.losses=slowCues(sim.db)
    this.cutaways=this.losses.filter(d=>sim.db.chron.some(e=>e.time===d.time&&e.ship===d.ship))
    this.width=1280;this.height=800;this.keys=new Set()
    this.shot={id:'lion',position:zero(),look:zero(),fov:36,roll:0,near:.36}
@@ -75,7 +82,7 @@ export class Director{
    if(loss){
      const important=['split','double','forward','chain','magazine'].includes(loss.style)
      const age=t-loss.time
-     const len=important?Math.min(105,loss.duration+15):Math.min(74,.71*loss.duration)
+     const len=loss.style==='double'?loss.duration+4:important?Math.min(105,loss.duration+15):Math.min(74,.71*loss.duration)
      if(age<len&&(ev.ship===loss.ship||ev.time<loss.time)){
        const ship=this.sim.byId[loss.ship]
        const range=important?age>19?'wideLoss':'loss':age>29?'rise':'hit'

@@ -196,6 +196,24 @@ for(let cycle=0;cycle<24;cycle++){
  }
  for(let i of dirty){cap(paths[i]);pin(paths[i])}
 }
+// At the fatal hit, retain the solved position and incoming momentum. If the
+// approach could not reach a requested station, forcing that station after
+// the hit would make a wreck steam at half speed for several more minutes.
+for(const p of paths){
+ if(!p.loss||p.constraint||p.dying<p.lostAt)continue
+ const k=indices.get(p.lostAt),o=p.index*N+k
+ if(!k)continue
+ const dt=time[k]-time[k-1]
+ const vx=(x[o]-x[o-1])/dt,vz=(z[o]-z[o-1])/dt
+ const T=p.loss.style==='double'?39:p.loss.style==='forward'?19:p.loss.style==='split'?16:Math.min(36,p.loss.duration*.29)
+ const yaw=p.loss.style==='double'?-.26:p.loss.style==='forward'?.16:0
+ for(let i=k+1;i<N;i++){
+    const t=time[i]-time[k],u=T*(1-Math.exp(-t/T))
+    const r=yaw*u/T
+    x[o+i-k]=x[o]+u*(vx*Math.cos(r)-vz*Math.sin(r))
+    z[o+i-k]=z[o]+u*(vz*Math.cos(r)+vx*Math.sin(r))
+ }
+}
 const near=nearPairs(-20)
 const packed=[1916,K,STRIDE]
 const errors=[]
@@ -214,7 +232,7 @@ for(const p of paths){
     const speed=Math.hypot(ux[i],uz[i]),target=Math.atan2(ux[i],-uz[i])
     const guide=p.constraint?.at(time[i])
     const locked=guide&&guide.pin&&(
-       (time[i]>84720&&time[i]<85450&&['sparrowhawk','broke','nassau','spitfire','posen','elbing','contest'].includes(p.s.id))||
+       (time[i]>84720&&time[i]<85450&&['sparrowhawk','broke','nassau','spitfire','posen','elbing'].includes(p.s.id))||
        (time[i]>110800&&['engadine','warrior','sparrowhawk'].includes(p.s.id))||
        (time[i]>112240&&['marksman'].includes(p.s.id)))
     const use=guide?locked?1:guide.w**2*clamp((2.2-speed)/1.4):0

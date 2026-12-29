@@ -9,7 +9,9 @@ const vertex=/*glsl*/`
  varying vec2 vUV;
  uniform vec3 centre;
  uniform vec2 fore;
- uniform vec4 fracture;
+ uniform vec4 fracture,damageMask;
+ uniform mat4 hullInverse;
+ varying vec4 vStation;
  uniform float uTime;
  uniform float longHalf;
  void main(){
@@ -28,15 +30,46 @@ const vertex=/*glsl*/`
      vec3 sway=vec3(.12*cos(uTime*3.4+uv.x*10.),.19*sin(uTime*3.8+uv.x*7.),.51*cos(uTime*4.5+uv.x*8.));
      p+=mat3(model)*sway*uv.x;
    }
+   vStation=vec4(0.);
+   if(dot(damageMask.xyz,damageMask.xyz)>0.||abs(fracture.x)>.0001){
+      vStation.xyz=(hullInverse*vec4(p,1.)).xyz;
+   }
+   // Spitfire's bridge and forward funnel hit by the blast of Nassau's
+   // heavy guns. Bend the remaining stanchions and distort the forecastle.
+   if(damageMask.x>0.){
+      float dx=vStation.x/longHalf;
+      float blast=damageMask.x*smoothstep(.17,.25,dx)*(1.-smoothstep(.545,.62,dx));
+      float h=max(0.,vStation.y-3.4);
+      p.y-=.67*blast*h;
+      p.xz+=(fore*-.392+vec2(-fore.y,fore.x)*.51)*blast*h;
+      p.xz+=vec2(-fore.y,fore.x)*damageMask.x*smoothstep(.42,.94,dx)*.69;
+   }
+   // The broken bow falls clear. Do not scale the rest of the hull.
+   if(damageMask.y>0.){
+      float x=vStation.x-.51*longHalf;
+      if(x>0.){
+         vStation.w=1.;
+         float a=damageMask.y*1.43;
+         float c=cos(a),s=sin(a);
+         p.xz+=fore*(x*(c-1.)+vStation.y*s+damageMask.y*11.);
+         p.y+=vStation.y*(c-1.)-x*s-27.*damageMask.y*damageMask.y;
+      }
+   }
    if(abs(fracture.x)>.0001){
-     float x=dot(p.xz-centre.xz,fore)-fracture.y;
+     float x=vStation.x-fracture.y;
+     vStation.w=step(.0,x);
      float h=p.y-centre.y;
      float k=sign(x);
-     float angle=k*fracture.x;
+     bool aftOnly=fracture.w>.5;
+     float angle=aftOnly?(x<0.?fracture.x:0.):k*fracture.x;
      float c=cos(angle),s=sin(angle);
      float fold=x*c-h*s+k*fracture.z;
      p.xz+=fore*(fold-x);
      p.y+=x*s+h*(c-1.);
+     if(aftOnly&&x<0.){
+       p.y-=fracture.x*27.;
+       p.xz-=fore*(fracture.x*42.);
+     }
      float nx=dot(n.xz,fore);
      n.xz+=fore*(nx*(c-1.)-n.y*s);
      n.y=nx*s+n.y*c;
@@ -52,7 +85,8 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
  uniform sampler2D wood,steel,grain,ironN;
  uniform vec3 centre;
  uniform vec2 fore;
- uniform vec4 fracture,scar,scar2;
+ uniform vec4 fracture,scar,scar2,damageMask;
+ varying vec4 vStation;
  uniform float country,longHalf,beam;
  // Ensigns are redrawn in normalized fabric coordinates.
  vec3 colours(vec2 uv){
@@ -91,6 +125,10 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
    return (1.-smoothstep(.14,1.,length(v)*irregular/max(.1,impact.w)))*step(.02,impact.w);
  }
  void main(){
+   if(damageMask.x>0.&&vStation.x>longHalf*.176&&vStation.x<longHalf*.604&&
+      vStation.y>5.+(1.-damageMask.x)*27.+.61*sin(vStation.z*11.+vStation.x*7.))discard;
+   if(damageMask.z>.0&&vStation.x<-longHalf+1.524*damageMask.z+.22*sin(vStation.y*20.+vStation.z*4.))discard;
+   if((damageMask.y>.0001||abs(fracture.x)>.001)&&vStation.w>.1&&vStation.w<.9)discard;
    if(uMode>1.5){
      gl_FragColor=vec4(vec3(gl_FragCoord.z),1.);
      return;
@@ -169,7 +207,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
      float facingLight=max(0.,dot(N,normalize(f+vec3(.001))));
      bounce+=vec3(1.,.301,.042)*src.w*(.010+.208*facingLight)/(.84+dot(f,f)*.00463);
    }
-   col+=bounce;
+   if(uShowroom<.1)col+=bounce;
    if(uShowroom<.1){
       float d=air(dist,vWorld.y);
       col=mix(col,fogTone(-V),d);
@@ -186,6 +224,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
 export function hullMaterial(shared,maps){
  const U={...shared,wood:uniform(maps.deck),steel:uniform(maps.hull),grain:uniform(maps.deckN),ironN:uniform(maps.ironN),
     centre:uniform(new T.Vector3()),fore:uniform(new T.Vector2()),fracture:uniform(new T.Vector4()),
-    scar:uniform(new T.Vector4()),scar2:uniform(new T.Vector4()),country:uniform(0),longHalf:uniform(0),beam:uniform(0)}
+    damageMask:uniform(new T.Vector4(0,0,0,0)),hullInverse:uniform(new T.Matrix4()),
+    scar:uniform(new T.Vector4(0,0,0,0)),scar2:uniform(new T.Vector4(0,0,0,0)),country:uniform(0),longHalf:uniform(0),beam:uniform(0)}
  return new T.ShaderMaterial({uniforms:U,vertexColors:true,vertexShader:vertex,fragmentShader:fragment,side:T.DoubleSide})
 }

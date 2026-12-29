@@ -1,0 +1,43 @@
+// Approximate reference rounds. Distances are metres, speeds m/s, angles
+// degrees, times seconds. 4crh rows reduced to sparse control points
+// (distance, flight, elevation) for interpolation in this exhibit.
+// German tubes: speed and range anchors, flight is numerical inference.
+// Machinery limits are independent of practical spotting and rate of fire.
+export const guns={
+ NBR38:{range:22360,velocity:747,train:2,raise:5,max:20,cycle:34,
+   arc:[[4570,6.62,2.55],[9140,14.39,5.71],[13720,23.5,9.68],[18290,34.26,14.62],[22400,45.37,20.05]]},
+ NBR34:{range:21780,velocity:762,train:2,raise:3,max:20,cycle:34,
+   arc:[[4570,6.48,2.48],[9140,14.3,5.61],[13720,23.65,9.64],[18290,34.72,14.75],[21780,44.2,20]]},
+ NBR34L:{range:21780,velocity:777,train:2,raise:3,max:20,cycle:34,
+   arc:[[4570,6.48,2.42],[9140,14.28,5.55],[13720,23.8,9.64],[18290,34.98,14.78],[21780,44.6,20]]},
+ NBR30:{range:17375,velocity:823,train:2,raise:3,max:13.5,cycle:30,
+   arc:[[4570,6.66,2.2],[9140,14.03,5.35],[13720,23.72,9.29],[17375,32.93,13.46]]},
+ NBR30B:{range:19380,velocity:869,train:4,raise:3,max:15,cycle:30,
+   arc:[[4570,5.94,2.01],[9140,13.31,4.73],[13720,22.59,8.42],[18290,33.66,13.24],[19380,36.8,15]]},
+ NDE30:{range:20400,velocity:855,train:3,raise:4,max:16,cycle:30},
+ NDE28:{range:19100,velocity:880,train:3,raise:4,max:16,cycle:28},
+ NDE28A:{range:20400,velocity:855,train:3.5,raise:3.5,max:20,cycle:30},
+ NDE28B:{range:18830,velocity:820,train:2.8,raise:3,max:30,cycle:36}
+}
+const ordnance={
+ 'QE Revenge':'NBR38','Orion Lion':'NBR34L','KGV Erin IronDuke QueenMary Tiger':'NBR34',
+ 'Bellerophon Indefatigable Invincible':'NBR30','StVincent Neptune Colossus':'NBR30B',
+ 'Helgoland Konig Kaiser Derfflinger Lutzow':'NDE30','Seydlitz Moltke':'NDE28',
+ 'VonDerTann Nassau':'NDE28A','Deutschland Braunschweig':'NDE28B'
+}
+export const gunClasses=Object.fromEntries(Object.entries(ordnance).flatMap(([set,k])=>set.split(' ').map(id=>[id,k])))
+export function battery(c,ship){
+ const k=gunClasses[c.key]
+ if(k){
+    const out={...guns[k],source:k==='NBR34L'?'NBR34':k}
+    if(ship?.id==='invincible')out.train=4
+    if(c.key==='Moltke')out.train=3.3
+    // Raise on Seydlitz is an estimate from the preceding mount.
+    if(c.key==='VonDerTann'){out.train=3.6;out.raise=4}
+    return out
+ }
+ // Uncalibrated models with no gun-specific table are marked as inferred.
+ const [range,velocity,cycle,train]=c.calibre>335?[21300,759,34,2]:c.calibre>300?[18800,832,30,3]:
+   c.calibre>180?[15800,848,24,3]:c.calibre>=140?[14200,807,15.5,7]:[11000,755,11.2,9]
+ return {range,velocity,cycle,train,raise:train+2,max:20,source:null}
+}

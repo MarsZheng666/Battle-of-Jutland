@@ -1,16 +1,18 @@
 import * as T from 'three'
 import {Particles}from './particles.mjs'
+import {Hawsers}from './assistance.mjs'
+import {hullPoint}from '../models/hull.mjs'
+import {bursts,emission,ruptures,leavesFlame}from '../sim/destruction.mjs'
 import {WakeField}from './wake.mjs'
 import {sample}from '../sim/tracks.mjs'
-import {torpedoAt,elevate}from '../sim/combat.mjs'
-import {trainLimits,emplacement}from '../models/gunnery.mjs'
+import {shellAt}from '../sim/ballistics.mjs'
 import {localPoint}from './fleet.mjs'
 import {mix,clamp,seed,smooth,range,arc,KNOT,TAU,DEG} from '../sim/geo.mjs'
 import {seaLevel}from '../sim/weather.mjs'
 import {baseGLSL,tone}from './atmosphere.mjs'
 
 const temp=new T.Vector3(),tail=new T.Vector3(),origin=new T.Vector3(),aim=new T.Vector3()
-const matrix=new T.Matrix4(),dummy=new T.Object3D(),axisY=new T.Vector3(0,1,0)
+const axisZ=new T.Vector3(0,0,1),dummy=new T.Object3D(),axisY=new T.Vector3(0,1,0)
 const roll=e=>2*seed(e)-1
 const tex=/*glsl*/`
  varying float depth;
@@ -39,7 +41,8 @@ export class Effects{
  constructor(U){
     this.scene=new T.Scene();this.p=new Particles(U)
     this.wake=new WakeField(U)
-    this.scene.add(this.p.mesh,this.wake.mesh)
+    this.hawsers=new Hawsers()
+    this.scene.add(this.p.mesh,this.wake.mesh,this.hawsers.mesh)
     this.lights=Array.from({length:8},()=>searchlight(U))
     for(let m of this.lights)this.scene.add(m)
     this.shells=new T.InstancedMesh(new T.SphereGeometry(1,7,4),new T.MeshBasicMaterial({color:0x222226}),300)
@@ -58,7 +61,7 @@ export class Effects{
  }
  stacks(s,d,l){
    const q=s.state
-   if(q.speed<.7&&q.damage?.kind==='disable'||q.progress>.12||q.lost||d>this.w.visibility*1.62)return
+   if((q.deadMachinery&&(!q.sinking||q.speed<.7))||q.progress>.12||q.lost||d>this.w.visibility*1.62)return
    const {time:t,windX,windZ,base,p}=this
    const slots=s.plan.stacksPlan
    const body=s.plan.large,active=clamp(.07+q.speed/s.spec.speed)
@@ -69,7 +72,7 @@ export class Effects{
    const count=slots.length
    const rate=step*(this.quality===0?1.49:1)
    for(let i=0;i<count;i++){
-     if((d>2700&&i%2===1)||(d>4900&&i))continue
+     if((q.blast>.2&&i===0)||(d>2700&&i%2===1)||(d>4900&&i))continue
      const [a,,width,h]=slots[i],offset=seed(s.serial*31+i*7)*.61
      let cadence=rate*(i===0?1:1.27)
      for(let j=0;j<3;j++){
@@ -98,7 +101,7 @@ export class Effects{
  }
  bow(s,d){
    const {p,base,time:t,w}=this,q=s.state
-   if(d>4900||q.speed<3.5||q.progress>.072)return
+   if(d>4900||q.adrift||q.speed<3.5||q.progress>.072||q.foregone>.2)return
    const h=s.plan.h,width=s.plan.w,boost=clamp(q.speed/24,0,1.286),r=clamp(s.plan.w/11,.48,1.37)
    const sn=Math.sin(q.bearing),cs=Math.cos(q.bearing)
    const n=d<750?49:d<2200?22:9
@@ -125,25 +128,15 @@ export class Effects{
  }
  shot(v){
    const {p,time:t,base,windX,windZ}=this
-   const age=t-v.time,s=v.from,gun=s.gun,k=clamp(v.calibre/343,.235,1.26)
-   const sn=Math.sin(v.hdg),cs=Math.cos(v.hdg),dt=v.dt
-   const tilt=elevate(gun,range(v.a,v.b))
-   const mx=v.a.x-base.x,mz=v.a.z-base.z
-   const near=Math.hypot(mx-this.camera.x,mz-this.camera.z)<7200
-   const a=v.a
-   if(age<18&&near){
-     const hd=Math.sin(a.bearing),cd=Math.cos(a.bearing)
-     let emitted=0
-     for(const [i,g]of s.plan.tors.entries()){
-       const angle=trainLimits(g,s.plan,arc(v.hdg-a.bearing))
-       if(!angle.fire)continue
-       const A=emplacement(s.plan,g)
-       const u=age-.086*i
-       if(u<0)continue
-       const length=A.pivot+A.length
-       const gx=mx+hd*g.x+cd*g.z+sn*length
-       const gz=mz-cd*g.x+hd*g.z-cs*length
-       const gy=A.rim+A.pitchY+Math.sin(tilt)*A.length
+   const age=t-v.time,s=v.from,k=clamp(v.calibre/343,.235,1.26)
+   const near=Math.hypot(v.a.x-base.x-this.camera.x,v.a.z-base.z-this.camera.z)<7200
+   for(const star of v.stars){
+     const u=t-star.start
+     if(u<0)continue
+     if(near&&u<18){
+       const i=star.index,sn=Math.sin(star.azimuth),cs=Math.cos(star.azimuth)
+       const hd=sn,cd=cs
+       const gx=star.muzzle.x-base.x,gz=star.muzzle.z-base.z,gy=star.muzzle.y
        const seed0=v.id*71.61+i*12.79
        const heat=(1-smooth(.021,.69,u))
        if(u<.91){
@@ -152,7 +145,7 @@ export class Effects{
            const r=j/9,se=seed0+j*.41
            const dx=roll(se)*6.27*r*b,speed=17*r*b
            const size=(7+11*r+4*seed(se))*b
-           p.add(gx+sn*speed+cd*dx,gy+speed*.187+roll(se-1.11)*3.25*b,gz-cs*speed+hd*dx,
+           p.add(gx+sn*speed+cd*dx,gy+speed*Math.sin(star.pitch)+roll(se-1.11)*3.25*b,gz-cs*speed+hd*dx,
               size*1.17,size*(.86+.28*seed(se+.8)),heat*.966,2,u,se%113,roll(se-2.2)*3,heat*.83+.211-r*.242)
          }
          p.add(gx+sn*7*k,gy+.51,gz-cs*7*k,k*64,k*49,heat*.49,5,u,seed0%173)
@@ -167,19 +160,13 @@ export class Effects{
          p.add(gx+dist*sn+radial*cd+u*windX*.81,gy+u*1.26+dist*.178+roll(id+3)*span*.265,gz-dist*cs+radial*hd+u*windZ*.81,
            span*1.33,span,f*.459*smooth(.0,.218,u),1,u,id%109,roll(id)*2+u*.116,heat*.84,jitter)
        }
-       emitted++
      }
-     if(!emitted&&s.plan.type==='torpedo')this.flash(mx,6,mz,.87*(1-smooth(0,.52,age)))
-   }
-   for(const star of v.stars){
      const e=t-star.time
-     if(e<0&&t>=star.start&&this.shells.count<290){
-       const elapsed=t-star.start,duration=star.time-star.start,u=elapsed/duration
-       const x=mix(mx,star.x-base.x,u),z=mix(mz,star.z-base.z,u)
-       const y=mix(s.plan.top+2,star.y,u)+4.905*elapsed*(duration-elapsed)
-       dummy.position.set(x,y,z)
+     if(e<0&&this.shells.count<290){
+       const a=shellAt(star,t,this.q)
+       dummy.position.set(a.x-base.x,a.y,a.z-base.z)
        dummy.scale.set(v.calibre*.00056,v.calibre*.00056,v.calibre*.00232)
-       dummy.rotation.set(0,-v.hdg,0)
+       dummy.quaternion.setFromUnitVectors(axisZ,temp.set(a.vx,a.vy,a.vz).normalize())
        dummy.updateMatrix()
        this.shells.setMatrixAt(this.shells.count++,dummy.matrix)
      }else if(!star.hit&&e>=0&&e<9)this.splash(star.x-base.x,star.z-base.z,e,k,v.id+star.id*2.19)
@@ -211,17 +198,19 @@ export class Effects{
        p.add(x+Math.sin(a)*R,.21,z+Math.cos(a)*R,1.81+.34*R,1.72+.26*e,.632*(1-smooth(.226,6.8,e)),3,e,id+i,0)
     }
  }
- eruption(s,h,e,at,gain,phase=0){
+ eruption(s,h,e,stage,phase){
+   e-=stage.delay
+   const gain=stage.gain
    const {p,base,windX,windZ}=this
    if(e<0||e>146)return
    const k=h.power*gain*(s.plan.large?1:s.plan.med?.83:.58),power=clamp(k*1.44)
-   const q=sample(s.track,h.time+phase*8,this.q),hd=Math.sin(q.bearing),cd=Math.cos(q.bearing)
-   const x=q.x-base.x+hd*at*s.plan.h,z=q.z-base.z-cd*at*s.plan.h
+   const q=emission(s,h,stage,this.q),hd=Math.sin(q.bearing),cd=Math.cos(q.bearing)
+   const x=q.x-base.x,z=q.z-base.z
    const y=s.plan.top-1
-   if(h.style==='torpedo'||h.style==='scuttle'||h.style==='capsize'||h.style==='bow')this.splash(x,z,e,k*1.53,s.serial)
-   const major=['forward','double','split','chain','magazine'].includes(h.style)
+   if(e<9&&['waterline','torpedo','scuttle','capsize','bow'].includes(h.style))this.splash(x,z,e,k*1.53,s.serial)
+   const major=ruptures.has(h.style)
    const water=['scuttle','waterline','torpedo','capsize','bow'].includes(h.style)
-   const flashTime=major?3.81:water?.44:1.52
+   const flashTime=major?3.81:h.style==='forehit'?.173:water?.44:1.52
    const r=major?(64*k):water?8*k:28*k
    const f=clamp(e/flashTime),flash=1-smooth(.065,.91,f)
    if(e<flashTime){
@@ -271,15 +260,18 @@ export class Effects{
  }
  burning(s,h,e){
    const {time,windX,windZ,base,p}=this
-   const major=['chain','double','split','forward','magazine'].includes(h.style),blast=major||h.kind!=='lost'
+   const major=ruptures.has(h.style)
    const extent=s.plan.h*h.at,k=h.power*(s.plan.large?1:s.plan.med?.794:.53)
-   if(blast||['scuttle','bow','torpedo','capsize'].includes(h.style))this.eruption(s,h,e,h.at,h.style==='double'?.64:1)
-   if(h.style==='double')this.eruption(s,h,e-8.4,.57,1.008,1)
-   if(h.style==='chain')this.eruption(s,h,e-1.83,.37,.81,1)
-   if(!['fire','flash','machinery','minor','gunfire','forward','chain','split','double','magazine'].includes(h.style))return
+   if(e<195)for(const [phase,burst]of bursts(h).entries())this.eruption(s,h,e,burst,phase)
+   if(h.style==='foregone'&&e<65){
+      const a=localPoint(s,base,extent+6,.8,0,temp)
+      for(let j=0;j<9;j++)if(e>j*5&&e-j*5<8)this.splash(a.x,a.z,e-j*5,.11,j)
+   }
+   if(!leavesFlame(h)&&h.style!=='machinery'&&(h.style!=='minor'||h.kind==='repair'))return
    const current=localPoint(s,base,extent,s.plan.top,0,temp)
    const q0=s.state
-   const opacity=clamp(smooth(0,1,e)*(1-smooth(h.duration*.642,h.duration,e))*(1-smooth(.162,.57,q0.progress)))
+   const aft=h.style==='double'
+   const opacity=(aft?1-smooth(4,15,e):1)*clamp(smooth(0,1,e)*(1-smooth(h.duration*.642,h.duration,e))*(1-smooth(.162,.57,q0.progress)))
    const small=h.style==='machinery'||h.style==='minor'
    if(!small&&opacity>.03){
      for(let i=0;i<(major?25:13);i++){
@@ -298,10 +290,34 @@ export class Effects{
      const q=sample(s.track,time-u,this.q)
      const x=q.x-base.x+Math.sin(q.bearing)*extent+windX*u*.788,z=q.z-base.z-Math.cos(q.bearing)*extent+windZ*u*.788
      const span=(12+2.16*u)*(.941+.25*seed(id))*Math.max(.43,k)
-     const fade=clamp(1-smooth(7,47,u))*(1-smooth(h.duration*.6,h.duration,e-u))
+     const fade=(aft?1-smooth(5,14,e-u):1)*clamp(1-smooth(7,47,u))*(1-smooth(h.duration*.6,h.duration,e-u))
      p.add(x+roll(id-.37)*span*.191,s.plan.top+2+Math.pow(u,.83)*6.31*k,z+roll(id+.47)*span*.21,span,span*1.1,
        (.46+.26*seed(id+4))*fade*(small?.53:.92),6,u,id%179,roll(id+9.19)*2.96+u*.04,small?0:.56*(1-smooth(0.,3.43,u)),seed(id)*.44)
    }
+ }
+ contact(sim,c){
+    const e=this.time-c.time,s=sim.byId[c.b]
+    const at=c.station*s.plan.h
+    const a=localPoint(s,this.base,...hullPoint(s.plan,at,0,c.side),temp)
+    const power=c.a==='posen'||c.a==='nassau'?1:.74
+    if(e<2.58){
+      this.flash(a.x,2.6,a.z,.24*power*(1-e/2.58))
+      for(let i=0;i<58;i++){
+        const j=i*21.61+s.serial,f=e-seed(j)*.66
+        if(f<0)continue
+        const y=2.89+f*(2.67+seed(j+3)*8.82-4.905*f)
+        if(y<0)continue
+        const r=.16+.17*seed(j+5)
+        this.p.add(a.x+roll(j+6)*f*5.2,y,a.z+roll(j-.411)*f*5.2,r,r*2.2,.93,7,f,j%137,.93*roll(j+1),.81*(1-smooth(0,.9,f)))
+      }
+    }
+    for(let i=0;i<19;i++){
+      const j=i*71.55+s.serial,d=e-seed(j)*3.51
+      if(d<0||d>7)continue
+      const h=(2.7+seed(j+1)*2)*power*(1+d*.317)
+      this.p.add(a.x+roll(j+2)*d,1.42+Math.sin(Math.min(3.14,d*1.27))*2.85,a.z+roll(j+3)*d,h*1.8,h*1.43,
+       .688*(1-smooth(0,6,d)),3,d,i+27,.42*roll(j))
+    }
  }
  smokeScreen(ship){
    const {time,base,windX,windZ,p}=this
@@ -340,6 +356,8 @@ export class Effects{
    for(let u of this.shocks)u.w=0
    this.p.begin(sea.camera)
    this.wake.update(sim,sea)
+   this.hawsers.update(sim,sea)
+   for(const c of sim.db.contacts)if(this.time>=c.time&&this.time<c.time+12)this.contact(sim,c)
    for(let h of sim.active)this.shot(h)
    for(let {ship,d,level}of sea.fleet.visible){
      this.bow(ship,d);this.stacks(ship,d,level);this.lamp(ship,sim.time)
@@ -349,7 +367,7 @@ export class Effects{
      if(s.unit==='T9'&&sim.time>=69370&&sim.time<=70256)this.smokeScreen(s)
      for(let h of s.damage){
        const e=sim.time-h.time
-       if(e<0||e>Math.max(h.duration+44,156))continue
+       if(e<0||e>Math.max(h.duration+44,195))continue
        this.burning(s,h,e)
      }
    }
