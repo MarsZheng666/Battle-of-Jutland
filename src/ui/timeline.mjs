@@ -21,8 +21,8 @@ const ticks=[
  [-22800,'5.30'],[50400,'14:00'],[54000,'15:00'],[57600,'16:00'],
  [61200,'17:00'],[64800,'18:00'],[68400,'19:00'],[72000,'20:00'],[79200,'22:00'],
  [86400,'6.01'],[93600,'02:00'],[129600,'12:00']]
-const major=[0,1,8,13,16,20,24,26,30,36,38,43,44,48,52,57,62,64,68,70,72,74,80]
-const milestones=[20,24,43,68,70,72]
+const major=[-22800,-18000,51600,55320,56880,57720,59160,59580,60900,64800,65700,66600,66780,68100,69420,72420,79200,80580,86400,92700,94200,95940,129600]
+const milestones=[57720,59160,66600,86400,92700,94200]
 export function transport(){
  return `<footer id="transport" aria-label="战役播放控制">
  <div class="instant">
@@ -45,14 +45,14 @@ export function transport(){
    </div>
    <div id="dateTip"></div>
  </div>
- <button class="menuButton toc" id="chapters" data-act="chapters" aria-expanded="false">${ic('TableOfContents',20)}<span>战役章节</span>${ic('ChevronUp',14)}</button>
+ <button class="menuButton toc" id="chapters" data-act="chapters" aria-label="战役章节" title="战役章节" aria-expanded="false">${ic('TableOfContents',20)}<span>战役章节</span>${ic('ChevronUp',14)}</button>
  </footer>`
 }
 export class Timeline{
  constructor(app){
    this.app=app
    const {db}=app.sim
-   this.events=db.chron.map(e=>({...e,left:timeToX(e.time),major:major.includes(e.id)}))
+   this.events=db.chron.map(e=>({...e,left:timeToX(e.time),major:major.includes(e.time)}))
    this.rail=$('rail')
    const el=this.rail
    const shade=(a,b,cls)=>`<span class="${cls}" style="left:${timeToX(a)}%;width:${timeToX(b)-timeToX(a)}%"></span>`
@@ -62,7 +62,7 @@ export class Timeline{
    html+=ticks.map(([t,s],i)=>`<label class="tick tick${i}" style="left:${timeToX(t)}%">${s}</label>`).join('')
    html+=`<b class="twilight dusk" title="日落附近" style="left:${timeToX(72420)}%">${ic('Sunset',15)}</b><b class="twilight dark" title="夜战" style="left:${timeToX(86400)}%">${ic('Moon',12)}</b><b class="twilight dawn" title="拂晓" style="left:${timeToX(95940)}%">${ic('Sunrise',15)}</b>`
    $('notches').insertAdjacentHTML('beforeend',html)
-   $('events').innerHTML=this.events.map(e=>`<span class="dot${e.major?' major':''}${milestones.includes(e.id)?' disaster':''}" style="left:${e.left}%"></span>`).join('')
+   $('events').innerHTML=this.events.map(e=>`<span class="dot${e.major?' major':''}${milestones.includes(e.time)?' disaster':''}" style="left:${e.left}%"></span>`).join('')
    this.dots=[...$('events').children]
    this.tip=$('dateTip')
    el.addEventListener('pointermove',e=>this.point(e))
@@ -78,7 +78,7 @@ export class Timeline{
      this.point(e,true)
      const resume=this.drag.running;this.drag=null
      this.tip.classList.remove('on')
-     if(resume)app.play(true)
+     if(resume&&app.t<app.db.end)app.play(true)
    }
    el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up)
    el.addEventListener('pointerleave',()=>{if(!this.drag)this.tip.classList.remove('on')})

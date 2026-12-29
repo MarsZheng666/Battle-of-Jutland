@@ -20,18 +20,21 @@ export class Tour{
         dwell(3.25,6.5)
         dwell(13,7)
         dwell(Math.min(death.duration-16,102),11.5)
+      }else if(event.shot==='impact'){
+        dwell(7,8)
+        dwell(15,5)
       }else if(event.shot==='salvo')dwell(9,8.5)
       else if(event.shot==='hit')dwell(7,6.5)
       else if(event.shot==='attack'||event.shot==='night')dwell(21,6)
       else if(event.shot==='turn')dwell(120,9.5)
       const next=db.chron[i+1]
-      const before=next.shot==='loss'||next.shot==='hit'?Math.min(14,(b-t)*.37):0
+      const before=next.shot==='loss'||next.shot==='hit'||next.shot==='impact'?Math.min(14,(b-t)*.37):0
       if(t<b-before){
          let duration=clamp(12+Math.log2(L/65)*1.37,11,25)
          if(t>a)duration=death?6:Math.max(7,duration-4)
          append(t,b-before,duration)
       }
-      if(before)append(b-before,b,4.5)
+      if(before)append(b-before,b,next.shot==='impact'?7.5:4.5)
    }
    this.duration=clock
  }
@@ -51,11 +54,12 @@ export class Director{
    this.tour=new Tour(sim.db)
    this.cues=sim.db.chron.map((q,i)=>{
      const start=q.time,end=sim.db.chron[i+1]?.time||q.time+600
-     const seq=cues[i]||direction[q.shot]
+     const seq=cues[q.time]||direction[q.shot]
      const loss=sim.byId[q.ship].loss
      return {id:q.ship,start,end,seq,loss}
    })
    this.losses=sim.db.damage.filter(d=>d.kind==='lost').sort((a,b)=>a.time-b.time)
+   this.cutaways=this.losses.filter(d=>sim.db.chron.some(e=>e.time===d.time&&e.ship===d.ship))
    this.width=1280;this.height=800;this.keys=new Set()
    this.shot={id:'lion',position:zero(),look:zero(),fov:36,roll:0,near:.36}
    this.manual={angle:-54*DEG,dist:1.34,alt:.153,zoom:1,bearing:0,elevation:0}
@@ -67,12 +71,12 @@ export class Director{
  factor(){return clamp(1.69*this.height/this.width,.92,3.1)}
  cue(t){
    const ev=this.sim.event(t),e=this.cues[ev.id]
-   const m=lastWhere(this.losses,'time',t+13),loss=this.losses[m]
+   const m=lastWhere(this.cutaways,'time',t+13),loss=this.cutaways[m]
    if(loss){
      const important=['split','double','forward','chain','magazine'].includes(loss.style)
      const age=t-loss.time
      const len=important?Math.min(105,loss.duration+15):Math.min(74,.71*loss.duration)
-     if(age<len&&(age<=25||ev.ship===loss.ship||ev.time<loss.time||important&&ev.time<=loss.time+35)){
+     if(age<len&&(ev.ship===loss.ship||ev.time<loss.time)){
        const ship=this.sim.byId[loss.ship]
        const range=important?age>19?'wideLoss':'loss':age>29?'rise':'hit'
        return {id:loss.ship,name:range,k:smooth(-13,len,age),key:'loss'+loss.ship+range,loss}

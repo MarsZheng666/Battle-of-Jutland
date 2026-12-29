@@ -13,6 +13,7 @@ import {Timeline,speeds}from './ui/timeline.mjs'
 import {Archive}from './ui/archive.mjs'
 import {$,ic,esc,dir,idButton}from './ui/shared.mjs'
 import {clamp,days,gmt,lastWhere}from './sim/geo.mjs'
+import {advance}from './sim/time.mjs'
 import {opening,viewOptions}from '../data/storyboard.mjs'
 import {commanders}from '../data/commands.mjs'
 
@@ -102,7 +103,7 @@ class Exhibition{
     this.frameWanted=true;if(controls)this.controlDirty=true
  }
  play(on){
-    if(on&&this.t>=this.db.end)this.seek(this.db.start)
+    if(on&&this.t>=this.db.end&&this.conclusion==null)this.seek(this.db.start)
     if(on!==this.running){
        this.running=on
        this.last=performance.now()
@@ -114,6 +115,7 @@ class Exhibition{
  }
  seek(t,scrub=false){
     if(!Number.isFinite(t))return
+    this.conclusion=null
     this.t=clamp(t,this.db.start,this.db.end)
     this.cut=true
     this.audio.reset()
@@ -123,6 +125,8 @@ class Exhibition{
     if(!scrub){
        this.last=performance.now()
        if(this.t>=this.db.end)this.play(false)
+       const dc=this.director
+       if(dc.mode==='tactical'&&this.t>=(this.sim.byId[dc.focus]?.lossAt??Infinity)+(this.sim.byId[dc.focus]?.loss?.duration||0))dc.focus=this.sim.event(this.t).ship
        if(this.director.mode==='director'||mapModes.has(this.director.mode))this.chart.reset()
     }
     this.refresh()
@@ -161,7 +165,7 @@ class Exhibition{
        this.director.set('follow',id)
        this.sim.seek(this.t,id);this.director.frame(this.t,this.director.cue(this.t))
     }
-    if(key!=='director'&&!mapModes.has(key)&&this.sim.byId[id].state.lost){
+    if(key!=='director'&&!mapModes.has(key)&&this.t>=this.sim.byId[id].lossAt+(this.sim.byId[id].loss?.duration??0)){
        this.seek(this.sim.byId[id].lossAt-20)
        this.notify('已定位到该舰损失前 20 秒。')
     }
@@ -234,7 +238,9 @@ class Exhibition{
         if(this.clean){document.activeElement?.blur();this.awake()}
         break
       case 'zoomIn':case 'zoomOut':this.chart.zoom(name==='zoomIn'?-255:255);this.refresh(false);break
-      case 'recenter':this.chart.reset();this.refresh(false);break
+      case 'recenter':
+        if(focus.state.lost&&d.mode==='tactical')d.focus=this.sim.event(this.t).ship
+        this.chart.reset();this.refresh(false);break
       case 'archive':case 'history':case 'guide':a.show(name,key);break
       case 'historyTab':a.id=key;a.history(key);break
       case 'subject':a.show('subject',focus.id);break
@@ -242,13 +248,18 @@ class Exhibition{
       case 'photo':a.show('photo',key);break
       case 'notes':
          if(this.command)a.show('command')
-         else if(this.sim.now.id===80)a.show('history','losses')
+         else if(this.sim.now.chapter===15)a.show('history','losses')
          else a.show('notes')
          break
       case 'backSheet':a.back();break
       case 'close':a.close();break
       case 'resetFilter':a.clear();break
       case 'stand':a.view(key);break
+      case 'omniscient':
+        a.close(false)
+        this.mode('tactical',this.sim.event(this.t).ship)
+        this.draw()
+        a.show('subject',key);break
       case 'follow':case 'findShip':{
         const target=this.sim.byId[key],resume=a.restore
         a.close(false)
@@ -495,18 +506,19 @@ class Exhibition{
        t=now>=tour.duration-.000001?this.db.end:tour.time(now)
        this.rate=tour.current(t).speed
     }else{
-       this.rate=this.speed
-       if(this.slow){
-         const i=lastWhere(losses,'time',t-15)+1,e=losses[i]
-         if(e){
-           if(e.time-t<3)this.rate=Math.min(.4,this.speed)
-           else if(t+dt*this.speed>e.time-3)this.rate=(e.time-3-t)/dt
-         }
-       }
-       t+=this.rate*dt
+       const next=advance(t,dt,this.speed,losses,this.slow)
+       t=next.t;this.rate=next.rate
     }
-    if(t>=this.db.end-.00001||!isFinite(t)){this.t=this.db.end;this.play(false)}
-    else this.t=t
+    if(t>=this.db.end-.00001||!isFinite(t)){
+       this.t=this.db.end
+       // A deliberate end hold gives the guide time to read the results.
+       if(this.speed==='guide'&&isFinite(t)){
+         this.conclusion=(this.conclusion??0)+dt
+         this.rate=0
+         if(this.conclusion<22||(this.audio.utterance&&this.conclusion<46))return
+       }
+       this.conclusion=null;this.play(false)
+    }else this.t=t
  }
  draw(){
     const sim=this.sim,d=this.director,t=this.t,mode=d.mode

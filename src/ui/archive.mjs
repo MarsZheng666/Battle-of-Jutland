@@ -2,6 +2,7 @@ import {$,ic,esc,idButton,flag,dir,outLink,profile,chapterNo}from './shared.mjs'
 import {days,gmt,positionText,range,compass}from '../sim/geo.mjs'
 import {nations,roles,nativeName,titleOf}from '../sim/campaign.mjs'
 import {Stand}from '../scene/stand.mjs'
+import {namesFor}from '../../data/names-index.mjs'
 import {historyFor}from '../../data/roles.mjs'
 
 function fold(str){
@@ -39,7 +40,7 @@ export class Archive{
    this.app=app;this.sim=app.sim;this.db=app.sim.db
    this.type='';this.stack=[];this.filter={fleet:'all',type:'all',q:'',unit:'all',outcome:'all'}
    this.panel=$('sheet')
-   this.searchIndex=new Map(this.sim.ships.map(s=>[s.id,fold([nativeName(s),titleOf(s),s.class,s.spec.cn,s.formation.title,s.formation.command,s.captain,roles[s.spec.type],s.unit,s.id].join(' '))]))
+   this.searchIndex=new Map(this.sim.ships.map(s=>[s.id,fold([namesFor(s),nativeName(s),titleOf(s),s.class,s.spec.cn,s.formation.title,s.formation.command,s.captain,roles[s.spec.type],s.unit,s.id].join(' '))]))
    this.panel.addEventListener('input',e=>{
       const n=e.target,field=n.dataset.filter
       if(field){
@@ -112,6 +113,7 @@ export class Archive{
    <div class="sheetBottom"><span>${chapterTag(this.sim.time)} · 已暂停</span><span>英方 151 艘　/　德方 99 艘</span></div>`,'full','catalogue')
    this.populate()
  }
+ enemy(s){return this.app.command&&this.app.command.fleet!==s.fleet}
  populate(){
     const {fleet,type,unit,q,outcome}=this.filter
     const hits=this.sim.ships.filter(s=>{
@@ -123,7 +125,7 @@ export class Archive{
     const list=this.panel.querySelector('.roster')
     list.innerHTML=hits.map(s=>`<button data-act="inspect" data-key="${s.id}" class="vesselRow">
       ${flag(s.fleet)}<span><b>${esc(titleOf(s))}</b> <em>${esc(nativeName(s))}</em></span><span>${groupClass(s)}</span><span>${esc(s.formation.title)}</span>
-      <span class="condition ${s.state.lost?'sunk':s.state.damage?'hurt':''}">${s.state.lost?'已沉没':s.state.sinking?'正在沉没':s.state.damage?'有战损':this.sim.status(s)}</span>
+      ${this.enemy(s)?'<span class="condition">未掌握</span>':`<span class="condition ${s.state.lost?'sunk':s.state.damage?'hurt':''}">${s.state.adrift?'已弃舰':s.state.lost?'已沉没':s.state.sinking?'正在沉没':s.state.damage?'有战损':this.sim.status(s)}</span>`}
       ${ic('ChevronRight',15)}</button>`).join('')||`<div class="empty">未找到对应舰艇。${idButton('resetFilter','清除筛选','','linkButton')}</div>`
     list.scrollTop=0
  }
@@ -155,7 +157,7 @@ export class Archive{
    const wins=s.windows.map(a=>jumpAt(a.start,'至 '+gmt(a.end,false)+'　'+titleOf(this.sim.byId[a.to])+(a.reportedKm?' · 约 '+a.reportedKm+' km':''),s)).join('')
    const fish=this.sim.combat.torpedoes.filter(v=>v.from===s.id||v.to===s.id).map(v=>jumpAt(v.start,'雷击推演　'+titleOf(this.sim.byId[v.from])+' → '+titleOf(this.sim.byId[v.to]),s)).join('')
    const related=this.db.chron.filter(e=>e.ship===s.id).map(e=>eventButton(e)).join('')
-   const pre=s.loss&&q.lost
+   const pre=s.loss&&q.lost,concealed=this.enemy(s)
    this.frame(flag(s.fleet)+esc(titleOf(s)),nativeName(s)+'　/　'+groupClass(s),`<div class="shipGrid">
    <div class="leftModel">
      <div class="standButtons">
@@ -168,11 +170,11 @@ export class Archive{
    </div>
    <div class="rightText">
     <section class="sailData">
-      <div class="sailTitle">${chapterTag(now)}<span>${q.lost?'沉没':q.sinking?'损失过程':q.damage?'战损':this.sim.status(s)}</span></div>
+      ${concealed?`<div class="sailTitle">${chapterTag(now)}<span>敌情受限</span></div><p>指挥官只能查阅已接报的敌情范围。敌舰的当前舰位、航速、作战状态与交火记录均已隐去。</p><div class="actionsSmall">${idButton("omniscient",ic("BookOpen",16)+" 退出指挥官视角，查看全程档案",s.id,"secondary")}</div>`:`<div class="sailTitle">${chapterTag(now)}<span>${q.adrift?'已弃舰':q.lost?'沉没':q.sinking?'损失过程':q.damage?'战损':this.sim.status(s)}</span></div>
       <div class="sailNums"><span>${dir(q.bearing)}<small>真航向</small></span><span>${q.speed.toFixed(1)}<small>节</small></span><span class="fix">${positionText(q.x,q.z)}<small>${q.lost?'最后位置':'位置'} · 推演</small></span></div>
       ${q.damage?'<p>'+esc(this.sim.status(s))+'</p>':''}
       ${q.target&&!this.app.command?`<p>射击记录指向 ${titleOf(q.target)}，复原距离约 ${(range(q,q.target.state)*.001).toFixed(1)} 千米。</p>`:''}
-      <div class="actionsSmall">${idButton('follow',ic('Crosshair',16)+(pre?'回到损失前':'跟随此舰'),s.id,'primary')}${idButton('findShip',ic('Map',16)+' 海图定位',s.id,'secondary')}</div>
+      <div class="actionsSmall">${idButton('follow',ic('Crosshair',16)+(pre?'回到损失前':'跟随此舰'),s.id,'primary')}${idButton('findShip',ic('Map',16)+' 海图定位',s.id,'secondary')}</div>`}
     </section>
     <section>
      <h3>战斗序列</h3>
@@ -182,15 +184,15 @@ export class Archive{
      ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',cd.stacks+' 座']])}
      <small>尺度按舰级归纳，设计、常备与实载状态存在差异。原图不足的细部为艺术性复原。</small>
     </section>
-    <section><h3>${formation?'编队行动':'日德兰战历'}</h3><p>${summary}</p>
+    ${concealed?'':`<section><h3>${formation?'编队行动':'日德兰战历'}</h3><p>${summary}</p>
       ${formation?'<small>此段只说明所在编队的任务，不能据此认定该舰单独参战的时刻和战果。</small>':''}
       ${related}
       <h3>本舰战损与结局</h3>
       ${parts?'<p>战史附表所列中弹　'+parts+'</p>':''}
       ${damage||(!parts?'<p>未录入确切中弹时点。</p>':'')}
-      <p>${s.loss?days(s.lossAt)+' '+gmt(s.lossAt,false)+' 前后损失。时点指事故、爆炸或弃舰的起点，没入海中的时长为推演。':'本役幸存。部分损伤未留下可据以定位的记录。'}</p>
+      <p>${s.loss?.style==='adrift'?'人员已于 6 月 1 日早晨转移。此后无人目击沉没，舰体的漂流和吃水只作示意。':s.loss?days(s.lossAt)+' '+gmt(s.lossAt,false)+' 前后损失。时点指事故、爆炸或弃舰的起点，没入海中的时长为推演。':'本役幸存。部分损伤未留下可据以定位的记录。'}</p>
       ${wins?'<h3>交火时段选录</h3>'+wins:''}${fish?'<h3>雷击选录</h3>'+fish:''}
-    </section>
+    </section>`}
     <section><h3>资料出处</h3>
       ${s.reference?outLink(s.reference,'单舰索引 · '+nativeName(s)):''}
       ${refList(this.db,citeKeys(s,this.sim,refs))}
@@ -231,7 +233,7 @@ export class Archive{
     <section><h3>史料与校勘</h3><p>${e.note}</p>
       <small>事件以史料为据。单舰瞬时位置、命令执行过程和逐次齐射为合理推演，烟焰及舱室损伤外观为艺术性复原。</small>${refList(this.db,e.refs)}</section>
     <section><h3>本章时点</h3>${sim.db.chron.filter(v=>v.chapter===c.id).map(v=>eventButton(v)).join('')}</section>
-    ${e.id===80?idButton('history','查看损失与战果　→','losses','primary'):''}
+    ${e.chapter===15?idButton('history','查看损失与战果　→','losses','primary'):''}
    </div>`)
  }
  intelligence(){
@@ -265,15 +267,16 @@ export class Archive{
    <section><h3>时间、方向与距离</h3>
     <p>全展用格林尼治平时。英方战时报时按各文献说明换算。格罗斯战图通常为中欧标准时，减一小时。舍尔英文回忆录战斗段落多按德国夏令时，减两小时。德方信号表与回忆录需分开读。</p>
     <p>以北纬 57°、东经 6° 为投影原点，采用中纬度近似，方位从真北顺时针量取。1 海里为 1,852 米，1 节为每小时 1 海里，码乘 0.9144 得米。本图用于历史教学，不可用于导航。</p>
+    <p>英方战史正文与罗经令使用磁北。取西磁偏角 13°15′ 作近似，向南的 180° 换算成真航向约 167°。向东南偏东的 123.75° 换算为约 110.5°。指挥日志保留原令，舰位读数用真北。命令发出、接收和各舰执行之间有时差。</p>
     <p>图上标尺按事件密度分段。导览改变播放速度，不会改变两舰间距或把多个舰队拉到同一海域。态势图上的图标和文字可放大。</p>
    </section>
    <section><h3>三个容易读错的时刻</h3>
    <h4>不倦号的两次爆炸</h4><p>战史与各舰钟表有几分钟差异。本展采用约 16 时 02 分，参考后来的水下考古区分舰艉破坏和前部爆炸。残骸位置不等同于爆炸时的水面舰位。</p>
-   ${eventButton(this.db.chron[20])}
+   ${eventButton(this.db.chron.find(e=>e.time===57720))}
    <h4>迟到的方位报告</h4><p>信号 627 在索引里列于 18 时 01 分，铁公爵号注明 14 分收到。若从 01 分就给杰利科显示这一情报，会掩盖他下令展开时的困难。</p>
-   ${eventButton(this.db.chron[37])}
+   ${eventButton(this.db.chron.find(e=>e.time===65640))}
    <h4>波美拉尼亚号的最后一刻</h4><p>当时的钟时、后来的纪念时间表和驱逐舰战斗记录并不完全相同。展览取 6 月 1 日约 02 时 10 分。确定是鱼雷造成损失，发射艇身份保留争议。</p>
-   ${eventButton(this.db.chron[72])}
+   ${eventButton(this.db.chron.find(e=>e.time===94200))}
    </section>
    <section><h3>主要依据</h3>${refList(this.db,['C','D','S','J','G','H','A','DD','SG31'])}</section>`
    if(key==='losses')body=`<section><h3>二十五艘军舰，八千六百四十五人</h3>
@@ -314,7 +317,7 @@ export class Archive{
     <section><h3>控制镜头</h3><p>拖动旋转，滚轮或双指缩放。拖动电影画面即接管镜头。自由观察时，按住右键拖动或使用 W A S D 平移，Q E 上下移动，Shift 加速。回到导演模式按 D。</p>
     <p>点击舰艇或海图标记查看详细资料。海图可拖动和缩放，用定位键重新跟随焦点。指挥官模式以虚线区域显示有限的敌情报告。</p></section>
     <section><h3>快捷键</h3><dl class="shortcuts">${keys.map(([k,desc])=>`<div><dt><kbd>${k}</kbd></dt><dd>${desc}</dd></div>`).join('')}</dl></section>
-    <section><h3>播放与声音</h3><p>「导览」随事件自动变速。选择 1× 可按实时时间观察，关闭「关键损失自动慢放」可保持恒定速度。点击时钟可以输入日期与秒数。设备朗读需要系统安装普通话声音。</p></section>
+    <section><h3>播放与声音</h3><p>「导览」随事件自动变速。选择 1× 可按实时时间观察，关闭「手动倍率下慢放沉没过程」可保持恒定速度。点击时钟可以输入日期与秒数。设备朗读需要系统安装普通话声音。</p></section>
    </div>`)
  }
 }

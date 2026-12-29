@@ -1,4 +1,5 @@
 /** The static export contains facts and original Chinese narrative, no external HTML. */
+import {contacts,assists} from '../data/contacts.mjs'
 import fs from 'node:fs'
 import { strict as assert } from 'node:assert'
 const read=(name)=>fs.readFileSync('data/'+name,'utf8').replace(/^\uFEFF/,'')
@@ -53,7 +54,7 @@ const torpedoes=table('torpedoes').map(([from,to,s,speed,range,result,src,note])
 })
 const loss=damage.filter(d=>d.kind=='lost')
 assert.equal(loss.length,25);assert.equal(loss.filter(d=>ships.find(s=>s.id==d.ship).fleet==='GB').length,14)
-const db={version:'1916.1',start:chron[0].time,end:chron.at(-1).time,chapters,chron,ships,classes,units,damage,gunfire,torpedoes,sources}
+const db={version:'1916.2',contacts,assists,start:chron[0].time,end:chron.at(-1).time,chapters,chron,ships,classes,units,damage,gunfire,torpedoes,sources}
 fs.mkdirSync('public/data',{recursive:true})
 fs.writeFileSync('public/data/battle.json',JSON.stringify(db))
 console.log('Catalogue',Object.entries(db).map(([k,v])=>typeof v==='object'?k+' '+Object.keys(v).length:'').filter(Boolean).join(' · '))

@@ -1,0 +1,128 @@
+// Distances in sea miles, time in minutes. The reference charts C 31–33,
+// 35–39 and 43 are RELATIVE diagrams. British orders from SG31 use magnetic
+// courses, corrected here by ~13°15′ W. Source, phase and offset are editable.
+import {clamp,smooth,mix,DEG,NM}from '../src/sim/geo.mjs'
+const at=n=>Math.floor(n/100)*60+n%100
+const add=([x,y],u,v)=>[x+u,y+v]
+const blend=([x,y],[u,v],w)=>[mix(x,u,w),mix(y,v,w)]
+const phase=(a,b,t)=>smooth(at(a),at(b),t)
+const fwd=(r,m)=>[m*Math.sin(r*DEG),m*Math.cos(r*DEG)]
+// Ease only over the two ends of a course change, not the entire transit.
+function progress(x,length,k){
+ if(x<0)return 0
+ if(x>length)return 1
+ if(x<k)return x*x/(2*k*(length-k))
+ if(x>length-k)return 1-(length-x)**2/(2*k*(length-k))
+ return (x-k*.5)/(length-k)
+}
+export function britishDeployment(grand,cromarty,t,i){
+ const d=i>>2,slot=i%4
+ const depart=t-slot*.928,ld=t-i*.913
+ const side=2.5-d
+ let six=add(grand(depart),side*.548,side*.86)
+ if(d<2&&t<at(1200)){
+   const coast=add(cromarty(depart),(.5-d)*.42,(.5-d)*.75)
+   six=blend(coast,six,phase(700,1200,t))
+ }
+ if(t<at(1815))return six
+ // Division leaders converge on the wake of the deployed port column.
+ // During the approach the van continues ESE. The starboard wing wheels
+ // towards the port flank as shown in C 32, then falls in by succession.
+ const nightLead=at(2101)
+ const lead=u=>{const shrink=1-phase(1940,2050,u);return add(grand(u),1.37*shrink,2.15*shrink)}
+ const p=lead(ld)
+ const start=at(1815)+1.17+.35*d
+ const join=progress(depart-start,3.17*d+2,1.31)
+ let day=d?blend(six,p,join):p
+ // 18.55: division leaders turn together (736), their followers in
+ // succession. The rear closes more slowly than in a single long wake.
+ const swing=phase(1855,1908,depart)*(1-phase(1918,1939,depart))*d
+ day=add(day,-.2*swing,-.123*swing)
+ if(t<nightLead)return day
+ // Signal 978 turns each division, 1003 calls for 3 columns, west to east
+ // King George V, Iron Duke and Colossus. Their centre lines are a mile apart.
+ const lag=depart-nightLead,now=grand(depart),ahead=166.75
+ const pivot=grand(nightLead),former=lead(nightLead-4*d*.913)
+ const bent=add(now,former[0]-pivot[0],former[1]-pivot[1])
+ const form=progress(depart-at(2117),d>=4?50:40,5.2)
+ const leader=grand(depart-(d%2)*3.7),ab=fwd(ahead-90,d>>1)
+ let column=add(leader,...ab)
+ if(d===5){
+   // Burney struggled to keep 17 kn. His 6th Division fell out of station
+   // and stayed with Marlborough until she was detached in the early hours.
+   const drop=(3.19+2.75*phase(2150,2600,t))*(1-.53*phase(2655,3045,t))
+   column=add(column,...fwd(ahead+180,drop))
+ }
+ let ship=blend(bent,column,form)
+ // Keep the three columns until the search turn next morning.
+ if(t>=at(2630))ship=blend(ship,add(grand(depart-(d%2)*3.71),-ab[0],-ab[1]+(d===5?-2.3:0)),phase(2639,2703,depart))
+ return blend(day,ship,smooth(-.3,2.1,lag))
+}
+export function fifthAtNight(grand,t,o,old){
+ if(t<=at(2100))return old
+ const local=t-(o===3?2:o)*.995
+ // Barham turns out of line in search of Burney near 22.00 (C 43).
+ const off=fwd(76.75,1.98+.81*phase(2150,2213,local))
+ const lag=9.5+3.3*phase(2200,2250,local)
+ const head=grand(local-lag)
+ const late=add(head,...off)
+ const search=phase(2159,2204,local)*(1-phase(2206,2224,local))
+ const goal=add(late,search*.39,search*1.64)
+ return blend(old,goal,progress(local-at(2100),64,3.5)*(1-phase(2618,2704,local)))
+}
+// Constant-arclength offsets for the R1 and pre-deployment German battle line.
+// The location at the PREVIOUS station's time on the same curve is solved by
+// distance, including intervals when speed changes appreciably.
+export function lagged(curve,tt,k,m){
+ if(!k||!m)return curve(tt)
+ const target=m*k/NM
+ const p=curve(tt)
+ let last=p,t=tt,dist=0,ds=0,q
+ while(t>tt-Math.max(12,k*6.4)&&dist<target){
+    t-=.45;q=curve(t);ds=Math.hypot(q[0]-last[0],q[1]-last[1]);dist+=ds
+    last=q
+ }
+ return dist<target?curve(tt-k*1.08):curve(t+.45*(dist-target)/(ds||1))
+}
+const pivot=at(1833),turn=2.82,second=at(1855),third=at(1917)
+const a0=[-3.1,-1.21],a1=[-5.84,-4.52]
+const a2=[-1.67,-3.34]
+function move(v,r,d){return add(v,...fwd(r,d))}
+function circle(pos,bearing,age,R=.227){
+ const a=Math.PI*clamp(age/turn)
+ return move(move(pos,bearing,Math.sin(a)*R),bearing+90,(1-Math.cos(a))*R)
+}
+function transit(p0,p1,u,span,dir0,dir1,v0,v1){
+ const a=clamp(u/span),s=a*a*(3-2*a)
+ const x=blend(p0,p1,s)
+ return move(move(x,dir0,v0*span*a*(1-a)**2),dir1,-v1*span*a*a*(1-a))
+}
+export function reversal(t,i){
+ const gap=i*.27+Math.floor(i/4)*.075
+ const start=move(a0,34,-gap)
+ if(t<pivot)return move(start,34,.262*(t-pivot))
+ if(t<pivot+turn)return circle(start,34,t-pivot)
+ const e0=circle(start,34,turn)
+ const again=move(a1,74,-gap)
+ if(t<second)return transit(e0,again,t-pivot-turn,second-pivot-turn,214,254,.237,.269)
+ if(t<second+turn)return circle(again,254,t-second)
+ const e1=circle(again,254,turn)
+ const final=move(a2,76,-gap)
+ if(t<third)return transit(e1,final,t-second-turn,third-second-turn,74,82,.269,.23)
+ if(t<third+turn)return circle(final,82,t-third)
+ const e2=circle(final,82,turn)
+ return move(e2,262,(t-third-turn)*.267)
+}
+export function germanDeployment(scheer,elbe,night,t,i){
+ const old=i>=16,lead=t-i*1.09
+ const deploy=t>at(1512)&&t<at(1815)
+ const spacing=700-200*phase(1611,1623,t)
+ let p=scheer(lead)
+ if(deploy)p=blend(p,lagged(scheer,t,i,spacing),phase(1512,1531,t)*(1-phase(1750,1815,t)))
+ p=add(p,0,2.58*phase(1645,1815,lead))
+ if(t>=pivot-31)p=t>pivot?reversal(t,i):blend(p,reversal(t,i),smooth(pivot-31,pivot-3,t))
+ if(old&&t<at(1115))p=blend(add(elbe(t-(i-16)*1.2),0,-.3),p,phase(730,1115,t))
+ const k=old?i:15-i
+ if(t>=at(1919))p=blend(p,night(t-k*1.12),phase(old?1919:1920,old?2020:1958,t))
+ return p
+}

@@ -18,8 +18,9 @@ export function sample(track,time,out={}){
  const speed=Math.hypot(out.vx,out.vz)
  const course=track[i+5]+arc(track[j+5]-track[i+5])*k
  out.speed=speed/KNOT
- const tangent=Math.atan2(out.vx,-out.vz)
- out.bearing=course+arc(tangent-course)*clamp((speed-.58)/1.5)
+ // Orientation and ground velocity are independent. Tugs, wrecks, ships
+ // backing or immobilised against one another may move at an angle to the keel.
+ out.bearing=course
  return out
 }
 export function readTracks(array,ships){

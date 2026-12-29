@@ -21,12 +21,12 @@ warspite|31/17:20|hit|北返途中遭重炮打击|C D G9|0.33|0.42|minor|195|
 chester|31/17:38|hit|露天炮位遭德方轻巡洋舰打击|C D G10|-0.46|0.57|flash|355|
 wiesbaden|31/17:56|disable|动力丧失，此后漂流|C H9 G11|0.06|0.85|machinery|3650|
 shark|31/18:04|disable|锅炉和操舵受创，逐渐失速|C D|-0.13|0.76|fire|2800|
-warrior|31/18:18|disable|轮机受损、舰体进水，之后获拖带|C I G12|-0.18|0.78|machinery|2400|
+warrior|31/18:19|disable|中弹后轮机舱进水，双轴仍在旋转，逐渐失速|C D A2 G12|-0.18|0.78|machinery|2400|
 warspite|31/18:19|steer|操舵故障，转圈并承受集中射击|C D G12|-0.52|0.7|fire|540|
 defence|31/18:20|lost|近距离重炮命中后爆炸沉没|C D GB G13|-0.5|0.94|chain|54|
 onslow|31/18:25|disable|轮机舱受损，后由保卫者号拖带|C D|0.07|0.5|machinery|1240|
 lutzow|31/18:26|flood|舰艏水线下破损，大量进水|C S LZ|0.77|0.78|waterline|165|
-warspite|31/18:27|repair|操舵逐步恢复，降速脱离|C D|-0.46|0.3|minor|240|
+warspite|31/18:29|repair|操舵逐步恢复，降速脱离|C D|-0.46|0.3|minor|240|
 invincible|31/18:30|lost|中部爆炸断裂，两端在浅水中露出|C V W GB|0.01|1|split|84|
 marlborough|31/18:54|flood|中雷进水，继续射击，入夜后降速|C D G19|0.12|0.66|torpedo|210|
 shark|31/19:02|lost|重创后中雷沉没|C D|-0.38|0.61|torpedo|145|
@@ -42,12 +42,15 @@ castor|31/22:04|hit|夜间遭近距离打击|C DD G33|-0.47|0.49|flash|216|
 southampton|31/22:19|fire|舰桥、甲板与上层建筑受损|C D G34|0.3|0.69|fire|424|
 frauenlob|31/22:23|lost|近战中雷后倾覆|C GB G34|0.2|0.78|capsize|111|
 tipperary|31/23:31|disable|集中炮击后燃烧，停航|C DD H15|0.44|0.93|fire|7620|
-spitfire|31/23:34|collision|与拿骚号相撞，舰艏严重受创|C DD|0.74|0.58|minor|360|
-nassau|31/23:34|collision|与英国驱逐舰喷火号相撞|C DD|0.66|0.35|minor|218|
-elbing|31/23:40|collision|与波森号碰撞后机舱被淹|C S H15|0.13|0.57|waterline|840|
-rostock|31/23:45|disable|遭鱼雷打击，失去动力|C S G35|0.12|0.66|torpedo|180|
-broke|31/23:55|collision|受炮击后与友舰碰撞|C DD|0.73|0.48|fire|390|
-sparrowhawk|31/23:55|collision|与友舰相撞，失去舰艏|C DD|0.8|0.56|collision|1800|
+rostock|31/23:32|disable|左舷中雷，失去动力|DD C S G35|0.12|0.66|torpedo|180|
+elbing|31/23:33|collision|波森号撞入右后舷，机舱进水，失去动力|C DD S H15|-0.52|0.57|waterline|840|
+posen|31/23:33|collision|规避中舰艏撞上埃尔宾号|C S DD|0.95|0.08|contact|22|
+spitfire|31/23:37|collision|与拿骚号左舷擦撞，舰艏开裂，炮口气浪摧毁舰桥及首座烟囱|C DD|0.67|0.64|blast|360|
+nassau|31/23:37|collision|左舷舰艏撞上喷火号，损失外板|C DD|0.57|0.29|contact|98|
+broke|31/23:40|collision|中弹后舵机失灵，撞上雀鹰号，脱开后仅能航行十节|C DD|0.92|0.48|fire|390|
+sparrowhawk|31/23:40|collision|遭布罗克号撞击，舰桥前方受创|C DD|0.51|0.56|contact|1800|
+sparrowhawk|31/23:41|collision|竞逐号削去约五英尺舰艉，舵被卡住|C DD|-0.98|0.33|cut|144|
+contest|31/23:41|collision|撞伤雀鹰号舰艉|C DD|0.92|0.08|contact|30|
 fortune|31/23:59|lost|近战中遭德舰集中炮击|C DD|0.27|0.72|gunfire|122|
 blackprince|01/00:09|lost|遭近距离炮击，爆炸沉没|C S GB G35|-0.18|0.95|chain|78|
 ardent|01/00:25|lost|遭德舰炮火摧毁|C DD H15|0.12|0.68|gunfire|135|
@@ -61,5 +64,7 @@ elbing|01/03:40|lost|重创后被本舰人员凿沉|C G36|-0.18|0.6|scuttle|222|
 wiesbaden|01/04:00|lost|长时间漂流后沉没|C D H18|-0.24|0.52|flood|365|
 rostock|01/04:25|lost|无法拖回，己方弃毁|C GB G36|-0.11|0.54|scuttle|222|
 ostfriesland|01/05:20|flood|返航途中触雷，带伤返港|C S G36|0.6|0.43|torpedo|120|
-sparrowhawk|01/07:00|lost|无法拖回，由友舰处置|C D H18|0.67|0.4|scuttle|302|
-warrior|01/08:25|lost|拖带失败，人员转移后弃舰，随后沉没|C D I|-0.42|0.48|flood|1050|
+sparrowhawk|01/06:05|structure|碰撞受创的前段从断口脱落|D A2|0.51|0.65|foregone|128|
+warrior|01/07:45|abandon|失去浮力，恩加丁号靠帮撤人|A2 D C|-0.61|0.38|rescue|1800|
+warrior|01/08:15|lost|人员撤离后弃舰漂流，沉没时刻不详|A2 C D|-0.42|0.29|adrift|17280|
+sparrowhawk|01/09:10|lost|拖缆断裂，神射手号救人后将其击沉|A2 D H18|0.31|0.45|scuttle|208|

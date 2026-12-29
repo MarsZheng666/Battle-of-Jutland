@@ -90,12 +90,12 @@ export class Chart{
       let span=mode==='command'?88400:mode==='director'?96000:54600
       let centre=focus.state
       if(mode==='director'){
-         const k=sim.now.id
+         const k=sim.now.time
          const a=sim.byId.lion.state,b=sim.byId.ironduke.state,d=sim.byId.friedrichdergrosse.state
          const mid=(p,q)=>({x:(p.x+q.x)*.5,z:(p.z+q.z)*.5})
-         if(k>=35&&k<=56){
+         if(k>=64560&&k<72420){
             centre=mid(b,d);span=Math.max(44700,range(b,d)*2.16)
-         }else if(k>=57&&k<75){
+         }else if(k>=72420&&k<99000){
             centre=mid(d,b);span=Math.max(62000,range(d,b)*1.44)
          }else{
             centre=mid(a,d);span=Math.max(86000,range(a,d)*1.73)

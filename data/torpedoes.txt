@@ -10,7 +10,7 @@ s33|benbow|19:28|28|10000|miss|C DD G25|英舰转向避雷
 s34|royaloak|19:28|28|10000|miss|C DD G25|英舰转向避雷
 s36|canada|19:29|28|10000|miss|C DD G25|英舰转向避雷
 southampton|frauenlob|22:23|35|5500|hit|C D G34|夜战近距命中
-broke|rostock|23:45|35|5500|hit|C DD G35|命中舰归属有争议
+spitfire|rostock|23:32|29|9800|hit|DD C S G35|英方报告目标有四座高烟囱，仅可判为可能命中
 g38|lutzow|02:05|35|4400|hit|LZ S|撤离后的自沉，具体时刻有争议
 marvel|pommern|02:10|35|6500|hit|DD C A|多舰声称命中，按驱逐舰研究的可能归属演示
 faulknor|hessen|02:09|35|6500|miss|DD C|目标规避

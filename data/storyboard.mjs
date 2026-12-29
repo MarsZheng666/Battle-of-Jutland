@@ -30,20 +30,20 @@ export const direction={
  chart:['chart','column','rise'],line:['column','passage','profile','rise'],scout:['van','surface','recon'],
  sea:['surface','reverse','horizon','chase'],bridge:['bridge','passage','van'],salvo:['gunnery','salvo','surface','column'],
  attack:['attack','rise','surface'],hit:['hit','gunnery','chase'],loss:['loss','wideLoss','escape'],
- turn:['rise','overhead','chase','column'],night:['light','passage','horizon'],end:['closing']
+ impact:['rise','light','passage'],turn:['rise','overhead','chase','column'],night:['light','passage','horizon'],end:['closing']
 }
 export const cues={
- 0:['chart'],1:['chart','horizon'],2:['column','chart','light'],3:['light','surface','chart'],4:['chart','column','chase'],
- 7:['chart','recon'],8:['van','passage','chart'],9:['opening2','rise'],12:['passage','profile'],
- 15:['column','profile'],16:['opening','salvo','column','passage'],17:['reverse','profile','van'],
- 19:['gunnery','profile'],22:['attack','recon'],23:['reverse','column'],25:['recon','chase'],27:['rise','overhead','chase'],
- 30:['overhead','reverse'],31:['passage','profile'],33:['reverse','horizon'],
- 36:['chart','column','rise'],38:['column','chart','rise'],39:['recon','rise'],41:['opening2','profile'],
- 42:['gunnery','column'],44:['rise','chart','column'],47:['reverse','hit'],48:['overhead','column','chart'],
- 52:['rise','chart','overhead'],53:['attack','surface'],54:['column','chart'],55:['profile','horizon'],
- 56:['twilight','column'],57:['twilight','surface','escape'],58:['light','twilight','salvo'],59:['twilight','escape'],
- 60:['chart','light'],64:['loss','wideLoss','light'],68:['horizon','light','reverse'],70:['profile','horizon'],
- 72:['wideLoss','loss'],74:['rise','chart','profile'],75:['chart','horizon'],79:['closing','escape'],80:['closing']
+ [-22800]:['chart'],[-18000]:['chart','horizon'],[-5400]:['column','chart','light'],3600:['light','surface','chart'],9000:['chart','column','chase'],
+ 50400:['chart','recon'],51600:['van','passage','chart'],52080:['opening2','rise'],54480:['passage','profile'],
+ 56700:['column','profile'],56880:['opening','salvo','column','passage'],57120:['reverse','profile','van'],
+ 57600:['gunnery','profile'],58500:['attack','recon'],58860:['reverse','column'],59400:['recon','chase'],60000:['rise','overhead','chase'],
+ 60900:['overhead','reverse'],61020:['passage','profile'],62400:['reverse','horizon'],
+ 64800:['chart','column','rise'],65700:['column','chart','rise'],65940:['recon','rise'],66240:['opening2','profile'],
+ 66540:['gunnery','column'],66780:['rise','chart','column'],68040:['reverse','hit'],68100:['overhead','column','chart'],
+ 69420:['rise','chart','overhead'],69600:['attack','surface'],69780:['column','chart'],70500:['profile','horizon'],
+ 71700:['twilight','column'],72420:['twilight','surface','escape'],73140:['light','twilight','salvo'],74100:['twilight','escape'],
+ 75600:['chart','light'],80580:['loss','wideLoss','light'],86400:['horizon','light','reverse'],92700:['profile','horizon'],
+ 94200:['wideLoss','loss'],95940:['rise','chart','profile'],99000:['chart','horizon'],122400:['closing','escape'],129600:['closing']
 }
 export const opening=56884.245
 export const viewOptions=[

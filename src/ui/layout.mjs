@@ -5,7 +5,7 @@ import {commanders,orders}from '../../data/commands.mjs'
 import {layerTypes}from './chart.mjs'
 import {days,dateString,gmt,positionText,compass,clamp,pad,lastWhere}from '../sim/geo.mjs'
 import {titleOf,nativeName,roles}from '../sim/campaign.mjs'
-const navItem=(id,key,label)=>`<button type="button" data-act="${id}" id="nav-${id}">${ic(key,18)}<span>${label}</span></button>`
+const navItem=(id,key,label)=>`<button type="button" data-act="${id}" id="nav-${id}" aria-label="${label}" title="${label}">${ic(key,18)}<span>${label}</span></button>`
 export function shell(){
  $('exhibit').innerHTML=`<header>
  <button class="wordmark" data-act="home" title="返回开场镜头" aria-label="日德兰海战，返回开场镜头"><img src="./crest.svg" alt=""><span><b>日德兰海战</b><small>Battle of Jutland</small></span></button>
@@ -106,14 +106,14 @@ export function information(app,subject,shot){
    $('headline').textContent=name
    $('headline').classList.toggle('long',name.length>6)
    $('copy').textContent=command?command.latest.content:e.detail
-   $('notes').querySelector('span').textContent=command?'情报记录':e.id===80?'战役总结':'事件详解'
+   $('notes').querySelector('span').textContent=command?'情报记录':e.chapter===15?'战役总结':'事件详解'
    $('subtitle').textContent=commentary==='subtitle'&&!command?e.detail:''
    $('narrative').hidden=commentary!=='panel'&&!command
    $('subtitle').hidden=commentary!=='subtitle'||!!command
    app.audio.setScript(command?command.latest.content:e.detail)
  }
  if(subject.id!==app.lastSubject){
-   app.lastSubject=subject.id
+   app.lastSubject=subject.id;app.position=null
    $('subject').innerHTML=`${profile(subject.plan)}<span class="spine"></span>
     <span class="designation"><b>${flag(subject.fleet)}${esc(titleOf(subject))} <em>${esc(nativeName(subject))}</em></b>
     <span>${esc(subject.spec.cn)}级${roles[subject.spec.type]}<i></i><span id="shipSpeed"></span></span></span>${ic('ChevronRight',17)}`
@@ -122,8 +122,8 @@ export function information(app,subject,shot){
  const d=app.mapping?0:Math.atan2(shot.look.x-shot.position.x,shot.position.z-shot.look.z)
  const heading=dir(d)
  $('dial').setAttribute('transform','rotate('+(-d*180/Math.PI).toFixed(2)+')')
- if(heading!==app.hdg){$('azimuth').textContent=app.mapping?'真北 ↑':heading;app.hdg=heading}
- const val=q.lost?'已沉没':q.sinking?'正在沉没':q.speed.toFixed(1)+' 节'+'　'+dir(q.bearing)
+ if(heading!==app.hdg||app.prevMap!==app.mapping){app.prevMap=app.mapping;$('azimuth').textContent=app.mapping?'真北 ↑':heading;app.hdg=heading}
+ const val=q.adrift?'已弃舰':q.lost?'已沉没':q.sinking?'正在沉没':q.speed.toFixed(1)+' 节'+'　'+dir(q.bearing)
  if(val!==app.position){app.position=val;$('shipSpeed').textContent=val}
  const windNames='北 东北 东 东南 南 西南 西 西北'.split(' ')
  const met=ic(periods[w.period],15)+w.period+'<i></i>'+ic('Wind',15)+windNames[Math.round(compass(w.wind)/45)%8]+'风 '+w.windSpeed.toFixed(1)+' m/s'
@@ -169,7 +169,7 @@ export function settings(app){
  <h4>中文解说</h4>
  <div class="options">${[['panel','解说面板'],['subtitle','底部字幕'],['off','关闭']].map(([k,t])=>choose('comment',t,k,app.commentary===k)).join('')}</div>
  <h4>画面与播放</h4>
- <div class="switches">${[['stats','显示渲染统计'],['captions','标示事件时间'],['slow','关键损失自动慢放']].map(([k,t])=>choose('switch',t+'<i></i>',k,app[k])).join('')}</div>
+ <div class="switches">${[['stats','显示渲染统计'],['captions','标示事件时间'],['slow','手动倍率下慢放沉没过程']].map(([k,t])=>choose('switch',t+'<i></i>',k,app[k])).join('')}</div>
  ${idButton('clean',ic('EyeOff',16)+' 纯净观赏　H','','linkButton')}
  `
 }
@@ -192,7 +192,7 @@ export function dateMenu(app){
 export function chapterMenu(app){
  const {db,now}=app.sim
  const i=app.browseChapter??now.chapter
- return `<h3>战役章节<small>16 章 · 81 个时点</small>${idButton('begin',ic('CirclePlay',16)+' 从序章播放')}</h3>
+ return `<h3>战役章节<small>${db.chapters.length} 章 · ${db.chron.length} 个时点</small>${idButton('begin',ic('CirclePlay',16)+' 从序章播放')}</h3>
  <div class="contents">
  <div class="chapterList">${db.chapters.map(c=>`<button data-act="chapter" data-key="${c.id}" class="${i===c.id?'active':''}"><small>${chapterNo(c.id)}</small>${c.title}${ic('ChevronRight',14)}</button>`).join('')}</div>
  <div class="eventsList"><small>${days(db.chapters[i].time)}　${gmt(db.chapters[i].time,false)} GMT</small><h2>${db.chapters[i].title}</h2><p>${db.chapters[i].summary}</p>

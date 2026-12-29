@@ -82,8 +82,9 @@
 22:16|22:23|stettin|southampton||C G34|混战
 23:30|23:36|westfalen|tipperary||C DD H15|德国前卫与英第 4 区舰队
 23:30|23:34|tipperary|westfalen||C DD G35|近距离反击
-23:32|23:36|nassau|spitfire||C DD G35|近距离擦撞
-23:42|23:47|spitfire|rostock||C DD G35|个舰对应推演
+23:31|23:37|nassau|spitfire||C DD G35|照射、命中与近距离炮口气浪
+23:30|23:32|spitfire|rostock||C DD G35|驱逐舰群火力分配推演
+23:38|23:41|westfalen|broke||C DD G35|第二批驱逐舰接敌，目标归属推演
 23:55|00:00|westfalen|fortune||C DD G35|英驱逐舰群遭集中射击
 00:04|00:09|thuringen|blackprince||C S G35|装甲巡洋舰闯入战列线
 00:05|00:09|ostfriesland|blackprince||C S G35|集中射击
