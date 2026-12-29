@@ -20,4 +20,4 @@ if __name__=='__main__':
             if hasattr(e,'code') and e.code==429:
                 print('Requested pause',e.headers.get('Retry-After'),flush=True)
                 break
-        time.sleep(49)
+        time.sleep(135)

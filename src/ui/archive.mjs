@@ -1,0 +1,320 @@
+import {$,ic,esc,idButton,flag,dir,outLink,profile,chapterNo}from './shared.mjs'
+import {days,gmt,positionText,range,compass}from '../sim/geo.mjs'
+import {nations,roles,nativeName,titleOf}from '../sim/campaign.mjs'
+import {Stand}from '../scene/stand.mjs'
+import {historyFor}from '../../data/roles.mjs'
+
+function fold(str){
+ return str.normalize('NFD').replace(/[\u0300-\u036f·.,\s“”'’\-－]/g,'').replaceAll('ß','ss').toLowerCase()
+}
+function duration(u){
+ const m=Math.floor(u/60)
+ return (m>=60?Math.floor(m/60)+' 小时 ':'')+(m%60?m%60+' 分钟':'')
+}
+function refList(db,keys){
+ return '<div class="cites">'+[...new Set(keys)].map(k=>{
+    const row=db.sources[k]
+    if(!row)throw Error('Invalid source '+k)
+    const [author,title,url,desc]=row
+    return `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer"><small>${k}</small><span><b>${esc(title)}</b><em>${esc(author)}</em><p>${esc(desc)}</p></span>${ic('ArrowUpRight',16)}</a>`
+ }).join('')+'</div>'
+}
+function cells(list){
+ return `<dl class="facts">${list.map(([label,value])=>`<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl>`
+}
+const groupClass=s=>esc(s.spec.cn)+'级'+roles[s.spec.type]
+const chapterTag=t=>`<time>${days(t)}　${gmt(t,false)} GMT</time>`
+const eventButton=(e,name=e.title)=>idButton('event','<time>'+gmt(e.time,false)+'</time> '+esc(name)+ic('ChevronRight',15),e.id,'jump')
+const jumpAt=(t,name,s)=>idButton('locate','<time>'+gmt(t,false)+'</time> '+esc(name)+ic('Crosshair',15),s.id+'|'+t,'jump')
+const citeKeys=(s,sim,chosen)=>{
+ const keys=new Set(['C',s.fleet==='GB'?'D':'S','B','O'])
+ if(['BC','BB','PD'].includes(s.spec.type))keys.add(s.fleet==='GB'?'T':'K')
+ if(s.fleet==='DE')keys.add(s.plan.large?'GN':'GA')
+ for(const k of chosen.split(' '))keys.add(k)
+ for(const a of s.damage.concat(s.windows))for(const k of a.refs)keys.add(k)
+ return [...keys]
+}
+export class Archive{
+ constructor(app){
+   this.app=app;this.sim=app.sim;this.db=app.sim.db
+   this.type='';this.stack=[];this.filter={fleet:'all',type:'all',q:'',unit:'all',outcome:'all'}
+   this.panel=$('sheet')
+   this.searchIndex=new Map(this.sim.ships.map(s=>[s.id,fold([nativeName(s),titleOf(s),s.class,s.spec.cn,s.formation.title,s.formation.command,s.captain,roles[s.spec.type],s.unit,s.id].join(' '))]))
+   this.panel.addEventListener('input',e=>{
+      const n=e.target,field=n.dataset.filter
+      if(field){
+        this.filter[field]=n.value
+        if(field==='fleet'){this.filter.unit='all';$('filterUnit').value='all'}
+        this.populate()
+      }
+   })
+ }
+ frame(title,subtitle,inner,mode='side',kind=''){
+   const box=this.panel
+   box.className=mode
+   box.hidden=false;box.setAttribute('aria-labelledby','sheetTitle')
+   box.innerHTML=`<div class="paper ${kind}" role="document"><div class="sheetTop">
+   ${this.stack.length?`<button class="ib" data-act="backSheet" title="返回上一页" aria-label="返回上一页">${ic('ArrowLeft',21)}</button>`:''}
+   <div><h2 id="sheetTitle">${title}</h2><small>${subtitle}</small></div>
+   <button id="dismiss" class="ib" data-act="close" aria-label="关闭面板" title="关闭（Esc）">${ic('X',21)}</button>
+   </div>${inner}</div>`
+   $('dismiss').focus({preventScroll:true})
+ }
+ get scroll(){return this.panel.querySelector('.inside,.roster,.rightText')}
+ show(type,id,fromBack=false){
+    const before=!!this.type
+    if(!before){
+       this.lastActive=document.activeElement
+       this.restore=this.app.running
+       this.app.play(false)
+       this.app.popup('');this.app.hideHover()
+       this.app.director.keys.clear()
+    }else if(!fromBack){
+       if(type!==this.type||id!==this.id)this.stack.push({type:this.type,id:this.id,y:this.scroll?.scrollTop||0})
+    }
+    this.stand?.hide()
+    this.type=type;this.id=id
+    if(type==='archive')this.list()
+    else if(type==='subject')this.inspect(this.sim.byId[id])
+    else if(type==='notes')this.notes()
+    else if(type==='command')this.intelligence()
+    else if(type==='history')this.history(id||'method')
+    else if(type==='photo')this.photo(this.sim.byId[id])
+    else if(type==='guide')this.guide()
+    else throw Error('Unknown sheet '+type)
+ }
+ close(play=this.restore){
+    if(!this.type)return
+    this.stand?.hide()
+    this.panel.hidden=true;this.panel.replaceChildren()
+    this.type=null;this.id=null;this.stack=[]
+    this.lastActive?.focus?.({preventScroll:true})
+    this.app.play(play)
+ }
+ back(){
+    const entry=this.stack.pop()
+    if(!entry)return this.close()
+    this.show(entry.type,entry.id,true)
+    if(this.scroll)this.scroll.scrollTop=entry.y
+ }
+ list(){
+   const {q,fleet,type,unit,outcome}=this.filter
+   const pick=(id,v,items,label)=>`<select aria-label="${label}" id="filter${id[0].toUpperCase()+id.slice(1)}" data-filter="${id}"><option value="all">${label}</option>${Object.entries(items).map(([k,t])=>`<option value="${k}" ${v===k?'selected':''}>${esc(t)}</option>`).join('')}</select>`
+   this.frame('舰艇档案','Fleet register　/　250 vessels',`<div class="filters">
+     <label>${ic('Search',17)}<input type="search" placeholder="舰名、舰级、舰长或编队" data-filter="q" autocomplete="off" spellcheck="false" value="${esc(q)}" aria-label="搜索舰艇"></label>
+     ${pick('fleet',fleet,nations,'两国舰队')}${pick('type',type,roles,'所有舰种')}
+     ${pick('unit',unit,Object.fromEntries(Object.values(this.db.units).map(a=>[a.unit,(a.fleet==='GB'?'英 · ':'德 · ')+a.title])),'全部编队')}
+     ${pick('outcome',outcome,{lost:'本役损失',survive:'本役幸存',photo:'有本舰影像'},'筛选记录')}
+     ${idButton('resetFilter','重置')}
+   </div>
+   <div class="tableHead"><strong id="count"></strong><span>舰名与原文</span><span>舰级与舰种</span><span>编队</span><span>当前状态</span><span></span></div>
+   <div class="roster" aria-label="舰艇清单"></div>
+   <div class="sheetBottom"><span>${chapterTag(this.sim.time)} · 已暂停</span><span>英方 151 艘　/　德方 99 艘</span></div>`,'full','catalogue')
+   this.populate()
+ }
+ populate(){
+    const {fleet,type,unit,q,outcome}=this.filter
+    const hits=this.sim.ships.filter(s=>{
+       return (fleet==='all'||s.fleet===fleet)&&(type==='all'||s.spec.type===type)&&(unit==='all'||s.unit===unit)&&
+          (outcome==='all'||(outcome==='photo'?!!s.photo:outcome==='lost'?!!s.loss:!s.loss))&&
+          (!q||q.trim().split(/\s+/).every(k=>this.searchIndex.get(s.id).includes(fold(k))))
+    })
+    $('count').textContent=hits.length+' 艘'
+    const list=this.panel.querySelector('.roster')
+    list.innerHTML=hits.map(s=>`<button data-act="inspect" data-key="${s.id}" class="vesselRow">
+      ${flag(s.fleet)}<span><b>${esc(titleOf(s))}</b> <em>${esc(nativeName(s))}</em></span><span>${groupClass(s)}</span><span>${esc(s.formation.title)}</span>
+      <span class="condition ${s.state.lost?'sunk':s.state.damage?'hurt':''}">${s.state.lost?'已沉没':s.state.sinking?'正在沉没':s.state.damage?'有战损':this.sim.status(s)}</span>
+      ${ic('ChevronRight',15)}</button>`).join('')||`<div class="empty">未找到对应舰艇。${idButton('resetFilter','清除筛选','','linkButton')}</div>`
+    list.scrollTop=0
+ }
+ clear(){
+    this.filter={fleet:'all',type:'all',unit:'all',outcome:'all',q:''};this.list()
+ }
+ relate(s){
+    if(s.photo)return s
+    return this.sim.ships.find(x=>x.class===s.class&&x.photo)
+ }
+ figure(s,big=false){
+    const f=this.relate(s)
+    if(!f)return `<div class="noPhoto">本舰及同级舰暂无经核对的可用图像。${s.reference?outLink(s.reference,'查阅单舰资料'):outLink(this.db.sources.B[2],'查阅舰艇名录')}</div>`
+    const p=f.photo
+    const caption=(f===s?'本舰':'同级参考 · '+titleOf(f))+' · '+p.type
+    const image=`<img src="./history/${p.path}" alt="${esc(caption)}" width="${p.width}" height="${p.height}">`
+    return `<figure>${big?image:idButton('photo',image+ic('Expand',18),s.id,'zoomPhoto')}
+      <figcaption><b>${esc(caption)}</b>　${esc(p.date)}<p>${esc(p.note)}</p>
+      <small>${outLink(p.src,p.title)}　${esc(p.author)} · ${outLink(p.url,p.licence)}</small></figcaption></figure>`
+ }
+ photo(s){
+   this.frame(titleOf(s)+' · 馆藏参考',nativeName(s),`<div class="inside">${this.figure(s,true)}</div>`,'full','bigPhoto')
+ }
+ inspect(s){
+   const [summary,refs,formation]=historyFor(s)
+   const cd=s.spec,q=s.state,now=this.sim.time
+   const parts=s.hits?.map((n,i)=>n==null?'':(i?'中小口径':'大口径')+' '+n+' 发').filter(Boolean).join(' · ')
+   const damage=s.damage.map(a=>jumpAt(a.time,a.desc,s)).join('')
+   const wins=s.windows.map(a=>jumpAt(a.start,'至 '+gmt(a.end,false)+'　'+titleOf(this.sim.byId[a.to])+(a.reportedKm?' · 约 '+a.reportedKm+' km':''),s)).join('')
+   const fish=this.sim.combat.torpedoes.filter(v=>v.from===s.id||v.to===s.id).map(v=>jumpAt(v.start,'雷击推演　'+titleOf(this.sim.byId[v.from])+' → '+titleOf(this.sim.byId[v.to]),s)).join('')
+   const related=this.db.chron.filter(e=>e.ship===s.id).map(e=>eventButton(e)).join('')
+   const pre=s.loss&&q.lost
+   this.frame(flag(s.fleet)+esc(titleOf(s)),nativeName(s)+'　/　'+groupClass(s),`<div class="shipGrid">
+   <div class="leftModel">
+     <div class="standButtons">
+       <small>${ic('Orbit',15)} 舰型复原</small>
+       ${[['three','三维'],['side','侧视'],['top','俯视']].map(([id,label])=>idButton('stand',label,id,id==='three'?'active':'')).join('')}
+     </div>
+     <div id="modelView" aria-label="独立三维模型"></div>
+     <div class="standInfo"><span>拖动旋转 · 滚轮缩放 · 右键平移 · 双击重置</span><span>${cd.length} m</span></div>
+     <div class="gallery">${this.figure(s)}</div>
+   </div>
+   <div class="rightText">
+    <section class="sailData">
+      <div class="sailTitle">${chapterTag(now)}<span>${q.lost?'沉没':q.sinking?'损失过程':q.damage?'战损':this.sim.status(s)}</span></div>
+      <div class="sailNums"><span>${dir(q.bearing)}<small>真航向</small></span><span>${q.speed.toFixed(1)}<small>节</small></span><span class="fix">${positionText(q.x,q.z)}<small>${q.lost?'最后位置':'位置'} · 推演</small></span></div>
+      ${q.damage?'<p>'+esc(this.sim.status(s))+'</p>':''}
+      ${q.target&&!this.app.command?`<p>射击记录指向 ${titleOf(q.target)}，复原距离约 ${(range(q,q.target.state)*.001).toFixed(1)} 千米。</p>`:''}
+      <div class="actionsSmall">${idButton('follow',ic('Crosshair',16)+(pre?'回到损失前':'跟随此舰'),s.id,'primary')}${idButton('findShip',ic('Map',16)+' 海图定位',s.id,'secondary')}</div>
+    </section>
+    <section>
+     <h3>战斗序列</h3>
+     ${cells([['所属',nations[s.fleet]],['编队',s.formation.title+(s.flag?' · 指挥舰':'')],['编队指挥',esc(s.formation.command)],['舰长',esc(s.captain)],[s.commission?'服役':'建成',s.commission||s.completed?(s.commission||s.completed)+' 年':'未核实']])}
+    </section>
+    <section><h3>技术诸元<small>舰级代表值</small></h3>
+     ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',cd.stacks+' 座']])}
+     <small>尺度按舰级归纳，设计、常备与实载状态存在差异。原图不足的细部为艺术性复原。</small>
+    </section>
+    <section><h3>${formation?'编队行动':'日德兰战历'}</h3><p>${summary}</p>
+      ${formation?'<small>此段只说明所在编队的任务，不能据此认定该舰单独参战的时刻和战果。</small>':''}
+      ${related}
+      <h3>本舰战损与结局</h3>
+      ${parts?'<p>战史附表所列中弹　'+parts+'</p>':''}
+      ${damage||(!parts?'<p>未录入确切中弹时点。</p>':'')}
+      <p>${s.loss?days(s.lossAt)+' '+gmt(s.lossAt,false)+' 前后损失。时点指事故、爆炸或弃舰的起点，没入海中的时长为推演。':'本役幸存。部分损伤未留下可据以定位的记录。'}</p>
+      ${wins?'<h3>交火时段选录</h3>'+wins:''}${fish?'<h3>雷击选录</h3>'+fish:''}
+    </section>
+    <section><h3>资料出处</h3>
+      ${s.reference?outLink(s.reference,'单舰索引 · '+nativeName(s)):''}
+      ${refList(this.db,citeKeys(s,this.sim,refs))}
+    </section>
+   </div></div>`,'full','detail')
+   if(this.app.sea){
+     try{
+        this.stand??=new Stand(this.app.maps)
+        this.stand.show($('modelView'),s)
+     }catch(err){
+        this.modelUnavailable(s)
+     }
+   }else this.modelUnavailable(s)
+ }
+ modelUnavailable(s){
+    $('modelView').innerHTML=profile(s.plan)
+    for(const b of this.panel.querySelectorAll('[data-act="stand"]'))b.disabled=true
+    this.panel.querySelector('.standInfo span').textContent='WebGL 2 不可用，仅显示舰型识别轮廓。'
+ }
+ view(mode){
+   this.stand?.view(mode)
+   for(const b of this.panel.querySelectorAll('[data-act="stand"]'))b.classList.toggle('active',b.dataset.key===mode)
+ }
+
+ notes(){
+   const sim=this.sim,c=sim.chapter,e=sim.now,next=sim.db.chron[e.id+1],s=sim.byId[e.ship]
+   const snap=sim.at(e.ship,e.time),other=s.windows.find(w=>e.time>=w.start&&e.time<w.end)
+   const rangeThen=other?range(snap,sim.at(other.to,e.time)):0
+   const when=(e.approx?'约 ':'')+days(e.time)+' '+gmt(e.time,false)+' GMT'
+   this.frame(e.title,chapterNo(c.id)+'　/　'+c.title,`<div class="inside">
+    <div class="ticker">${ic('Clock3',15)} ${when}${next?'　 ·　下个时点前 '+duration(next.time-e.time):''}</div>
+    <section><p class="lead">${e.detail}</p></section>
+    <section><h3>当时的局势</h3><p>${c.summary}</p>
+    ${idButton('inspect',flag(s.fleet)+titleOf(s)+'　'+nativeName(s)+ic('ChevronRight',14),s.id,'shipLink')}
+    <p class="muted">${titleOf(s)}在这一时点的复原位置<br><span class="mono">${positionText(snap.x,snap.z)}　${dir(snap.bearing)}　${snap.speed.toFixed(1)} kn</span></p>
+    ${other?`<p>射击时段指向${titleOf(sim.byId[other.to])}，复原距离约 ${(rangeThen/1000).toFixed(1)} 千米。${other.reportedKm?'资料所列约 '+other.reportedKm+' 千米。':''}${esc(other.note)}</p>`:''}
+    <div class="actionsSmall">${idButton('event',ic('RotateCcw',15)+' 回到时点',e.id,'secondary')}${idButton('mode',ic('Map',15)+' 从海图观察','tactical','secondary')}</div></section>
+    <section><h3>史料与校勘</h3><p>${e.note}</p>
+      <small>事件以史料为据。单舰瞬时位置、命令执行过程和逐次齐射为合理推演，烟焰及舱室损伤外观为艺术性复原。</small>${refList(this.db,e.refs)}</section>
+    <section><h3>本章时点</h3>${sim.db.chron.filter(v=>v.chapter===c.id).map(v=>eventButton(v)).join('')}</section>
+    ${e.id===80?idButton('history','查看损失与战果　→','losses','primary'):''}
+   </div>`)
+ }
+ intelligence(){
+   const cmd=this.app.command
+   const keys=new Set(['SIG','SG31'])
+   const log=cmd.history.slice().reverse().map(row=>{
+     row.refs.forEach(k=>keys.add(k))
+     return `<article class="intel">${chapterTag(row.t)}<h4>${row.origin}</h4><p>${row.content}</p>
+      <small>${row.signals.length?'信号 '+row.signals.join('、')+'　':''}${row.refs.join(' · ')}</small></article>`
+   }).join('')
+   this.frame(cmd.name+' · 情报记录',cmd.role+'　/　'+nativeName(cmd.s),`<div class="inside">
+    <section><p>只列当前时刻以前的代表性消息与命令。均为转述，接报分钟不明时，按战史选定展示时点。</p>
+    <small>本方舰艇采用战后推演的完整位置。敌情取目击时的复原位置，在两千米网格上取整后冻结，以虚线圈示意不确定范围。圈的扩大和消失为教学处理，不能当作误差统计。</small></section>
+    <section>${log}</section><section><h3>资料出处</h3>${refList(this.db,keys)}</section>
+    </div>`)
+ }
+ history(key){
+   const items={method:'考证说明',losses:'损失与战果',sources:'资料目录',data:'数据下载'}
+   let body=''
+   if(key==='method')body=`<section>
+     <h3>从战报到海图</h3>
+     <p>1916 年 5 月 31 日，两支舰队接近时，没有一个人能看到全局。战报中的目击、发报、接收和执行，可能相隔数分钟，甚至数小时。</p>
+     <p>本展以英方官方战史和战报为骨架，参照德方海战史图、两国指挥官的记述、馆藏档案与现代海床调查。每一条事件解说均列有依据和校勘说明。</p>
+     ${idButton('notes',ic('ScrollText',16)+' 当前事件的依据　→','','linkButton')}
+   </section>
+   <section><h3>如何判断可信程度</h3>
+    <h4>史料确认</h4><p>参战编制、重要命令、关键遭遇以及舰艇损失。事件虽有记录，若时刻、归因或对应舰只存在争议，仍在事件页单独说明。</p>
+    <h4>合理推演</h4><p>将航迹图与战报提供的方位、距离、时刻、航速及队形拟合到同一海面。位置读数是模型输出。每轮齐射、雷迹、观测半径、局部风向和未留下记录的舰间空隙都不能当成实测。</p>
+    <h4>艺术性复原</h4><p>舰桥细部、部分艇载设施、涂装旧化、天空云形、烟尘、火焰与破裂的视觉过程。场景音与音乐为后期制作。舰艇档案注明了图像年代与同级舰代用情况。</p>
+   </section>
+   <section><h3>时间、方向与距离</h3>
+    <p>全展用格林尼治平时。英方战时报时按各文献说明换算。格罗斯战图通常为中欧标准时，减一小时。舍尔英文回忆录战斗段落多按德国夏令时，减两小时。德方信号表与回忆录需分开读。</p>
+    <p>以北纬 57°、东经 6° 为投影原点，采用中纬度近似，方位从真北顺时针量取。1 海里为 1,852 米，1 节为每小时 1 海里，码乘 0.9144 得米。本图用于历史教学，不可用于导航。</p>
+    <p>图上标尺按事件密度分段。导览改变播放速度，不会改变两舰间距或把多个舰队拉到同一海域。态势图上的图标和文字可放大。</p>
+   </section>
+   <section><h3>三个容易读错的时刻</h3>
+   <h4>不倦号的两次爆炸</h4><p>战史与各舰钟表有几分钟差异。本展采用约 16 时 02 分，参考后来的水下考古区分舰艉破坏和前部爆炸。残骸位置不等同于爆炸时的水面舰位。</p>
+   ${eventButton(this.db.chron[20])}
+   <h4>迟到的方位报告</h4><p>信号 627 在索引里列于 18 时 01 分，铁公爵号注明 14 分收到。若从 01 分就给杰利科显示这一情报，会掩盖他下令展开时的困难。</p>
+   ${eventButton(this.db.chron[37])}
+   <h4>波美拉尼亚号的最后一刻</h4><p>当时的钟时、后来的纪念时间表和驱逐舰战斗记录并不完全相同。展览取 6 月 1 日约 02 时 10 分。确定是鱼雷造成损失，发射艇身份保留争议。</p>
+   ${eventButton(this.db.chron[72])}
+   </section>
+   <section><h3>主要依据</h3>${refList(this.db,['C','D','S','J','G','H','A','DD','SG31'])}</section>`
+   if(key==='losses')body=`<section><h3>二十五艘军舰，八千六百四十五人</h3>
+     <p>两军宣布的战果和当夜各舰自行估计的数字出入很大。这里列出确认的舰艇损失。人员统计采用德国联邦国防军军事史与社会科学中心列出的阵亡数，因计入伤重后亡人员等口径不同，另有不同统计。</p>
+     <div class="lossTable"><div><span></span><span>参战舰艇</span><span>损失舰艇</span><span>阵亡人数</span></div>
+     <div><b>${flag('GB')}英</b><span>151</span><span>14</span><span>6,094</span></div>
+     <div><b>${flag('DE')}德</b><span>99</span><span>11</span><span>2,551</span></div></div></section>
+     <section><h3>战术和战略的两种尺度</h3>
+     <p>英军失去了三艘战列巡洋舰。爆炸之所以致命，与炮塔防护、弹药输送和阻断传火的措施有关。海底调查也提醒我们，不能把三艘舰的毁坏过程想成完全一样。</p>
+     <p>德国造成了更大损失，并在夜间撤走主力。舍尔没有消灭英国舰队中足以改变力量对比的部分。大舰队仍能封锁北海出口，德国也没有因此获得海上通道。</p>
+     <p>若以损失交换看，德国占优。若从打破封锁的目的看，英国保住了战略地位。杰利科该不该冒险追击、英方如何处理截报，仍是理解这场海战的关键争论。</p></section>
+     <section><h3>损失记录<small>近似时间 · GMT</small></h3>
+     ${this.db.damage.filter(v=>v.kind==='lost').map(v=>{
+       const s=this.sim.byId[v.ship]
+       return idButton('inspect',flag(s.fleet)+'<time>'+gmt(v.time,false)+'</time>'+esc(titleOf(s))+'<small>'+roles[s.spec.type]+'</small>'+ic('ChevronRight',15),s.id,'jump')
+     }).join('')}</section>
+     <section>${refList(this.db,['Z','I','R','C','S','A','DH'])}</section>`
+   if(key==='sources')body=`<section><p>共收录 ${Object.keys(this.db.sources).length} 项出版物、馆藏、航迹图及索引。单舰历史影像的提供者、来源和许可另见舰艇档案。外部文献需联网，部分为大幅地图或整册扫描件。</p>
+     <label class="findReference">${ic('Search',16)}<input type="search" placeholder="检索档号、书名、馆藏或作者" aria-label="检索史料" id="queryRefs"></label>
+     ${refList(this.db,Object.keys(this.db.sources))}</section>`
+   if(key==='data')body=`<section><h3>复原底稿</h3><p>资料使用统一舰艇代号，并按 GMT 时点关联。秒数从 1916 年 5 月 31 日零时起算，负值表示前一天，超过 86,400 秒进入次日。</p>
+    ${[['battle.json','舰艇、编制、事件和资料索引'],['photos.json','影像署名与出处'],['tracks.bin','压缩航迹数据 · 二进制'],['trajectory.csv','五分钟采样舰位 · CSV'],['coast.json','海岸线坐标'],['intelligence.json','指挥记录选录']].map(([file,title])=>`<a class="download" href="./data/${file}" download>${ic('ArrowDownToLine',18)}<span>${title}<small>${file}</small></span></a>`).join('')}
+   </section><section><h3>使用边界</h3><p>复原轨迹不具备实测精度。请在导出图表旁注明推演性质，并核对相应战报与海图。历史照片与馆藏资料各有权利声明，不因列入索引而统一改变。</p></section>`
+   this.frame('史料考证','Archive　/　Sources & methods',`<div class="subnav">${Object.entries(items).map(([k,label])=>idButton('historyTab',label,k,k===key?'active':'')).join('')}</div><div class="inside">${body}</div>`,'side','evidence')
+   if(key==='sources')$('queryRefs').oninput=e=>{
+      for(const a of this.panel.querySelectorAll('.cites a'))a.hidden=!fold(a.textContent).includes(fold(e.target.value))
+   }
+ }
+ guide(){
+   const keys=[
+     ['空格','播放或暂停'],['←　→','前后移动 15 秒，按住 Shift 移动 5 分钟'],['[　]','上一个或下一个历史时点'],
+     ['Home','回到序章'],['D','恢复电影导演'],['V','选择视角'],['T','切换战术海图和三维战场'],['L','选择战术图层'],
+     ['I','查看当前舰艇'],['C','章节和事件'],['M','开启或关闭声音'],['H','隐藏或显示界面'],['F','切换全屏'],['Esc','退出面板、菜单或纯净观赏']
+   ]
+   this.frame('观展指南','Viewing guide',`<div class="inside">
+    <section><p class="lead">初次进入时，战场停在两列战列巡洋舰开始交火的一刻。选择「从序章播放」可从战前部署开始。</p>
+      ${idButton('begin',ic('CirclePlay',17)+' 从序章播放 · 约 '+Math.round(this.app.director.tour.duration/60)+' 分钟','','primary')}</section>
+    <section><h3>控制镜头</h3><p>拖动旋转，滚轮或双指缩放。拖动电影画面即接管镜头。自由观察时，按住右键拖动或使用 W A S D 平移，Q E 上下移动，Shift 加速。回到导演模式按 D。</p>
+    <p>点击舰艇或海图标记查看详细资料。海图可拖动和缩放，用定位键重新跟随焦点。指挥官模式以虚线区域显示有限的敌情报告。</p></section>
+    <section><h3>快捷键</h3><dl class="shortcuts">${keys.map(([k,desc])=>`<div><dt><kbd>${k}</kbd></dt><dd>${desc}</dd></div>`).join('')}</dl></section>
+    <section><h3>播放与声音</h3><p>「导览」随事件自动变速。选择 1× 可按实时时间观察，关闭「关键损失自动慢放」可保持恒定速度。点击时钟可以输入日期与秒数。设备朗读需要系统安装普通话声音。</p></section>
+   </div>`)
+ }
+}

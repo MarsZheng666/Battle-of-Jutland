@@ -16,3 +16,4 @@ output/playwright/lab*
 output/playwright/test-*
 output/playwright/.session/
 *.zip
+output/releases/

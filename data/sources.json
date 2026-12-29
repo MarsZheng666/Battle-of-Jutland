@@ -220,5 +220,29 @@
     "狮级战列巡洋舰 · 建造与火控",
     "https://dreadnoughtproject.org/tfs/index.php/Lion_Class_Battlecruiser_%281910%29",
     "涉及同级及近似舰型炮塔测距仪配置差异。"
+  ],
+  "SIG": [
+    "日德兰海战百年纪念项目",
+    "英德信号索引 · 5 月 30 日至 6 月 1 日",
+    "https://www.jutland1916.com/signals/",
+    "以信号编号定位。索引时间不一定是接收时刻，个别录文、坐标和日期有误，须对照战报。"
+  ],
+  "SG31": [
+    "日德兰海战百年纪念项目",
+    "5 月 31 日信号数据 · 1,371 条",
+    "https://www.jutland1916.com/signals_timeline/signals_json_final_1916-05-31.json",
+    "信号表中的德舰接收时刻按中欧标准时换算。可在原始数据内搜索 Signal 加编号。"
+  ],
+  "FLB": [
+    "皇家格林尼治博物馆",
+    "无常号于日德兰海战使用的白船旗",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-717",
+    "英国海军白船旗实物。"
+  ],
+  "FLD": [
+    "皇家格林尼治博物馆",
+    "德意志帝国海军旗 · 1903–1921",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-565",
+    "实物所见鹰徽和军旗图样，三维远景旗面采用简绘。"
   ]
 }

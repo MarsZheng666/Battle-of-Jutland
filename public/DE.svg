@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 90">
+ <path fill="#f6f4eb" d="M0 0h150v90H0z"/>
+ <path fill="#171819" d="M0 0h44v12H0z"/>
+ <path fill="#b53137" d="M0 24h44v12H0z"/>
+ <g transform="translate(22 18) scale(.87)" fill="#161818" stroke="#faf9f1" stroke-width="1.8">
+  <path d="M-11-17H11Q5-8 5-5Q8-5 17-11V11Q8 5 5 5Q5 8 11 17H-11Q-5 8-5 5Q-8 5-17 11V-11Q-8-5-5-5Q-5-8-11-17Z"/>
+ </g>
+ <path stroke="#161819" stroke-width="18" d="M53 0v90M0 45h150"/><path stroke="white" stroke-width="12" d="M53 0v90M0 45h150"/>
+ <path stroke="#161819" stroke-width="8" d="M53 0v90M0 45h150"/>
+ <circle fill="#fffefb" cx="53" cy="45" r="18" stroke="#181819" stroke-width="2.7"/>
+ <g transform="translate(53 45)" fill="#161819">
+  <path d="M-1-4L-5-11L0-11L3-5L4 6L0 10L-4 6L-3-5Z"/>
+  <path id="wing" d="M2-3L10-10L14-8L10-8L15-4L11-5L15 0L11-2L13 4L9 1L10 6L6 2L7 8L2 3Z"/>
+  <use href="#wing" transform="scale(-1 1)"/>
+  <path d="M0 6L5 14L0 12L-5 14Z"/>
+  <path stroke="#996825" stroke-width="1.5" d="M-4 -13h5M-4 6L-9 9M4 6L9 9"/>
+ </g>
+</svg>
