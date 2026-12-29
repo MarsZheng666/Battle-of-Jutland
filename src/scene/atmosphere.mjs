@@ -1,0 +1,137 @@
+import * as T from 'three'
+import {DEG,TAU,clamp,mix} from '../sim/geo.mjs'
+import {waves}from '../sim/weather.mjs'
+export const uniform=value=>({value})
+export async function loadTextures(progress=()=>{}){
+ const manager=new T.LoadingManager(),loader=new T.TextureLoader(manager),textures={}
+ manager.onProgress=(_,a,b)=>progress(a/b)
+ const names={sky:'dusk.webp',morning:'morning.webp',cloud:'cloud.webp',hull:'hull.webp',deck:'deck.webp',ironN:'iron-normal.webp',deckN:'deck-normal.webp',waves:'breakers.png',noise:'turbulence.webp'}
+ await Promise.all(Object.entries(names).map(async([key,file])=>{
+   const t=await loader.loadAsync('./textures/'+file)
+   t.wrapS=T.RepeatWrapping
+   t.wrapT=['sky','morning','cloud'].includes(key)?T.ClampToEdgeWrapping:T.RepeatWrapping
+   if(key==='deck'||key==='hull'||key==='waves')t.anisotropy=4
+   textures[key]=t
+ }))
+ return textures
+}
+export function common(textures){
+ const U={
+   uLight:1,uWarm:0,uTwilight:0,uTime:0,uHour:0,uDrift:0,uCover:0,uSwell:.75,uVis:15000,uWind:new T.Vector2(),
+   uOrigin:new T.Vector2(),uBasePhase:new T.Vector2(),uDirection:new T.Vector3(),uHor:0,
+   uAmbient:new T.Vector3(),uDaylight:new T.Vector3(),uDome:new T.Vector3(),uMist:new T.Vector3(),
+   uShock:[new T.Vector4(),new T.Vector4(),new T.Vector4(),new T.Vector4()],
+   uDetail:2,uMode:0,uShadows:0,uMapSize:1024,uMap:new T.Matrix4(),uShade:null,
+   uWave: Array.from({length:7},()=>new T.Vector4()),uShowroom:0,
+   uSky:textures.sky,uMorning:textures.morning,uCloud:textures.cloud,uNoise:textures.noise,uWater:textures.waves
+ }
+ return Object.fromEntries(Object.entries(U).map(([k,v])=>[k,uniform(v)]))
+}
+export function updateSky(U,w,base,level){
+ const {time:t,sun,light:l,warm:r,blueHour:b,windSpeed,flowX,flowZ}=w
+ U.uTime.value=t
+ U.uDrift.value=(t%1e7)*.000042
+ U.uHour.value=t/3600
+ U.uDetail.value=level
+ U.uOrigin.value.set(base.x,base.z)
+ U.uBasePhase.value.set(base.x%4096,base.z%4096)
+ U.uWind.value.set(flowX*windSpeed,flowZ*windSpeed)
+ U.uLight.value=l;U.uWarm.value=r;U.uTwilight.value=b;U.uSwell.value=w.swell
+ U.uCover.value=w.cloud;U.uVis.value=w.visibility
+ U.uHor.value=sun.azimuth/TAU
+ U.uDirection.value.set(sun.x,sun.y,sun.z)
+ U.uMist.value.set(.012+.079*b+.242*l+.088*r,.021+.102*b+.291*l-.008*r,.041+.13*b+.322*l-.063*r)
+ U.uDome.value.set(.007+.021*b+.082*l,.014+.049*b+.131*l,.027+.071*b+.201*l)
+ U.uAmbient.value.set(.066+.139*b+.389*l+.082*r,.108+.164*b+.421*l,.166+.209*b+.45*l)
+ U.uDaylight.value.set(.024+.806*l+.576*r,.031+.73*l+.343*r,.051+.637*l+.157*r)
+ for(let i=0;i<waves.length;i++){
+    const q=waves[i]
+    U.uWave.value[i].set(q.kx,q.kz,q.a*w.swell,(q.f+q.kx*base.x+q.kz*base.z-t*q.w)%TAU)
+ }
+}
+export const baseGLSL=/*glsl*/`
+ uniform float uTime, uHour,uDrift,uCover,uSwell,uLight,uWarm,uTwilight,uVis,uHor,uShowroom,uMode,uShadows,uDetail;
+ uniform vec2 uOrigin,uBasePhase,uWind;
+ uniform vec3 uDirection,uAmbient,uDaylight,uDome,uMist;
+ uniform vec4 uShock[4];
+ uniform sampler2D uNoise;
+ const float PI=3.14159265359;
+ float sat(float x){return clamp(x,0.,1.);}
+ float square(float x){return x*x;}
+ vec3 shoulder(vec3 c){vec3 x=max(c,vec3(0.));vec3 e=max(vec3(0.),x-.59);return min(x,vec3(.59))+.41*(1.-exp(-e*2.44));}
+ vec3 fogTone(vec3 v){
+   float against=smoothstep(.36,1.,dot(v,uDirection));
+   return uMist+vec3(1.,.775,.541)*against*(.096*uLight+.176*uWarm);
+ }
+ float air(float d,float h){
+   float q=d/max(uVis,1250.);
+   return 1.-exp(-q*(1.52+.46*exp(-max(h,0.)*.039))-.32*q*q);
+ }
+ vec3 flames(vec3 p){
+   float l=0.;
+   for(int i=0;i<4;i++){
+     vec4 f=uShock[i];vec3 d=f.xyz-p;
+     l+=f.w/(1.+dot(d,d)*.00144);
+   }
+   return vec3(1.,.326,.072)*l;
+ }
+`
+export const tone=/*glsl*/`
+ #include <colorspace_fragment>
+`
+export const skyFunctions=/*glsl*/`
+ uniform sampler2D uSky,uMorning,uCloud;
+ vec2 skyCoord(vec3 n){
+   float u=atan(n.x,-n.z)/(2.*PI)-uHor;
+   float v=asin(clamp(n.y,0.,1.))/(PI*.5);
+   return vec2(u,v);
+ }
+ vec3 skyDye(vec3 n,float lod){
+    vec2 uv=skyCoord(n);
+    float angle=uv.x;
+    float v=pow(uv.y,.815);
+    float sunrise=smoothstep(-.22,.36,uDirection.x);
+    float yaw=.003*sin(uDrift*6.)+sin(uDrift*.46)*.055;
+    float tu=angle+yaw;
+    vec3 cloud=texture2D(uSky,vec2(tu+.58,.095+.905*v),lod).rgb;
+    vec3 morning=texture2D(uMorning,vec2(tu+.005,.075+.925*v),lod).rgb;
+    vec3 overhead=texture2D(uCloud,vec2(tu+.724,.235+.765*v),lod).rgb;
+    vec3 tex=mix(cloud,morning,.224+.46*sunrise);
+    float value=dot(tex,vec3(.32,.53,.15));
+    float layer=dot(overhead,vec3(.3,.56,.14));
+    float mid=clamp((value-.54)*1.72+.27,.07,.97);
+    float bright=clamp((layer-.54)*1.7+.087,.02,.99);
+    float facing=max(0.,dot(n,normalize(uDirection+vec3(.0,.0001,0.))));
+    float direct=pow(facing,14.);
+    float zenith=pow(sat(n.y),.52);
+    vec3 haze=fogTone(n);
+    vec3 sky=mix(haze,uDome,sat(zenith*1.13));
+    float textureStrength=clamp(1.+(mid-.575)*2.34+(bright-.336)*.48,.198,2.46);
+    sky*=mix(vec3(textureStrength),tex*tex*2.5,.12);
+    sky+=vec3(.53,.528,.523)*smoothstep(.48,.91,mid)*(.12+.88*uLight);
+    sky+=vec3(1.,.848,.705)*direct*(.193+.372*mid)*uLight;
+    float nearSun=pow(facing,5.);
+    sky=mix(sky,sky*vec3(1.47,.885,.572)+vec3(.157,.07,.013)*nearSun,uWarm*.9);
+    sky+=vec3(1.,.608,.292)*uWarm*pow(facing,56.)*(.45+.59*mid);
+    sky+=vec3(1.,.815,.615)*smoothstep(.99956,.99999,facing)*smoothstep(.55,.74,mid)*uTwilight*.74;
+    sky=mix(sky,haze,(1.-smoothstep(-.026,.14,n.y))*.91);
+    return sky;
+ }
+`
+export function makeSky(U){
+ const geo=new T.SphereGeometry(62000,48,24)
+ const mat=new T.ShaderMaterial({uniforms:U,side:T.BackSide,depthTest:false,depthWrite:false,
+   vertexShader:`varying vec3 dir;void main(){dir=position;gl_Position=projectionMatrix*vec4(mat3(viewMatrix)*position,1.);gl_Position.z=gl_Position.w;}`,
+   fragmentShader:baseGLSL+skyFunctions+`
+   varying vec3 dir;
+   void main(){
+      vec3 d=normalize(dir);
+      vec3 sky=skyDye(d,0.);
+      float m=texture2D(uNoise,vec2(atan(d.x,-d.z)/3.14159+uDrift,d.y*3.4)).r;
+      sky+=uMist*(m-.51)*.23*(1.-smoothstep(0.,.19,d.y));
+      gl_FragColor=vec4(shoulder(sky),1.);
+      ${tone}
+   }`})
+ const sky=new T.Mesh(geo,mat);sky.frustumCulled=false;sky.renderOrder=-100
+ return sky
+}

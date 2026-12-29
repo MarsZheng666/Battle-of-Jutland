@@ -1,0 +1,6598 @@
+[
+  {
+    "id": "kinggeorgev",
+    "key": "kinggeorgev@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 48945,
+    "bytes": 3261366,
+    "beam": 27.2,
+    "geometricBeam": 28.32672119140625,
+    "length": 182.1,
+    "extents": [
+      -91.05000305175781,
+      91.05000305175781,
+      -8.699999809265137,
+      50.23258972167969
+    ]
+  },
+  {
+    "id": "kinggeorgev",
+    "key": "kinggeorgev@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18393,
+    "bytes": 1199526,
+    "beam": 27.2,
+    "geometricBeam": 28.3515625,
+    "length": 182.1,
+    "extents": [
+      -91.05000305175781,
+      91.05000305175781,
+      -8.699999809265137,
+      50.25349807739258
+    ]
+  },
+  {
+    "id": "kinggeorgev",
+    "key": "KGV@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1880,
+    "bytes": 133872,
+    "beam": 27.2,
+    "geometricBeam": 28.288000106811523,
+    "length": 182.1,
+    "extents": [
+      -91.05000305175781,
+      91.05000305175781,
+      -3.799999952316284,
+      50.20000076293945
+    ]
+  },
+  {
+    "id": "kinggeorgev",
+    "key": "KGV@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1211,
+    "bytes": 91026,
+    "beam": 27.2,
+    "geometricBeam": 26.79199981689453,
+    "length": 182.1,
+    "extents": [
+      -91.05000305175781,
+      91.05000305175781,
+      -2,
+      50.20000076293945
+    ]
+  },
+  {
+    "id": "ajax",
+    "key": "KGV@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 48944,
+    "bytes": 3261216,
+    "beam": 27.2,
+    "geometricBeam": 28.32672119140625,
+    "length": 182.1,
+    "extents": [
+      -91.05000305175781,
+      91.05000305175781,
+      -8.699999809265137,
+      50.23258972167969
+    ]
+  },
+  {
+    "id": "ajax",
+    "key": "KGV@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18393,
+    "bytes": 1199526,
+    "beam": 27.2,
+    "geometricBeam": 28.3515625,
+    "length": 182.1,
+    "extents": [
+      -91.05000305175781,
+      91.05000305175781,
+      -8.699999809265137,
+      50.25349807739258
+    ]
+  },
+  {
+    "id": "erin",
+    "key": "Erin@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 48356,
+    "bytes": 3225816,
+    "beam": 27.7,
+    "geometricBeam": 36.81086349487305,
+    "length": 170.5,
+    "extents": [
+      -85.25,
+      85.25,
+      -8.699999809265137,
+      50.142738342285156
+    ]
+  },
+  {
+    "id": "erin",
+    "key": "Erin@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18685,
+    "bytes": 1215678,
+    "beam": 27.7,
+    "geometricBeam": 36.57707595825195,
+    "length": 170.5,
+    "extents": [
+      -85.25,
+      85.25,
+      -8.699999809265137,
+      50.16374206542969
+    ]
+  },
+  {
+    "id": "erin",
+    "key": "Erin@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1880,
+    "bytes": 133872,
+    "beam": 27.7,
+    "geometricBeam": 36.57707595825195,
+    "length": 170.5,
+    "extents": [
+      -85.25,
+      85.25,
+      -3.799999952316284,
+      50.11000061035156
+    ]
+  },
+  {
+    "id": "erin",
+    "key": "Erin@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1211,
+    "bytes": 91026,
+    "beam": 27.7,
+    "geometricBeam": 27.284500122070312,
+    "length": 170.5,
+    "extents": [
+      -85.25,
+      85.25,
+      -2,
+      50.11000061035156
+    ]
+  },
+  {
+    "id": "orion",
+    "key": "orion@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 47201,
+    "bytes": 3155094,
+    "beam": 27,
+    "geometricBeam": 28.118722915649414,
+    "length": 177.1,
+    "extents": [
+      -88.55000305175781,
+      88.55000305175781,
+      -8.399999618530273,
+      48.632774353027344
+    ]
+  },
+  {
+    "id": "orion",
+    "key": "orion@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18085,
+    "bytes": 1179822,
+    "beam": 27,
+    "geometricBeam": 28.14356231689453,
+    "length": 177.1,
+    "extents": [
+      -88.55000305175781,
+      88.55000305175781,
+      -8.399999618530273,
+      48.65380096435547
+    ]
+  },
+  {
+    "id": "orion",
+    "key": "Orion@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1880,
+    "bytes": 133872,
+    "beam": 27,
+    "geometricBeam": 28.079999923706055,
+    "length": 177.1,
+    "extents": [
+      -88.55000305175781,
+      88.55000305175781,
+      -3.799999952316284,
+      48.599998474121094
+    ]
+  },
+  {
+    "id": "orion",
+    "key": "Orion@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1211,
+    "bytes": 91026,
+    "beam": 27,
+    "geometricBeam": 26.594999313354492,
+    "length": 177.1,
+    "extents": [
+      -88.55000305175781,
+      88.55000305175781,
+      -2,
+      48.599998474121094
+    ]
+  },
+  {
+    "id": "monarch",
+    "key": "Orion@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 47200,
+    "bytes": 3154944,
+    "beam": 27,
+    "geometricBeam": 28.118722915649414,
+    "length": 177.1,
+    "extents": [
+      -88.55000305175781,
+      88.55000305175781,
+      -8.399999618530273,
+      48.632774353027344
+    ]
+  },
+  {
+    "id": "monarch",
+    "key": "Orion@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18085,
+    "bytes": 1179822,
+    "beam": 27,
+    "geometricBeam": 28.14356231689453,
+    "length": 177.1,
+    "extents": [
+      -88.55000305175781,
+      88.55000305175781,
+      -8.399999618530273,
+      48.65380096435547
+    ]
+  },
+  {
+    "id": "ironduke",
+    "key": "ironduke@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 48057,
+    "bytes": 3215430,
+    "beam": 27.4,
+    "geometricBeam": 36.47822952270508,
+    "length": 189.8,
+    "extents": [
+      -95.96990203857422,
+      94.9000015258789,
+      -9,
+      51.132511138916016
+    ]
+  },
+  {
+    "id": "ironduke",
+    "key": "ironduke@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18249,
+    "bytes": 1189158,
+    "beam": 27.4,
+    "geometricBeam": 36.24444580078125,
+    "length": 189.8,
+    "extents": [
+      -95.96990203857422,
+      94.9000015258789,
+      -9,
+      51.15336608886719
+    ]
+  },
+  {
+    "id": "ironduke",
+    "key": "IronDuke@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1772,
+    "bytes": 127176,
+    "beam": 27.4,
+    "geometricBeam": 36.24444580078125,
+    "length": 189.8,
+    "extents": [
+      -94.9000015258789,
+      94.9000015258789,
+      -3.799999952316284,
+      51.099998474121094
+    ]
+  },
+  {
+    "id": "ironduke",
+    "key": "IronDuke@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1185,
+    "bytes": 89430,
+    "beam": 27.4,
+    "geometricBeam": 26.98900032043457,
+    "length": 189.8,
+    "extents": [
+      -94.9000015258789,
+      94.9000015258789,
+      -2,
+      51.099998474121094
+    ]
+  },
+  {
+    "id": "royaloak",
+    "key": "Revenge@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 45904,
+    "bytes": 3058752,
+    "beam": 27,
+    "geometricBeam": 36.10199737548828,
+    "length": 189.2,
+    "extents": [
+      -94.5999984741211,
+      94.5999984741211,
+      -9.300000190734863,
+      51.032413482666016
+    ]
+  },
+  {
+    "id": "royaloak",
+    "key": "Revenge@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17243,
+    "bytes": 1118898,
+    "beam": 27,
+    "geometricBeam": 35.86820983886719,
+    "length": 189.2,
+    "extents": [
+      -94.5999984741211,
+      94.5999984741211,
+      -9.300000190734863,
+      51.05320358276367
+    ]
+  },
+  {
+    "id": "royaloak",
+    "key": "Revenge@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1634,
+    "bytes": 117228,
+    "beam": 27,
+    "geometricBeam": 35.86820983886719,
+    "length": 189.2,
+    "extents": [
+      -94.5999984741211,
+      94.5999984741211,
+      -3.799999952316284,
+      51
+    ]
+  },
+  {
+    "id": "royaloak",
+    "key": "Revenge@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1048,
+    "bytes": 79056,
+    "beam": 27,
+    "geometricBeam": 26.621051788330078,
+    "length": 189.2,
+    "extents": [
+      -94.5999984741211,
+      94.5999984741211,
+      -2,
+      51
+    ]
+  },
+  {
+    "id": "superb",
+    "key": "superb@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 44935,
+    "bytes": 3005370,
+    "beam": 25.1,
+    "geometricBeam": 26.14272117614746,
+    "length": 160.3,
+    "extents": [
+      -80.1500015258789,
+      80.1500015258789,
+      -8.199999809265137,
+      47.442413330078125
+    ]
+  },
+  {
+    "id": "superb",
+    "key": "superb@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17777,
+    "bytes": 1157526,
+    "beam": 25.1,
+    "geometricBeam": 26.16756248474121,
+    "length": 160.3,
+    "extents": [
+      -80.1500015258789,
+      80.1500015258789,
+      -8.199999809265137,
+      47.46320343017578
+    ]
+  },
+  {
+    "id": "superb",
+    "key": "Bellerophon@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1950,
+    "bytes": 139572,
+    "beam": 25.1,
+    "geometricBeam": 40.68939971923828,
+    "length": 160.3,
+    "extents": [
+      -80.1500015258789,
+      80.1500015258789,
+      -3.799999952316284,
+      47.40999984741211
+    ]
+  },
+  {
+    "id": "superb",
+    "key": "Bellerophon@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1281,
+    "bytes": 96726,
+    "beam": 25.1,
+    "geometricBeam": 40.68939971923828,
+    "length": 160.3,
+    "extents": [
+      -80.1500015258789,
+      80.1500015258789,
+      -2,
+      47.40999984741211
+    ]
+  },
+  {
+    "id": "canada",
+    "key": "Canada@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 50368,
+    "bytes": 3346752,
+    "beam": 28,
+    "geometricBeam": 37.103315353393555,
+    "length": 201.4,
+    "extents": [
+      -100.69999694824219,
+      100.69999694824219,
+      -8.800000190734863,
+      49.63289260864258
+    ]
+  },
+  {
+    "id": "canada",
+    "key": "Canada@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18995,
+    "bytes": 1235682,
+    "beam": 28,
+    "geometricBeam": 36.869529724121094,
+    "length": 201.4,
+    "extents": [
+      -100.69999694824219,
+      100.69999694824219,
+      -8.800000190734863,
+      49.65399169921875
+    ]
+  },
+  {
+    "id": "canada",
+    "key": "Canada@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1854,
+    "bytes": 132276,
+    "beam": 28,
+    "geometricBeam": 36.869529724121094,
+    "length": 201.4,
+    "extents": [
+      -100.69999694824219,
+      100.69999694824219,
+      -3.799999952316284,
+      49.599998474121094
+    ]
+  },
+  {
+    "id": "canada",
+    "key": "Canada@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1185,
+    "bytes": 89430,
+    "beam": 28,
+    "geometricBeam": 27.579999923706055,
+    "length": 201.4,
+    "extents": [
+      -100.69999694824219,
+      100.69999694824219,
+      -2,
+      49.599998474121094
+    ]
+  },
+  {
+    "id": "benbow",
+    "key": "benbow@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 48001,
+    "bytes": 3210486,
+    "beam": 27.4,
+    "geometricBeam": 36.47822952270508,
+    "length": 189.8,
+    "extents": [
+      -95.96990203857422,
+      94.9000015258789,
+      -9,
+      51.132511138916016
+    ]
+  },
+  {
+    "id": "benbow",
+    "key": "benbow@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18249,
+    "bytes": 1189158,
+    "beam": 27.4,
+    "geometricBeam": 36.24444580078125,
+    "length": 189.8,
+    "extents": [
+      -95.96990203857422,
+      94.9000015258789,
+      -9,
+      51.15336608886719
+    ]
+  },
+  {
+    "id": "bellerophon",
+    "key": "Bellerophon@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 44934,
+    "bytes": 3005220,
+    "beam": 25.1,
+    "geometricBeam": 26.14272117614746,
+    "length": 160.3,
+    "extents": [
+      -80.1500015258789,
+      80.1500015258789,
+      -8.199999809265137,
+      47.442413330078125
+    ]
+  },
+  {
+    "id": "bellerophon",
+    "key": "Bellerophon@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17777,
+    "bytes": 1157526,
+    "beam": 25.1,
+    "geometricBeam": 26.16756248474121,
+    "length": 160.3,
+    "extents": [
+      -80.1500015258789,
+      80.1500015258789,
+      -8.199999809265137,
+      47.46320343017578
+    ]
+  },
+  {
+    "id": "vanguard",
+    "key": "StVincent@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 45526,
+    "bytes": 3043140,
+    "beam": 25.6,
+    "geometricBeam": 26.662721633911133,
+    "length": 163.4,
+    "extents": [
+      -81.69999694824219,
+      81.69999694824219,
+      -8.5,
+      48.29242706298828
+    ]
+  },
+  {
+    "id": "vanguard",
+    "key": "StVincent@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18157,
+    "bytes": 1182846,
+    "beam": 25.6,
+    "geometricBeam": 26.687562942504883,
+    "length": 163.4,
+    "extents": [
+      -81.69999694824219,
+      81.69999694824219,
+      -8.5,
+      48.313228607177734
+    ]
+  },
+  {
+    "id": "vanguard",
+    "key": "StVincent@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 2002,
+    "bytes": 142764,
+    "beam": 25.6,
+    "geometricBeam": 41.129398345947266,
+    "length": 163.4,
+    "extents": [
+      -81.69999694824219,
+      81.69999694824219,
+      -3.799999952316284,
+      48.2599983215332
+    ]
+  },
+  {
+    "id": "vanguard",
+    "key": "StVincent@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1281,
+    "bytes": 96726,
+    "beam": 25.6,
+    "geometricBeam": 41.129398345947266,
+    "length": 163.4,
+    "extents": [
+      -81.69999694824219,
+      81.69999694824219,
+      -2,
+      48.2599983215332
+    ]
+  },
+  {
+    "id": "colossus",
+    "key": "colossus@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 43980,
+    "bytes": 2926824,
+    "beam": 26,
+    "geometricBeam": 27.07872200012207,
+    "length": 166.3,
+    "extents": [
+      -83.1500015258789,
+      83.1500015258789,
+      -8.199999809265137,
+      45.83293151855469
+    ]
+  },
+  {
+    "id": "colossus",
+    "key": "colossus@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17628,
+    "bytes": 1146312,
+    "beam": 26,
+    "geometricBeam": 27.10356330871582,
+    "length": 166.3,
+    "extents": [
+      -83.1500015258789,
+      83.1500015258789,
+      -8.199999809265137,
+      45.85405731201172
+    ]
+  },
+  {
+    "id": "colossus",
+    "key": "Colossus@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1919,
+    "bytes": 136266,
+    "beam": 26,
+    "geometricBeam": 41.143747329711914,
+    "length": 166.3,
+    "extents": [
+      -83.1500015258789,
+      83.1500015258789,
+      -3.799999952316284,
+      45.79999923706055
+    ]
+  },
+  {
+    "id": "colossus",
+    "key": "Colossus@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1211,
+    "bytes": 91026,
+    "beam": 26,
+    "geometricBeam": 41.143747329711914,
+    "length": 166.3,
+    "extents": [
+      -83.1500015258789,
+      83.1500015258789,
+      -2,
+      45.79999923706055
+    ]
+  },
+  {
+    "id": "neptune",
+    "key": "Neptune@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 44529,
+    "bytes": 2976630,
+    "beam": 25.9,
+    "geometricBeam": 26.974721908569336,
+    "length": 166.4,
+    "extents": [
+      -83.19999694824219,
+      83.19999694824219,
+      -8.5,
+      46.0628662109375
+    ]
+  },
+  {
+    "id": "neptune",
+    "key": "Neptune@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17796,
+    "bytes": 1159704,
+    "beam": 25.9,
+    "geometricBeam": 26.999563217163086,
+    "length": 166.4,
+    "extents": [
+      -83.19999694824219,
+      83.19999694824219,
+      -8.5,
+      46.083953857421875
+    ]
+  },
+  {
+    "id": "neptune",
+    "key": "Neptune@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1989,
+    "bytes": 141966,
+    "beam": 25.9,
+    "geometricBeam": 41.24374580383301,
+    "length": 166.4,
+    "extents": [
+      -83.19999694824219,
+      83.19999694824219,
+      -3.799999952316284,
+      46.029998779296875
+    ]
+  },
+  {
+    "id": "neptune",
+    "key": "Neptune@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1281,
+    "bytes": 96726,
+    "beam": 25.9,
+    "geometricBeam": 41.24374580383301,
+    "length": 166.4,
+    "extents": [
+      -83.19999694824219,
+      83.19999694824219,
+      -2,
+      46.029998779296875
+    ]
+  },
+  {
+    "id": "marlborough",
+    "key": "marlborough@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 48057,
+    "bytes": 3215430,
+    "beam": 27.4,
+    "geometricBeam": 36.47822952270508,
+    "length": 189.8,
+    "extents": [
+      -95.96990203857422,
+      94.9000015258789,
+      -9,
+      51.132511138916016
+    ]
+  },
+  {
+    "id": "marlborough",
+    "key": "marlborough@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18249,
+    "bytes": 1189158,
+    "beam": 27.4,
+    "geometricBeam": 36.24444580078125,
+    "length": 189.8,
+    "extents": [
+      -95.96990203857422,
+      94.9000015258789,
+      -9,
+      51.15336608886719
+    ]
+  },
+  {
+    "id": "hercules",
+    "key": "Colossus@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 43979,
+    "bytes": 2926674,
+    "beam": 26,
+    "geometricBeam": 27.07872200012207,
+    "length": 166.3,
+    "extents": [
+      -83.1500015258789,
+      83.1500015258789,
+      -8.199999809265137,
+      45.83293151855469
+    ]
+  },
+  {
+    "id": "hercules",
+    "key": "Colossus@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17628,
+    "bytes": 1146312,
+    "beam": 26,
+    "geometricBeam": 27.10356330871582,
+    "length": 166.3,
+    "extents": [
+      -83.1500015258789,
+      83.1500015258789,
+      -8.199999809265137,
+      45.85405731201172
+    ]
+  },
+  {
+    "id": "agincourt",
+    "key": "Agincourt@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 53014,
+    "bytes": 3538500,
+    "beam": 27.1,
+    "geometricBeam": 36.22897911071777,
+    "length": 204.7,
+    "extents": [
+      -102.3499984741211,
+      102.3499984741211,
+      -9.100000381469727,
+      48.93275833129883
+    ]
+  },
+  {
+    "id": "agincourt",
+    "key": "Agincourt@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 21061,
+    "bytes": 1378830,
+    "beam": 27.1,
+    "geometricBeam": 35.99709129333496,
+    "length": 204.7,
+    "extents": [
+      -102.3499984741211,
+      102.3499984741211,
+      -9.100000381469727,
+      48.953773498535156
+    ]
+  },
+  {
+    "id": "agincourt",
+    "key": "Agincourt@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 2178,
+    "bytes": 154956,
+    "beam": 27.1,
+    "geometricBeam": 35.99709129333496,
+    "length": 204.7,
+    "extents": [
+      -102.3499984741211,
+      102.3499984741211,
+      -3.799999952316284,
+      48.900001525878906
+    ]
+  },
+  {
+    "id": "agincourt",
+    "key": "Agincourt@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1415,
+    "bytes": 106650,
+    "beam": 27.1,
+    "geometricBeam": 26.693500518798828,
+    "length": 204.7,
+    "extents": [
+      -102.3499984741211,
+      102.3499984741211,
+      -2,
+      48.900001525878906
+    ]
+  },
+  {
+    "id": "lion",
+    "key": "lion@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 52511,
+    "bytes": 3495306,
+    "beam": 27,
+    "geometricBeam": 28.118722915649414,
+    "length": 213.4,
+    "extents": [
+      -106.69999694824219,
+      106.69999694824219,
+      -9.899999618530273,
+      55.331748962402344
+    ]
+  },
+  {
+    "id": "lion",
+    "key": "lion@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 18639,
+    "bytes": 1206954,
+    "beam": 27,
+    "geometricBeam": 28.14356231689453,
+    "length": 213.4,
+    "extents": [
+      -106.69999694824219,
+      106.69999694824219,
+      -9.899999618530273,
+      55.352115631103516
+    ]
+  },
+  {
+    "id": "lion",
+    "key": "Lion@2",
+    "type": "BC",
+    "level": 2,
+    "triangles": 1924,
+    "bytes": 136728,
+    "beam": 27,
+    "geometricBeam": 28.079999923706055,
+    "length": 213.4,
+    "extents": [
+      -106.69999694824219,
+      106.69999694824219,
+      -3.799999952316284,
+      55.29999923706055
+    ]
+  },
+  {
+    "id": "lion",
+    "key": "Lion@3",
+    "type": "BC",
+    "level": 3,
+    "triangles": 1240,
+    "bytes": 93072,
+    "beam": 27,
+    "geometricBeam": 26.594999313354492,
+    "length": 213.4,
+    "extents": [
+      -106.69999694824219,
+      106.69999694824219,
+      -2,
+      55.29999923706055
+    ]
+  },
+  {
+    "id": "princessroyal",
+    "key": "princessroyal@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 52455,
+    "bytes": 3490362,
+    "beam": 27,
+    "geometricBeam": 28.118722915649414,
+    "length": 213.4,
+    "extents": [
+      -106.69999694824219,
+      106.69999694824219,
+      -9.899999618530273,
+      55.331748962402344
+    ]
+  },
+  {
+    "id": "princessroyal",
+    "key": "princessroyal@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 18639,
+    "bytes": 1206954,
+    "beam": 27,
+    "geometricBeam": 28.14356231689453,
+    "length": 213.4,
+    "extents": [
+      -106.69999694824219,
+      106.69999694824219,
+      -9.899999618530273,
+      55.352115631103516
+    ]
+  },
+  {
+    "id": "queenmary",
+    "key": "QueenMary@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 52566,
+    "bytes": 3502788,
+    "beam": 27.2,
+    "geometricBeam": 28.32672119140625,
+    "length": 213.4,
+    "extents": [
+      -106.69999694824219,
+      106.69999694824219,
+      -9.899999618530273,
+      55.23182678222656
+    ]
+  },
+  {
+    "id": "queenmary",
+    "key": "QueenMary@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 18787,
+    "bytes": 1220514,
+    "beam": 27.2,
+    "geometricBeam": 28.3515625,
+    "length": 213.4,
+    "extents": [
+      -106.69999694824219,
+      106.69999694824219,
+      -9.899999618530273,
+      55.25224685668945
+    ]
+  },
+  {
+    "id": "queenmary",
+    "key": "QueenMary@2",
+    "type": "BC",
+    "level": 2,
+    "triangles": 1924,
+    "bytes": 136728,
+    "beam": 27.2,
+    "geometricBeam": 28.288000106811523,
+    "length": 213.4,
+    "extents": [
+      -106.69999694824219,
+      106.69999694824219,
+      -3.799999952316284,
+      55.20000076293945
+    ]
+  },
+  {
+    "id": "queenmary",
+    "key": "QueenMary@3",
+    "type": "BC",
+    "level": 3,
+    "triangles": 1240,
+    "bytes": 93072,
+    "beam": 27.2,
+    "geometricBeam": 26.79199981689453,
+    "length": 213.4,
+    "extents": [
+      -106.69999694824219,
+      106.69999694824219,
+      -2,
+      55.20000076293945
+    ]
+  },
+  {
+    "id": "tiger",
+    "key": "Tiger@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 52862,
+    "bytes": 3517236,
+    "beam": 27.6,
+    "geometricBeam": 36.661102294921875,
+    "length": 214.6,
+    "extents": [
+      -107.30000305175781,
+      107.30000305175781,
+      -9.899999618530273,
+      52.832313537597656
+    ]
+  },
+  {
+    "id": "tiger",
+    "key": "Tiger@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 18879,
+    "bytes": 1223370,
+    "beam": 27.6,
+    "geometricBeam": 36.42731475830078,
+    "length": 214.6,
+    "extents": [
+      -107.30000305175781,
+      107.30000305175781,
+      -9.899999618530273,
+      52.85304260253906
+    ]
+  },
+  {
+    "id": "tiger",
+    "key": "Tiger@2",
+    "type": "BC",
+    "level": 2,
+    "triangles": 1872,
+    "bytes": 133536,
+    "beam": 27.6,
+    "geometricBeam": 36.42731475830078,
+    "length": 214.6,
+    "extents": [
+      -107.30000305175781,
+      107.30000305175781,
+      -3.799999952316284,
+      52.79999923706055
+    ]
+  },
+  {
+    "id": "tiger",
+    "key": "Tiger@3",
+    "type": "BC",
+    "level": 3,
+    "triangles": 1240,
+    "bytes": 93072,
+    "beam": 27.6,
+    "geometricBeam": 27.18600082397461,
+    "length": 214.6,
+    "extents": [
+      -107.30000305175781,
+      107.30000305175781,
+      -2,
+      52.79999923706055
+    ]
+  },
+  {
+    "id": "newzealand",
+    "key": "newzealand@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 48137,
+    "bytes": 3195270,
+    "beam": 24.4,
+    "geometricBeam": 25.414722442626953,
+    "length": 179.8,
+    "extents": [
+      -89.9000015258789,
+      89.9000015258789,
+      -9.100000381469727,
+      49.631813049316406
+    ]
+  },
+  {
+    "id": "newzealand",
+    "key": "newzealand@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 17939,
+    "bytes": 1161378,
+    "beam": 24.4,
+    "geometricBeam": 25.43956184387207,
+    "length": 179.8,
+    "extents": [
+      -89.9000015258789,
+      89.9000015258789,
+      -9.100000381469727,
+      49.6522216796875
+    ]
+  },
+  {
+    "id": "newzealand",
+    "key": "Indefatigable@2",
+    "type": "BC",
+    "level": 2,
+    "triangles": 1994,
+    "bytes": 142428,
+    "beam": 24.4,
+    "geometricBeam": 39.74374771118164,
+    "length": 179.8,
+    "extents": [
+      -89.9000015258789,
+      89.9000015258789,
+      -3.799999952316284,
+      49.599998474121094
+    ]
+  },
+  {
+    "id": "newzealand",
+    "key": "Indefatigable@3",
+    "type": "BC",
+    "level": 3,
+    "triangles": 1310,
+    "bytes": 98772,
+    "beam": 24.4,
+    "geometricBeam": 39.74374771118164,
+    "length": 179.8,
+    "extents": [
+      -89.9000015258789,
+      89.9000015258789,
+      -2,
+      49.599998474121094
+    ]
+  },
+  {
+    "id": "indefatigable",
+    "key": "indefatigable@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 48080,
+    "bytes": 3190176,
+    "beam": 24.4,
+    "geometricBeam": 25.414722442626953,
+    "length": 179.8,
+    "extents": [
+      -89.9000015258789,
+      89.9000015258789,
+      -9.100000381469727,
+      49.631813049316406
+    ]
+  },
+  {
+    "id": "indefatigable",
+    "key": "indefatigable@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 17939,
+    "bytes": 1161378,
+    "beam": 24.4,
+    "geometricBeam": 25.43956184387207,
+    "length": 179.8,
+    "extents": [
+      -89.9000015258789,
+      89.9000015258789,
+      -9.100000381469727,
+      49.6522216796875
+    ]
+  },
+  {
+    "id": "invincible",
+    "key": "invincible@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 47613,
+    "bytes": 3162558,
+    "beam": 23.9,
+    "geometricBeam": 24.89472198486328,
+    "length": 172.8,
+    "extents": [
+      -86.4000015258789,
+      86.4000015258789,
+      -9.100000381469727,
+      47.33203887939453
+    ]
+  },
+  {
+    "id": "invincible",
+    "key": "invincible@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 17859,
+    "bytes": 1156290,
+    "beam": 23.9,
+    "geometricBeam": 24.91956329345703,
+    "length": 172.8,
+    "extents": [
+      -86.4000015258789,
+      86.4000015258789,
+      -9.100000381469727,
+      47.35259246826172
+    ]
+  },
+  {
+    "id": "invincible",
+    "key": "Invincible@2",
+    "type": "BC",
+    "level": 2,
+    "triangles": 1994,
+    "bytes": 142428,
+    "beam": 23.9,
+    "geometricBeam": 39.86374855041504,
+    "length": 172.8,
+    "extents": [
+      -86.4000015258789,
+      86.4000015258789,
+      -3.799999952316284,
+      47.29999923706055
+    ]
+  },
+  {
+    "id": "invincible",
+    "key": "Invincible@3",
+    "type": "BC",
+    "level": 3,
+    "triangles": 1310,
+    "bytes": 98772,
+    "beam": 23.9,
+    "geometricBeam": 39.86374855041504,
+    "length": 172.8,
+    "extents": [
+      -86.4000015258789,
+      86.4000015258789,
+      -2,
+      47.29999923706055
+    ]
+  },
+  {
+    "id": "inflexible",
+    "key": "inflexible@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 47556,
+    "bytes": 3157464,
+    "beam": 23.9,
+    "geometricBeam": 24.89472198486328,
+    "length": 172.8,
+    "extents": [
+      -86.4000015258789,
+      86.4000015258789,
+      -9.100000381469727,
+      47.33203887939453
+    ]
+  },
+  {
+    "id": "inflexible",
+    "key": "inflexible@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 17859,
+    "bytes": 1156290,
+    "beam": 23.9,
+    "geometricBeam": 24.91956329345703,
+    "length": 172.8,
+    "extents": [
+      -86.4000015258789,
+      86.4000015258789,
+      -9.100000381469727,
+      47.35259246826172
+    ]
+  },
+  {
+    "id": "indomitable",
+    "key": "indomitable@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 47556,
+    "bytes": 3157464,
+    "beam": 23.9,
+    "geometricBeam": 24.89472198486328,
+    "length": 172.8,
+    "extents": [
+      -86.4000015258789,
+      86.4000015258789,
+      -9.100000381469727,
+      47.33203887939453
+    ]
+  },
+  {
+    "id": "indomitable",
+    "key": "indomitable@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 17859,
+    "bytes": 1156290,
+    "beam": 23.9,
+    "geometricBeam": 24.91956329345703,
+    "length": 172.8,
+    "extents": [
+      -86.4000015258789,
+      86.4000015258789,
+      -9.100000381469727,
+      47.35259246826172
+    ]
+  },
+  {
+    "id": "barham",
+    "key": "barham@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 48349,
+    "bytes": 3220158,
+    "beam": 27.6,
+    "geometricBeam": 36.659523010253906,
+    "length": 196.2,
+    "extents": [
+      -98.0999984741211,
+      98.0999984741211,
+      -9.300000190734863,
+      48.192996978759766
+    ]
+  },
+  {
+    "id": "barham",
+    "key": "barham@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17689,
+    "bytes": 1147494,
+    "beam": 27.6,
+    "geometricBeam": 36.42573547363281,
+    "length": 196.2,
+    "extents": [
+      -98.0999984741211,
+      98.0999984741211,
+      -9.300000190734863,
+      48.21416473388672
+    ]
+  },
+  {
+    "id": "barham",
+    "key": "QE@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1740,
+    "bytes": 124584,
+    "beam": 27.6,
+    "geometricBeam": 36.42573547363281,
+    "length": 196.2,
+    "extents": [
+      -98.0999984741211,
+      98.0999984741211,
+      -3.799999952316284,
+      48.15999984741211
+    ]
+  },
+  {
+    "id": "barham",
+    "key": "QE@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1144,
+    "bytes": 86064,
+    "beam": 27.6,
+    "geometricBeam": 27.18600082397461,
+    "length": 196.2,
+    "extents": [
+      -98.0999984741211,
+      98.0999984741211,
+      -2,
+      48.15999984741211
+    ]
+  },
+  {
+    "id": "valiant",
+    "key": "valiant@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 48292,
+    "bytes": 3215064,
+    "beam": 27.6,
+    "geometricBeam": 36.659523010253906,
+    "length": 196.2,
+    "extents": [
+      -98.0999984741211,
+      98.0999984741211,
+      -9.300000190734863,
+      48.192996978759766
+    ]
+  },
+  {
+    "id": "valiant",
+    "key": "valiant@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17689,
+    "bytes": 1147494,
+    "beam": 27.6,
+    "geometricBeam": 36.42573547363281,
+    "length": 196.2,
+    "extents": [
+      -98.0999984741211,
+      98.0999984741211,
+      -9.300000190734863,
+      48.21416473388672
+    ]
+  },
+  {
+    "id": "warspite",
+    "key": "warspite@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 48292,
+    "bytes": 3215064,
+    "beam": 27.6,
+    "geometricBeam": 36.659523010253906,
+    "length": 196.2,
+    "extents": [
+      -98.0999984741211,
+      98.0999984741211,
+      -9.300000190734863,
+      48.192996978759766
+    ]
+  },
+  {
+    "id": "warspite",
+    "key": "warspite@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17689,
+    "bytes": 1147494,
+    "beam": 27.6,
+    "geometricBeam": 36.42573547363281,
+    "length": 196.2,
+    "extents": [
+      -98.0999984741211,
+      98.0999984741211,
+      -9.300000190734863,
+      48.21416473388672
+    ]
+  },
+  {
+    "id": "malaya",
+    "key": "malaya@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 48292,
+    "bytes": 3215064,
+    "beam": 27.6,
+    "geometricBeam": 36.659523010253906,
+    "length": 196.2,
+    "extents": [
+      -98.0999984741211,
+      98.0999984741211,
+      -9.300000190734863,
+      48.192996978759766
+    ]
+  },
+  {
+    "id": "malaya",
+    "key": "malaya@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17689,
+    "bytes": 1147494,
+    "beam": 27.6,
+    "geometricBeam": 36.42573547363281,
+    "length": 196.2,
+    "extents": [
+      -98.0999984741211,
+      98.0999984741211,
+      -9.300000190734863,
+      48.21416473388672
+    ]
+  },
+  {
+    "id": "defence",
+    "key": "defence@0",
+    "type": "CA",
+    "level": 0,
+    "triangles": 42175,
+    "bytes": 2830122,
+    "beam": 22.7,
+    "geometricBeam": 27.954660415649414,
+    "length": 158.2,
+    "extents": [
+      -79.0999984741211,
+      79.0999984741211,
+      -7.900000095367432,
+      43.537296295166016
+    ]
+  },
+  {
+    "id": "defence",
+    "key": "defence@1",
+    "type": "CA",
+    "level": 1,
+    "triangles": 15151,
+    "bytes": 979914,
+    "beam": 22.7,
+    "geometricBeam": 27.706520080566406,
+    "length": 158.2,
+    "extents": [
+      -79.0999984741211,
+      79.0999984741211,
+      -7.900000095367432,
+      43.55801773071289
+    ]
+  },
+  {
+    "id": "defence",
+    "key": "Minotaur@2",
+    "type": "CA",
+    "level": 2,
+    "triangles": 1802,
+    "bytes": 128700,
+    "beam": 22.7,
+    "geometricBeam": 27.706520080566406,
+    "length": 158.2,
+    "extents": [
+      -79.0999984741211,
+      79.0999984741211,
+      -3.799999952316284,
+      43.505001068115234
+    ]
+  },
+  {
+    "id": "defence",
+    "key": "Minotaur@3",
+    "type": "CA",
+    "level": 3,
+    "triangles": 1202,
+    "bytes": 90156,
+    "beam": 22.7,
+    "geometricBeam": 22.464927673339844,
+    "length": 158.2,
+    "extents": [
+      -79.0999984741211,
+      79.0999984741211,
+      -2,
+      43.505001068115234
+    ]
+  },
+  {
+    "id": "warrior",
+    "key": "Warrior@0",
+    "type": "CA",
+    "level": 0,
+    "triangles": 44244,
+    "bytes": 2963640,
+    "beam": 22.4,
+    "geometricBeam": 27.74765968322754,
+    "length": 154,
+    "extents": [
+      -77,
+      77,
+      -8.199999809265137,
+      42.38240432739258
+    ]
+  },
+  {
+    "id": "warrior",
+    "key": "Warrior@1",
+    "type": "CA",
+    "level": 1,
+    "triangles": 16265,
+    "bytes": 1075206,
+    "beam": 22.4,
+    "geometricBeam": 27.49951934814453,
+    "length": 154,
+    "extents": [
+      -77,
+      77,
+      -8.199999809265137,
+      42.403194427490234
+    ]
+  },
+  {
+    "id": "warrior",
+    "key": "Warrior@2",
+    "type": "CA",
+    "level": 2,
+    "triangles": 1980,
+    "bytes": 142536,
+    "beam": 22.4,
+    "geometricBeam": 34.493831634521484,
+    "length": 154,
+    "extents": [
+      -77,
+      77,
+      -3.799999952316284,
+      42.349998474121094
+    ]
+  },
+  {
+    "id": "warrior",
+    "key": "Warrior@3",
+    "type": "CA",
+    "level": 3,
+    "triangles": 1410,
+    "bytes": 106188,
+    "beam": 22.4,
+    "geometricBeam": 34.493831634521484,
+    "length": 154,
+    "extents": [
+      -77,
+      77,
+      -2,
+      42.349998474121094
+    ]
+  },
+  {
+    "id": "dukeofedinburgh",
+    "key": "Edinburgh@0",
+    "type": "CA",
+    "level": 0,
+    "triangles": 44244,
+    "bytes": 2963640,
+    "beam": 22.4,
+    "geometricBeam": 27.74765968322754,
+    "length": 154,
+    "extents": [
+      -77,
+      77,
+      -8.199999809265137,
+      42.38240432739258
+    ]
+  },
+  {
+    "id": "dukeofedinburgh",
+    "key": "Edinburgh@1",
+    "type": "CA",
+    "level": 1,
+    "triangles": 16265,
+    "bytes": 1075206,
+    "beam": 22.4,
+    "geometricBeam": 27.49951934814453,
+    "length": 154,
+    "extents": [
+      -77,
+      77,
+      -8.199999809265137,
+      42.403194427490234
+    ]
+  },
+  {
+    "id": "dukeofedinburgh",
+    "key": "Edinburgh@2",
+    "type": "CA",
+    "level": 2,
+    "triangles": 1980,
+    "bytes": 142536,
+    "beam": 22.4,
+    "geometricBeam": 34.493831634521484,
+    "length": 154,
+    "extents": [
+      -77,
+      77,
+      -3.799999952316284,
+      42.349998474121094
+    ]
+  },
+  {
+    "id": "dukeofedinburgh",
+    "key": "Edinburgh@3",
+    "type": "CA",
+    "level": 3,
+    "triangles": 1410,
+    "bytes": 106188,
+    "beam": 22.4,
+    "geometricBeam": 34.493831634521484,
+    "length": 154,
+    "extents": [
+      -77,
+      77,
+      -2,
+      42.349998474121094
+    ]
+  },
+  {
+    "id": "minotaur",
+    "key": "minotaur@0",
+    "type": "CA",
+    "level": 0,
+    "triangles": 42175,
+    "bytes": 2830122,
+    "beam": 22.7,
+    "geometricBeam": 27.954660415649414,
+    "length": 158.2,
+    "extents": [
+      -79.0999984741211,
+      79.0999984741211,
+      -7.900000095367432,
+      43.537296295166016
+    ]
+  },
+  {
+    "id": "minotaur",
+    "key": "minotaur@1",
+    "type": "CA",
+    "level": 1,
+    "triangles": 15151,
+    "bytes": 979914,
+    "beam": 22.7,
+    "geometricBeam": 27.706520080566406,
+    "length": 158.2,
+    "extents": [
+      -79.0999984741211,
+      79.0999984741211,
+      -7.900000095367432,
+      43.55801773071289
+    ]
+  },
+  {
+    "id": "hampshire",
+    "key": "Devonshire@0",
+    "type": "CA",
+    "level": 0,
+    "triangles": 42722,
+    "bytes": 2864556,
+    "beam": 20.9,
+    "geometricBeam": 26.71265983581543,
+    "length": 144.3,
+    "extents": [
+      -72.1500015258789,
+      72.1500015258789,
+      -7.300000190734863,
+      39.71487045288086
+    ]
+  },
+  {
+    "id": "hampshire",
+    "key": "Devonshire@1",
+    "type": "CA",
+    "level": 1,
+    "triangles": 15511,
+    "bytes": 1016058,
+    "beam": 20.9,
+    "geometricBeam": 26.464519500732422,
+    "length": 144.3,
+    "extents": [
+      -72.1500015258789,
+      72.1500015258789,
+      -7.300000190734863,
+      39.73563766479492
+    ]
+  },
+  {
+    "id": "hampshire",
+    "key": "Devonshire@2",
+    "type": "CA",
+    "level": 2,
+    "triangles": 1862,
+    "bytes": 133860,
+    "beam": 20.9,
+    "geometricBeam": 30.349159240722656,
+    "length": 144.3,
+    "extents": [
+      -72.1500015258789,
+      72.1500015258789,
+      -3.799999952316284,
+      39.682498931884766
+    ]
+  },
+  {
+    "id": "hampshire",
+    "key": "Devonshire@3",
+    "type": "CA",
+    "level": 3,
+    "triangles": 1296,
+    "bytes": 97536,
+    "beam": 20.9,
+    "geometricBeam": 30.349159240722656,
+    "length": 144.3,
+    "extents": [
+      -72.1500015258789,
+      72.1500015258789,
+      -2,
+      39.682498931884766
+    ]
+  },
+  {
+    "id": "shannon",
+    "key": "Minotaur@0",
+    "type": "CA",
+    "level": 0,
+    "triangles": 42174,
+    "bytes": 2829972,
+    "beam": 22.7,
+    "geometricBeam": 27.954660415649414,
+    "length": 158.2,
+    "extents": [
+      -79.0999984741211,
+      79.0999984741211,
+      -7.900000095367432,
+      43.537296295166016
+    ]
+  },
+  {
+    "id": "shannon",
+    "key": "Minotaur@1",
+    "type": "CA",
+    "level": 1,
+    "triangles": 15151,
+    "bytes": 979914,
+    "beam": 22.7,
+    "geometricBeam": 27.706520080566406,
+    "length": 158.2,
+    "extents": [
+      -79.0999984741211,
+      79.0999984741211,
+      -7.900000095367432,
+      43.55801773071289
+    ]
+  },
+  {
+    "id": "galatea",
+    "key": "galatea@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 32987,
+    "bytes": 2223186,
+    "beam": 11.9,
+    "geometricBeam": 15.990660667419434,
+    "length": 132.9,
+    "extents": [
+      -66.44999694824219,
+      66.44999694824219,
+      -4.599999904632568,
+      36.54750061035156
+    ]
+  },
+  {
+    "id": "galatea",
+    "key": "galatea@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 12351,
+    "bytes": 793482,
+    "beam": 11.9,
+    "geometricBeam": 15.742520332336426,
+    "length": 132.9,
+    "extents": [
+      -66.44999694824219,
+      66.44999694824219,
+      -4.599999904632568,
+      36.54750061035156
+    ]
+  },
+  {
+    "id": "galatea",
+    "key": "Arethusa@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1440,
+    "bytes": 106176,
+    "beam": 11.9,
+    "geometricBeam": 15.742520332336426,
+    "length": 132.9,
+    "extents": [
+      -66.44999694824219,
+      66.44999694824219,
+      -3.799999952316284,
+      36.54750061035156
+    ]
+  },
+  {
+    "id": "galatea",
+    "key": "Arethusa@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 820,
+    "bytes": 66360,
+    "beam": 11.9,
+    "geometricBeam": 11.787049293518066,
+    "length": 132.9,
+    "extents": [
+      -66.44999694824219,
+      66.44999694824219,
+      -2,
+      36.54750061035156
+    ]
+  },
+  {
+    "id": "phaeton",
+    "key": "Arethusa@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 32986,
+    "bytes": 2223036,
+    "beam": 11.9,
+    "geometricBeam": 15.990660667419434,
+    "length": 132.9,
+    "extents": [
+      -66.44999694824219,
+      66.44999694824219,
+      -4.599999904632568,
+      36.54750061035156
+    ]
+  },
+  {
+    "id": "phaeton",
+    "key": "Arethusa@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 12351,
+    "bytes": 793482,
+    "beam": 11.9,
+    "geometricBeam": 15.742520332336426,
+    "length": 132.9,
+    "extents": [
+      -66.44999694824219,
+      66.44999694824219,
+      -4.599999904632568,
+      36.54750061035156
+    ]
+  },
+  {
+    "id": "cordelia",
+    "key": "Caroline@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 33376,
+    "bytes": 2249760,
+    "beam": 12.6,
+    "geometricBeam": 16.473661422729492,
+    "length": 136,
+    "extents": [
+      -68,
+      68,
+      -4.900000095367432,
+      37.400001525878906
+    ]
+  },
+  {
+    "id": "cordelia",
+    "key": "Caroline@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 12429,
+    "bytes": 797982,
+    "beam": 12.6,
+    "geometricBeam": 16.22551918029785,
+    "length": 136,
+    "extents": [
+      -68,
+      68,
+      -4.900000095367432,
+      37.400001525878906
+    ]
+  },
+  {
+    "id": "cordelia",
+    "key": "Caroline@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1440,
+    "bytes": 106176,
+    "beam": 12.6,
+    "geometricBeam": 16.22551918029785,
+    "length": 136,
+    "extents": [
+      -68,
+      68,
+      -3.799999952316284,
+      37.400001525878906
+    ]
+  },
+  {
+    "id": "cordelia",
+    "key": "Caroline@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 820,
+    "bytes": 66360,
+    "beam": 12.6,
+    "geometricBeam": 12.4804048538208,
+    "length": 136,
+    "extents": [
+      -68,
+      68,
+      -2,
+      37.400001525878906
+    ]
+  },
+  {
+    "id": "southampton",
+    "key": "southampton@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 36983,
+    "bytes": 2470938,
+    "beam": 14.9,
+    "geometricBeam": 15.534722328186035,
+    "length": 139.1,
+    "extents": [
+      -69.55000305175781,
+      69.55000305175781,
+      -4.900000095367432,
+      38.252498626708984
+    ]
+  },
+  {
+    "id": "southampton",
+    "key": "southampton@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 14399,
+    "bytes": 923370,
+    "beam": 14.9,
+    "geometricBeam": 15.559562683105469,
+    "length": 139.1,
+    "extents": [
+      -69.55000305175781,
+      69.55000305175781,
+      -4.900000095367432,
+      38.252498626708984
+    ]
+  },
+  {
+    "id": "southampton",
+    "key": "Chatham@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1890,
+    "bytes": 138060,
+    "beam": 14.9,
+    "geometricBeam": 22.507469177246094,
+    "length": 139.1,
+    "extents": [
+      -69.55000305175781,
+      69.55000305175781,
+      -3.799999952316284,
+      38.252498626708984
+    ]
+  },
+  {
+    "id": "southampton",
+    "key": "Chatham@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1222,
+    "bytes": 96228,
+    "beam": 14.9,
+    "geometricBeam": 22.507469177246094,
+    "length": 139.1,
+    "extents": [
+      -69.55000305175781,
+      69.55000305175781,
+      -2,
+      38.252498626708984
+    ]
+  },
+  {
+    "id": "birmingham",
+    "key": "Birmingham@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 37642,
+    "bytes": 2510844,
+    "beam": 15.2,
+    "geometricBeam": 15.846721649169922,
+    "length": 139.3,
+    "extents": [
+      -69.6500015258789,
+      69.6500015258789,
+      -4.900000095367432,
+      38.307498931884766
+    ]
+  },
+  {
+    "id": "birmingham",
+    "key": "Birmingham@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 14843,
+    "bytes": 951378,
+    "beam": 15.2,
+    "geometricBeam": 15.871562957763672,
+    "length": 139.3,
+    "extents": [
+      -69.6500015258789,
+      69.6500015258789,
+      -4.900000095367432,
+      38.307498931884766
+    ]
+  },
+  {
+    "id": "birmingham",
+    "key": "Birmingham@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1956,
+    "bytes": 142680,
+    "beam": 15.2,
+    "geometricBeam": 22.733070373535156,
+    "length": 139.3,
+    "extents": [
+      -69.6500015258789,
+      69.6500015258789,
+      -3.799999952316284,
+      38.307498931884766
+    ]
+  },
+  {
+    "id": "birmingham",
+    "key": "Birmingham@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1273,
+    "bytes": 100038,
+    "beam": 15.2,
+    "geometricBeam": 22.733070373535156,
+    "length": 139.3,
+    "extents": [
+      -69.6500015258789,
+      69.6500015258789,
+      -2,
+      38.307498931884766
+    ]
+  },
+  {
+    "id": "dublin",
+    "key": "Chatham@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 36982,
+    "bytes": 2470788,
+    "beam": 14.9,
+    "geometricBeam": 15.534722328186035,
+    "length": 139.1,
+    "extents": [
+      -69.55000305175781,
+      69.55000305175781,
+      -4.900000095367432,
+      38.252498626708984
+    ]
+  },
+  {
+    "id": "dublin",
+    "key": "Chatham@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 14399,
+    "bytes": 923370,
+    "beam": 14.9,
+    "geometricBeam": 15.559562683105469,
+    "length": 139.1,
+    "extents": [
+      -69.55000305175781,
+      69.55000305175781,
+      -4.900000095367432,
+      38.252498626708984
+    ]
+  },
+  {
+    "id": "falmouth",
+    "key": "falmouth@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 36887,
+    "bytes": 2464986,
+    "beam": 14.5,
+    "geometricBeam": 15.118721961975098,
+    "length": 138.1,
+    "extents": [
+      -69.05000305175781,
+      69.05000305175781,
+      -4.699999809265137,
+      37.977500915527344
+    ]
+  },
+  {
+    "id": "falmouth",
+    "key": "falmouth@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 14399,
+    "bytes": 923370,
+    "beam": 14.5,
+    "geometricBeam": 15.143562316894531,
+    "length": 138.1,
+    "extents": [
+      -69.05000305175781,
+      69.05000305175781,
+      -4.699999809265137,
+      37.977500915527344
+    ]
+  },
+  {
+    "id": "falmouth",
+    "key": "Weymouth@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1890,
+    "bytes": 138060,
+    "beam": 14.5,
+    "geometricBeam": 22.206668853759766,
+    "length": 138.1,
+    "extents": [
+      -69.05000305175781,
+      69.05000305175781,
+      -3.799999952316284,
+      37.977500915527344
+    ]
+  },
+  {
+    "id": "falmouth",
+    "key": "Weymouth@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1222,
+    "bytes": 96228,
+    "beam": 14.5,
+    "geometricBeam": 22.206668853759766,
+    "length": 138.1,
+    "extents": [
+      -69.05000305175781,
+      69.05000305175781,
+      -2,
+      37.977500915527344
+    ]
+  },
+  {
+    "id": "yarmouth",
+    "key": "Weymouth@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 36886,
+    "bytes": 2464836,
+    "beam": 14.5,
+    "geometricBeam": 15.118721961975098,
+    "length": 138.1,
+    "extents": [
+      -69.05000305175781,
+      69.05000305175781,
+      -4.699999809265137,
+      37.977500915527344
+    ]
+  },
+  {
+    "id": "yarmouth",
+    "key": "Weymouth@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 14399,
+    "bytes": 923370,
+    "beam": 14.5,
+    "geometricBeam": 15.143562316894531,
+    "length": 138.1,
+    "extents": [
+      -69.05000305175781,
+      69.05000305175781,
+      -4.699999809265137,
+      37.977500915527344
+    ]
+  },
+  {
+    "id": "birkenhead",
+    "key": "Birkenhead@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 35176,
+    "bytes": 2347440,
+    "beam": 15.2,
+    "geometricBeam": 15.846721649169922,
+    "length": 139.1,
+    "extents": [
+      -69.55000305175781,
+      69.55000305175781,
+      -4.900000095367432,
+      38.252498626708984
+    ]
+  },
+  {
+    "id": "birkenhead",
+    "key": "Birkenhead@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 14237,
+    "bytes": 912990,
+    "beam": 15.2,
+    "geometricBeam": 15.871562957763672,
+    "length": 139.1,
+    "extents": [
+      -69.55000305175781,
+      69.55000305175781,
+      -4.900000095367432,
+      38.252498626708984
+    ]
+  },
+  {
+    "id": "birkenhead",
+    "key": "Birkenhead@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1890,
+    "bytes": 138348,
+    "beam": 15.2,
+    "geometricBeam": 21.938251495361328,
+    "length": 139.1,
+    "extents": [
+      -69.55000305175781,
+      69.55000305175781,
+      -3.799999952316284,
+      38.252498626708984
+    ]
+  },
+  {
+    "id": "birkenhead",
+    "key": "Birkenhead@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1228,
+    "bytes": 96840,
+    "beam": 15.2,
+    "geometricBeam": 21.938251495361328,
+    "length": 139.1,
+    "extents": [
+      -69.55000305175781,
+      69.55000305175781,
+      -2,
+      38.252498626708984
+    ]
+  },
+  {
+    "id": "gloucester",
+    "key": "Bristol@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 35568,
+    "bytes": 2398080,
+    "beam": 14.3,
+    "geometricBeam": 17.64665985107422,
+    "length": 138.1,
+    "extents": [
+      -69.05000305175781,
+      69.05000305175781,
+      -4.699999809265137,
+      37.977500915527344
+    ]
+  },
+  {
+    "id": "gloucester",
+    "key": "Bristol@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 12961,
+    "bytes": 832854,
+    "beam": 14.3,
+    "geometricBeam": 17.39851951599121,
+    "length": 138.1,
+    "extents": [
+      -69.05000305175781,
+      69.05000305175781,
+      -4.699999809265137,
+      37.977500915527344
+    ]
+  },
+  {
+    "id": "gloucester",
+    "key": "Bristol@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1572,
+    "bytes": 115128,
+    "beam": 14.3,
+    "geometricBeam": 17.39851951599121,
+    "length": 138.1,
+    "extents": [
+      -69.05000305175781,
+      69.05000305175781,
+      -3.799999952316284,
+      37.977500915527344
+    ]
+  },
+  {
+    "id": "gloucester",
+    "key": "Bristol@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 916,
+    "bytes": 73368,
+    "beam": 14.3,
+    "geometricBeam": 14.16426944732666,
+    "length": 138.1,
+    "extents": [
+      -69.05000305175781,
+      69.05000305175781,
+      -2,
+      37.977500915527344
+    ]
+  },
+  {
+    "id": "calliope",
+    "key": "calliope@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 31275,
+    "bytes": 2110386,
+    "beam": 12.6,
+    "geometricBeam": 16.473661422729492,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -4.5,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "calliope",
+    "key": "calliope@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 11839,
+    "bytes": 759882,
+    "beam": 12.6,
+    "geometricBeam": 16.22551918029785,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -4.5,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "calliope",
+    "key": "Calliope@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1308,
+    "bytes": 97224,
+    "beam": 12.6,
+    "geometricBeam": 16.22551918029785,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -3.799999952316284,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "calliope",
+    "key": "Calliope@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 724,
+    "bytes": 59352,
+    "beam": 12.6,
+    "geometricBeam": 12.4804048538208,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -2,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "constance",
+    "key": "Cambrian@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 29802,
+    "bytes": 1999548,
+    "beam": 12.6,
+    "geometricBeam": 13.142722129821777,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -4.5,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "constance",
+    "key": "Cambrian@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 11263,
+    "bytes": 720426,
+    "beam": 12.6,
+    "geometricBeam": 13.167562484741211,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -4.5,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "constance",
+    "key": "Cambrian@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1230,
+    "bytes": 90900,
+    "beam": 12.6,
+    "geometricBeam": 13.104000091552734,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -3.799999952316284,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "constance",
+    "key": "Cambrian@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 709,
+    "bytes": 57006,
+    "beam": 12.6,
+    "geometricBeam": 12.4804048538208,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -2,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "boadicea",
+    "key": "Boadicea@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 31454,
+    "bytes": 2117172,
+    "beam": 12.5,
+    "geometricBeam": 13.038722038269043,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -4.300000190734863,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "boadicea",
+    "key": "Boadicea@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 12711,
+    "bytes": 814362,
+    "beam": 12.5,
+    "geometricBeam": 13.063562393188477,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -4.300000190734863,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "boadicea",
+    "key": "Boadicea@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1494,
+    "bytes": 110916,
+    "beam": 12.5,
+    "geometricBeam": 17.131776809692383,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -3.799999952316284,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "boadicea",
+    "key": "Boadicea@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 928,
+    "bytes": 74592,
+    "beam": 12.5,
+    "geometricBeam": 17.131776809692383,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -2,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "active",
+    "key": "Active@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 32142,
+    "bytes": 2147028,
+    "beam": 12.6,
+    "geometricBeam": 13.142722129821777,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -4.300000190734863,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "active",
+    "key": "Active@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 13567,
+    "bytes": 869802,
+    "beam": 12.6,
+    "geometricBeam": 13.167562484741211,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -4.300000190734863,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "active",
+    "key": "Active@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1758,
+    "bytes": 129396,
+    "beam": 12.6,
+    "geometricBeam": 17.20697593688965,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -3.799999952316284,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "active",
+    "key": "Active@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1132,
+    "bytes": 89832,
+    "beam": 12.6,
+    "geometricBeam": 17.20697593688965,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -2,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "blanche",
+    "key": "Blonde@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 32086,
+    "bytes": 2142084,
+    "beam": 12.5,
+    "geometricBeam": 13.038722038269043,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -4.400000095367432,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "blanche",
+    "key": "Blonde@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 13567,
+    "bytes": 869802,
+    "beam": 12.5,
+    "geometricBeam": 13.063562393188477,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -4.400000095367432,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "blanche",
+    "key": "Blonde@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1758,
+    "bytes": 129396,
+    "beam": 12.5,
+    "geometricBeam": 17.131776809692383,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -3.799999952316284,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "blanche",
+    "key": "Blonde@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1132,
+    "bytes": 89832,
+    "beam": 12.5,
+    "geometricBeam": 17.131776809692383,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -2,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "abdiel",
+    "key": "Abdiel@0",
+    "type": "ML",
+    "level": 0,
+    "triangles": 25050,
+    "bytes": 1638684,
+    "beam": 9.7,
+    "geometricBeam": 10.12672233581543,
+    "length": 99,
+    "extents": [
+      -49.5,
+      49.5,
+      -3,
+      25.3439998626709
+    ]
+  },
+  {
+    "id": "abdiel",
+    "key": "Abdiel@1",
+    "type": "ML",
+    "level": 1,
+    "triangles": 9995,
+    "bytes": 623922,
+    "beam": 9.7,
+    "geometricBeam": 10.151562690734863,
+    "length": 99,
+    "extents": [
+      -49.5,
+      49.5,
+      -3,
+      25.3439998626709
+    ]
+  },
+  {
+    "id": "abdiel",
+    "key": "Abdiel@2",
+    "type": "ML",
+    "level": 2,
+    "triangles": 1252,
+    "bytes": 87768,
+    "beam": 9.7,
+    "geometricBeam": 10.088000297546387,
+    "length": 99,
+    "extents": [
+      -49.5,
+      49.5,
+      -3.799999952316284,
+      25.3439998626709
+    ]
+  },
+  {
+    "id": "abdiel",
+    "key": "Abdiel@3",
+    "type": "ML",
+    "level": 3,
+    "triangles": 674,
+    "bytes": 50796,
+    "beam": 9.7,
+    "geometricBeam": 9.628198623657227,
+    "length": 99,
+    "extents": [
+      -49.5,
+      49.5,
+      -2,
+      25.3439998626709
+    ]
+  },
+  {
+    "id": "oak",
+    "key": "Acheron@0",
+    "type": "DD",
+    "level": 0,
+    "triangles": 21238,
+    "bytes": 1408452,
+    "beam": 7.8,
+    "geometricBeam": 8.15072250366211,
+    "length": 75,
+    "extents": [
+      -37.5,
+      37.5,
+      -2.700000047683716,
+      19.200000762939453
+    ]
+  },
+  {
+    "id": "oak",
+    "key": "Acheron@1",
+    "type": "DD",
+    "level": 1,
+    "triangles": 9111,
+    "bytes": 574842,
+    "beam": 7.8,
+    "geometricBeam": 8.175562858581543,
+    "length": 75,
+    "extents": [
+      -37.5,
+      37.5,
+      -2.700000047683716,
+      19.200000762939453
+    ]
+  },
+  {
+    "id": "oak",
+    "key": "Acheron@2",
+    "type": "DD",
+    "level": 2,
+    "triangles": 1076,
+    "bytes": 78072,
+    "beam": 7.8,
+    "geometricBeam": 8.112000465393066,
+    "length": 75,
+    "extents": [
+      -37.5,
+      37.5,
+      -3.799999952316284,
+      19.200000762939453
+    ]
+  },
+  {
+    "id": "oak",
+    "key": "Acheron@3",
+    "type": "DD",
+    "level": 3,
+    "triangles": 570,
+    "bytes": 44988,
+    "beam": 7.8,
+    "geometricBeam": 7.742262840270996,
+    "length": 75,
+    "extents": [
+      -37.5,
+      37.5,
+      -2,
+      19.200000762939453
+    ]
+  },
+  {
+    "id": "fearless",
+    "key": "fearless@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 32143,
+    "bytes": 2147178,
+    "beam": 12.6,
+    "geometricBeam": 13.142722129821777,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -4.300000190734863,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "fearless",
+    "key": "fearless@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 13567,
+    "bytes": 869802,
+    "beam": 12.6,
+    "geometricBeam": 13.167562484741211,
+    "length": 123.4,
+    "extents": [
+      -61.70000076293945,
+      61.70000076293945,
+      -4.300000190734863,
+      33.935001373291016
+    ]
+  },
+  {
+    "id": "tipperary",
+    "key": "tipperary@0",
+    "type": "DL",
+    "level": 0,
+    "triangles": 26923,
+    "bytes": 1751442,
+    "beam": 9.9,
+    "geometricBeam": 10.334722518920898,
+    "length": 100.97,
+    "extents": [
+      -50.48500061035156,
+      50.48500061035156,
+      -3.5999999046325684,
+      25.84832000732422
+    ]
+  },
+  {
+    "id": "tipperary",
+    "key": "tipperary@1",
+    "type": "DL",
+    "level": 1,
+    "triangles": 11587,
+    "bytes": 725634,
+    "beam": 9.9,
+    "geometricBeam": 10.359562873840332,
+    "length": 100.97,
+    "extents": [
+      -50.48500061035156,
+      50.48500061035156,
+      -3.5999999046325684,
+      25.84832000732422
+    ]
+  },
+  {
+    "id": "tipperary",
+    "key": "Faulknor@2",
+    "type": "DL",
+    "level": 2,
+    "triangles": 1516,
+    "bytes": 106248,
+    "beam": 9.9,
+    "geometricBeam": 14.557555198669434,
+    "length": 100.97,
+    "extents": [
+      -50.48500061035156,
+      50.48500061035156,
+      -3.799999952316284,
+      25.84832000732422
+    ]
+  },
+  {
+    "id": "tipperary",
+    "key": "Faulknor@3",
+    "type": "DL",
+    "level": 3,
+    "triangles": 878,
+    "bytes": 66036,
+    "beam": 9.9,
+    "geometricBeam": 14.557555198669434,
+    "length": 100.97,
+    "extents": [
+      -50.48500061035156,
+      50.48500061035156,
+      -2,
+      25.84832000732422
+    ]
+  },
+  {
+    "id": "spitfire",
+    "key": "Acasta@0",
+    "type": "DD",
+    "level": 0,
+    "triangles": 23434,
+    "bytes": 1540860,
+    "beam": 8.2,
+    "geometricBeam": 8.56672191619873,
+    "length": 81.5,
+    "extents": [
+      -40.75,
+      40.75,
+      -3.200000047683716,
+      20.86400032043457
+    ]
+  },
+  {
+    "id": "spitfire",
+    "key": "Acasta@1",
+    "type": "DD",
+    "level": 1,
+    "triangles": 9931,
+    "bytes": 623538,
+    "beam": 8.2,
+    "geometricBeam": 8.591562271118164,
+    "length": 81.5,
+    "extents": [
+      -40.75,
+      40.75,
+      -3.200000047683716,
+      20.86400032043457
+    ]
+  },
+  {
+    "id": "spitfire",
+    "key": "Acasta@2",
+    "type": "DD",
+    "level": 2,
+    "triangles": 1230,
+    "bytes": 87540,
+    "beam": 8.2,
+    "geometricBeam": 8.527999877929688,
+    "length": 81.5,
+    "extents": [
+      -40.75,
+      40.75,
+      -3.799999952316284,
+      20.86400032043457
+    ]
+  },
+  {
+    "id": "spitfire",
+    "key": "Acasta@3",
+    "type": "DD",
+    "level": 3,
+    "triangles": 673,
+    "bytes": 51702,
+    "beam": 8.2,
+    "geometricBeam": 8.139302253723145,
+    "length": 81.5,
+    "extents": [
+      -40.75,
+      40.75,
+      -2,
+      20.86400032043457
+    ]
+  },
+  {
+    "id": "broke",
+    "key": "broke@0",
+    "type": "DL",
+    "level": 0,
+    "triangles": 26923,
+    "bytes": 1751442,
+    "beam": 9.9,
+    "geometricBeam": 10.334722518920898,
+    "length": 100.97,
+    "extents": [
+      -50.48500061035156,
+      50.48500061035156,
+      -3.5999999046325684,
+      25.84832000732422
+    ]
+  },
+  {
+    "id": "broke",
+    "key": "broke@1",
+    "type": "DL",
+    "level": 1,
+    "triangles": 11587,
+    "bytes": 725634,
+    "beam": 9.9,
+    "geometricBeam": 10.359562873840332,
+    "length": 100.97,
+    "extents": [
+      -50.48500061035156,
+      50.48500061035156,
+      -3.5999999046325684,
+      25.84832000732422
+    ]
+  },
+  {
+    "id": "ophelia",
+    "key": "M@0",
+    "type": "DD",
+    "level": 0,
+    "triangles": 23518,
+    "bytes": 1545972,
+    "beam": 8.2,
+    "geometricBeam": 8.56672191619873,
+    "length": 83.3,
+    "extents": [
+      -41.650001525878906,
+      41.650001525878906,
+      -2.700000047683716,
+      21.324800491333008
+    ]
+  },
+  {
+    "id": "ophelia",
+    "key": "M@1",
+    "type": "DD",
+    "level": 1,
+    "triangles": 9931,
+    "bytes": 623538,
+    "beam": 8.2,
+    "geometricBeam": 8.591562271118164,
+    "length": 83.3,
+    "extents": [
+      -41.650001525878906,
+      41.650001525878906,
+      -2.700000047683716,
+      21.324800491333008
+    ]
+  },
+  {
+    "id": "ophelia",
+    "key": "M@2",
+    "type": "DD",
+    "level": 2,
+    "triangles": 1230,
+    "bytes": 87540,
+    "beam": 8.2,
+    "geometricBeam": 8.527999877929688,
+    "length": 83.3,
+    "extents": [
+      -41.650001525878906,
+      41.650001525878906,
+      -3.799999952316284,
+      21.324800491333008
+    ]
+  },
+  {
+    "id": "ophelia",
+    "key": "M@3",
+    "type": "DD",
+    "level": 3,
+    "triangles": 673,
+    "bytes": 51702,
+    "beam": 8.2,
+    "geometricBeam": 8.139302253723145,
+    "length": 83.3,
+    "extents": [
+      -41.650001525878906,
+      41.650001525878906,
+      -2,
+      21.324800491333008
+    ]
+  },
+  {
+    "id": "lydiard",
+    "key": "lydiard@0",
+    "type": "DD",
+    "level": 0,
+    "triangles": 21993,
+    "bytes": 1456902,
+    "beam": 8.4,
+    "geometricBeam": 8.7747220993042,
+    "length": 81.9,
+    "extents": [
+      -40.95000076293945,
+      40.95000076293945,
+      -3.200000047683716,
+      20.966400146484375
+    ]
+  },
+  {
+    "id": "lydiard",
+    "key": "lydiard@1",
+    "type": "DD",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.4,
+    "geometricBeam": 8.799562454223633,
+    "length": 81.9,
+    "extents": [
+      -40.95000076293945,
+      40.95000076293945,
+      -3.200000047683716,
+      20.966400146484375
+    ]
+  },
+  {
+    "id": "lydiard",
+    "key": "Laforey@2",
+    "type": "DD",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.4,
+    "geometricBeam": 8.736000061035156,
+    "length": 81.9,
+    "extents": [
+      -40.95000076293945,
+      40.95000076293945,
+      -3.799999952316284,
+      20.966400146484375
+    ]
+  },
+  {
+    "id": "lydiard",
+    "key": "Laforey@3",
+    "type": "DD",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.4,
+    "geometricBeam": 8.337821960449219,
+    "length": 81.9,
+    "extents": [
+      -40.95000076293945,
+      40.95000076293945,
+      -2,
+      20.966400146484375
+    ]
+  },
+  {
+    "id": "liberty",
+    "key": "Laforey@0",
+    "type": "DD",
+    "level": 0,
+    "triangles": 21992,
+    "bytes": 1456752,
+    "beam": 8.4,
+    "geometricBeam": 8.7747220993042,
+    "length": 81.9,
+    "extents": [
+      -40.95000076293945,
+      40.95000076293945,
+      -3.200000047683716,
+      20.966400146484375
+    ]
+  },
+  {
+    "id": "liberty",
+    "key": "Laforey@1",
+    "type": "DD",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.4,
+    "geometricBeam": 8.799562454223633,
+    "length": 81.9,
+    "extents": [
+      -40.95000076293945,
+      40.95000076293945,
+      -3.200000047683716,
+      20.966400146484375
+    ]
+  },
+  {
+    "id": "castor",
+    "key": "castor@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 29803,
+    "bytes": 1999698,
+    "beam": 12.6,
+    "geometricBeam": 13.142722129821777,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -4.5,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "castor",
+    "key": "castor@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 11263,
+    "bytes": 720426,
+    "beam": 12.6,
+    "geometricBeam": 13.167562484741211,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -4.5,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "kempenfelt",
+    "key": "kempenfelt@0",
+    "type": "DL",
+    "level": 0,
+    "triangles": 26063,
+    "bytes": 1699434,
+    "beam": 9.7,
+    "geometricBeam": 10.12672233581543,
+    "length": 99,
+    "extents": [
+      -49.5,
+      49.5,
+      -3,
+      25.3439998626709
+    ]
+  },
+  {
+    "id": "kempenfelt",
+    "key": "kempenfelt@1",
+    "type": "DL",
+    "level": 1,
+    "triangles": 10791,
+    "bytes": 674778,
+    "beam": 9.7,
+    "geometricBeam": 10.151562690734863,
+    "length": 99,
+    "extents": [
+      -49.5,
+      49.5,
+      -3,
+      25.3439998626709
+    ]
+  },
+  {
+    "id": "kempenfelt",
+    "key": "Marksman@2",
+    "type": "DL",
+    "level": 2,
+    "triangles": 1384,
+    "bytes": 97008,
+    "beam": 9.7,
+    "geometricBeam": 14.08735179901123,
+    "length": 99,
+    "extents": [
+      -49.5,
+      49.5,
+      -3.799999952316284,
+      25.3439998626709
+    ]
+  },
+  {
+    "id": "kempenfelt",
+    "key": "Marksman@3",
+    "type": "DL",
+    "level": 3,
+    "triangles": 776,
+    "bytes": 58416,
+    "beam": 9.7,
+    "geometricBeam": 14.08735179901123,
+    "length": 99,
+    "extents": [
+      -49.5,
+      49.5,
+      -2,
+      25.3439998626709
+    ]
+  },
+  {
+    "id": "moon",
+    "key": "Yarrow@0",
+    "type": "DD",
+    "level": 0,
+    "triangles": 22064,
+    "bytes": 1461024,
+    "beam": 8.1,
+    "geometricBeam": 8.462721824645996,
+    "length": 82.75,
+    "extents": [
+      -41.375,
+      41.375,
+      -2.700000047683716,
+      21.18400001525879
+    ]
+  },
+  {
+    "id": "moon",
+    "key": "Yarrow@1",
+    "type": "DD",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.1,
+    "geometricBeam": 8.48756217956543,
+    "length": 82.75,
+    "extents": [
+      -41.375,
+      41.375,
+      -2.700000047683716,
+      21.18400001525879
+    ]
+  },
+  {
+    "id": "moon",
+    "key": "Yarrow@2",
+    "type": "DD",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.1,
+    "geometricBeam": 8.423999786376953,
+    "length": 82.75,
+    "extents": [
+      -41.375,
+      41.375,
+      -3.799999952316284,
+      21.18400001525879
+    ]
+  },
+  {
+    "id": "moon",
+    "key": "Yarrow@3",
+    "type": "DD",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.1,
+    "geometricBeam": 8.04004192352295,
+    "length": 82.75,
+    "extents": [
+      -41.375,
+      41.375,
+      -2,
+      21.18400001525879
+    ]
+  },
+  {
+    "id": "faulknor",
+    "key": "faulknor@0",
+    "type": "DL",
+    "level": 0,
+    "triangles": 26923,
+    "bytes": 1751442,
+    "beam": 9.9,
+    "geometricBeam": 10.334722518920898,
+    "length": 100.97,
+    "extents": [
+      -50.48500061035156,
+      50.48500061035156,
+      -3.5999999046325684,
+      25.84832000732422
+    ]
+  },
+  {
+    "id": "faulknor",
+    "key": "faulknor@1",
+    "type": "DL",
+    "level": 1,
+    "triangles": 11587,
+    "bytes": 725634,
+    "beam": 9.9,
+    "geometricBeam": 10.359562873840332,
+    "length": 100.97,
+    "extents": [
+      -50.48500061035156,
+      50.48500061035156,
+      -3.5999999046325684,
+      25.84832000732422
+    ]
+  },
+  {
+    "id": "marksman",
+    "key": "marksman@0",
+    "type": "DL",
+    "level": 0,
+    "triangles": 26063,
+    "bytes": 1699434,
+    "beam": 9.7,
+    "geometricBeam": 10.12672233581543,
+    "length": 99,
+    "extents": [
+      -49.5,
+      49.5,
+      -3,
+      25.3439998626709
+    ]
+  },
+  {
+    "id": "marksman",
+    "key": "marksman@1",
+    "type": "DL",
+    "level": 1,
+    "triangles": 10791,
+    "bytes": 674778,
+    "beam": 9.7,
+    "geometricBeam": 10.151562690734863,
+    "length": 99,
+    "extents": [
+      -49.5,
+      49.5,
+      -3,
+      25.3439998626709
+    ]
+  },
+  {
+    "id": "champion",
+    "key": "champion@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 31275,
+    "bytes": 2110386,
+    "beam": 12.6,
+    "geometricBeam": 16.473661422729492,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -4.5,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "champion",
+    "key": "champion@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 11839,
+    "bytes": 759882,
+    "beam": 12.6,
+    "geometricBeam": 16.22551918029785,
+    "length": 135.9,
+    "extents": [
+      -67.94999694824219,
+      67.94999694824219,
+      -4.5,
+      37.372501373291016
+    ]
+  },
+  {
+    "id": "termagant",
+    "key": "Talisman@0",
+    "type": "DD",
+    "level": 0,
+    "triangles": 25066,
+    "bytes": 1640700,
+    "beam": 8.7,
+    "geometricBeam": 9.086722373962402,
+    "length": 94.5,
+    "extents": [
+      -47.25,
+      47.25,
+      -3.0999999046325684,
+      24.191999435424805
+    ]
+  },
+  {
+    "id": "termagant",
+    "key": "Talisman@1",
+    "type": "DD",
+    "level": 1,
+    "triangles": 10779,
+    "bytes": 677586,
+    "beam": 8.7,
+    "geometricBeam": 9.111562728881836,
+    "length": 94.5,
+    "extents": [
+      -47.25,
+      47.25,
+      -3.0999999046325684,
+      24.191999435424805
+    ]
+  },
+  {
+    "id": "termagant",
+    "key": "Talisman@2",
+    "type": "DD",
+    "level": 2,
+    "triangles": 1362,
+    "bytes": 96780,
+    "beam": 8.7,
+    "geometricBeam": 13.193351745605469,
+    "length": 94.5,
+    "extents": [
+      -47.25,
+      47.25,
+      -3.799999952316284,
+      24.191999435424805
+    ]
+  },
+  {
+    "id": "termagant",
+    "key": "Talisman@3",
+    "type": "DD",
+    "level": 3,
+    "triangles": 775,
+    "bytes": 59322,
+    "beam": 8.7,
+    "geometricBeam": 13.193351745605469,
+    "length": 94.5,
+    "extents": [
+      -47.25,
+      47.25,
+      -2,
+      24.191999435424805
+    ]
+  },
+  {
+    "id": "engadine",
+    "key": "Engadine@0",
+    "type": "AV",
+    "level": 0,
+    "triangles": 28434,
+    "bytes": 1914732,
+    "beam": 12.5,
+    "geometricBeam": 13.038722038269043,
+    "length": 98.5,
+    "extents": [
+      -49.25,
+      49.25,
+      -4.199999809265137,
+      27.087499618530273
+    ]
+  },
+  {
+    "id": "engadine",
+    "key": "Engadine@1",
+    "type": "AV",
+    "level": 1,
+    "triangles": 11401,
+    "bytes": 731334,
+    "beam": 12.5,
+    "geometricBeam": 13.063562393188477,
+    "length": 98.5,
+    "extents": [
+      -49.25,
+      49.25,
+      -4.199999809265137,
+      27.087499618530273
+    ]
+  },
+  {
+    "id": "engadine",
+    "key": "Engadine@2",
+    "type": "AV",
+    "level": 2,
+    "triangles": 1302,
+    "bytes": 97380,
+    "beam": 12.5,
+    "geometricBeam": 13,
+    "length": 98.5,
+    "extents": [
+      -49.25,
+      49.25,
+      -3.799999952316284,
+      27.087499618530273
+    ]
+  },
+  {
+    "id": "engadine",
+    "key": "Engadine@3",
+    "type": "AV",
+    "level": 3,
+    "triangles": 886,
+    "bytes": 69732,
+    "beam": 12.5,
+    "geometricBeam": 12.381354331970215,
+    "length": 98.5,
+    "extents": [
+      -49.25,
+      49.25,
+      -2,
+      27.087499618530273
+    ]
+  },
+  {
+    "id": "konig",
+    "key": "konig@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 46605,
+    "bytes": 3116094,
+    "beam": 29.5,
+    "geometricBeam": 38.5990047454834,
+    "length": 175.4,
+    "extents": [
+      -87.69999694824219,
+      88.31390380859375,
+      -9.199999809265137,
+      50.45314025878906
+    ]
+  },
+  {
+    "id": "konig",
+    "key": "konig@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17913,
+    "bytes": 1171782,
+    "beam": 29.5,
+    "geometricBeam": 38.36711883544922,
+    "length": 175.4,
+    "extents": [
+      -87.69999694824219,
+      88.31390380859375,
+      -9.199999809265137,
+      50.47439956665039
+    ]
+  },
+  {
+    "id": "konig",
+    "key": "Konig@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1872,
+    "bytes": 134784,
+    "beam": 29.5,
+    "geometricBeam": 38.36711883544922,
+    "length": 175.4,
+    "extents": [
+      -87.69999694824219,
+      88.31390380859375,
+      -3.799999952316284,
+      50.41999816894531
+    ]
+  },
+  {
+    "id": "konig",
+    "key": "Konig@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1229,
+    "bytes": 93534,
+    "beam": 29.5,
+    "geometricBeam": 29.0575008392334,
+    "length": 175.4,
+    "extents": [
+      -87.69999694824219,
+      88.31390380859375,
+      -2,
+      50.41999816894531
+    ]
+  },
+  {
+    "id": "grosserkurfurst",
+    "key": "Konig@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 46548,
+    "bytes": 3111000,
+    "beam": 29.5,
+    "geometricBeam": 38.5990047454834,
+    "length": 175.4,
+    "extents": [
+      -87.69999694824219,
+      88.31390380859375,
+      -9.199999809265137,
+      50.45314025878906
+    ]
+  },
+  {
+    "id": "grosserkurfurst",
+    "key": "Konig@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17913,
+    "bytes": 1171782,
+    "beam": 29.5,
+    "geometricBeam": 38.36711883544922,
+    "length": 175.4,
+    "extents": [
+      -87.69999694824219,
+      88.31390380859375,
+      -9.199999809265137,
+      50.47439956665039
+    ]
+  },
+  {
+    "id": "kaiser",
+    "key": "kaiser@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 45481,
+    "bytes": 3022758,
+    "beam": 29,
+    "geometricBeam": 38.09719657897949,
+    "length": 172.4,
+    "extents": [
+      -86.19999694824219,
+      86.80339813232422,
+      -9.100000381469727,
+      48.97322463989258
+    ]
+  },
+  {
+    "id": "kaiser",
+    "key": "kaiser@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17669,
+    "bytes": 1150734,
+    "beam": 29,
+    "geometricBeam": 37.86341094970703,
+    "length": 172.4,
+    "extents": [
+      -86.19999694824219,
+      86.80339813232422,
+      -9.100000381469727,
+      48.99454116821289
+    ]
+  },
+  {
+    "id": "kaiser",
+    "key": "Kaiser@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1872,
+    "bytes": 134784,
+    "beam": 29,
+    "geometricBeam": 45.515907287597656,
+    "length": 172.4,
+    "extents": [
+      -86.19999694824219,
+      86.80339813232422,
+      -3.799999952316284,
+      48.939998626708984
+    ]
+  },
+  {
+    "id": "kaiser",
+    "key": "Kaiser@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1229,
+    "bytes": 93534,
+    "beam": 29,
+    "geometricBeam": 45.515907287597656,
+    "length": 172.4,
+    "extents": [
+      -86.19999694824219,
+      86.80339813232422,
+      -2,
+      48.939998626708984
+    ]
+  },
+  {
+    "id": "prinzregentluitpold",
+    "key": "prinzregentluitpold@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 45480,
+    "bytes": 3022608,
+    "beam": 29,
+    "geometricBeam": 38.09719657897949,
+    "length": 172.4,
+    "extents": [
+      -86.19999694824219,
+      86.80339813232422,
+      -9.100000381469727,
+      48.97322463989258
+    ]
+  },
+  {
+    "id": "prinzregentluitpold",
+    "key": "prinzregentluitpold@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17669,
+    "bytes": 1150734,
+    "beam": 29,
+    "geometricBeam": 37.86341094970703,
+    "length": 172.4,
+    "extents": [
+      -86.19999694824219,
+      86.80339813232422,
+      -9.100000381469727,
+      48.99454116821289
+    ]
+  },
+  {
+    "id": "kaiserin",
+    "key": "kaiserin@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 45480,
+    "bytes": 3022608,
+    "beam": 29,
+    "geometricBeam": 38.09719657897949,
+    "length": 172.4,
+    "extents": [
+      -86.19999694824219,
+      86.80339813232422,
+      -9.100000381469727,
+      48.97322463989258
+    ]
+  },
+  {
+    "id": "kaiserin",
+    "key": "kaiserin@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17669,
+    "bytes": 1150734,
+    "beam": 29,
+    "geometricBeam": 37.86341094970703,
+    "length": 172.4,
+    "extents": [
+      -86.19999694824219,
+      86.80339813232422,
+      -9.100000381469727,
+      48.99454116821289
+    ]
+  },
+  {
+    "id": "friedrichdergrosse",
+    "key": "friedrichdergrosse@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 45537,
+    "bytes": 3027702,
+    "beam": 29,
+    "geometricBeam": 38.09719657897949,
+    "length": 172.4,
+    "extents": [
+      -86.19999694824219,
+      86.80339813232422,
+      -9.100000381469727,
+      48.97322463989258
+    ]
+  },
+  {
+    "id": "friedrichdergrosse",
+    "key": "friedrichdergrosse@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17669,
+    "bytes": 1150734,
+    "beam": 29,
+    "geometricBeam": 37.86341094970703,
+    "length": 172.4,
+    "extents": [
+      -86.19999694824219,
+      86.80339813232422,
+      -9.100000381469727,
+      48.99454116821289
+    ]
+  },
+  {
+    "id": "ostfriesland",
+    "key": "ostfriesland@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 46811,
+    "bytes": 3102354,
+    "beam": 28.5,
+    "geometricBeam": 37.60466384887695,
+    "length": 167.2,
+    "extents": [
+      -83.5999984741211,
+      84.1852035522461,
+      -8.899999618530273,
+      46.6334342956543
+    ]
+  },
+  {
+    "id": "ostfriesland",
+    "key": "ostfriesland@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18259,
+    "bytes": 1189410,
+    "beam": 28.5,
+    "geometricBeam": 37.37087821960449,
+    "length": 167.2,
+    "extents": [
+      -83.5999984741211,
+      84.1852035522461,
+      -8.899999618530273,
+      46.65488052368164
+    ]
+  },
+  {
+    "id": "ostfriesland",
+    "key": "Helgoland@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 2092,
+    "bytes": 149832,
+    "beam": 28.5,
+    "geometricBeam": 46.671836853027344,
+    "length": 167.2,
+    "extents": [
+      -83.5999984741211,
+      84.1852035522461,
+      -3.799999952316284,
+      46.599998474121094
+    ]
+  },
+  {
+    "id": "ostfriesland",
+    "key": "Helgoland@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1392,
+    "bytes": 105504,
+    "beam": 28.5,
+    "geometricBeam": 46.671836853027344,
+    "length": 167.2,
+    "extents": [
+      -83.5999984741211,
+      84.1852035522461,
+      -2,
+      46.599998474121094
+    ]
+  },
+  {
+    "id": "thuringen",
+    "key": "Helgoland@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 46810,
+    "bytes": 3102204,
+    "beam": 28.5,
+    "geometricBeam": 37.60466384887695,
+    "length": 167.2,
+    "extents": [
+      -83.5999984741211,
+      84.1852035522461,
+      -8.899999618530273,
+      46.6334342956543
+    ]
+  },
+  {
+    "id": "thuringen",
+    "key": "Helgoland@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 18259,
+    "bytes": 1189410,
+    "beam": 28.5,
+    "geometricBeam": 37.37087821960449,
+    "length": 167.2,
+    "extents": [
+      -83.5999984741211,
+      84.1852035522461,
+      -8.899999618530273,
+      46.65488052368164
+    ]
+  },
+  {
+    "id": "posen",
+    "key": "posen@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 43935,
+    "bytes": 2925450,
+    "beam": 26.9,
+    "geometricBeam": 36.02284049987793,
+    "length": 146.1,
+    "extents": [
+      -73.05000305175781,
+      73.56134796142578,
+      -8.899999618530273,
+      46.23310852050781
+    ]
+  },
+  {
+    "id": "posen",
+    "key": "posen@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17409,
+    "bytes": 1137078,
+    "beam": 26.9,
+    "geometricBeam": 35.78905487060547,
+    "length": 146.1,
+    "extents": [
+      -73.05000305175781,
+      73.56134796142578,
+      -8.899999618530273,
+      46.25434494018555
+    ]
+  },
+  {
+    "id": "posen",
+    "key": "Nassau@2",
+    "type": "BB",
+    "level": 2,
+    "triangles": 1934,
+    "bytes": 139284,
+    "beam": 26.9,
+    "geometricBeam": 42.65221405029297,
+    "length": 146.1,
+    "extents": [
+      -73.05000305175781,
+      73.56134796142578,
+      -3.799999952316284,
+      46.20000076293945
+    ]
+  },
+  {
+    "id": "posen",
+    "key": "Nassau@3",
+    "type": "BB",
+    "level": 3,
+    "triangles": 1296,
+    "bytes": 98496,
+    "beam": 26.9,
+    "geometricBeam": 42.65221405029297,
+    "length": 146.1,
+    "extents": [
+      -73.05000305175781,
+      73.56134796142578,
+      -2,
+      46.20000076293945
+    ]
+  },
+  {
+    "id": "rheinland",
+    "key": "Nassau@0",
+    "type": "BB",
+    "level": 0,
+    "triangles": 43934,
+    "bytes": 2925300,
+    "beam": 26.9,
+    "geometricBeam": 36.02284049987793,
+    "length": 146.1,
+    "extents": [
+      -73.05000305175781,
+      73.56134796142578,
+      -8.899999618530273,
+      46.23310852050781
+    ]
+  },
+  {
+    "id": "rheinland",
+    "key": "Nassau@1",
+    "type": "BB",
+    "level": 1,
+    "triangles": 17409,
+    "bytes": 1137078,
+    "beam": 26.9,
+    "geometricBeam": 35.78905487060547,
+    "length": 146.1,
+    "extents": [
+      -73.05000305175781,
+      73.56134796142578,
+      -8.899999618530273,
+      46.25434494018555
+    ]
+  },
+  {
+    "id": "deutschland",
+    "key": "deutschland@0",
+    "type": "PD",
+    "level": 0,
+    "triangles": 39955,
+    "bytes": 2707746,
+    "beam": 22.2,
+    "geometricBeam": 31.391578674316406,
+    "length": 127.6,
+    "extents": [
+      -63.79999923706055,
+      64.24659729003906,
+      -8.199999809265137,
+      42.4023323059082
+    ]
+  },
+  {
+    "id": "deutschland",
+    "key": "deutschland@1",
+    "type": "PD",
+    "level": 1,
+    "triangles": 15647,
+    "bytes": 1015914,
+    "beam": 22.2,
+    "geometricBeam": 31.159692764282227,
+    "length": 127.6,
+    "extents": [
+      -63.79999923706055,
+      64.24659729003906,
+      -8.199999809265137,
+      42.423072814941406
+    ]
+  },
+  {
+    "id": "deutschland",
+    "key": "Deutschland@2",
+    "type": "PD",
+    "level": 2,
+    "triangles": 1740,
+    "bytes": 125448,
+    "beam": 22.2,
+    "geometricBeam": 31.159692764282227,
+    "length": 127.6,
+    "extents": [
+      -63.79999923706055,
+      64.24659729003906,
+      -3.799999952316284,
+      42.369998931884766
+    ]
+  },
+  {
+    "id": "deutschland",
+    "key": "Deutschland@3",
+    "type": "PD",
+    "level": 3,
+    "triangles": 1124,
+    "bytes": 85656,
+    "beam": 22.2,
+    "geometricBeam": 21.96628189086914,
+    "length": 127.6,
+    "extents": [
+      -63.79999923706055,
+      64.24659729003906,
+      -2,
+      42.369998931884766
+    ]
+  },
+  {
+    "id": "hessen",
+    "key": "Braunschweig@0",
+    "type": "PD",
+    "level": 0,
+    "triangles": 40142,
+    "bytes": 2718708,
+    "beam": 22.2,
+    "geometricBeam": 31.39133071899414,
+    "length": 127.7,
+    "extents": [
+      -63.849998474121094,
+      64.29695129394531,
+      -8.100000381469727,
+      42.26235580444336
+    ]
+  },
+  {
+    "id": "hessen",
+    "key": "Braunschweig@1",
+    "type": "PD",
+    "level": 1,
+    "triangles": 15687,
+    "bytes": 1018458,
+    "beam": 22.2,
+    "geometricBeam": 31.157544136047363,
+    "length": 127.7,
+    "extents": [
+      -63.849998474121094,
+      64.29695129394531,
+      -8.100000381469727,
+      42.28311538696289
+    ]
+  },
+  {
+    "id": "hessen",
+    "key": "Braunschweig@2",
+    "type": "PD",
+    "level": 2,
+    "triangles": 1740,
+    "bytes": 125448,
+    "beam": 22.2,
+    "geometricBeam": 31.157544136047363,
+    "length": 127.7,
+    "extents": [
+      -63.849998474121094,
+      64.29695129394531,
+      -3.799999952316284,
+      42.22999954223633
+    ]
+  },
+  {
+    "id": "hessen",
+    "key": "Braunschweig@3",
+    "type": "PD",
+    "level": 3,
+    "triangles": 1124,
+    "bytes": 85656,
+    "beam": 22.2,
+    "geometricBeam": 21.966524124145508,
+    "length": 127.7,
+    "extents": [
+      -63.849998474121094,
+      64.29695129394531,
+      -2,
+      42.22999954223633
+    ]
+  },
+  {
+    "id": "pommern",
+    "key": "Deutschland@0",
+    "type": "PD",
+    "level": 0,
+    "triangles": 39954,
+    "bytes": 2707596,
+    "beam": 22.2,
+    "geometricBeam": 31.391578674316406,
+    "length": 127.6,
+    "extents": [
+      -63.79999923706055,
+      64.24659729003906,
+      -8.199999809265137,
+      42.4023323059082
+    ]
+  },
+  {
+    "id": "pommern",
+    "key": "Deutschland@1",
+    "type": "PD",
+    "level": 1,
+    "triangles": 15647,
+    "bytes": 1015914,
+    "beam": 22.2,
+    "geometricBeam": 31.159692764282227,
+    "length": 127.6,
+    "extents": [
+      -63.79999923706055,
+      64.24659729003906,
+      -8.199999809265137,
+      42.423072814941406
+    ]
+  },
+  {
+    "id": "hannover",
+    "key": "hannover@0",
+    "type": "PD",
+    "level": 0,
+    "triangles": 39955,
+    "bytes": 2707746,
+    "beam": 22.2,
+    "geometricBeam": 31.391578674316406,
+    "length": 127.6,
+    "extents": [
+      -63.79999923706055,
+      64.24659729003906,
+      -8.199999809265137,
+      42.4023323059082
+    ]
+  },
+  {
+    "id": "hannover",
+    "key": "hannover@1",
+    "type": "PD",
+    "level": 1,
+    "triangles": 15647,
+    "bytes": 1015914,
+    "beam": 22.2,
+    "geometricBeam": 31.159692764282227,
+    "length": 127.6,
+    "extents": [
+      -63.79999923706055,
+      64.24659729003906,
+      -8.199999809265137,
+      42.423072814941406
+    ]
+  },
+  {
+    "id": "lutzow",
+    "key": "lutzow@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 49005,
+    "bytes": 3257406,
+    "beam": 29,
+    "geometricBeam": 38.06470489501953,
+    "length": 210.4,
+    "extents": [
+      -105.19999694824219,
+      105.9364013671875,
+      -9.199999809265137,
+      51.58286666870117
+    ]
+  },
+  {
+    "id": "lutzow",
+    "key": "lutzow@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 17569,
+    "bytes": 1146102,
+    "beam": 29,
+    "geometricBeam": 37.83091735839844,
+    "length": 210.4,
+    "extents": [
+      -105.19999694824219,
+      105.9364013671875,
+      -9.199999809265137,
+      51.60395050048828
+    ]
+  },
+  {
+    "id": "lutzow",
+    "key": "Lutzow@2",
+    "type": "BC",
+    "level": 2,
+    "triangles": 1752,
+    "bytes": 126192,
+    "beam": 29,
+    "geometricBeam": 37.83091735839844,
+    "length": 210.4,
+    "extents": [
+      -105.19999694824219,
+      105.9364013671875,
+      -3.799999952316284,
+      51.54999923706055
+    ]
+  },
+  {
+    "id": "lutzow",
+    "key": "Lutzow@3",
+    "type": "BC",
+    "level": 3,
+    "triangles": 1138,
+    "bytes": 86508,
+    "beam": 29,
+    "geometricBeam": 28.565000534057617,
+    "length": 210.4,
+    "extents": [
+      -105.19999694824219,
+      105.9364013671875,
+      -2,
+      51.54999923706055
+    ]
+  },
+  {
+    "id": "derfflinger",
+    "key": "Derfflinger@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 48862,
+    "bytes": 3246132,
+    "beam": 29,
+    "geometricBeam": 38.06470489501953,
+    "length": 210.4,
+    "extents": [
+      -105.19999694824219,
+      105.9364013671875,
+      -9.199999809265137,
+      51.702850341796875
+    ]
+  },
+  {
+    "id": "derfflinger",
+    "key": "Derfflinger@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 17365,
+    "bytes": 1132782,
+    "beam": 29,
+    "geometricBeam": 37.83091735839844,
+    "length": 210.4,
+    "extents": [
+      -105.19999694824219,
+      105.9364013671875,
+      -9.199999809265137,
+      51.72392272949219
+    ]
+  },
+  {
+    "id": "derfflinger",
+    "key": "Derfflinger@2",
+    "type": "BC",
+    "level": 2,
+    "triangles": 1726,
+    "bytes": 124596,
+    "beam": 29,
+    "geometricBeam": 37.83091735839844,
+    "length": 210.4,
+    "extents": [
+      -105.19999694824219,
+      105.9364013671875,
+      -3.799999952316284,
+      51.66999816894531
+    ]
+  },
+  {
+    "id": "derfflinger",
+    "key": "Derfflinger@3",
+    "type": "BC",
+    "level": 3,
+    "triangles": 1138,
+    "bytes": 86508,
+    "beam": 29,
+    "geometricBeam": 28.565000534057617,
+    "length": 210.4,
+    "extents": [
+      -105.19999694824219,
+      105.9364013671875,
+      -2,
+      51.66999816894531
+    ]
+  },
+  {
+    "id": "seydlitz",
+    "key": "Seydlitz@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 48974,
+    "bytes": 3233748,
+    "beam": 28.5,
+    "geometricBeam": 37.60719680786133,
+    "length": 200.6,
+    "extents": [
+      -100.30000305175781,
+      101.0020980834961,
+      -9.300000190734863,
+      51.432762145996094
+    ]
+  },
+  {
+    "id": "seydlitz",
+    "key": "Seydlitz@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 18045,
+    "bytes": 1174302,
+    "beam": 28.5,
+    "geometricBeam": 37.373409271240234,
+    "length": 200.6,
+    "extents": [
+      -100.30000305175781,
+      101.0020980834961,
+      -9.300000190734863,
+      51.45377731323242
+    ]
+  },
+  {
+    "id": "seydlitz",
+    "key": "Seydlitz@2",
+    "type": "BC",
+    "level": 2,
+    "triangles": 1846,
+    "bytes": 133188,
+    "beam": 28.5,
+    "geometricBeam": 43.23754692077637,
+    "length": 200.6,
+    "extents": [
+      -100.30000305175781,
+      101.0020980834961,
+      -3.799999952316284,
+      51.400001525878906
+    ]
+  },
+  {
+    "id": "seydlitz",
+    "key": "Seydlitz@3",
+    "type": "BC",
+    "level": 3,
+    "triangles": 1229,
+    "bytes": 93534,
+    "beam": 28.5,
+    "geometricBeam": 43.23754692077637,
+    "length": 200.6,
+    "extents": [
+      -100.30000305175781,
+      101.0020980834961,
+      -2,
+      51.400001525878906
+    ]
+  },
+  {
+    "id": "moltke",
+    "key": "Moltke@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 45838,
+    "bytes": 3043092,
+    "beam": 29.4,
+    "geometricBeam": 38.49443054199219,
+    "length": 186.6,
+    "extents": [
+      -93.30000305175781,
+      93.9531021118164,
+      -9.199999809265137,
+      48.983314514160156
+    ]
+  },
+  {
+    "id": "moltke",
+    "key": "Moltke@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 17537,
+    "bytes": 1141878,
+    "beam": 29.4,
+    "geometricBeam": 38.26064491271973,
+    "length": 186.6,
+    "extents": [
+      -93.30000305175781,
+      93.9531021118164,
+      -9.199999809265137,
+      49.00468826293945
+    ]
+  },
+  {
+    "id": "moltke",
+    "key": "Moltke@2",
+    "type": "BC",
+    "level": 2,
+    "triangles": 1846,
+    "bytes": 133188,
+    "beam": 29.4,
+    "geometricBeam": 43.63754653930664,
+    "length": 186.6,
+    "extents": [
+      -93.30000305175781,
+      93.9531021118164,
+      -3.799999952316284,
+      48.95000076293945
+    ]
+  },
+  {
+    "id": "moltke",
+    "key": "Moltke@3",
+    "type": "BC",
+    "level": 3,
+    "triangles": 1229,
+    "bytes": 93534,
+    "beam": 29.4,
+    "geometricBeam": 43.63754653930664,
+    "length": 186.6,
+    "extents": [
+      -93.30000305175781,
+      93.9531021118164,
+      -2,
+      48.95000076293945
+    ]
+  },
+  {
+    "id": "vondertann",
+    "key": "VonDerTann@0",
+    "type": "BC",
+    "level": 0,
+    "triangles": 43328,
+    "bytes": 2883360,
+    "beam": 26.6,
+    "geometricBeam": 35.72852897644043,
+    "length": 171.7,
+    "extents": [
+      -85.8499984741211,
+      86.4509506225586,
+      -9.199999809265137,
+      47.262874603271484
+    ]
+  },
+  {
+    "id": "vondertann",
+    "key": "VonDerTann@1",
+    "type": "BC",
+    "level": 1,
+    "triangles": 16377,
+    "bytes": 1063494,
+    "beam": 26.6,
+    "geometricBeam": 35.49474334716797,
+    "length": 171.7,
+    "extents": [
+      -85.8499984741211,
+      86.4509506225586,
+      -9.199999809265137,
+      47.28396224975586
+    ]
+  },
+  {
+    "id": "vondertann",
+    "key": "VonDerTann@2",
+    "type": "BC",
+    "level": 2,
+    "triangles": 1732,
+    "bytes": 125496,
+    "beam": 26.6,
+    "geometricBeam": 41.69754600524902,
+    "length": 171.7,
+    "extents": [
+      -85.8499984741211,
+      86.4509506225586,
+      -3.799999952316284,
+      47.22999954223633
+    ]
+  },
+  {
+    "id": "vondertann",
+    "key": "VonDerTann@3",
+    "type": "BC",
+    "level": 3,
+    "triangles": 1162,
+    "bytes": 88572,
+    "beam": 26.6,
+    "geometricBeam": 41.69754600524902,
+    "length": 171.7,
+    "extents": [
+      -85.8499984741211,
+      86.4509506225586,
+      -2,
+      47.22999954223633
+    ]
+  },
+  {
+    "id": "frankfurt",
+    "key": "frankfurt@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 35013,
+    "bytes": 2334510,
+    "beam": 13.9,
+    "geometricBeam": 14.494722366333008,
+    "length": 145.3,
+    "extents": [
+      -72.6500015258789,
+      72.6500015258789,
+      -5.800000190734863,
+      39.95750045776367
+    ]
+  },
+  {
+    "id": "frankfurt",
+    "key": "frankfurt@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 13849,
+    "bytes": 887814,
+    "beam": 13.9,
+    "geometricBeam": 14.519562721252441,
+    "length": 145.3,
+    "extents": [
+      -72.6500015258789,
+      72.6500015258789,
+      -5.800000190734863,
+      39.95750045776367
+    ]
+  },
+  {
+    "id": "frankfurt",
+    "key": "Wiesbaden@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1758,
+    "bytes": 129108,
+    "beam": 13.9,
+    "geometricBeam": 21.62299919128418,
+    "length": 145.3,
+    "extents": [
+      -72.6500015258789,
+      72.6500015258789,
+      -3.799999952316284,
+      39.95750045776367
+    ]
+  },
+  {
+    "id": "frankfurt",
+    "key": "Wiesbaden@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1126,
+    "bytes": 89220,
+    "beam": 13.9,
+    "geometricBeam": 21.62299919128418,
+    "length": 145.3,
+    "extents": [
+      -72.6500015258789,
+      72.6500015258789,
+      -2,
+      39.95750045776367
+    ]
+  },
+  {
+    "id": "elbing",
+    "key": "Pillau@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 34424,
+    "bytes": 2298192,
+    "beam": 13.6,
+    "geometricBeam": 14.182722091674805,
+    "length": 135.3,
+    "extents": [
+      -67.6500015258789,
+      67.6500015258789,
+      -5.980000019073486,
+      37.20750045776367
+    ]
+  },
+  {
+    "id": "elbing",
+    "key": "Pillau@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 13809,
+    "bytes": 885270,
+    "beam": 13.6,
+    "geometricBeam": 14.207562446594238,
+    "length": 135.3,
+    "extents": [
+      -67.6500015258789,
+      67.6500015258789,
+      -5.980000019073486,
+      37.20750045776367
+    ]
+  },
+  {
+    "id": "elbing",
+    "key": "Pillau@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1758,
+    "bytes": 129108,
+    "beam": 13.6,
+    "geometricBeam": 21.39739990234375,
+    "length": 135.3,
+    "extents": [
+      -67.6500015258789,
+      67.6500015258789,
+      -3.799999952316284,
+      37.20750045776367
+    ]
+  },
+  {
+    "id": "elbing",
+    "key": "Pillau@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1126,
+    "bytes": 89220,
+    "beam": 13.6,
+    "geometricBeam": 21.39739990234375,
+    "length": 135.3,
+    "extents": [
+      -67.6500015258789,
+      67.6500015258789,
+      -2,
+      37.20750045776367
+    ]
+  },
+  {
+    "id": "wiesbaden",
+    "key": "Wiesbaden@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 35012,
+    "bytes": 2334360,
+    "beam": 13.9,
+    "geometricBeam": 14.494722366333008,
+    "length": 145.3,
+    "extents": [
+      -72.6500015258789,
+      72.6500015258789,
+      -5.800000190734863,
+      39.95750045776367
+    ]
+  },
+  {
+    "id": "wiesbaden",
+    "key": "Wiesbaden@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 13849,
+    "bytes": 887814,
+    "beam": 13.9,
+    "geometricBeam": 14.519562721252441,
+    "length": 145.3,
+    "extents": [
+      -72.6500015258789,
+      72.6500015258789,
+      -5.800000190734863,
+      39.95750045776367
+    ]
+  },
+  {
+    "id": "stettin",
+    "key": "stettin@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 33529,
+    "bytes": 2239398,
+    "beam": 13.2,
+    "geometricBeam": 13.766721725463867,
+    "length": 115.3,
+    "extents": [
+      -57.650001525878906,
+      57.650001525878906,
+      -5.300000190734863,
+      31.707500457763672
+    ]
+  },
+  {
+    "id": "stettin",
+    "key": "stettin@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 14097,
+    "bytes": 904086,
+    "beam": 13.2,
+    "geometricBeam": 13.791563034057617,
+    "length": 115.3,
+    "extents": [
+      -57.650001525878906,
+      57.650001525878906,
+      -5.300000190734863,
+      31.707500457763672
+    ]
+  },
+  {
+    "id": "stettin",
+    "key": "Konigsberg@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1890,
+    "bytes": 138348,
+    "beam": 13.2,
+    "geometricBeam": 17.85688018798828,
+    "length": 115.3,
+    "extents": [
+      -57.650001525878906,
+      57.650001525878906,
+      -3.799999952316284,
+      31.707500457763672
+    ]
+  },
+  {
+    "id": "stettin",
+    "key": "Konigsberg@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1228,
+    "bytes": 96840,
+    "beam": 13.2,
+    "geometricBeam": 17.85688018798828,
+    "length": 115.3,
+    "extents": [
+      -57.650001525878906,
+      57.650001525878906,
+      -2,
+      31.707500457763672
+    ]
+  },
+  {
+    "id": "munchen",
+    "key": "Bremen@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 33252,
+    "bytes": 2220312,
+    "beam": 13.3,
+    "geometricBeam": 13.870721817016602,
+    "length": 111.1,
+    "extents": [
+      -55.54999923706055,
+      55.54999923706055,
+      -5.599999904632568,
+      30.552499771118164
+    ]
+  },
+  {
+    "id": "munchen",
+    "key": "Bremen@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 14077,
+    "bytes": 902814,
+    "beam": 13.3,
+    "geometricBeam": 13.895562171936035,
+    "length": 111.1,
+    "extents": [
+      -55.54999923706055,
+      55.54999923706055,
+      -5.599999904632568,
+      30.552499771118164
+    ]
+  },
+  {
+    "id": "munchen",
+    "key": "Bremen@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1890,
+    "bytes": 138348,
+    "beam": 13.3,
+    "geometricBeam": 17.93208122253418,
+    "length": 111.1,
+    "extents": [
+      -55.54999923706055,
+      55.54999923706055,
+      -3.799999952316284,
+      30.552499771118164
+    ]
+  },
+  {
+    "id": "munchen",
+    "key": "Bremen@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1228,
+    "bytes": 96840,
+    "beam": 13.3,
+    "geometricBeam": 17.93208122253418,
+    "length": 111.1,
+    "extents": [
+      -55.54999923706055,
+      55.54999923706055,
+      -2,
+      30.552499771118164
+    ]
+  },
+  {
+    "id": "frauenlob",
+    "key": "Gazelle@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 30838,
+    "bytes": 2059332,
+    "beam": 12.4,
+    "geometricBeam": 12.934721946716309,
+    "length": 105,
+    "extents": [
+      -52.5,
+      52.5,
+      -5.400000095367432,
+      28.875
+    ]
+  },
+  {
+    "id": "frauenlob",
+    "key": "Gazelle@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 13447,
+    "bytes": 862170,
+    "beam": 12.4,
+    "geometricBeam": 12.959562301635742,
+    "length": 105,
+    "extents": [
+      -52.5,
+      52.5,
+      -5.400000095367432,
+      28.875
+    ]
+  },
+  {
+    "id": "frauenlob",
+    "key": "Gazelle@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 1758,
+    "bytes": 129396,
+    "beam": 12.4,
+    "geometricBeam": 17.255281448364258,
+    "length": 105,
+    "extents": [
+      -52.5,
+      52.5,
+      -3.799999952316284,
+      28.875
+    ]
+  },
+  {
+    "id": "frauenlob",
+    "key": "Gazelle@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1132,
+    "bytes": 89832,
+    "beam": 12.4,
+    "geometricBeam": 17.255281448364258,
+    "length": 105,
+    "extents": [
+      -52.5,
+      52.5,
+      -2,
+      28.875
+    ]
+  },
+  {
+    "id": "stuttgart",
+    "key": "Konigsberg@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 33528,
+    "bytes": 2239248,
+    "beam": 13.2,
+    "geometricBeam": 13.766721725463867,
+    "length": 115.3,
+    "extents": [
+      -57.650001525878906,
+      57.650001525878906,
+      -5.300000190734863,
+      31.707500457763672
+    ]
+  },
+  {
+    "id": "stuttgart",
+    "key": "Konigsberg@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 14097,
+    "bytes": 904086,
+    "beam": 13.2,
+    "geometricBeam": 13.791563034057617,
+    "length": 115.3,
+    "extents": [
+      -57.650001525878906,
+      57.650001525878906,
+      -5.300000190734863,
+      31.707500457763672
+    ]
+  },
+  {
+    "id": "rostock",
+    "key": "rostock@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 36349,
+    "bytes": 2412222,
+    "beam": 13.7,
+    "geometricBeam": 14.286722183227539,
+    "length": 142.2,
+    "extents": [
+      -71.0999984741211,
+      71.0999984741211,
+      -5.400000095367432,
+      39.10499954223633
+    ]
+  },
+  {
+    "id": "rostock",
+    "key": "rostock@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 15053,
+    "bytes": 965118,
+    "beam": 13.7,
+    "geometricBeam": 14.311562538146973,
+    "length": 142.2,
+    "extents": [
+      -71.0999984741211,
+      71.0999984741211,
+      -5.400000095367432,
+      39.10499954223633
+    ]
+  },
+  {
+    "id": "rostock",
+    "key": "Karlsruhe@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 2022,
+    "bytes": 147588,
+    "beam": 13.7,
+    "geometricBeam": 18.232881546020508,
+    "length": 142.2,
+    "extents": [
+      -71.0999984741211,
+      71.0999984741211,
+      -3.799999952316284,
+      39.10499954223633
+    ]
+  },
+  {
+    "id": "rostock",
+    "key": "Karlsruhe@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1330,
+    "bytes": 104460,
+    "beam": 13.7,
+    "geometricBeam": 18.232881546020508,
+    "length": 142.2,
+    "extents": [
+      -71.0999984741211,
+      71.0999984741211,
+      -2,
+      39.10499954223633
+    ]
+  },
+  {
+    "id": "regensburg",
+    "key": "regensburg@0",
+    "type": "CL",
+    "level": 0,
+    "triangles": 36349,
+    "bytes": 2412222,
+    "beam": 13.8,
+    "geometricBeam": 14.390722274780273,
+    "length": 142.7,
+    "extents": [
+      -71.3499984741211,
+      71.3499984741211,
+      -5.800000190734863,
+      39.24250030517578
+    ]
+  },
+  {
+    "id": "regensburg",
+    "key": "regensburg@1",
+    "type": "CL",
+    "level": 1,
+    "triangles": 15053,
+    "bytes": 965118,
+    "beam": 13.8,
+    "geometricBeam": 14.415562629699707,
+    "length": 142.7,
+    "extents": [
+      -71.3499984741211,
+      71.3499984741211,
+      -5.800000190734863,
+      39.24250030517578
+    ]
+  },
+  {
+    "id": "regensburg",
+    "key": "Graudenz@2",
+    "type": "CL",
+    "level": 2,
+    "triangles": 2022,
+    "bytes": 147588,
+    "beam": 13.8,
+    "geometricBeam": 18.308080673217773,
+    "length": 142.7,
+    "extents": [
+      -71.3499984741211,
+      71.3499984741211,
+      -3.799999952316284,
+      39.24250030517578
+    ]
+  },
+  {
+    "id": "regensburg",
+    "key": "Graudenz@3",
+    "type": "CL",
+    "level": 3,
+    "triangles": 1330,
+    "bytes": 104460,
+    "beam": 13.8,
+    "geometricBeam": 18.308080673217773,
+    "length": 142.7,
+    "extents": [
+      -71.3499984741211,
+      71.3499984741211,
+      -2,
+      39.24250030517578
+    ]
+  },
+  {
+    "id": "g39",
+    "key": "g39@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21765,
+    "bytes": 1437870,
+    "beam": 8.3,
+    "geometricBeam": 8.670722007751465,
+    "length": 79.5,
+    "extents": [
+      -39.75,
+      39.75,
+      -3.5,
+      20.351999282836914
+    ]
+  },
+  {
+    "id": "g39",
+    "key": "g39@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.3,
+    "geometricBeam": 8.695562362670898,
+    "length": 79.5,
+    "extents": [
+      -39.75,
+      39.75,
+      -3.5,
+      20.351999282836914
+    ]
+  },
+  {
+    "id": "g39",
+    "key": "G37@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.3,
+    "geometricBeam": 8.631999969482422,
+    "length": 79.5,
+    "extents": [
+      -39.75,
+      39.75,
+      -3.799999952316284,
+      20.351999282836914
+    ]
+  },
+  {
+    "id": "g39",
+    "key": "G37@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.3,
+    "geometricBeam": 8.238561630249023,
+    "length": 79.5,
+    "extents": [
+      -39.75,
+      39.75,
+      -2,
+      20.351999282836914
+    ]
+  },
+  {
+    "id": "g40",
+    "key": "G37@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21764,
+    "bytes": 1437720,
+    "beam": 8.3,
+    "geometricBeam": 8.670722007751465,
+    "length": 79.5,
+    "extents": [
+      -39.75,
+      39.75,
+      -3.5,
+      20.351999282836914
+    ]
+  },
+  {
+    "id": "g40",
+    "key": "G37@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.3,
+    "geometricBeam": 8.695562362670898,
+    "length": 79.5,
+    "extents": [
+      -39.75,
+      39.75,
+      -3.5,
+      20.351999282836914
+    ]
+  },
+  {
+    "id": "s32",
+    "key": "S31@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21800,
+    "bytes": 1439664,
+    "beam": 8.33,
+    "geometricBeam": 8.701922416687012,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.640000104904175,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "s32",
+    "key": "S31@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9521,
+    "bytes": 600918,
+    "beam": 8.33,
+    "geometricBeam": 8.726762771606445,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.640000104904175,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "s32",
+    "key": "S31@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.33,
+    "geometricBeam": 8.663200378417969,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.799999952316284,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "s32",
+    "key": "S31@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.33,
+    "geometricBeam": 8.268340110778809,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -2,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "b98",
+    "key": "b98@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 24261,
+    "bytes": 1587054,
+    "beam": 9.35,
+    "geometricBeam": 9.76272201538086,
+    "length": 98,
+    "extents": [
+      -49,
+      49,
+      -3.799999952316284,
+      25.08799934387207
+    ]
+  },
+  {
+    "id": "b98",
+    "key": "b98@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 10369,
+    "bytes": 651510,
+    "beam": 9.35,
+    "geometricBeam": 9.787562370300293,
+    "length": 98,
+    "extents": [
+      -49,
+      49,
+      -3.799999952316284,
+      25.08799934387207
+    ]
+  },
+  {
+    "id": "b98",
+    "key": "B97@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1296,
+    "bytes": 92160,
+    "beam": 9.35,
+    "geometricBeam": 14.015612602233887,
+    "length": 98,
+    "extents": [
+      -49,
+      49,
+      -3.799999952316284,
+      25.08799934387207
+    ]
+  },
+  {
+    "id": "b98",
+    "key": "B97@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 724,
+    "bytes": 55512,
+    "beam": 9.35,
+    "geometricBeam": 14.015612602233887,
+    "length": 98,
+    "extents": [
+      -49,
+      49,
+      -2,
+      25.08799934387207
+    ]
+  },
+  {
+    "id": "g101",
+    "key": "G101@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 24212,
+    "bytes": 1583544,
+    "beam": 9.47,
+    "geometricBeam": 9.887521743774414,
+    "length": 95.3,
+    "extents": [
+      -47.650001525878906,
+      47.650001525878906,
+      -3.799999952316284,
+      24.396799087524414
+    ]
+  },
+  {
+    "id": "g101",
+    "key": "G101@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 10369,
+    "bytes": 651510,
+    "beam": 9.47,
+    "geometricBeam": 9.912363052368164,
+    "length": 95.3,
+    "extents": [
+      -47.650001525878906,
+      47.650001525878906,
+      -3.799999952316284,
+      24.396799087524414
+    ]
+  },
+  {
+    "id": "g101",
+    "key": "G101@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1296,
+    "bytes": 92160,
+    "beam": 9.47,
+    "geometricBeam": 13.080536842346191,
+    "length": 95.3,
+    "extents": [
+      -47.650001525878906,
+      47.650001525878906,
+      -3.799999952316284,
+      24.396799087524414
+    ]
+  },
+  {
+    "id": "g101",
+    "key": "G101@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 724,
+    "bytes": 55512,
+    "beam": 9.47,
+    "geometricBeam": 13.080536842346191,
+    "length": 95.3,
+    "extents": [
+      -47.650001525878906,
+      47.650001525878906,
+      -2,
+      24.396799087524414
+    ]
+  },
+  {
+    "id": "b112",
+    "key": "B97@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 24260,
+    "bytes": 1586904,
+    "beam": 9.35,
+    "geometricBeam": 9.76272201538086,
+    "length": 98,
+    "extents": [
+      -49,
+      49,
+      -3.799999952316284,
+      25.08799934387207
+    ]
+  },
+  {
+    "id": "b112",
+    "key": "B97@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 10369,
+    "bytes": 651510,
+    "beam": 9.35,
+    "geometricBeam": 9.787562370300293,
+    "length": 98,
+    "extents": [
+      -49,
+      49,
+      -3.799999952316284,
+      25.08799934387207
+    ]
+  },
+  {
+    "id": "s53",
+    "key": "s53@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21801,
+    "bytes": 1439814,
+    "beam": 8.33,
+    "geometricBeam": 8.701922416687012,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.5999999046325684,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "s53",
+    "key": "s53@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9521,
+    "bytes": 600918,
+    "beam": 8.33,
+    "geometricBeam": 8.726762771606445,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.5999999046325684,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "s53",
+    "key": "S49@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.33,
+    "geometricBeam": 8.663200378417969,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.799999952316284,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "s53",
+    "key": "S49@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.33,
+    "geometricBeam": 8.268340110778809,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -2,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "v71",
+    "key": "V67@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21824,
+    "bytes": 1441344,
+    "beam": 8.3,
+    "geometricBeam": 8.670722007751465,
+    "length": 82,
+    "extents": [
+      -41,
+      41,
+      -3.5999999046325684,
+      20.992000579833984
+    ]
+  },
+  {
+    "id": "v71",
+    "key": "V67@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9521,
+    "bytes": 600918,
+    "beam": 8.3,
+    "geometricBeam": 8.695562362670898,
+    "length": 82,
+    "extents": [
+      -41,
+      41,
+      -3.5999999046325684,
+      20.992000579833984
+    ]
+  },
+  {
+    "id": "v71",
+    "key": "V67@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.3,
+    "geometricBeam": 8.631999969482422,
+    "length": 82,
+    "extents": [
+      -41,
+      41,
+      -3.799999952316284,
+      20.992000579833984
+    ]
+  },
+  {
+    "id": "v71",
+    "key": "V67@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.3,
+    "geometricBeam": 8.238561630249023,
+    "length": 82,
+    "extents": [
+      -41,
+      41,
+      -2,
+      20.992000579833984
+    ]
+  },
+  {
+    "id": "g88",
+    "key": "G85@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21860,
+    "bytes": 1443672,
+    "beam": 8.3,
+    "geometricBeam": 8.670722007751465,
+    "length": 82.5,
+    "extents": [
+      -41.25,
+      41.25,
+      -3.5999999046325684,
+      21.1200008392334
+    ]
+  },
+  {
+    "id": "g88",
+    "key": "G85@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.3,
+    "geometricBeam": 8.695562362670898,
+    "length": 82.5,
+    "extents": [
+      -41.25,
+      41.25,
+      -3.5999999046325684,
+      21.1200008392334
+    ]
+  },
+  {
+    "id": "g88",
+    "key": "G85@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.3,
+    "geometricBeam": 8.631999969482422,
+    "length": 82.5,
+    "extents": [
+      -41.25,
+      41.25,
+      -3.799999952316284,
+      21.1200008392334
+    ]
+  },
+  {
+    "id": "g88",
+    "key": "G85@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.3,
+    "geometricBeam": 8.238561630249023,
+    "length": 82.5,
+    "extents": [
+      -41.25,
+      41.25,
+      -2,
+      21.1200008392334
+    ]
+  },
+  {
+    "id": "v48",
+    "key": "V48@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21860,
+    "bytes": 1443672,
+    "beam": 8.3,
+    "geometricBeam": 8.670722007751465,
+    "length": 83.1,
+    "extents": [
+      -41.54999923706055,
+      41.54999923706055,
+      -3.4000000953674316,
+      21.27359962463379
+    ]
+  },
+  {
+    "id": "v48",
+    "key": "V48@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.3,
+    "geometricBeam": 8.695562362670898,
+    "length": 83.1,
+    "extents": [
+      -41.54999923706055,
+      41.54999923706055,
+      -3.4000000953674316,
+      21.27359962463379
+    ]
+  },
+  {
+    "id": "v48",
+    "key": "V48@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.3,
+    "geometricBeam": 8.631999969482422,
+    "length": 83.1,
+    "extents": [
+      -41.54999923706055,
+      41.54999923706055,
+      -3.799999952316284,
+      21.27359962463379
+    ]
+  },
+  {
+    "id": "v48",
+    "key": "V48@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.3,
+    "geometricBeam": 8.238561630249023,
+    "length": 83.1,
+    "extents": [
+      -41.54999923706055,
+      41.54999923706055,
+      -2,
+      21.27359962463379
+    ]
+  },
+  {
+    "id": "s54",
+    "key": "S49@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21800,
+    "bytes": 1439664,
+    "beam": 8.33,
+    "geometricBeam": 8.701922416687012,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.5999999046325684,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "s54",
+    "key": "S49@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9521,
+    "bytes": 600918,
+    "beam": 8.33,
+    "geometricBeam": 8.726762771606445,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.5999999046325684,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "g42",
+    "key": "G41@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21860,
+    "bytes": 1443672,
+    "beam": 8.4,
+    "geometricBeam": 8.7747220993042,
+    "length": 83,
+    "extents": [
+      -41.5,
+      41.5,
+      -3.4000000953674316,
+      21.24799919128418
+    ]
+  },
+  {
+    "id": "g42",
+    "key": "G41@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.4,
+    "geometricBeam": 8.799562454223633,
+    "length": 83,
+    "extents": [
+      -41.5,
+      41.5,
+      -3.4000000953674316,
+      21.24799919128418
+    ]
+  },
+  {
+    "id": "g42",
+    "key": "G41@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.4,
+    "geometricBeam": 8.736000061035156,
+    "length": 83,
+    "extents": [
+      -41.5,
+      41.5,
+      -3.799999952316284,
+      21.24799919128418
+    ]
+  },
+  {
+    "id": "g42",
+    "key": "G41@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.4,
+    "geometricBeam": 8.337821960449219,
+    "length": 83,
+    "extents": [
+      -41.5,
+      41.5,
+      -2,
+      21.24799919128418
+    ]
+  },
+  {
+    "id": "g11",
+    "key": "g11@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 20763,
+    "bytes": 1374258,
+    "beam": 7.6,
+    "geometricBeam": 7.942721843719482,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -3.200000047683716,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "g11",
+    "key": "g11@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9071,
+    "bytes": 572298,
+    "beam": 7.6,
+    "geometricBeam": 7.967562675476074,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -3.200000047683716,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "g11",
+    "key": "G7@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1076,
+    "bytes": 78072,
+    "beam": 7.6,
+    "geometricBeam": 7.9039998054504395,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -3.799999952316284,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "g11",
+    "key": "G7@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 570,
+    "bytes": 44988,
+    "beam": 7.6,
+    "geometricBeam": 7.54374361038208,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -2,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "v2",
+    "key": "V1@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 20874,
+    "bytes": 1380924,
+    "beam": 7.6,
+    "geometricBeam": 7.942721843719482,
+    "length": 71.1,
+    "extents": [
+      -35.54999923706055,
+      35.54999923706055,
+      -3.0999999046325684,
+      18.20159912109375
+    ]
+  },
+  {
+    "id": "v2",
+    "key": "V1@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9091,
+    "bytes": 573570,
+    "beam": 7.6,
+    "geometricBeam": 7.967562675476074,
+    "length": 71.1,
+    "extents": [
+      -35.54999923706055,
+      35.54999923706055,
+      -3.0999999046325684,
+      18.20159912109375
+    ]
+  },
+  {
+    "id": "v2",
+    "key": "V1@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1076,
+    "bytes": 78072,
+    "beam": 7.6,
+    "geometricBeam": 7.9039998054504395,
+    "length": 71.1,
+    "extents": [
+      -35.54999923706055,
+      35.54999923706055,
+      -3.799999952316284,
+      18.20159912109375
+    ]
+  },
+  {
+    "id": "v2",
+    "key": "V1@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 570,
+    "bytes": 44988,
+    "beam": 7.6,
+    "geometricBeam": 7.54374361038208,
+    "length": 71.1,
+    "extents": [
+      -35.54999923706055,
+      35.54999923706055,
+      -2,
+      18.20159912109375
+    ]
+  },
+  {
+    "id": "g8",
+    "key": "G7@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 20762,
+    "bytes": 1374108,
+    "beam": 7.6,
+    "geometricBeam": 7.942721843719482,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -3.200000047683716,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "g8",
+    "key": "G7@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9071,
+    "bytes": 572298,
+    "beam": 7.6,
+    "geometricBeam": 7.967562675476074,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -3.200000047683716,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "g41",
+    "key": "g41@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21861,
+    "bytes": 1443822,
+    "beam": 8.4,
+    "geometricBeam": 8.7747220993042,
+    "length": 83,
+    "extents": [
+      -41.5,
+      41.5,
+      -3.4000000953674316,
+      21.24799919128418
+    ]
+  },
+  {
+    "id": "g41",
+    "key": "g41@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.4,
+    "geometricBeam": 8.799562454223633,
+    "length": 83,
+    "extents": [
+      -41.5,
+      41.5,
+      -3.4000000953674316,
+      21.24799919128418
+    ]
+  },
+  {
+    "id": "v44",
+    "key": "V43@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21800,
+    "bytes": 1439664,
+    "beam": 8.32,
+    "geometricBeam": 8.691521644592285,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.5999999046325684,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "v44",
+    "key": "V43@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9521,
+    "bytes": 600918,
+    "beam": 8.32,
+    "geometricBeam": 8.716362953186035,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.5999999046325684,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "v44",
+    "key": "V43@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.32,
+    "geometricBeam": 8.652799606323242,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -3.799999952316284,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "v44",
+    "key": "V43@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.32,
+    "geometricBeam": 8.258414268493652,
+    "length": 79.6,
+    "extents": [
+      -39.79999923706055,
+      39.79999923706055,
+      -2,
+      20.377599716186523
+    ]
+  },
+  {
+    "id": "s24",
+    "key": "s24@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 20707,
+    "bytes": 1369314,
+    "beam": 7.4,
+    "geometricBeam": 7.734722137451172,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -3.0999999046325684,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "s24",
+    "key": "s24@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9071,
+    "bytes": 572298,
+    "beam": 7.4,
+    "geometricBeam": 7.7595624923706055,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -3.0999999046325684,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "s24",
+    "key": "S13@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1076,
+    "bytes": 78072,
+    "beam": 7.4,
+    "geometricBeam": 7.696000099182129,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -3.799999952316284,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "s24",
+    "key": "S13@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 570,
+    "bytes": 44988,
+    "beam": 7.4,
+    "geometricBeam": 7.345223903656006,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -2,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "s15",
+    "key": "S13@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 20706,
+    "bytes": 1369164,
+    "beam": 7.4,
+    "geometricBeam": 7.734722137451172,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -3.0999999046325684,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "s15",
+    "key": "S13@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9071,
+    "bytes": 572298,
+    "beam": 7.4,
+    "geometricBeam": 7.7595624923706055,
+    "length": 71.5,
+    "extents": [
+      -35.75,
+      35.75,
+      -3.0999999046325684,
+      18.304000854492188
+    ]
+  },
+  {
+    "id": "v189",
+    "key": "V189@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 20910,
+    "bytes": 1383444,
+    "beam": 7.9,
+    "geometricBeam": 8.254721641540527,
+    "length": 73.9,
+    "extents": [
+      -36.95000076293945,
+      36.95000076293945,
+      -3.0999999046325684,
+      18.918399810791016
+    ]
+  },
+  {
+    "id": "v189",
+    "key": "V189@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9091,
+    "bytes": 573570,
+    "beam": 7.9,
+    "geometricBeam": 8.279562950134277,
+    "length": 73.9,
+    "extents": [
+      -36.95000076293945,
+      36.95000076293945,
+      -3.0999999046325684,
+      18.918399810791016
+    ]
+  },
+  {
+    "id": "v189",
+    "key": "V189@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1076,
+    "bytes": 78072,
+    "beam": 7.9,
+    "geometricBeam": 8.215999603271484,
+    "length": 73.9,
+    "extents": [
+      -36.95000076293945,
+      36.95000076293945,
+      -3.799999952316284,
+      18.918399810791016
+    ]
+  },
+  {
+    "id": "v189",
+    "key": "V189@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 570,
+    "bytes": 44988,
+    "beam": 7.9,
+    "geometricBeam": 7.841522693634033,
+    "length": 73.9,
+    "extents": [
+      -36.95000076293945,
+      36.95000076293945,
+      -2,
+      18.918399810791016
+    ]
+  },
+  {
+    "id": "v28",
+    "key": "v28@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21753,
+    "bytes": 1437030,
+    "beam": 8.3,
+    "geometricBeam": 8.670722007751465,
+    "length": 78.5,
+    "extents": [
+      -39.25,
+      39.25,
+      -3.5999999046325684,
+      20.09600067138672
+    ]
+  },
+  {
+    "id": "v28",
+    "key": "v28@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.3,
+    "geometricBeam": 8.695562362670898,
+    "length": 78.5,
+    "extents": [
+      -39.25,
+      39.25,
+      -3.5999999046325684,
+      20.09600067138672
+    ]
+  },
+  {
+    "id": "v28",
+    "key": "V25@2",
+    "type": "TB",
+    "level": 2,
+    "triangles": 1142,
+    "bytes": 82692,
+    "beam": 8.3,
+    "geometricBeam": 8.631999969482422,
+    "length": 78.5,
+    "extents": [
+      -39.25,
+      39.25,
+      -3.799999952316284,
+      20.09600067138672
+    ]
+  },
+  {
+    "id": "v28",
+    "key": "V25@3",
+    "type": "TB",
+    "level": 3,
+    "triangles": 621,
+    "bytes": 48798,
+    "beam": 8.3,
+    "geometricBeam": 8.238561630249023,
+    "length": 78.5,
+    "extents": [
+      -39.25,
+      39.25,
+      -2,
+      20.09600067138672
+    ]
+  },
+  {
+    "id": "v27",
+    "key": "V25@0",
+    "type": "TB",
+    "level": 0,
+    "triangles": 21752,
+    "bytes": 1436880,
+    "beam": 8.3,
+    "geometricBeam": 8.670722007751465,
+    "length": 78.5,
+    "extents": [
+      -39.25,
+      39.25,
+      -3.5999999046325684,
+      20.09600067138672
+    ]
+  },
+  {
+    "id": "v27",
+    "key": "V25@1",
+    "type": "TB",
+    "level": 1,
+    "triangles": 9509,
+    "bytes": 600270,
+    "beam": 8.3,
+    "geometricBeam": 8.695562362670898,
+    "length": 78.5,
+    "extents": [
+      -39.25,
+      39.25,
+      -3.5999999046325684,
+      20.09600067138672
+    ]
+  }
+]

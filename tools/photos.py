@@ -1,6 +1,6 @@
 """Serial cache of approved Commons files. Honour server backoff, ignore repeated depictions of sister ships."""
 from photo_index import *
-exact='''inflexible indomitable valiant spitfire westfalen stettin ostfriesland helgoland deutschland prinzregentluitpold engadine turbulent ardent sparrowhawk castor dublin champion posen rheinland schlesien kronprinz thuringen schleswigholstein shannon minotaur cochrane calliope constance comus caroline royalist active blanche bellona abdiel oak ambuscade contest porpoise unity achates fortune minion kempenfelt marksman opal hardy midge canterbury acasta phaeton inconstant cordelia birmingham falmouth yarmouth birkenhead gloucester lydiard liberty landrail fearless defender acheron ariel attack hydra badger lizard goshawk lapwing munchen hamburg v2 v6 v3 v5 g7 s17 s18'''.split()
+exact='''inflexible indomitable valiant spitfire westfalen stettin ostfriesland helgoland deutschland prinzregentluitpold engadine turbulent ardent sparrowhawk castor dublin champion posen rheinland schlesien kronprinz thuringen schleswigholstein shannon minotaur cochrane calliope constance comus caroline royalist active blanche bellona abdiel oak ambuscade contest porpoise unity achates fortune minion kempenfelt marksman opal hardy midge canterbury acasta phaeton inconstant cordelia birmingham falmouth yarmouth birkenhead gloucester lydiard liberty landrail fearless defender acheron ariel attack hydra badger lizard goshawk lapwing munchen hamburg v2 v6 v3 v5 g7 s17 s18 canada v189 s19 regensburg frankfurt'''.split()
 if __name__=='__main__':
     for k in sys.argv[1:] or exact:
         v=metadata(k)
@@ -20,4 +20,4 @@ if __name__=='__main__':
             if hasattr(e,'code') and e.code==429:
                 print('Requested pause',e.headers.get('Retry-After'),flush=True)
                 break
-        time.sleep(23)
+        time.sleep(49)

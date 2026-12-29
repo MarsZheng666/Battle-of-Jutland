@@ -9,3 +9,10 @@ __pycache__/
 *.log
 *.dat
 .vite/
+
+tmp/pdfs/
+assets/audio/music-32s-*.wav
+output/playwright/lab*
+output/playwright/test-*
+output/playwright/.session/
+*.zip
