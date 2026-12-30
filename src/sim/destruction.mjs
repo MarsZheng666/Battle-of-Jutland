@@ -43,6 +43,13 @@ export function emission(ship,hit,stage,out={}){
  const dx=stage.at*ship.plan.h
  out.x+=Math.sin(out.bearing)*dx
  out.z-=Math.cos(out.bearing)*dx
+ if(hit.kind==='turret'&&hit.disabled?.length===1){
+   const mount=ship.mountByName[hit.disabled[0]]?.part
+   if(mount?.z){
+     out.x+=Math.cos(out.bearing)*mount.z
+     out.z+=Math.sin(out.bearing)*mount.z
+   }
+ }
  if(hit.style==='barbette'){
    const port=ship.mountByName.X.part.w*.491
    out.x-=Math.cos(out.bearing)*port

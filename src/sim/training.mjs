@@ -3,6 +3,7 @@ import {DEG,arc,mix} from './geo.mjs'
 // A wing mounting passes through the open waist, not over the
 // neighbouring funnel. On the forward pair this can be the LONGER turn.
 export function trainReference(t,c){
+ if(t.secondary)return t.home
  if(c.key==='VonDerTann'&&t.name==='Q')return -Math.PI
  if(c.large&&t.z)return t.x>0?Math.sign(t.z)*Math.PI:0
  if(c.type==='torpedo'&&Math.abs(t.x)<.25*c.length)return 0

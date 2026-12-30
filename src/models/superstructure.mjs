@@ -321,7 +321,7 @@ function utilityDeck(y,p){
  if(l>1)return
  if(!small){
    const places=p.key==='Invincible'?[18.86,-32.2]:p.type==='tender'?[5.41]:p.key==='IronDuke'?[12.7,.13,-30.44]:p.key==='Konig'?[16.44,-16.3]:p.key==='Agincourt'?[29,-17]:wing?[p.masts[0][0]-2.1,rear]:p.large?
-     (p.stacksPlan.length===1?[x1-.77,-11.4]:p.stacksPlan.map(t=>t[0])):p.med?[12.82,-12.6]:[4.22,-9.8]
+     (p.stacksPlan.length===1?[x1-.77,-11.4]:p.stacksPlan.map(t=>t[0])):p.med?[12.82,-12.6]:p.key==='Arethusa'?[7.28,-9.8]:[4.22,-9.8]
    for(let i=0;i<places.length;i++)for(let s of sides){
       const x=places[i],sz=(p.large?10.4:9.31)*k,v=deck(p,x)+k*1.75,z=(p.large?.666:.738)*w*s
       if(p.tors.some(t=>Math.abs(t.x-x)<sz*(p.med?1.37:1.07)&&Math.abs(t.z-z)<(p.large?5.26:4.26)*k))continue

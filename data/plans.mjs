@@ -194,7 +194,7 @@ function lightPlan(c,s){
    Minotaur:[36,17,0,-17,-36],Warrior:[10,-10],
    Edinburgh:[33.1,16.7,.3,-16.1,-32.5],Devonshire:[24,0,-24],
    Caroline:[.321,.175,-.039,-.164],Calliope:[.321,.175,-.039,-.164],
-   Cambrian:[.156,-.018,-.146],Arethusa:[.149,.004,-.165],
+   Cambrian:[.150,-.018,-.146],Arethusa:[.149,.004,-.165],
    Bristol:[.192,.097,.008,-.081,-.17],Acheron:[.047]
  }
  const secondary=(alt[c.key]||[]).map(x=>Math.abs(x)<.4?x*L:x)

@@ -37,8 +37,8 @@ test('炮塔回旋与升降速率不超过炮座约束，弹道从发射管开�
  for(const s of sim.ships)for(const g of s.mounts){
    for(let j=1;j<g.axis.length;j++){
      const a=g.axis[j-1],b=g.axis[j],dt=b.time-a.time
-     assert.ok(dt>0&&Math.abs(a.angle-b.angle)/(.88*dt*DEG)<=s.gun.train+.001,s.id+' '+a.time)
-     assert.ok(Math.abs(a.tilt-b.tilt)/(.88*dt*DEG)<=s.gun.raise+.001,s.id)
+     assert.ok(dt>0&&Math.abs(a.angle-b.angle)/(.88*dt*DEG)<=(g.arm||s.gun).train+.001,s.id+' '+a.time)
+     assert.ok(Math.abs(a.tilt-b.tilt)/(.88*dt*DEG)<=(g.arm||s.gun).raise+.001,s.id)
    }
  }
  for(const v of salvos)for(const [i,r]of v.stars.entries()){
@@ -165,4 +165,30 @@ test('射击记录、单炮故障、恢复及约二十八分钟的超远程设�
  assert.ok(newzealand.mountByName.X.shots.some(q=>q.time>59160))
  const er=sim.combat.torpedoes.find(v=>v.from==='princessroyal')
  assert.ok(er&&Math.abs(er.relative-90)<.01&&er.length>15000&&er.speed===18)
+})
+
+test('暮光中分开主、副炮，追击射界、弹数与弹着互相校验',()=>{
+ const salvoOf=(id,to)=>salvos.filter(a=>a.from.id===id&&a.to.id===to)
+ assert.equal(salvoOf('kaiser','calliope').length,2)
+ assert.equal(salvoOf('prinzregentluitpold','calliope').length,1)
+ for(const [shooter,id,calibre] of [['calliope','g11',102],['comus','v4',102],['markgraf','calliope',150]]){
+   const a=salvoOf(shooter,id)
+   assert.ok(a.length>0)
+   for(const shot of a){
+     assert.equal(shot.calibre,calibre)
+     for(const star of shot.stars){
+       const g=shot.from.mounts[star.index]
+       assert.equal(g.part.secondary,true)
+       assert.ok(star.start<g.halt)
+     }
+   }
+ }
+ const fire=salvoOf('westfalen','caroline')
+ assert.equal(fire.length,5)
+ assert.equal(fire.reduce((n,v)=>n+v.stars.length,0),7)
+ assert.ok(fire.every(a=>a.time>=76080&&a.time<76224))
+ for(const d of db.damage.filter(a=>a.shooter)){
+   const a=salvoOf(d.shooter,d.ship).find(v=>v.hits?.includes(d))
+   assert.ok(a&&a.stars.some(r=>r.hit&&Math.abs(r.time-d.time)<.01),d.ship+' '+d.time)
+ }
 })

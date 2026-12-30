@@ -1570,5 +1570,83 @@
     "德国 15 厘米 SK L/45 舷侧炮",
     "https://www.navweaps.com/Weapons/WNGER_59-45_skc16.php",
     "MPL C/06 与 C/06.11 的初速、仰角和后坐行程。每个炮位射界和手动转速为比例估计。"
+  ],
+  "NBR4": [
+    "NavWeaps · Tony DiGiulian",
+    "英国 4 英寸 45 倍径速射炮 Mk V",
+    "https://www.navweaps.com/Weapons/WNBR_4-45_mk5.php",
+    "轻巡洋舰 PX Mk I 炮架，低仰角型采用分装弹，初速参照 805 米每秒，最大仰角 20°。未套用后期高炮射表。"
+  ],
+  "CLEYE": [
+    "Spink · 约翰·爱德华·海因斯勋章记录",
+    "卡利俄佩号左舷后部炮位",
+    "https://www.spink.com/lot/24001000127",
+    "物品说明转录炮位受击的证词。仅作为部位的参考，不据目录所述阶段定位事件。时刻以 D297 为据。"
+  ],
+  "CLPH": [
+    "Noonans · 海战纪念品图录 · 2021 年 5 月",
+    "卡利俄佩号中弹证词",
+    "https://www.noonans.co.uk/media/auction_catalogues/Medals%2019%20May%2021.pdf#page=47",
+    "同一段证词的另一载体，不作独立证人计数。"
+  ],
+  "GE152": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 152 页",
+    "英军失去目标后的航向选择",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=168",
+    "美国海军情报局 1926 年增刊，1931 年重印。德方所述科默斯号的目标与英方信号表 R949 有异。"
+  ],
+  "GE165": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 165 页",
+    "德国第七鱼雷艇区舰队与花环号",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=181",
+    "美国海军情报局 1926 年增刊，1931 年重印。烟幕、发射与规避。舰名及 22 时 02 分信号与英方同读。"
+  ],
+  "GE167": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 167 页",
+    "第二轻巡洋舰分队在夜间接敌",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=183",
+    "美国海军情报局 1926 年增刊，1931 年重印。并见英编者批注。约 22 时 20 分的接战，以南安普敦号和都柏林号记录为准，德方时间偏晚。"
+  ],
+  "GE168": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 168 页",
+    "慕尼黑号重新入列",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=184",
+    "美国海军情报局 1926 年增刊，1931 年重印。第四侦察集群的解列，埃尔宾、罗斯托克两舰越过汉堡号，战列巡洋舰横过队列。"
+  ],
+  "GE171": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 171 页",
+    "第一战列舰分队前卫与英驱逐舰混战",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=187",
+    "美国海军情报局 1926 年增刊，1931 年重印。德国战列舰、巡洋舰与鱼雷艇在探照灯下接战。识别所见舷号不足以锁定舰名。"
+  ],
+  "GE173": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 173 页",
+    "避让鱼雷与舰队中的碰撞",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=189",
+    "美国海军情报局 1926 年增刊，1931 年重印。罗斯托克号穿过拿骚号与莱茵兰号之间。埃尔宾号从波森号前方通过未成。"
+  ],
+  "GE174": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 174 页",
+    "罗斯托克号的战损",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=190",
+    "美国海军情报局 1926 年增刊，1931 年重印。炮击和雷击经过，与英驱逐舰口述对读。"
+  ],
+  "GE175": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 175 页",
+    "编者对两次交战时刻的异议",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=191",
+    "美国海军情报局 1926 年增刊，1931 年重印。美译本方括号中对罗斯托克号受击时间有异议。不能由图上的概略位置确定发射舰。"
+  ],
+  "GE177": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 177 页",
+    "鱼雷艇回援无法航行的轻巡洋舰",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=193",
+    "美国海军情报局 1926 年增刊，1931 年重印。关于 S53、S54 与 G88 的任务和接敌。"
+  ],
+  "GE178": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 178 页",
+    "搜救与再遭袭击",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=194",
+    "美国海军情报局 1926 年增刊，1931 年重印。S53、G88 等鱼雷艇与夜间英军的再接触。"
   ]
 }

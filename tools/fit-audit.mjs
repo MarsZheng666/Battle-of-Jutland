@@ -19,10 +19,12 @@ function item(name,m,parent=''){
   const names=parts.map(h=>h.kind+(h.name??h.i??h.number??''))
   const tag=new Uint16Array(m.index.count/3)
   parts.forEach((p,i)=>tag.fill(i,p.start/3,(p.start+p.count)/3))
-  return {bvh,name,world,parent,label:i=>names[tag[bvh.resolveTriangleIndex(i)]]??name}
+  m.computeBoundingSphere()
+  return {bvh,name,world,parent,last:new Matrix4(),base:m.boundingSphere,ball:m.boundingSphere.clone(),label:i=>names[tag[bvh.resolveTriangleIndex(i)]]??name}
 }
 const toList=pt=>pt.toArray().map(x=>+x.toFixed(3))
 function collisions(obj,mobile,data,t){
+   if(!obj.ball.intersectsSphere(mobile.ball)||!obj.moved&&!mobile.moved)return
    const match=obj.name==='Hull',id=mobile.name
    let n=0
    matrix.copy(obj.world).invert().multiply(mobile.world)
@@ -47,6 +49,14 @@ function inspect(s){
      items.push(turret,gun)
      return {t,turret,gun}
   })
+  const side=(g.casemates||[]).map(v=>{
+     const shell=item('G'+v.name,v.shell,v.name)
+     const shield=v.shield?item('B'+v.name,v.shield,v.name):null
+     items.push(shell)
+     if(shield)items.push(shield)
+     return {v,shell,shield}
+  })
+  const yaw=new Matrix4(),offset=new Matrix4()
   const torps=g.banks.filter(t=>!t.attached).map(b=>{
     const torp=item('TT'+b.number,b.shell,b.number)
     items.push(torp);return {b,torp}
@@ -71,7 +81,20 @@ function inspect(s){
        turret.world.makeRotationY(-a.angle).setPosition(v.x,v.rim,v.z)
        gun.world.makeRotationZ(a.tilt).setPosition(v.pivot-a.kick,v.pitchY,0).premultiply(turret.world)
      }
+     for(const {v,shell,shield}of side){
+       const a=t===null?{angle:v.home,tilt:1.6*DEG,kick:0}:gunPose(s,v,t)
+       yaw.makeRotationY(-a.angle).setPosition(v.x,v.rim,v.z)
+       if(shield)shield.world.copy(yaw)
+       shell.world.makeRotationZ(a.tilt).premultiply(yaw).multiply(offset.makeTranslation(-a.kick,0,0))
+     }
      for(const {b,torp}of torps)torp.world.makeRotationY(t===null?-b.home:-bearingOfBank(s,b,t)).setPosition(b.x,b.height,b.z)
+     for(const a of [body,...items]){
+        a.moved=!count||!a.world.equals(a.last)
+        if(a.moved){
+           a.last.copy(a.world)
+           a.ball.copy(a.base).applyMatrix4(a.world)
+        }
+     }
      count++
      for(let i=0;i<items.length;i++){
         const a=items[i]

@@ -16,6 +16,11 @@ export function emplacement(p,t){
  return {...t,big,bore,k,w,d,h,foot,rim,length,pitchY,separation:t.barrels===2?(p.german?1.35:p.calibre===381?1.245:p.med?1.07:1.24):0,pivot:d*.31}
 }
 export function trainLimits(t,p,desired){
+ if(t.light){
+    const rel=Math.sign(t.z)*arc(desired)/DEG
+    return {yaw:desired,fire:rel>=(t.bow?3:t.front?10:42)&&rel<=(t.bow?109:t.front?130:146)}
+ }
+ if(t.secondary)return {yaw:desired,fire:Math.abs(arc(desired-t.home))<=39*DEG&&Math.abs(Math.sin(desired))>.61}
  const a=arc(desired),dir=Math.sign(t.z),ab=Math.abs(a)
  if(dir){
    if(p.poop&&Math.abs(t.x)>p.length*.25){

@@ -37,6 +37,7 @@ export function rig(geometry,mat,s){
     gun.position.set(t.pivot,t.pitchY,0)
     turrets.push({t,m,gun})
  }
+ const casemates=(geometry.casemates||[]).map(g=>({g,m:mesh(g.shell,'Casemate_'+g.name),shield:g.shield?mesh(g.shield,'Shield_'+g.name):null}))
  const launchers=[]
  if(geometry.dynamic)for(const b of geometry.banks)if(!b.attached){
      const m=mesh(b.shell,'Torpedo_'+b.number)
@@ -76,10 +77,17 @@ export function rig(geometry,mat,s){
      }else gun.position.x-=a.kick
      if(g.index<8)U.gunGrade.value[g.index]=Math.tan(a.tilt)
    }
+   for(const {g,m,shield}of casemates){
+     const a=display?{angle:g.home,tilt:1.6*DEG,kick:0}:gunPose(s,g,t)
+     m.rotation.set(0,-a.angle,a.tilt,'YZX')
+     m.position.set(g.x,g.rim,g.z)
+     if(shield){shield.position.copy(m.position);shield.rotation.y=-a.angle}
+     if(a.kick)m.translateX(-a.kick)
+   }
    for(const {b,m}of launchers)m.rotation.y=-(display?b.home:bearingOfBank(s,b,t))
    root.updateMatrixWorld(true)
  }
- return {root,body,launchers,turrets,mat,U,geometry,s,place}
+ return {root,body,launchers,turrets,casemates,mat,U,geometry,s,place}
 }
 export class Fleet{
  constructor(shared,maps){

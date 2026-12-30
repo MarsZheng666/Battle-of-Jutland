@@ -41,3 +41,14 @@ export function battery(c,ship){
    c.calibre>180?[15800,848,24,3]:c.calibre>=140?[14200,807,15.5,7]:[11000,755,11.2,9]
  return {range,velocity,cycle,train,raise:train+2,max:20,source:null}
 }
+
+// The MPL C/06 and C/06.11 guns on the German capital ships need their
+// own ballistic table, independent of their turrets. NavWeaps NDE15.
+// The rate of manual laying is inferred, not a design specification.
+export function caseBattery(spec){
+ // PX Mark I low-angle, separate ammunition. Inferred handling & range.
+ if(spec.type==='CL')return {range:11100,velocity:805,cycle:6,train:7.55,raise:8.5,max:20,calibre:102,kick:.277,source:'NBR4'}
+ const later=['Konig','Seydlitz','Derfflinger','Lutzow'].includes(spec.key)
+ return {range:later?13500:14900,velocity:835,cycle:11.4,train:2.72,raise:3,max:later?19:20,calibre:150,
+   kick:later?.43:.29,source:'NDE15'}
+}

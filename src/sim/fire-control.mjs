@@ -1,3 +1,5 @@
+import {caseStations}from '../models/batteries.mjs'
+import {caseBattery}from '../../data/ordnance.mjs'
 import {setupMount,clearToTrain}from './training.mjs'
 import {Vector3,Quaternion,Euler}from 'three'
 import {emplacement,trainLimits}from '../models/gunnery.mjs'
@@ -18,6 +20,14 @@ export function initialiseControl(s){
     g.repairs=damage.filter(d=>d.recover)
     return g
  })
+ if(s.windows.some(v=>v.secondary)){
+   s.sideGun=caseBattery(s.spec)
+   for(const part of caseStations(s.plan)){
+     const fail=s.damage.find(d=>d.kind==='abandon'||d.kind==='lost'||d.disabled.includes(part.name))
+     const g=setupMount(s.plan,part,fail?.time??Infinity,s.mounts.length)
+     g.repairs=[];g.arm=s.sideGun;s.mounts.push(g)
+   }
+ }
  s.mountByName=Object.fromEntries(s.mounts.map(g=>[g.part.name,g]))
 }
 // A trapezoidal velocity profile with finite acceleration and a 12% ramp.
@@ -71,7 +81,7 @@ function canMove(s,gun,key){
  // The current repair pose is pinned to the last shot. There is no
  // training credit for the interval from that shot to the damage.
  for(const d of gun.repairs)if(d.time>prev.time&&key.time>=d.recover)work=Math.min(work,key.time-d.recover)
- return work>=Math.max(3.8,s.gun.cycle*.38,required(s.gun,prev,key,gun)+.24)
+ return work>=Math.max(3.8,(gun.arm||s.gun).cycle*.38,required(gun.arm||s.gun,prev,key,gun)+.24)
 }
 export function buildPaths(s){
  for(const gun of s.mounts){
@@ -79,21 +89,21 @@ export function buildPaths(s){
     const n=neutral(gun,0),axis=gun.axis
     let before=null
     for(const shot of gun.shots){
-       const dt=Math.max(15,required(s.gun,n,shot,gun)+6)
+       const dt=Math.max(15,required(gun.arm||s.gun,n,shot,gun)+6)
        if(!before)axis.push(neutral(gun,shot.time-dt))
        else if(gun.repairs.some(d=>d.time>before.time&&d.recover<=shot.time)){
           // A temporary stoppage keeps the last firing solution until the
           // crew releases the mount. No return through neutral during repair.
           const d=gun.repairs.findLast(d=>d.time>before.time&&d.recover<=shot.time)
           axis.push({...before,time:d.recover})
-          const travel=required(s.gun,before,shot,gun)+2
+          const travel=required(gun.arm||s.gun,before,shot,gun)+2
           if(shot.time-travel>d.recover+8)axis.push({...before,time:shot.time-travel})
        }else{
-          const reset=Math.max(15,required(s.gun,before,n,gun)+6)
+          const reset=Math.max(15,required(gun.arm||s.gun,before,n,gun)+6)
           if(before.time+reset+48<shot.time-dt){
              axis.push({...before,time:before.time+6},neutral(gun,before.time+reset+6),neutral(gun,shot.time-dt))
           }else if(shot.time-before.time>102){
-             const travel=required(s.gun,before,shot,gun)+2
+             const travel=required(gun.arm||s.gun,before,shot,gun)+2
              if(travel+42<shot.time-before.time)axis.push({...before,time:shot.time-travel-16})
           }
        }
@@ -101,8 +111,8 @@ export function buildPaths(s){
        before=shot
     }
     const end=Math.max(before.time+4,before.windowEnd+4,...gun.repairs.filter(d=>d.time>before.time).map(d=>d.recover))
-    axis.push({...before,time:end},neutral(gun,end+Math.max(19,required(s.gun,before,n,gun)+4)))
-    insertClearance(s.gun,gun)
+    axis.push({...before,time:end},neutral(gun,end+Math.max(19,required(gun.arm||s.gun,before,n,gun)+4)))
+    insertClearance(gun.arm||s.gun,gun)
  }
 }
 export function gunPose(s,g,t){
@@ -113,7 +123,7 @@ export function gunPose(s,g,t){
  const a=axis[i],b=axis[i+1],v=eased((when-a.time)/(b.time-a.time))
  const angle=mix(a.angle,b.angle,v),tilt=mix(a.tilt,b.tilt,v)
  const last=gun.shots[lastWhere(gun.shots,'time',t)],age=t-(last?.time??-Infinity)
- const kick=age<2.28?smooth(0,.146,age)*(1-smooth(.26,2.28,age))*(s.spec.calibre*.002714):0
+ const kick=age<2.28?smooth(0,.146,age)*(1-smooth(.26,2.28,age))*(gun.arm?.kick??s.spec.calibre*.002714):0
  return {angle,tilt,kick,side:last?.side??0}
 }
 function prepare(s,t){
@@ -128,7 +138,7 @@ function prepare(s,t){
 // Solve for one physical tube. Every origin includes the turret's azimuth,
 // the rotating trunnion, separation of paired tubes and the ship's attitude.
 export function align(s,gun,star,window){
- const g=gun.part,t=star.start
+ const g=gun.part,arm=gun.arm||s.gun,t=star.start
  if(t>=gun.halt||t>=window.end+.01||gun.repairs.some(d=>t>=d.time&&t<d.recover))return null
  const q=prepare(s,t)
  // A single-gun outage does not halt its twin. D392 records Tiger A-right.
@@ -142,21 +152,21 @@ export function align(s,gun,star,window){
     const x=g.x+reach*Math.cos(yaw)-side*Math.sin(yaw),z=g.z+reach*Math.sin(yaw)+side*Math.cos(yaw)
     B.set(x,g.rim+g.pitchY+(g.length+.066*g.k)*Math.sin(tilt),z).applyQuaternion(rot).add(A)
     d=range(B,star)
-    if(d<26||d>s.gun.range+15)return null
-    dt=star.hit?star.time-t:flight(s.gun,d)
+    if(d<26||d>arm.range+15)return null
+    dt=star.hit?star.time-t:flight(arm,d)
     if(dt<.05)return null
-    pitch=elevate(s.gun,d)+Math.atan2(star.y-B.y,d)
+    pitch=elevate(arm,d)+Math.atan2(star.y-B.y,d)
     azimuth=bearing(B,star)
     aim.set(Math.sin(azimuth)*Math.cos(pitch),Math.sin(pitch),-Math.cos(azimuth)*Math.cos(pitch))
     local.copy(aim).applyQuaternion(inverse)
     yaw=Math.atan2(local.z,local.x);tilt=Math.asin(clamp(local.y,-1,1))
  }
- if(!trainLimits(g,s.plan,yaw).fire||tilt<-.0874||tilt>s.gun.max*DEG+.002)return null
+ if(!trainLimits(g,s.plan,yaw).fire||tilt<-.0874||tilt>arm.max*DEG+.002)return null
  const angle=gun.around+arc(yaw-gun.around)
  const key={time:t,angle,tilt,windowEnd:window.end,side:star.side}
  if(!canMove(s,gun,key)||!clearToTrain(gun,key))return null
- const length=d/(dt*s.gun.velocity)
- const speed=s.gun.velocity*Math.cos(pitch)
+ const length=d/(dt*arm.velocity)
+ const speed=arm.velocity*Math.cos(pitch)
  const drag=clamp(speed*dt/d-1,-.05,.997)
  // A single simultaneous save point drives muzzle flash, recoil, projectile,
  // splash, target effect and delayed stereo propagation.

@@ -13,16 +13,17 @@ export function shipGeometry(c,s,level=0,dynamic=level<2){
  buildHull(y,p)
  const guns=armament(y,p,dynamic)
  const bridge=superstructure(y,p)
- secondary(y,p)
+ const casemates=secondary(y,p,dynamic)||[]
  const banks=torpedoTubes(y,p,dynamic)
  const body=y.geo()
- return {p,level,body,guns,banks,bridge,dynamic}
+ return {p,level,body,guns,casemates,banks,bridge,dynamic}
 }
 export function geometryKey(c,s,level){
  const indiv=s.flag||s.id==='revenge'||s.id==='stettin'||['Lion','QE','IronDuke','Invincible','Indefatigable','Kaiser'].includes(c.key)
  return (indiv&&level<2?s.id:c.key)+'@'+level
 }
 export function disposePlan(data){
+ for(const b of data.casemates||[]){b.shell.dispose();b.shield?.dispose()}
  data.body.dispose();data.prop?.dispose()
  for(const b of data.banks)b.shell?.dispose()
  if(data.dynamic)for(const g of data.guns){g.shell.dispose();g.barrelsGeometry.dispose()}

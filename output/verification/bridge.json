@@ -101,8 +101,7 @@
  {
   "key": "Revenge@0",
   "ships": [
-   "royaloak",
-   "revenge"
+   "royaloak"
   ],
   "eye": [
    22.698420000000002,
@@ -240,6 +239,22 @@
   "eye": [
    24.83818,
    23.207,
+   1.469
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "revenge@0",
+  "ships": [
+   "revenge"
+  ],
+  "eye": [
+   22.698420000000002,
+   21.887,
    1.469
   ],
   "rays": 87,

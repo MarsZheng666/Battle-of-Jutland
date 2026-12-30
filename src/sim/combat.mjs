@@ -6,29 +6,34 @@ export {battery}from '../../data/ordnance.mjs'
 export {flight,shellAt,elevate}from './ballistics.mjs'
 const torpedoTypes=['torpedo','scuttle','capsize','magazine']
 const hitTypes=['lost','disable','turret','hit','flood','steer','fire']
-function findPair(ship,to,time){
+function findPair(ship,to,time,arm){
  const A=sample(ship.track,time)
- let dt=flight(ship.gun,range(A,sample(to.track,time)))
- for(let k=0;k<3;k++)dt=flight(ship.gun,range(A,sample(to.track,time+dt)))
+ let dt=flight(arm,range(A,sample(to.track,time)))
+ for(let k=0;k<3;k++)dt=flight(arm,range(A,sample(to.track,time+dt)))
  return [A,sample(to.track,time+dt),dt]
 }
 function bindHit(f,d,ships){
  const a=ships[f.from],target=ships[d.ship]
  let start=d.time
- for(let j=0;j<4;j++)start=d.time-flight(a.gun,range(sample(a.track,start),sample(target.track,d.time)))
+ for(let j=0;j<4;j++)start=d.time-flight(f.secondary?a.sideGun:a.gun,range(sample(a.track,start),sample(target.track,d.time)))
  return {start,f,d}
 }
 function cluster(v){
- const {time:t,from,to,window}=v,[a,b,dt]=findPair(from,to,t)
+ const {time:t,from,to,window}=v
+ const arm=window.secondary?from.sideGun:from.gun
+ const [a,b,dt]=findPair(from,to,t,arm)
  const id=v.id+7,h=v.hit,hdg=bearing(a,b),side=Math.sin(hdg-b.bearing)
  const longAxisX=Math.sin(b.bearing),longAxisZ=-Math.cos(b.bearing)
- const stars=[],calibre=from.spec.calibre,ao=to.spec.length*.5,ac=to.spec.beam*.5
+ const stars=[],calibre=arm.calibre||from.spec.calibre,ao=to.spec.length*.5,ac=to.spec.beam*.5
  const dist=range(a,b)
- if(dist>from.gun.range+from.plan.h||(!h&&t+dt>to.lossAt))return null
+ if(dist>arm.range+from.plan.h||(!h&&t+dt>to.lossAt))return null
+ const limit=window.salvo?.[v.ordinal]??Infinity
  for(const [j,gun]of from.mounts.entries()){
+    if(stars.length>=limit)break
+    if(!!gun.arm!==!!window.secondary)continue
     const delta=seed(id*113+j*7.3)
     const damage=v.hits?.[stars.length]||(!stars.length?h:null),hit=!!damage
-    const start=t+j*.086
+    const start=t+(window.secondary?stars.length:j)*.086
     let u=(seed(id*7.315+j*3.5)-.5)*(ao*1.73+Math.min(175,dist*.013))
     let w=(delta-.5)*(.017*dist+59)
     const part=hit&&damage.kind==='turret'&&damage.disabled.length===1?to.mountByName[damage.disabled[0]]?.part:null
@@ -36,7 +41,7 @@ function cluster(v){
       u=part?part.x:ao*damage.at;w=part?part.z-ac*.104*Math.sign(side):(damage.style==='waterline'?.94:.21)*ac*-Math.sign(side)
     }else if(Math.abs(w)<ac+8&&Math.abs(u)<ao+17)w=Math.sign(w||1)*(ac+10+19*seed(id*1.7+j))
     if(hit&&damage.style==='barbette')w=-to.mountByName.X.part.w*.491
-    const y=hit&&damage.style==='barbette'?to.plan.side+.305:part?part.rim+.827*part.h:hit?damage.style==='waterline'?0:to.plan.side:0
+    const y=hit&&damage.style==='barbette'?to.plan.side+.305:part?part.rim+(part.secondary?0:.827)*part.h:hit?damage.style==='waterline'?0:to.plan.side:0
     const proposal={x:b.x+u*longAxisX-w*longAxisZ,z:b.z+u*longAxisZ+w*longAxisX,y,time:hit?h.time:t+dt,start,hit,id:j,
       side:gun.part.barrels===1?0:(v.ordinal+j)%2?1:-1}
     const star=align(from,gun,proposal,window)
@@ -44,10 +49,10 @@ function cluster(v){
  }
  if(!stars.length)return null
  const time=stars[0].start
- return {...v,time,a,b,calibre,dt,stars,hdg}
+ return {...v,time,a,b,arm,calibre,dt,stars,hdg}
 }
 function firingTimes(f,special,from){
- const cycle=from.gun.cycle
+ const cycle=(f.secondary?from.sideGun:from.gun).cycle
  // A (McCartney), citing Staff and the German report, records thirteen
  // salvos. Their exact timing and the allocation of the hits are uncertain.
  const opening=f.start===56880
@@ -58,6 +63,16 @@ function firingTimes(f,special,from){
  if(f.count&&!times.length){
    const period=Math.min(Math.max(cycle,(f.end-first)/(f.count+.058)),cycle*3.62)
    for(let i=0;i<f.count;i++)times.push({time:first+i*period})
+ }else if(f.count&&times.length){
+   // A known salvo count can constrain an engagement even if strikes
+   // are plotted within it. Keep the fixed impact times, fit the others.
+   const period=(f.end-first)/Math.max(.001,f.count)
+   for(let k=0;times.length<f.count&&k<15;k++){
+      for(let j=0;j<f.count&&times.length<f.count;j++){
+         const time=first+(j+k/15)*period
+         if(times.every(v=>Math.abs(time-v.time)>=cycle*.73))times.push({time})
+      }
+   }
  }else if(von){
     const n=13-times.length
     const last=times[0]?.time||f.end
@@ -86,6 +101,7 @@ export class Combat{
    }
    for(const ship of Object.values(ships))ship.releases?.sort((a,b)=>a.start-b.start)
    this.salvos=[]
+   for(const ship of Object.values(ships))initialiseControl(ship)
    const bound=new Map()
    for(const d of db.damage){
      if(!hitTypes.includes(d.kind)||torpedoTypes.includes(d.style)||['adrift','bow','flood'].includes(d.style)||['v4','lion'].includes(d.ship)&&d.kind==='fire'||this.torpedoes.some(f=>f.to===d.ship&&f.time===d.time))continue
@@ -94,8 +110,10 @@ export class Combat{
      if(options.length){
        // The model binds a visible splash/strike to a plausible gun, not a
        // historical attribution. D193, D200, D218 limit the attacking groups.
-       const prefer={
+       const prefer=d.shooter||{
          barham:'derfflinger',
+
+
          vondertann:({58140:'barham',58800:'tiger',58980:'tiger',69540:'revenge'})[d.time],
          malaya:({62400:'konig',62700:'markgraf',62820:'grosserkurfurst',63000:'kronprinz'})[d.time],
          lion:'lutzow',queenmary:'derfflinger',invincible:'derfflinger',defence:'lutzow',wiesbaden:'invincible',blackprince:'thuringen',warspite:d.kind==='hit'&&d.time<64800?'seydlitz':'grosserkurfurst'
@@ -110,7 +128,6 @@ export class Combat{
      }
    }
    const pending=[]
-   for(const ship of Object.values(ships))initialiseControl(ship)
    for(const f of db.gunfire){
       const from=ships[f.from],to=ships[f.to]
       const times=firingTimes(f,bound.get(f)||[],from)
