@@ -8,7 +8,8 @@ petard|vondertann|16:27|29|9800|miss|DD G7|攻击德国战巡，具体目标推�
 petard|seydlitz|16:30:36|29|9800|miss|DD G7|攻击德国战巡，具体目标推演|-6|1
 nestor|moltke|16:34:12|44|3840|miss|DD G7|折返前再射一枚，具体目标推演|4|1
 nicator|moltke|16:34:30|44|3840|miss|DD G7|折返前再射一枚，具体目标推演|-4|1
-petard|seydlitz|16:57|29|9800|hit|C S DD G8|塞德利茨号急转仍在右舷前部中雷。也可能来自涅瑞萨号等舰|0|1
+petard|seydlitz|16:57|29|9800|hit|C S DD G8|塞德利茨号急转仍在右舷前部中雷。也可能来自涅里莎号等舰|0|1
+moresby|markgraf|17:10|29|9800|miss|D228 G8 G9|自报六千至八千码，目标战列线第三舰，八分钟后见水柱，未确认命中|-2|0
 malaya|markgraf|18:05|18|15545|miss|D219 JTorp G11|向战列舰队第三舰发射一枚远射鱼雷，报告约 12,900 码。舰名、档位和正横管出射推演|0||||abeam
 wiesbaden|marlborough|18:54|28|9800|hit|C D G19 D100 GE117|发射舰存在争议，德方同时提出 V48 的可能性
 s54|shark|19:02|35|4980|hit|C D GE112|失速后沉没，发射艇依德方叙述推演
@@ -68,19 +69,25 @@ spitfire|rostock|23:32|29|9800|hit|DD C S G35|英方报告目标有四座高烟�
 s53|broke|00:54:13|35|4980|miss|GE178 D324 DG45A|德方记一枚从布罗克号下方经过，发射艇可能是 S53 或 G88。取 S53，在无定深资料时绘作近失|-1.5
 g38|lutzow|01:45|35|4980|hit|GE197 SG1 LZ S GB|信号 2015 及德国战史相合。按德国时间减一小时，发射到沉没用时推演
 g38|lutzow|01:45:03.5|35|4980|hit|GE197 SG1 LZ S|按德国战史采用两枚。间隔与触雷部位推演|0|1|0.49|3.5
-faulknor|hessen|02:06:11|29|9800|miss|DD C|德国纵队向东南，英国驱逐舰向西北，目标推演|-3
-faulknor|hessen|02:06:16|29|9800|miss|DD C|目标规避|3
-obedient|hannover|02:06:42|29|9800|miss|DD C|瞄准前无畏舰队列，航线为扇面示意|-8
-obedient|hannover|02:06:49|29|9800|miss|DD C|航线为扇面示意|8
-onslaught|konig|02:06:50|29|9800|miss|DD C|向德国纵队发射四枚。目标推演|-5
-onslaught|konig|02:06:56|29|9800|miss|DD C|扇面示意|-2
-onslaught|konig|02:07:01|29|9800|miss|DD C|扇面示意|4|1
-onslaught|konig|02:07:06|29|9800|miss|DD C|扇面示意|7|1
-marvel|pommern|02:08:31|44|3840|miss|DD C|四枚高速鱼雷，前后两组|-6
-marvel|pommern|02:08:39|44|3840|miss|DD C|扇面示意|-3
-marvel|pommern|02:08:57|44|3840|miss|DD C|扇面示意|10|1
-marvel|pommern|02:10|44|3840|hit|DD C A|多舰声称命中，按驱逐舰研究的可能归属演示|0|1
+faulknor|konig|02:04:52|29|9800|miss|DD C D332 GE191|集中攻击德舰第二、三舰。以当时视野内的大舰作目标配对，非队首序号|-3
+faulknor|deutschland|02:05:03|29|9800|miss|DD C D332 GE191|左舷第二枚。舰名和分秒推演|0|1
+obedient|grosserkurfurst|02:05:00|29|9800|miss|D339 GE191 DD|英方以为皇帝级，实际身份不能确定。第一枚的时分取分队记录|-3
+onslaught|konig|02:07:05|44|3840|miss|D336 D340 GE191 DD|采用发射舰报告中后部两枚短程设定。驱逐舰研究记四枚均长程。单舰辨认存疑|-3|1
+onslaught|konig|02:07:12|44|3840|miss|D336 D340 GE191 DD|另一枚短程雷，发射先后推演|4|1
+onslaught|konig|02:07:19|29|9800|miss|D336 D340 GE191 DD|前部两枚长程。英舰认为命中，不足以确定战果|-4|0
+onslaught|konig|02:07:26|29|9800|miss|D336 D340 GE191 DD|第四枚，鱼雷航向与分秒推演|7|0
+marvel|pommern|02:08:11|44|3840|miss|DD C GE191 D339|英方记录 05 至 08 分，重建按命中时刻、速度倒算，分秒有出入|-6
+marvel|pommern|02:08:19|44|3840|miss|DD C GE191 D339|扇面示意|-3
+marvel|pommern|02:08:30|44|3840|miss|DD C GE191 D339|扇面示意|10|1
+obedient|hannover|02:10|29|9800|miss|D339 GE191 DD|分队记录 10 分向旧式战列舰再射一枚，未必针对本舰|0|1
+marvel|pommern|02:10|44|3840|hit|DD C A GE191 D339|多舰声称命中，按驱逐舰研究的可能归属演示。释放时间用航程反算|0|1
+maenad|hessen|02:19:25|29|9800|miss|DD GE192 D335|第一枚左舷发射，报告约四千码，具体舰名与时刻推演|0|0
+narwhal|hessen|02:21|29|9800|miss|D334 DD GE192|第三艘误辨作皇帝级，具体舰名推演|0|0
+narwhal|vondertann|02:24:40|29|9800|miss|D334 DD GE192|约 25 分向自认为队尾的舰只发射，舰型未辨明|3|1
+maenad|schlesien|02:25:16|29|9800|miss|D335 DD GE192|转向后从右舷发射两枚。四五千码，单舰与分秒推演|0|0
+maenad|schleswigholstein|02:25:37|29|9800|miss|D335 DD GE192|两次定角不同。舰长报告 28 分见爆炸，不等同于证实战果|0|1
 v45|garland|02:30:42|35|4980|miss|GE199 D315 DG45A|发射浅定深鱼雷。目标为两艘英舰之一，推演为领舰，几何航线约三千米|0
+moresby|hannover|02:37|44|3840|miss|D228 GE193 G35|见四舰约四千码，发射高速雷。冯·德·坦恩号稍后报告避雷，关联不确定|-3|1
 g40|champion|03:30:29|35|4980|miss|GE199 D225 DG45A|德方记四雷，英方见两雷险过。选 G40 的第一枚经过舰首|8.625
 g40|champion|03:30:42|35|4980|miss|GE199 D225 DG45A|第二枚经过舰艉。鱼雷来自哪一艇没有直接目击证明|3|1
 v45|obdurate|03:31:23|35|4980|miss|GE199 D225 DG45A|向冠军号后方的英国驱逐舰开火，艇名、具体发射时间与落点推定|0

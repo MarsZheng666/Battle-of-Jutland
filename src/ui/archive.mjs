@@ -44,7 +44,8 @@ const citeKeys=(s,sim,chosen)=>{
  if(s.fleet==='DE'){
    for(const k of [s.plan.large?'GN':'GA','FDE','GPA','GPF','D149','D267'])keys.add(k)
  }else{keys.add('FGB');if(s.plan.large||s.plan.med)keys.add('HA11')}
- for(const k of sightSources[s.spec.key]||[])keys.add(k)
+ if(s.spec.type==='PD')for(const k of [s.id==='hessen'?'GN7':'GN6',s.id==='hessen'?'GN26':'GN22','PD46','NDE17','GE148','GE149'])keys.add(k)
+   for(const k of sightSources[s.spec.key]||[])keys.add(k)
  if(s.spec.key==='QE')for(const k of ['WMS','WHS'])keys.add(k)
  if(s.id==='malaya'){keys.add('MALF');keys.add('FMA')}
  if(ranks[s.id])keys.add(['FRA','FRV','FRR'][ranks[s.id]-3]||'FRD')

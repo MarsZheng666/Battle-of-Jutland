@@ -36,9 +36,14 @@ export function escapeRoutes({curve,add,patch,minute,smoothAt}){
  // R1187–1195. The party returns to the waters where Ardent and Fortune
  // were lost, sees two rafts, then detaches Marksman to investigate a wreck.
  const dawn=curve([
-   [2612,28.82,-89.57],[2621,29.18,-90.44],[2629,28.28,-92.05],
-   [2644,26.58,-96.53],[2649,25.64,-97.75],[2651,25.02,-97.86],
-   [2654,24.61,-97.14],[2703,24.22,-94.56],[2715,23.83,-92.89],
+   [2335,5.57,-68.073],[2400,8.4,-72.29],[2415,10.149,-74.84],[2429,12.489,-74.581],
+   [2445,14.979,-72.334],[2500,17.428,-73.279],[2536,23.494,-79.138],[2550,26.946,-81.319],
+   [2600,29.84,-83.364],[2611,32.754,-86.331],[2614,32.963,-87.153],
+   [2616,32.421,-87.415],[2622,30.776,-87.29],[2625,30.46,-87.537],
+   [2629,30.377,-88.547],[2633,30.41,-89.487],[2634,30.568,-89.697],
+   [2636,31.21,-89.76],[2639,32.024,-89.58],[2641,32.308,-89.189],
+   [2644,31.674,-88.827],[2647,30.442,-89.336],[2654,27.872,-91.172],
+   [2704,24.786,-93.501],[2709,24.015,-93.639],[2715,23.83,-92.89],
    [2720,23.61,-92.28],[2725,23.29,-91.63],[2730,23.01,-90.66],
    [2732,22.91,-90.05],[2735,22.27,-89.07],[2739,21.05,-87.81],
    [2808,11.77,-79.47],[2820,8,-75.55],[2825,6.79,-74.12],
@@ -46,6 +51,9 @@ export function escapeRoutes({curve,add,patch,minute,smoothAt}){
    [2859,2.22,-69.21],[2905,1.99,-69.06],[2924,1.79,-68.88],
    [3000,1.22,-64.42],[3010,.39,-63.15],[3028,-4.65,-62.42],
    [3100,-15.12,-63.23],[3340,-66.12,-68.23],[3600,-109.18,-72.52]])
+ const lastShot=curve([[2630,30.391,-87.771],[2633,30.094,-88.607],[2635,30.161,-89.286],
+    [2637,30.295,-89.967],[2639,30.708,-90.272],[2641,31.444,-90.375],
+    [2644,32.439,-90.178],[2646,32.515,-89.463],[2650,30.8,-89.774],[2655,29.1,-90.677]])
  const companions=['champion','obdurate','maenad','marksman','moresby']
  const clear=[
   curve([[2537,-4.26,-45.16],[2541,-4.15,-45.11],[2543,-3.72,-44.94],[2545,-2.86,-45.37],[2548,-1.97,-46.68],[2555,-.19,-50.04],[2614,4.75,-58.42],[2620,6.17,-61.26]]),
@@ -55,7 +63,7 @@ export function escapeRoutes({curve,add,patch,minute,smoothAt}){
  ]
  const tynemouth=['garland','contest','porpoise']
  function route({id},t,p){
-   if(t<minute(2400))return p
+   if(t<minute(2335))return p
    let n=taken.indexOf(id)
    if(n>=0){
       if(t<minute(2538))return p
@@ -83,8 +91,16 @@ export function escapeRoutes({curve,add,patch,minute,smoothAt}){
    }
    n=companions.indexOf(id)
    if(n!==-1){
-     const r=dawn(t-n*.822)
-     const q=patch(t,p,r,n>1&&n<4?2617:2610,n>1&&n<4?2642:2626)
+     // GE192, D228. Champion answers Marksman. Moresby keeps on
+     // to fire before following the others, so she does not turn with them.
+     const following=n>1&&n<4
+     let r=dawn(t-(n===4?4.13:n*.95))
+     if(n===4&&t>=minute(2630)&&t<minute(2654)){
+       const strike=lastShot(t)
+       const span=smoothAt(2631,2636,t)*(1-smoothAt(2646,2654,t))
+       r=add(r,(strike[0]-r[0])*span,(strike[1]-r[1])*span)
+     }
+     const q=patch(t,p,r,following?(n===2?2627:2620):2335,following?2640:2412)
      return id==='marksman'?patch(t,q,p,3000,3100):q
    }
    return p

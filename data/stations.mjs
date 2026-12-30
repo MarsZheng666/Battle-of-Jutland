@@ -8,6 +8,8 @@ import {inspection,elbingPatrol,firstContacts,inconstantPatrol,slowGalatea,third
 import {newCourse,stragglers,fastWing,pursuit}from './daybreak.mjs'
 import {dusk}from './light-action.mjs'
 import {approach,joinBC2,evasiveHelm}from './approach.mjs'
+import {fitNinth}from './goldsmith.mjs'
+import {attackRoutes}from './last-attack.mjs'
 import {marks} from './tracks.mjs'
 import {mix,smooth,clamp,DEG} from '../src/sim/geo.mjs'
 export const minute=h=>Math.floor(Math.abs(h)/100)*60+Math.abs(h)%100-(h<0?1440:0)
@@ -70,6 +72,7 @@ function lastEscort(t,id) {
   return pull
 }
 const launch=curve([[2538,-3.79,-45.59],[2541,-3.73,-45.69],[2543,-3.91,-45.76],[2545,-4.17,-45.8],[2547,-4.47,-45.86],[2550,-4.34,-46.69],[2556,-2.81,-49.18]])
+const thirdShip=curve([[1634,-11.72,-14.27],[1648,-8.564,-19.384],[1658,-6.041,-21.458],[1703,-5.803,-21.638],[1707,-5.838,-20.637],[1710,-5.623,-19.967],[1712,-5.299,-19.512],[1714,-5.443,-18.862],[1719,-6.776,-17.102],[1736,-10.638,-9.324],[1754,-12.773,-1.169],[1815,-9.649,5.512],[1830,-5.73,4.96]])
 const petard=curve([[1612,-6.14,-12.41],[1618,-4.38,-13.77],[1625,-4.31,-15.8],[1627,-4.08,-16.11],[1630,-3.12,-16.55],[1638,-3.25,-18.34],[1644,-3.65,-17.52],[1648,-2.9,-16.59],[1651,-2.21,-16.1],[1656,-2.82,-15.53],[1705,-5.25,-15.09],[1720,-8,-13.66],[1742,-12.61,-4.19]])
 // Brooks, pp. 44–45. Seydlitz's evasive helm and the intercept are fitted
 // to the reported starboard bow strike. Individual helm angles are unknown.
@@ -82,10 +85,11 @@ const destroy=curve([[1700,-.32,-13.45],[1745,-3.47,.59],[1806,-1.43,1.41],[1815
 const shark=curve([[1735,9.25,-3.11],[1747,7.53,-.22],[1757,3.23,-.98],[1804,.31,-1.11],[1813,-.28,-2.91],[1835,8.2,-4.6]])
 const s54=curve([[1830,-5,-9],[1854,-1.3,-2.38],[1902,1,-2.35],[1910,-1.59,-5.37],[1930,-4,-8.35]])
 const battle4=curve([[2110,-2.66,-28.4],[2130,-2.72,-33.1],[2200,-3.9,-40.3],[2235,-4.43,-50.14],[2300,-4.45,-57.19],[2330,-3.8,-63.65],[2336,-2.72,-65.1],[2348,-.02,-68],[2400,2.63,-69.68],[2424,6.84,-73.14],[2442,8.37,-77.66],[2530,8.45,-90.42],[2630,10.43,-107.46],[2700,10.61,-108],[2800,4.22,-87.6]])
-const battle12=curve([[2110,1.3,-29.33],[2130,2.02,-32.3],[2200,3.34,-40.8],[2300,5.44,-57.58],[2400,9.42,-73.31],[2430,14.2,-74.3],[2500,16.92,-76.69],[2530,20.88,-80.16],[2543,22.76,-82.9],[2554,25.84,-85.16],[2558,27.1,-86.5],[2600,27.34,-87.28],[2601,27.07,-87.47],[2602,26.54,-87.19],[2605,25.13,-85.99],[2609,23.52,-84.6],[2612,22.36,-83.52],[2615,22.67,-82.68],[2620,23.71,-84.36],[2640,22.87,-94.61],[2700,16.94,-99.34],[2800,8.34,-90.25]])
+const finalRun=attackRoutes({curve,insert,minute,add,smoothAt})
+const battle12=curve([[2110,1.3,-29.33],[2130,2.02,-32.3],[2200,3.34,-40.8],[2300,5.44,-57.58],[2400,9.42,-73.31],[2430,14.2,-74.3],[2500,16.92,-76.69],[2530,20.88,-80.16],[2543,22.76,-82.9],[2554,25.45,-85.25],[2558,26.38,-86.702],[2600,26.577,-87.285],[2601,26.252,-87.29],[2602,25.91,-87.028],[2605,24.915,-86.042],[2609,23.542,-84.79],[2612,22.543,-83.748],[2614,22.322,-83.025],[2616,22.649,-82.967],[2620,23.55,-84.242],[2624,23.56,-85.94],[2626,23.14,-86.67],[2635,22.31,-90.635],[2645,20.42,-94.86],[2659,16.302,-99.48],[2710,13.035,-101.27],[2800,8.34,-90.25]])
 const battle13=curve([[2025,-9.43,-20.13],[2051,-10.73,-26.45],[2100,-9.23,-28.38],[2130,-3.98,-34.74],[2200,-2.23,-42.63],[2300,1.21,-59.69],[2400,4.67,-75.32],[2500,12.3,-81.01],[2600,24.74,-89.92],[2637,29.6,-90.74],[2653,26.56,-95.32],[2725,14.92,-103.44],[2800,6.51,-93.78]])
 const {call,caroline,comus,castor,kempenfelt,fifth}=dusk(curve)
-const black=curve([[1810,-7.16,1.59],[1820,-5.72,-.84],[1845,-6.67,-6.16],[1930,-11.5,-17.41],[2030,-12.23,-29.15],[2155,-10.25,-44.2],[2255,-6.2,-57],[2345,-.23,-66.1],[2409,2.72,-68.33],[2415,3.19,-69.5]])
+const black=curve([[1810,-7.16,1.59],[1820,-5.72,-.84],[1845,-6.67,-6.16],[1930,-11.5,-17.41],[2030,-12.23,-29.15],[2155,-10.25,-44.2],[2255,-6.2,-57],[2335,-1.27,-63.25],[2345,.095,-65.037],[2359,1.446,-66.501],[2405,2.153,-67.39],[2409,2.773,-67.73],[2413,3.17,-68.02],[2416,3.38,-68.16],[2418,3.42,-68.19]])
 const fleetOffset=(s,phase=0)=>{const a=(s%2-.5)*.3;return [(s%4)*.223-.3+a,(Math.floor(s/4)-1)*.266+phase+a*.35]}
 const laggards=stragglers(curve,grand)
 const sunrise=curve(fastWing)
@@ -122,7 +126,9 @@ import {minelayerRoute}from './barrier.mjs'
 const abdiel=minelayerRoute({call,lineB,curve,patch,smoothAt,add,minute})
 import {coveringAttack}from './flotilla-attack.mjs'
 const cover=coveringAttack({curve,insert,minute,add})
-const getBase=(s,t)=>rescue(s,t,escape(s,t,passages(s,t,missions(s,t,van(s,t,cover(s,t,regularStation(s,t)))))))
+const ninth=fitNinth({curve,add,patch,minute,smoothAt,beatty})
+const getBase=(s,t)=>ninth(s,t,mainRoute(s,t))
+const mainRoute=(s,t)=>rescue(s,t,escape(s,t,passages(s,t,missions(s,t,van(s,t,cover(s,t,regularStation(s,t)))))))
 const regularStation=(s,t)=>{
  const {unit,order:o,id}=s
  const [a,b]=fleetOffset(o)
@@ -254,13 +260,12 @@ const regularStation=(s,t)=>{
  case 'D12':{
     p=insert(t,add(grand(k-2),.56+a,3.66+b),add(battle12(k),a*.37,b*.46),1950,2130,2645,2759)
     if(t>minute(2535)&&t<minute(2640)){
-       const j=({maenad:7,narwhal:8,nessus:9,noble:10})[id]??(o>=9?o+2:o)
+       const j=id==='marvel'?1.94:o>=5?o+2:o
        const close=id==='marvel'?smoothAt(2603,2609,t)*(1-smoothAt(2610,2617,t)):0
-       let q=add(battle12(t-j*.51),-.36*close,-.565*close)
-       if(o>=5)q=add(q,1.19*smoothAt(2552,2602,t),-.95*smoothAt(2552,2602,t))
-       if(id==='onslaught')q=add(q,2.28*smoothAt(2607,2615,t),.38*smoothAt(2607,2615,t))
+       let q=add(battle12(t-j*.51),-.173*close,-.46*close)
        p=insert(t,p,q,2535,2553,2621,2640)
     }
+    if(t>minute(2535))return finalRun(t,p,o,id)
     if(o===0)return add(p,-.52*smoothAt(1918,1935,t)*(1-smoothAt(1939,1956,t)),1.34*smoothAt(1918,1935,t)*(1-smoothAt(1940,1959,t)))
     if(o<=4)return insert(t,p,firstDivision(t-(o-1)*.565),1912,1932,2006,2027)
     return p
@@ -274,6 +279,9 @@ const regularStation=(s,t)=>{
       const escorts=add(aidTender(t-(other?.86:0)),other?-.48:0,other?.22:0)
       p=insert(t,p,escorts,1445,1457,other?1658:1740,other?1750:1814)
     }
+    // D228. This escort was detached with Onslow, but attacked
+    // separately at the turn north. She did not follow Beatty yet.
+    if(id==='moresby')p=insert(t,p,thirdShip(t),1638,1654,1750,1824)
     if(id==='petard')p=insert(t,p,petard(t),1604,1612,1717,1753)
    if(id==='onslow')return patch(t,p,add(defender(t-.57),.09,-.07),1750,1824)
    if(id==='nomad')p=add(p,-.33*smoothAt(1615,1622,t),.62*smoothAt(1615,1622,t))
@@ -291,6 +299,12 @@ const regularStation=(s,t)=>{
        const slow=patch(t,lastScouts(t-fourth*1.47),night(t-(22+fourth)*1.12),2200,2222)
        p=patch(t,p,slow,2104,2124)
     }
+    // Keep clear as Moltke closes the boat carrying Hipper.
+    if(id==='seydlitz'&&t>minute(2123)){
+       const check=smoothAt(2127,2135,t)*(1-smoothAt(2142,2154,t))
+       const clear=smoothAt(2123,2129,t)*(1-smoothAt(2130,2134,t))
+       p=add(p,.14*clear-.083*check,.237*check)
+    }
     if(id==='seydlitz'&&t>=minute(2140)){
        const trailing=add(helmMoltke(t-1.19),-.257,-.036)
        p=patch(t,p,trailing,2140,2208)
@@ -298,7 +312,8 @@ const regularStation=(s,t)=>{
     return id==='seydlitz'&&t>minute(1650)&&t<minute(1708)?insert(t,p,avoid(t),1650,1653,1702,1708):p
  }
  case 'R2':{
-   p=scouts(q)
+   // G30–31. II Scouting Group passes ahead of the old ships.
+   p=add(scouts(q),0,-1.247*smoothAt(2017,2034,t)*(1-smoothAt(2041,2106,t)))
    if(id==='frankfurt'||id==='pillau')p=insert(t,p,secondScreen(t-o*.461),2116,2143,2249,2317)
    if(id==='elbing')p=insert(t,p,damagedScout(t),2116,2148,2250,2318)
    if(id==='elbing')p=insert(t,p,elbingFirst(t),1200,1315,1501,1518)

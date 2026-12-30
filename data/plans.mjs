@@ -136,12 +136,12 @@ export const capitalPlans={
    [24.17,-23.51],27.52,24.7,[36.5,25.4,6,-5,-26.2,-33.2]
  ),
  Deutschland:germanPlan('Deutschland',
-   [42.39,-39.12],[[9.89,4.95,4.82],[0.44,4.96,4.81],[-9.27,5.01,4.83]],
-   [19.63,-19.72],24.48,15.92,[26.76,18.53,10.32,2.2,-6,-14.25,-22.42]
+   [32.94,-37.16],[[10.79,4.12,3.636],[3.32,4.03,3.61],[-4.61,4.05,3.68]],
+   [16.638,-17.84],18.77,90,[19.32,7.91,-2.38,-13.11,-25.34,13.45,-20.18]
  ),
  Braunschweig:germanPlan('Braunschweig',
-   [41.6,-40],[[10.85,4.87,4.74],[1.56,4.82,4.7],[-8.22,4.85,4.7]],
-   [19.97,-18.74],24.48,16.36,[26.9,19.6,12.3,5,-2.3,-9.6,-16.9]
+   [32.36,-36.27],[[10.37,4.48,3.871],[2.79,4.35,3.85],[-5.24,4.39,3.872]],
+   [16.6,-18.83],18.78,90,[17.8,6.67,-2.52,-10.38,-22.31,11.84,-15.18]
  )
 }
 
@@ -262,7 +262,7 @@ export function planFor(c,s){
    seydlitz:['deepCowl'],tiger:['poleTop'],konig:['flagship'],marlborough:['flagship']
  }
  const shelter=wingDeck(c.key,side,side+raise),battery=sixInch(c.key),early=earlyWorks(c.key,s.id)
- return {...c,shelter,tors,high:highSeas[c.key],poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
+ return {...c,preDread:c.type==='PD',shelter,tors,high:highSeas[c.key],poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
    battery,early,recess:battery?returns(battery):null,second:shelter?[...shelter.forward,...shelter.after].map(v=>v[0]):early?[...early.f,...early.a].map(v=>v[0]):battery?[...battery.ports.map(v=>v[0]),battery.deck[0]]:second,german,large,med,type,
    h:c.length*.5,w:c.beam*.5,top:side+raise,flag:s.flag,mod:mods[s.id]||[],id:s.id}
 }

@@ -50,7 +50,8 @@ export function battery(c,ship){
 // The MPL C/06 and C/06.11 guns on the German capital ships need their
 // own ballistic table, independent of their turrets. NavWeaps NDE15.
 // The rate of manual laying is inferred, not a design specification.
-export function caseBattery(spec){
+export function caseBattery(spec,tower=false){
+ if(spec.type==='PD')return {range:tower?17000:14500,velocity:850,cycle:12.8,train:tower?2.4:3.1,raise:tower?2.2:3.3,max:tower?30:22,calibre:170,kick:.341,source:'NDE17'}
  if(['Bellerophon','StVincent','Neptune','Colossus'].includes(spec.key))return {range:10610,velocity:873,cycle:9.6,train:4.5,raise:6,max:15,calibre:102,kick:.207,source:'NB4VII'}
  if(spec.key==='Agincourt')return {range:12320,velocity:844,cycle:16.3,train:2.6,raise:3,max:15,calibre:152,kick:.254,source:'NB6XIII'}
  if(spec.key==='Canada')return {range:12500,velocity:885,cycle:15.5,train:2.6,raise:3,max:15,calibre:152,kick:.242,source:'NB6XVII'}

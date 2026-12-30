@@ -32,7 +32,7 @@ export function lightStations(p){
        angled(f[0]+2.65,f[3]-7.06,3.01,3.86,.992,f[0])
        post(e[0]+3.7,e[3]-4.8,2.43*s,s*1.71,1,[e[0],.97*s])
        post(a+.89,aft+8.77,2.83*s,s*2.18,1,[a,1.08*s])
-     }else if(p.key==='Deutschland'){
+     }else if(p.preDread){
        post(p.masts[0][0],f[3]-3.5,s*2.66,s*.57)
        post(a+1.16,aft+9.53,s*2.46,s*2.25)
        post(f[0]+1.17,f[3]-7.42,s*3.26,s*1.18,1,[f[0],s])

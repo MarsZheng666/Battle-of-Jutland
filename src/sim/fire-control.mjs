@@ -25,7 +25,7 @@ export function initialiseControl(s){
    for(const part of caseStations(s.plan)){
      const fail=s.damage.find(d=>d.kind==='abandon'||d.kind==='lost'||d.disabled.includes(part.name))
      const g=setupMount(s.plan,part,fail?.time??Infinity,s.mounts.length)
-     g.repairs=[];g.arm=s.sideGun;s.mounts.push(g)
+     g.repairs=[];g.arm=part.upperTower?caseBattery(s.spec,true):s.sideGun;s.mounts.push(g)
    }
  }
  s.mountByName=Object.fromEntries(s.mounts.map(g=>[g.part.name,g]))

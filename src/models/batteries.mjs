@@ -1,3 +1,4 @@
+import {oldStations,oldBattery}from './predreadnought.mjs'
 import {deckGuns}from './wing-works.mjs'
 import {sixBattery,sixStations}from './six-inch.mjs'
 import {Yard,col,tint,IRON,oval}from './yard.mjs'
@@ -10,6 +11,7 @@ const recessed=new Set(['QE','IronDuke','Erin','Canada','Revenge','Tiger','Aginc
 const enclosedBL=p=>['Canada','Agincourt'].includes(p.key)
 const fourInch=p=>['Caroline','Calliope','Cambrian','Arethusa'].includes(p.key)
 export function caseStations(p){
+ if(p.preDread)return oldStations(p)
  if(p.shelter)return p.shelter.stations
  if(p.battery)return sixStations(p)
  if(fourInch(p)){
@@ -139,6 +141,7 @@ function breech(y,x,z,base,p,s,inside,mobile){
  }
 }
 export function secondary(y,p,mobile=false){
+ if(p.preDread)return oldBattery(y,p,mobile)
  if(y.level>2||p.early||p.key==='Lion'||p.key==='QueenMary')return
  if(p.shelter){
     deckGuns(y,p,mobile)

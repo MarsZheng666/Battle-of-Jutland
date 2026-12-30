@@ -3,6 +3,7 @@
 // Horizontal offsets are inferred. The detachable wheelhouse face is
 // shown lowered in action. Open nav wings carry a Pelorus at either end.
 import {col,tint,oval,GLASS}from './yard.mjs'
+import {mainDeck,directorHouse}from './predreadnought.mjs'
 import {deck}from './hull.mjs'
 import {TAU,DEG}from '../sim/geo.mjs'
 import {flat,walkway,ringBuoy,gangway,louvres,vent,chests,skylight}from './deckwork.mjs'
@@ -107,6 +108,7 @@ function forward(y,p,{windows,ladder}){
  const nav=[[x+d,w*.33],[x+d*.653,w*.722],[x+.065,w*.922],[x-.659,w],[pole+.711,w-.173],[aft-.069,w*.61]]
  // Protected foundation, chart room and lookouts.
  armoured(y,ct,base-.133,h,r)
+ if(p.preDread)directorHouse(y,p,ct,h,r)
  if(!narrow&&p.key!=='Helgoland'&&p.key!=='VonDerTann')wheel(y,ct,h,r,light)
  const navCabin=(flag?7.195:6.38),offset=x-(flag?2.12:1.91)
  y.block(offset,mid+.12,0,3.801,navCabin,v-mid-.21,grey,.44,.933,slate)
@@ -277,21 +279,21 @@ function chocks(y,p,s){
  if(y.level>1)return
  const key=p.key
  const clear=key==='Derfflinger'||key==='Lutzow'
- const places=clear?[14.7,.34,-13.816]:key==='Nassau'||key==='Helgoland'?[.21]:key==='Konig'?[15.371,-16.431]:key==='Kaiser'?[26.71,-25.318]:p.stacks===3?[3.844,-8.742]:[p.masts[0][0]-2.586,p.masts[1][0]+2.076]
+ const places=p.preDread?[1.163]:clear?[14.7,.34,-13.816]:key==='Nassau'||key==='Helgoland'?[.21]:key==='Konig'?[15.371,-16.431]:key==='Kaiser'?[26.71,-25.318]:p.stacks===3?[3.844,-8.742]:[p.masts[0][0]-2.586,p.masts[1][0]+2.076]
  const z=s*p.w*(clear?.596:.647)
  for(const [idx,x]of places.entries()){
-    const v=deck(p,x),size=p.layout==='HEX'?8.76:10.797
+    const v=p.preDread?p.side+2.871:deck(p,x),size=p.layout==='HEX'?8.76:10.797
     const gap=p.tors.some(g=>Math.abs(g.x-x)<size*.55+7.38&&Math.abs(g.z-z)<7.82)
     if(gap)continue
     y.part('chocks',{x,z})
     for(const d of sides){
-       const u=x+size*.29*d,b=deck(p,u)
+       const u=x+size*.29*d,b=p.preDread?v:deck(p,u)
        const be=idx%2?.878:1
        for(const j of sides)y.tube([u,b,z+j*1.21],[u,v+1.235,z+j*.873],.101,col.plate,6)
        y.block(u,v+1.15,z,.388,2.682,.288,grey,.316,.933,col.gun)
        y.tube([u,v+1.31,z-.11],[u,v+1.866,z+1.109],.081,slate,6)
        y.tube([u,v+1.31,z+.11],[u,v+1.866,z-1.109],.081,slate,6)
-       if(!clear||idx===1){
+       if(!p.preDread&&(!clear||idx===1)){
           const edge=z+s*(1.224+be)
           y.drum(u,b-.077,edge,.186,2.088,col.bolt,8,.141)
           const curve=j=>[u,v+2.008+Math.sin(j*.256)*1.548,edge-s*(1-Math.cos(j*.256))*1.71]
@@ -307,6 +309,7 @@ function chocks(y,p,s){
  }
 }
 export function seabridge(y,p,tools){
+ if(p.preDread){mainDeck(y,p);y.part('bridge')}
  forward(y,p,tools)
  y.part('afterBridge')
  after(y,p,tools)
@@ -314,6 +317,7 @@ export function seabridge(y,p,tools){
  if(y.level<2)for(const s of sides){
    derricks(y,p,s)
    chocks(y,p,s)
+   if(p.preDread)tools.boat(y,1.163,p.side+4.677,s*7.182,10.364,col.bolt,s<0)
  }
  return watch(p)
 }

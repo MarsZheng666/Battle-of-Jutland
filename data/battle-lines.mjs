@@ -1,3 +1,4 @@
+import {rearguard}from './rearguard.mjs'
 import {turnNorth}from './daybreak.mjs'
 // Distances in sea miles, time in minutes. The reference charts C 31–33,
 // 35–39 and 43 are RELATIVE diagrams. British orders from SG31 use magnetic
@@ -98,7 +99,26 @@ function transit(p0,p1,u,span,dir0,dir1,v0,v1){
  const x=blend(p0,p1,s)
  return move(move(x,dir0,v0*span*a*(1-a)**2),dir1,-v1*span*a*a*(1-a))
 }
+// G15–16, G19–20 and G23–25. The old ships still had a more
+// northerly course. Westfalen began the countermarch out of sequence.
+// Their own six arcs appear on G15. The time offset is interpolated.
+function secondSquadron(t,j){
+ const first=pivot+.433
+ const p0=move([-6.428,-5.933],19,-.268*j)
+ if(t<first)return move(p0,19,.241*(t-first))
+ if(t<first+turn)return circle(p0,19,t-first,.209)
+ const e0=circle(p0,19,turn,.209)
+ const p1=move([-9.51,-6.535],79,-.257*j)
+ if(t<second)return transit(e0,p1,t-first-turn,second-first-turn,199,274,.225,.255)
+ if(t<second+turn)return circle(p1,274,t-second,.223)
+ const e1=circle(p1,274,turn,.223)
+ const p2=move([-6.22,-5.11],73,-.268*j)
+ if(t<third)return transit(e1,p2,t-second-turn,third-second-turn,94,73,.245,.237)
+ if(t<third+turn)return circle(p2,73,t-third,.209)
+ return move(circle(p2,73,turn,.209),253,(t-third-turn)*.267)
+}
 export function reversal(t,i){
+ if(i>=16)return secondSquadron(t,i-16)
  const gap=i*.27+Math.floor(i/4)*.075
  const start=move(a0,34,-gap)
  if(t<pivot)return move(start,34,.262*(t-pivot))
@@ -120,7 +140,20 @@ export function reversal(t,i){
  if(i===7)return move(z,352,.908*(1-phase(1920,1936,t)))
  return z
 }
-export function germanDeployment(scheer,elbe,night,t,i,mauve){
+// GE52. On reception of the B109 report Hannover took up the rear
+// station. Start of manoeuvre, passing side and clearances inferred.
+export function germanDeployment(scheer,elbe,night,t,index,mauve){
+ const i=index<19?index:index===19?21:index-1
+ if(t<at(1501)&&i!==index){
+   const earlier=germanColumn(scheer,elbe,night,t,index,mauve)
+   if(t<=at(1429))return earlier
+   const later=germanColumn(scheer,elbe,night,t,i,mauve)
+   const place=blend(earlier,later,phase(1435,1455,t))
+   return i===21?move(place,234,.253*phase(1429,1435,t)*(1-phase(1455,1501,t))):place
+ }
+ return rearguard(night,t,i,germanColumn(scheer,elbe,night,t,i,mauve))
+}
+function germanColumn(scheer,elbe,night,t,i,mauve){
  const old=i>=16,lead=t-i*1.09
  const deploy=t>at(1512)&&t<at(1815)
  const spacing=700-200*phase(1611,1623,t)
@@ -134,15 +167,19 @@ export function germanDeployment(scheer,elbe,night,t,i,mauve){
  // re-forming (including Kaiserin/Prinzregent) are interpolated.
  const slot=[0,1,3,2,4,6,5,7][i]??i
  const k=old?i:15-slot
- if(old&&t>=at(1919)&&t<at(2210)){
+ if(old&&t>=at(1919)&&t<at(2250)){
    const trail=mauve(t-(21-i)*.963)
-   // C figs. 41–43. After the intervention the columns turn together.
-   // Rotate their line of bearing before falling in behind III Squadron.
-   const angle=3+64*phase(2022,2037,t)+39*phase(2035,2055,t)+70*phase(2051,2121,t)
+   // GE145, 148–149 & G30–31. Hannover leads the approach on a
+   // southwesterly course. Eight points ordered to starboard, together.
+   // Until the counterturn the division keeps its original station order.
+   const angle=2+36*phase(2023,2036,t)-35*phase(2036,2059,t)-14*phase(2058,2118,t)-12*phase(2134,2157,t)
    const late=move(mauve(t),angle,(21-i)*.268)
    p=blend(p,blend(trail,late,phase(2000,2019,t)),phase(1919,1934,t))
-   p=blend(p,night(t-k*1.12),phase(2121,2210,t))
-   p=add(p,-.271*phase(2131,2147,t)*(1-phase(2152,2207,t)),.227*phase(2137,2153,t)*(1-phase(2155,2210,t)))
+   // GE161–162 vs G33. Rejoin in succession. An earlier order
+   // does not imply six simultaneous turns on to Koenig's wake.
+   const lead=t+(21-i)*1.12
+   p=blend(p,mauve(lead),phase(2200,2203,t))
+   p=blend(p,night(t-k*1.12),phase(2212,2246,lead))
  }else if(t>=at(1919)){
    let ordered=night(t-k*(1.12-.193*(1-phase(1944,1959,t))))
    // GE148. As the van checked, the ships astern closed up behind it.

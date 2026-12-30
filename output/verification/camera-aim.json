@@ -1,40 +1,40 @@
 {
-  "all": 4108,
+  "all": 4200,
   "misses": [],
   "exceptions": [],
   "screens": [
     {
       "width": 1920,
       "height": 1080,
-      "subjects": 31,
+      "subjects": 37,
       "onMap": 0,
-      "focusFrames": 758,
-      "medianAngle": 1.66,
-      "p95": 2.475,
+      "focusFrames": 916,
+      "medianAngle": 1.691,
+      "p95": 2.495,
       "maxAngle": 8.36,
       "maxX": 0.28849239492881823,
-      "maxY": 0.4910743569042865
+      "maxY": 0.49198310598630585
     },
     {
       "width": 1366,
       "height": 768,
-      "subjects": 31,
+      "subjects": 37,
       "onMap": 0,
-      "focusFrames": 758,
-      "medianAngle": 1.66,
-      "p95": 2.475,
+      "focusFrames": 916,
+      "medianAngle": 1.691,
+      "p95": 2.495,
       "maxAngle": 8.36,
       "maxX": 0.288354497178822,
-      "maxY": 0.4910813944578507
+      "maxY": 0.49198979645743884
     },
     {
       "width": 390,
       "height": 844,
-      "subjects": 31,
+      "subjects": 37,
       "onMap": 0,
-      "focusFrames": 758,
-      "medianAngle": 1.501,
-      "p95": 2.357,
+      "focusFrames": 916,
+      "medianAngle": 1.492,
+      "p95": 2.347,
       "maxAngle": 8.019,
       "maxX": 0.7009565920055194,
       "maxY": 0.41179504415049994
@@ -42,11 +42,11 @@
     {
       "width": 320,
       "height": 884,
-      "subjects": 31,
+      "subjects": 37,
       "onMap": 0,
-      "focusFrames": 758,
-      "medianAngle": 1.501,
-      "p95": 2.357,
+      "focusFrames": 916,
+      "medianAngle": 1.492,
+      "p95": 2.347,
       "maxAngle": 8.019,
       "maxX": 0.7009565920055195,
       "maxY": 0.41179504415049994
@@ -54,14 +54,14 @@
     {
       "width": 667,
       "height": 375,
-      "subjects": 31,
+      "subjects": 37,
       "onMap": 0,
-      "focusFrames": 758,
-      "medianAngle": 1.66,
-      "p95": 2.475,
+      "focusFrames": 916,
+      "medianAngle": 1.691,
+      "p95": 2.495,
       "maxAngle": 8.36,
       "maxX": 0.28835118925659936,
-      "maxY": 0.4910815632760798
+      "maxY": 0.49198995694961095
     }
   ]
 }

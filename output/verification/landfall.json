@@ -1,7 +1,7 @@
 {
- "count": 12299650,
- "step": 3,
- "checks": 61498250,
- "beam": true,
+ "count": 3074591,
+ "step": 12,
+ "checks": 3074591,
+ "beam": false,
  "list": []
 }

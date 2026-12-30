@@ -46,13 +46,13 @@
   {
    "key": "Orion",
    "id": "thunderer",
-   "count": 625,
+   "count": 984,
    "data": {}
   },
   {
    "key": "IronDuke",
    "id": "ironduke",
-   "count": 1358,
+   "count": 1413,
    "data": {}
   },
   {
@@ -76,7 +76,7 @@
   {
    "key": "IronDuke",
    "id": "benbow",
-   "count": 1153,
+   "count": 1287,
    "data": {}
   },
   {
@@ -112,7 +112,7 @@
   {
    "key": "Neptune",
    "id": "neptune",
-   "count": 1460,
+   "count": 1473,
    "data": {}
   },
   {
@@ -124,25 +124,45 @@
   {
    "key": "IronDuke",
    "id": "marlborough",
-   "count": 2621,
+   "count": 2740,
    "data": {}
   },
   {
    "key": "Revenge",
    "id": "revenge",
-   "count": 924,
+   "count": 961,
    "data": {}
   },
   {
    "key": "Colossus",
    "id": "hercules",
-   "count": 1128,
-   "data": {}
+   "count": 1273,
+   "data": {
+    "BP1-4/upperBattery": {
+     "n": 69,
+     "first": 100204.84009135602,
+     "x": [
+      30.33,
+      8.952,
+      -5.255
+     ],
+     "min": [
+      30.32,
+      8.93,
+      -5.26
+     ],
+     "max": [
+      30.35,
+      9.04,
+      -5.25
+     ]
+    }
+   }
   },
   {
    "key": "Agincourt",
    "id": "agincourt",
-   "count": 3160,
+   "count": 3236,
    "data": {}
   },
   {
@@ -154,7 +174,7 @@
   {
    "key": "Lion",
    "id": "princessroyal",
-   "count": 2609,
+   "count": 2613,
    "data": {}
   },
   {
@@ -166,7 +186,7 @@
   {
    "key": "Tiger",
    "id": "tiger",
-   "count": 3296,
+   "count": 3433,
    "data": {}
   },
   {
@@ -196,7 +216,7 @@
   {
    "key": "Invincible",
    "id": "indomitable",
-   "count": 596,
+   "count": 777,
    "data": {}
   },
   {
@@ -664,13 +684,13 @@
   {
    "key": "Deutschland",
    "id": "deutschland",
-   "count": 1,
+   "count": 62,
    "data": {}
   },
   {
    "key": "Braunschweig",
    "id": "hessen",
-   "count": 284,
+   "count": 464,
    "data": {}
   },
   {
@@ -682,13 +702,19 @@
   {
    "key": "Deutschland",
    "id": "hannover",
-   "count": 1,
+   "count": 189,
+   "data": {}
+  },
+  {
+   "key": "Deutschland",
+   "id": "schlesien",
+   "count": 186,
    "data": {}
   },
   {
    "key": "Deutschland",
    "id": "schleswigholstein",
-   "count": 185,
+   "count": 184,
    "data": {}
   },
   {

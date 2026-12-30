@@ -12,10 +12,15 @@ export function emplacement(p,t){
  const rim=t.axis!=null?Math.max(foot+.317*k,t.axis-pitchY):foot+(big?.13:.362)+(big?.953:.17)*k+t.lvl*(big?4.48:p.type==='torpedo'?1.99:3.5)*k**.6
  // Bore length includes the section inside the gunhouse. The visible
  // run here starts at the trunnion, forward of the breech.
- const length=bore*(p.german&&p.large?42:p.type==='torpedo'?35:p.large?38:39)
+ const length=bore*(p.preDread?32.055:p.german&&p.large?42:p.type==='torpedo'?35:p.large?38:39)
  return {...t,big,bore,k,w,d,h,foot,rim,length,pitchY,separation:t.barrels===2?(p.german?1.35:p.calibre===381?1.245:p.med?1.07:1.24):0,pivot:d*.31}
 }
 export function trainLimits(t,p,desired){
+ if(t.seventeen){
+    // GN6/7. Limit each mounting to its own broadside.
+    const a=Math.sign(t.z)*arc(desired)/DEG
+    return {yaw:desired,fire:a>=t.low&&a<=t.high}
+ }
  if(t.light&&t.bl){
     const u=Math.sign(t.z)*arc(desired)/DEG
     return {yaw:desired,fire:u>=31&&u<=147}
@@ -120,7 +125,7 @@ function barrelBank(y,p,t){
    y.tube(shaft(tip+.044*k),shaft(tip+.066*k),bore*.596,col.black,n,bore*.596)
  }
 }
-function addAt(y,part,x,y0,z,yaw=0,tilt=0){
+export function addAt(y,part,x,y0,z,yaw=0,tilt=0){
  const c=Math.cos(yaw),s=Math.sin(yaw),g=Math.cos(tilt),a=Math.sin(tilt),j=y.tag.length
  for(let i=0;i<part.pos.length;i+=3){
    const u=part.pos[i]*g-part.pos[i+1]*a,v=part.pos[i+2]

@@ -20,7 +20,7 @@ export function shipGeometry(c,s,level=0,dynamic=level<2){
  return {p,level,body,guns,casemates,banks,bridge,dynamic}
 }
 export function geometryKey(c,s,level){
- const indiv=s.flag||s.id==='revenge'||s.id==='stettin'||['Bellerophon','StVincent','Colossus','Lion','QE','IronDuke','Invincible','Indefatigable','Kaiser'].includes(c.key)
+ const indiv=s.flag||s.id==='revenge'||s.id==='stettin'||['Bellerophon','StVincent','Colossus','Lion','QE','IronDuke','Invincible','Indefatigable','Kaiser','Deutschland'].includes(c.key)
  return (indiv&&level<2?s.id:c.key)+'@'+level
 }
 export function disposePlan(data){

@@ -10,7 +10,7 @@
     "arrival": "16:36:46",
     "side": 0,
     "contacts": [],
-    "nearest": "nicator 16:26:22 87.6"
+    "nearest": "nicator 16:26:22 88.1"
   },
   {
     "id": 1,
@@ -23,7 +23,7 @@
     "arrival": "16:36:59",
     "side": 0,
     "contacts": [],
-    "nearest": "nicator 16:26:31 25.5"
+    "nearest": "nicator 16:26:31 25.3"
   },
   {
     "id": 2,
@@ -44,7 +44,7 @@
     "target": "derfflinger",
     "release": "16:26:35",
     "distance": 5575,
-    "angle": -100,
+    "angle": -99,
     "length": 9800,
     "arrival": "16:37:31",
     "side": 0,
@@ -75,7 +75,7 @@
     "arrival": "16:41:32",
     "side": 0,
     "contacts": [],
-    "nearest": "nicator 16:35:27 15.6"
+    "nearest": "nicator 16:35:27 15.7"
   },
   {
     "id": 6,
@@ -88,7 +88,7 @@
     "arrival": "16:37:01",
     "side": 0,
     "contacts": [],
-    "nearest": "nicator 16:34:36 137.6"
+    "nearest": "nicator 16:34:36 138.4"
   },
   {
     "id": 7,
@@ -118,6 +118,19 @@
   },
   {
     "id": 9,
+    "ship": "moresby",
+    "target": "markgraf",
+    "release": "17:10:00",
+    "distance": 7064,
+    "angle": 65,
+    "length": 9800,
+    "arrival": "17:20:56",
+    "side": 0,
+    "contacts": [],
+    "nearest": "rostock 17:14:08 38.5"
+  },
+  {
+    "id": 10,
     "ship": "malaya",
     "target": "markgraf",
     "release": "18:05:00",
@@ -130,7 +143,7 @@
     "nearest": null
   },
   {
-    "id": 10,
+    "id": 11,
     "ship": "wiesbaden",
     "target": "marlborough",
     "release": "18:44:52",
@@ -143,7 +156,7 @@
     "nearest": "marlborough 18:53:58 24.4"
   },
   {
-    "id": 11,
+    "id": 12,
     "ship": "s54",
     "target": "shark",
     "release": "19:00:20",
@@ -156,7 +169,7 @@
     "nearest": "shark 19:01:58 31.4"
   },
   {
-    "id": 12,
+    "id": 13,
     "ship": "marlborough",
     "target": "wiesbaden",
     "release": "19:10:00",
@@ -169,7 +182,7 @@
     "nearest": null
   },
   {
-    "id": 13,
+    "id": 14,
     "ship": "revenge",
     "target": "vondertann",
     "release": "19:15:58",
@@ -182,7 +195,7 @@
     "nearest": "valiant 19:18:06 19.0"
   },
   {
-    "id": 14,
+    "id": 15,
     "ship": "marlborough",
     "target": "markgraf",
     "release": "19:24:00",
@@ -195,7 +208,7 @@
     "nearest": null
   },
   {
-    "id": 15,
+    "id": 16,
     "ship": "g41",
     "target": "royaloak",
     "release": "19:25:03",
@@ -208,7 +221,7 @@
     "nearest": null
   },
   {
-    "id": 16,
+    "id": 17,
     "ship": "g41",
     "target": "royaloak",
     "release": "19:25:09",
@@ -221,7 +234,7 @@
     "nearest": "hampshire 19:35:29 91.5"
   },
   {
-    "id": 17,
+    "id": 18,
     "ship": "g86",
     "target": "canada",
     "release": "19:26:22",
@@ -234,7 +247,7 @@
     "nearest": "g87 19:26:57 162.5"
   },
   {
-    "id": 18,
+    "id": 19,
     "ship": "g86",
     "target": "canada",
     "release": "19:26:28",
@@ -247,7 +260,7 @@
     "nearest": "g87 19:27:09 82.7"
   },
   {
-    "id": 19,
+    "id": 20,
     "ship": "v44",
     "target": "royaloak",
     "release": "19:26:30",
@@ -260,7 +273,7 @@
     "nearest": "minotaur 19:37:02 123.7"
   },
   {
-    "id": 20,
+    "id": 21,
     "ship": "g86",
     "target": "canada",
     "release": "19:26:34",
@@ -273,7 +286,7 @@
     "nearest": "g87 19:27:19 14.4"
   },
   {
-    "id": 21,
+    "id": 22,
     "ship": "v44",
     "target": "royaloak",
     "release": "19:26:36",
@@ -286,7 +299,7 @@
     "nearest": "v48 19:29:01 33.5"
   },
   {
-    "id": 22,
+    "id": 23,
     "ship": "v44",
     "target": "royaloak",
     "release": "19:26:42",
@@ -299,7 +312,7 @@
     "nearest": "shannon 19:36:34 26.7"
   },
   {
-    "id": 23,
+    "id": 24,
     "ship": "g87",
     "target": "benbow",
     "release": "19:27:06",
@@ -312,7 +325,7 @@
     "nearest": "dukeofedinburgh 19:37:57 31.7"
   },
   {
-    "id": 24,
+    "id": 25,
     "ship": "v26",
     "target": "valiant",
     "release": "19:27:07",
@@ -325,7 +338,7 @@
     "nearest": "s36 19:27:17 36.1"
   },
   {
-    "id": 25,
+    "id": 26,
     "ship": "g87",
     "target": "benbow",
     "release": "19:27:12",
@@ -338,7 +351,7 @@
     "nearest": null
   },
   {
-    "id": 26,
+    "id": 27,
     "ship": "v26",
     "target": "valiant",
     "release": "19:27:13",
@@ -351,7 +364,7 @@
     "nearest": "v71 19:29:27 20.9"
   },
   {
-    "id": 27,
+    "id": 28,
     "ship": "g87",
     "target": "benbow",
     "release": "19:27:18",
@@ -364,7 +377,7 @@
     "nearest": "v48 19:29:59 61.0"
   },
   {
-    "id": 28,
+    "id": 29,
     "ship": "v28",
     "target": "barham",
     "release": "19:27:18",
@@ -377,7 +390,7 @@
     "nearest": "barham 19:34:02 32.7"
   },
   {
-    "id": 29,
+    "id": 30,
     "ship": "s36",
     "target": "barham",
     "release": "19:27:30",
@@ -390,7 +403,7 @@
     "nearest": "barham 19:34:18 25.0"
   },
   {
-    "id": 30,
+    "id": 31,
     "ship": "v30",
     "target": "valiant",
     "release": "19:27:46",
@@ -403,7 +416,7 @@
     "nearest": null
   },
   {
-    "id": 31,
+    "id": 32,
     "ship": "v30",
     "target": "valiant",
     "release": "19:27:52",
@@ -416,7 +429,7 @@
     "nearest": null
   },
   {
-    "id": 32,
+    "id": 33,
     "ship": "v30",
     "target": "valiant",
     "release": "19:27:58",
@@ -429,7 +442,7 @@
     "nearest": "g88 19:31:41 12.1"
   },
   {
-    "id": 33,
+    "id": 34,
     "ship": "s51",
     "target": "barham",
     "release": "19:28:00",
@@ -442,7 +455,7 @@
     "nearest": "v73 19:28:26 37.6"
   },
   {
-    "id": 34,
+    "id": 35,
     "ship": "s34",
     "target": "valiant",
     "release": "19:28:10",
@@ -455,7 +468,7 @@
     "nearest": null
   },
   {
-    "id": 35,
+    "id": 36,
     "ship": "s34",
     "target": "valiant",
     "release": "19:28:16",
@@ -468,7 +481,7 @@
     "nearest": null
   },
   {
-    "id": 36,
+    "id": 37,
     "ship": "s34",
     "target": "valiant",
     "release": "19:28:22",
@@ -481,7 +494,7 @@
     "nearest": "valiant 19:36:38 31.0"
   },
   {
-    "id": 37,
+    "id": 38,
     "ship": "s52",
     "target": "barham",
     "release": "19:28:24",
@@ -494,7 +507,7 @@
     "nearest": "valiant 19:35:17 19.5"
   },
   {
-    "id": 38,
+    "id": 39,
     "ship": "s52",
     "target": "barham",
     "release": "19:28:30",
@@ -507,7 +520,7 @@
     "nearest": null
   },
   {
-    "id": 39,
+    "id": 40,
     "ship": "s52",
     "target": "barham",
     "release": "19:28:36",
@@ -520,7 +533,7 @@
     "nearest": "barham 19:35:28 27.9"
   },
   {
-    "id": 40,
+    "id": 41,
     "ship": "s33",
     "target": "malaya",
     "release": "19:28:41",
@@ -533,7 +546,7 @@
     "nearest": null
   },
   {
-    "id": 41,
+    "id": 42,
     "ship": "s33",
     "target": "malaya",
     "release": "19:28:47",
@@ -546,7 +559,7 @@
     "nearest": "malaya 19:37:10 32.2"
   },
   {
-    "id": 42,
+    "id": 43,
     "ship": "s33",
     "target": "malaya",
     "release": "19:28:53",
@@ -559,7 +572,7 @@
     "nearest": null
   },
   {
-    "id": 43,
+    "id": 44,
     "ship": "s35",
     "target": "malaya",
     "release": "19:29:07",
@@ -572,7 +585,7 @@
     "nearest": null
   },
   {
-    "id": 44,
+    "id": 45,
     "ship": "s35",
     "target": "malaya",
     "release": "19:29:13",
@@ -585,7 +598,7 @@
     "nearest": "malaya 19:37:44 32.9"
   },
   {
-    "id": 45,
+    "id": 46,
     "ship": "s35",
     "target": "malaya",
     "release": "19:29:19",
@@ -598,7 +611,7 @@
     "nearest": null
   },
   {
-    "id": 46,
+    "id": 47,
     "ship": "g88",
     "target": "obedient",
     "release": "19:42:45",
@@ -611,7 +624,7 @@
     "nearest": null
   },
   {
-    "id": 47,
+    "id": 48,
     "ship": "s54",
     "target": "vanguard",
     "release": "19:45:01",
@@ -624,7 +637,7 @@
     "nearest": null
   },
   {
-    "id": 48,
+    "id": 49,
     "ship": "calliope",
     "target": "kaiser",
     "release": "20:30:00",
@@ -637,11 +650,11 @@
     "nearest": "konig 20:36:47 78.0"
   },
   {
-    "id": 49,
+    "id": 50,
     "ship": "princessroyal",
     "target": "schleswigholstein",
     "release": "20:32:00",
-    "distance": 8818,
+    "distance": 8686,
     "angle": 90,
     "length": 15545,
     "arrival": "20:59:58",
@@ -650,11 +663,11 @@
     "nearest": "s24 20:50:39 5.1"
   },
   {
-    "id": 50,
+    "id": 51,
     "ship": "royalist",
     "target": "westfalen",
     "release": "21:05:00",
-    "distance": 7021,
+    "distance": 7016,
     "angle": 52,
     "length": 9800,
     "arrival": "21:15:56",
@@ -663,33 +676,33 @@
     "nearest": null
   },
   {
-    "id": 51,
+    "id": 52,
     "ship": "caroline",
     "target": "nassau",
     "release": "21:05:14",
-    "distance": 7062,
+    "distance": 7059,
     "angle": 55,
     "length": 9800,
     "arrival": "21:16:10",
     "side": 0,
     "contacts": [],
-    "nearest": "nassau 21:14:30 27.5"
+    "nearest": "nassau 21:14:31 16.2"
   },
   {
-    "id": 52,
+    "id": 53,
     "ship": "caroline",
     "target": "nassau",
     "release": "21:05:56",
-    "distance": 6940,
+    "distance": 6938,
     "angle": 54,
     "length": 9800,
     "arrival": "21:16:52",
     "side": 0,
     "contacts": [],
-    "nearest": "nassau 21:15:15 30.2"
+    "nearest": "nassau 21:15:16 40.2"
   },
   {
-    "id": 53,
+    "id": 54,
     "ship": "s24",
     "target": "garland",
     "release": "21:58:24",
@@ -702,7 +715,7 @@
     "nearest": "active 22:02:36 24.3"
   },
   {
-    "id": 54,
+    "id": 55,
     "ship": "s16",
     "target": "garland",
     "release": "21:58:32",
@@ -715,7 +728,7 @@
     "nearest": "garland 21:58:57 10.6"
   },
   {
-    "id": 55,
+    "id": 56,
     "ship": "s18",
     "target": "garland",
     "release": "21:58:42",
@@ -728,7 +741,7 @@
     "nearest": "garland 21:59:11 15.2"
   },
   {
-    "id": 56,
+    "id": 57,
     "ship": "s15",
     "target": "garland",
     "release": "21:58:54",
@@ -741,7 +754,7 @@
     "nearest": "blanche 22:02:17 33.2"
   },
   {
-    "id": 57,
+    "id": 58,
     "ship": "frankfurt",
     "target": "castor",
     "release": "22:00:53",
@@ -754,7 +767,7 @@
     "nearest": "birmingham 22:02:07 20.0"
   },
   {
-    "id": 58,
+    "id": 59,
     "ship": "pillau",
     "target": "castor",
     "release": "22:01:27",
@@ -767,7 +780,7 @@
     "nearest": "magic 22:02:19 11.9"
   },
   {
-    "id": 59,
+    "id": 60,
     "ship": "castor",
     "target": "elbing",
     "release": "22:05:53",
@@ -777,10 +790,10 @@
     "arrival": "22:08:42",
     "side": 0,
     "contacts": [],
-    "nearest": "elbing 22:07:00 16.4"
+    "nearest": "elbing 22:07:00 17.0"
   },
   {
-    "id": 60,
+    "id": 61,
     "ship": "magic",
     "target": "elbing",
     "release": "22:06:07",
@@ -790,10 +803,10 @@
     "arrival": "22:08:56",
     "side": 0,
     "contacts": [],
-    "nearest": "elbing 22:07:14 80.8"
+    "nearest": "elbing 22:07:14 84.7"
   },
   {
-    "id": 61,
+    "id": 62,
     "ship": "marne",
     "target": "elbing",
     "release": "22:06:21",
@@ -803,10 +816,10 @@
     "arrival": "22:09:10",
     "side": 0,
     "contacts": [],
-    "nearest": "elbing 22:07:24 18.9"
+    "nearest": "elbing 22:07:24 18.3"
   },
   {
-    "id": 62,
+    "id": 63,
     "ship": "munchen",
     "target": "southampton",
     "release": "22:21:45",
@@ -819,7 +832,7 @@
     "nearest": "birmingham 22:24:08 74.2"
   },
   {
-    "id": 63,
+    "id": 64,
     "ship": "southampton",
     "target": "frauenlob",
     "release": "22:21:31",
@@ -832,7 +845,7 @@
     "nearest": "frauenlob 22:22:58 32.8"
   },
   {
-    "id": 64,
+    "id": 65,
     "ship": "spitfire",
     "target": "rostock",
     "release": "23:31:03",
@@ -845,7 +858,7 @@
     "nearest": "rostock 23:31:58 27.1"
   },
   {
-    "id": 65,
+    "id": 66,
     "ship": "s53",
     "target": "broke",
     "release": "00:54:13",
@@ -858,7 +871,7 @@
     "nearest": "broke 00:54:54 17.8"
   },
   {
-    "id": 66,
+    "id": 67,
     "ship": "g38",
     "target": "lutzow",
     "release": "01:44:17",
@@ -871,7 +884,7 @@
     "nearest": "lutzow 01:44:58 32.7"
   },
   {
-    "id": 67,
+    "id": 68,
     "ship": "g38",
     "target": "lutzow",
     "release": "01:44:20",
@@ -884,163 +897,228 @@
     "nearest": "lutzow 01:45:01 32.5"
   },
   {
-    "id": 68,
-    "ship": "faulknor",
-    "target": "hessen",
-    "release": "02:06:11",
-    "distance": 2813,
-    "angle": -100,
-    "length": 9800,
-    "arrival": "02:17:07",
-    "side": 0,
-    "contacts": [],
-    "nearest": "hessen 02:09:17 121.8"
-  },
-  {
     "id": 69,
     "ship": "faulknor",
-    "target": "hessen",
-    "release": "02:06:16",
-    "distance": 2774,
-    "angle": -97,
+    "target": "konig",
+    "release": "02:04:52",
+    "distance": 3050,
+    "angle": -93,
     "length": 9800,
-    "arrival": "02:17:12",
+    "arrival": "02:15:48",
     "side": 0,
     "contacts": [],
-    "nearest": "hessen 02:09:10 30.8"
+    "nearest": "konig 02:07:55 126.3"
   },
   {
     "id": 70,
-    "ship": "obedient",
-    "target": "hannover",
-    "release": "02:06:42",
-    "distance": 3161,
-    "angle": -92,
+    "ship": "faulknor",
+    "target": "deutschland",
+    "release": "02:05:03",
+    "distance": 3046,
+    "angle": -87,
     "length": 9800,
-    "arrival": "02:17:38",
+    "arrival": "02:15:59",
     "side": 0,
     "contacts": [],
-    "nearest": "marvel 02:07:52 15.9"
+    "nearest": "deutschland 02:07:59 103.9"
   },
   {
     "id": 71,
     "ship": "obedient",
-    "target": "hannover",
-    "release": "02:06:49",
-    "distance": 3071,
-    "angle": -80,
+    "target": "grosserkurfurst",
+    "release": "02:05:00",
+    "distance": 3144,
+    "angle": -98,
     "length": 9800,
-    "arrival": "02:17:45",
+    "arrival": "02:15:56",
     "side": 0,
     "contacts": [],
-    "nearest": "marvel 02:08:08 21.1"
+    "nearest": "g10 02:13:44 31.3"
   },
   {
     "id": 72,
     "ship": "onslaught",
     "target": "konig",
-    "release": "02:06:50",
-    "distance": 2825,
-    "angle": -102,
-    "length": 9800,
-    "arrival": "02:17:46",
+    "release": "02:07:05",
+    "distance": 3257,
+    "angle": -70,
+    "length": 3840,
+    "arrival": "02:09:54",
     "side": 0,
     "contacts": [],
-    "nearest": "g10 02:15:53 9.4"
+    "nearest": "konig 02:09:11 75.3"
   },
   {
     "id": 73,
     "ship": "onslaught",
     "target": "konig",
-    "release": "02:06:56",
-    "distance": 2775,
-    "angle": -103,
-    "length": 9800,
-    "arrival": "02:17:52",
+    "release": "02:07:12",
+    "distance": 3178,
+    "angle": -64,
+    "length": 3840,
+    "arrival": "02:10:01",
     "side": 0,
     "contacts": [],
-    "nearest": "g10 02:15:59 15.8"
+    "nearest": "konig 02:09:12 107.9"
   },
   {
     "id": 74,
     "ship": "onslaught",
     "target": "konig",
-    "release": "02:07:01",
-    "distance": 2741,
-    "angle": -100,
+    "release": "02:07:19",
+    "distance": 3100,
+    "angle": -83,
     "length": 9800,
-    "arrival": "02:17:57",
+    "arrival": "02:18:15",
     "side": 0,
     "contacts": [],
-    "nearest": "konig 02:09:53 43.4"
+    "nearest": "grosserkurfurst 02:10:16 155.8"
   },
   {
     "id": 75,
     "ship": "onslaught",
     "target": "konig",
-    "release": "02:07:06",
-    "distance": 2710,
-    "angle": -100,
+    "release": "02:07:26",
+    "distance": 3034,
+    "angle": -74,
     "length": 9800,
-    "arrival": "02:18:02",
+    "arrival": "02:18:22",
     "side": 0,
     "contacts": [],
-    "nearest": null
+    "nearest": "deutschland 02:10:24 89.1"
   },
   {
     "id": 76,
     "ship": "marvel",
     "target": "pommern",
-    "release": "02:08:31",
-    "distance": 1486,
-    "angle": -120,
+    "release": "02:08:11",
+    "distance": 1566,
+    "angle": -102,
     "length": 3840,
-    "arrival": "02:11:20",
+    "arrival": "02:11:00",
     "side": 0,
     "contacts": [],
-    "nearest": "pommern 02:09:41 162.5"
+    "nearest": null
   },
   {
     "id": 77,
     "ship": "marvel",
     "target": "pommern",
-    "release": "02:08:39",
-    "distance": 1523,
-    "angle": -124,
+    "release": "02:08:19",
+    "distance": 1542,
+    "angle": -107,
     "length": 3840,
-    "arrival": "02:11:28",
+    "arrival": "02:11:08",
     "side": 0,
     "contacts": [],
-    "nearest": "pommern 02:09:59 47.5"
+    "nearest": "pommern 02:09:31 5.1"
   },
   {
     "id": 78,
     "ship": "marvel",
     "target": "pommern",
-    "release": "02:08:57",
-    "distance": 1692,
-    "angle": -126,
+    "release": "02:08:30",
+    "distance": 1543,
+    "angle": -104,
     "length": 3840,
-    "arrival": "02:11:46",
+    "arrival": "02:11:19",
     "side": 0,
     "contacts": [],
-    "nearest": "hannover 02:10:12 104.4"
+    "nearest": null
   },
   {
     "id": 79,
-    "ship": "marvel",
-    "target": "pommern",
-    "release": "02:08:40",
-    "distance": 1533,
-    "angle": -122,
-    "length": 1791,
-    "arrival": "02:10:00",
-    "side": -1,
+    "ship": "obedient",
+    "target": "hannover",
+    "release": "02:10:00",
+    "distance": 3523,
+    "angle": -129,
+    "length": 9800,
+    "arrival": "02:20:56",
+    "side": 0,
     "contacts": [],
-    "nearest": "pommern 02:09:58 32.0"
+    "nearest": "regensburg 02:13:25 44.1"
   },
   {
     "id": 80,
+    "ship": "marvel",
+    "target": "pommern",
+    "release": "02:08:40",
+    "distance": 1580,
+    "angle": -122,
+    "length": 1804,
+    "arrival": "02:10:00",
+    "side": -1,
+    "contacts": [],
+    "nearest": "pommern 02:09:58 33.5"
+  },
+  {
+    "id": 81,
+    "ship": "maenad",
+    "target": "hessen",
+    "release": "02:19:25",
+    "distance": 3935,
+    "angle": -101,
+    "length": 9800,
+    "arrival": "02:30:21",
+    "side": 0,
+    "contacts": [],
+    "nearest": "narwhal 02:20:14 133.2"
+  },
+  {
+    "id": 82,
+    "ship": "narwhal",
+    "target": "hessen",
+    "release": "02:21:00",
+    "distance": 2974,
+    "angle": -112,
+    "length": 9800,
+    "arrival": "02:31:56",
+    "side": 0,
+    "contacts": [],
+    "nearest": null
+  },
+  {
+    "id": 83,
+    "ship": "narwhal",
+    "target": "vondertann",
+    "release": "02:24:40",
+    "distance": 2625,
+    "angle": -132,
+    "length": 9800,
+    "arrival": "02:35:36",
+    "side": 0,
+    "contacts": [],
+    "nearest": null
+  },
+  {
+    "id": 84,
+    "ship": "maenad",
+    "target": "schlesien",
+    "release": "02:25:16",
+    "distance": 4085,
+    "angle": 49,
+    "length": 9800,
+    "arrival": "02:36:12",
+    "side": 0,
+    "contacts": [],
+    "nearest": null
+  },
+  {
+    "id": 85,
+    "ship": "maenad",
+    "target": "schleswigholstein",
+    "release": "02:25:37",
+    "distance": 4146,
+    "angle": 65,
+    "length": 9800,
+    "arrival": "02:36:33",
+    "side": 0,
+    "contacts": [],
+    "nearest": null
+  },
+  {
+    "id": 86,
     "ship": "v45",
     "target": "garland",
     "release": "02:30:42",
@@ -1053,20 +1131,33 @@
     "nearest": null
   },
   {
-    "id": 81,
+    "id": 87,
+    "ship": "moresby",
+    "target": "hannover",
+    "release": "02:37:00",
+    "distance": 3084,
+    "angle": 67,
+    "length": 3840,
+    "arrival": "02:39:49",
+    "side": 0,
+    "contacts": [],
+    "nearest": "hannover 02:39:04 121.2"
+  },
+  {
+    "id": 88,
     "ship": "g40",
     "target": "champion",
     "release": "03:30:29",
-    "distance": 2638,
+    "distance": 2637,
     "angle": 91,
     "length": 4980,
     "arrival": "03:35:05",
     "side": 0,
     "contacts": [],
-    "nearest": "champion 03:32:55 15.6"
+    "nearest": "champion 03:32:55 19.5"
   },
   {
-    "id": 82,
+    "id": 89,
     "ship": "g40",
     "target": "champion",
     "release": "03:30:42",
@@ -1076,15 +1167,15 @@
     "arrival": "03:35:18",
     "side": 0,
     "contacts": [],
-    "nearest": "champion 03:33:05 21.5"
+    "nearest": "champion 03:33:05 23.2"
   },
   {
-    "id": 83,
+    "id": 90,
     "ship": "v45",
     "target": "obdurate",
     "release": "03:31:23",
-    "distance": 2551,
-    "angle": 89,
+    "distance": 2581,
+    "angle": 86,
     "length": 4980,
     "arrival": "03:35:59",
     "side": 0,
@@ -1092,12 +1183,12 @@
     "nearest": null
   },
   {
-    "id": 84,
+    "id": 91,
     "ship": "v45",
     "target": "obdurate",
     "release": "03:31:31",
-    "distance": 2482,
-    "angle": 92,
+    "distance": 2510,
+    "angle": 89,
     "length": 4980,
     "arrival": "03:36:07",
     "side": 0,
@@ -1105,7 +1196,7 @@
     "nearest": null
   },
   {
-    "id": 85,
+    "id": 92,
     "ship": "v71",
     "target": "rostock",
     "release": "04:24:12",
@@ -1118,7 +1209,7 @@
     "nearest": "rostock 04:24:58 30.1"
   },
   {
-    "id": 86,
+    "id": 93,
     "ship": "v73",
     "target": "rostock",
     "release": "04:24:11",

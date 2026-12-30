@@ -429,13 +429,13 @@
     "英国海军部 · 1920 · 第 332 页",
     "福克纳号与第 12 驱逐舰区舰队",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=432",
-    "19 时 35 分发现约 5,000 码外敌艇，43 分令第一分队攻击。以 20 时 06 分为已归队和接报时点。"
+    "19 时 35 分发现约 5,000 码外敌艇，43 分令第一分队攻击。以 20 时 06 分为已归队和接报时点。另载次日约 02 时福克纳号发射两枚鱼雷。"
   ],
   "D339": [
     "英国海军部 · 1920 · 第 339 页",
     "第 12 区舰队第一分队",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=439",
-    "记 19 时 38 分开火，45 分离队攻击，59 分归队。见 V 字，艇号已损，具体辨认为推断。"
+    "记 19 时 38 分开火，45 分离队攻击，59 分归队。见 V 字，艇号已损，具体辨认为推断。夜间记录有顺从号 02 时 05、10 分两次发射，奇迹号 05 至 08 分四枚，09 分前后爆炸。"
   ],
   "BAR": [
     "巴勒姆号协会",
@@ -1495,15 +1495,15 @@
   ],
   "GE148": [
     "奥托·格罗斯 · 德国官方战史英译本 · 第 148 页",
-    "德军第一支队掩护及波森号的射击",
+    "向战列巡洋舰移交火线",
     "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=164",
-    "美国海军情报局 1926 年增刊，1931 年重印。穿过队首的战巡遮住炮线，迫使威斯特法伦号降速。"
+    "美国海军情报局 1926 年增刊，1931 年重印。第二分队保持航向，英方转移火力。德国记录 21 时 32 分皇家公主号向旧式战列舰发射鱼雷。"
   ],
   "GE149": [
     "奥托·格罗斯 · 德国官方战史英译本 · 第 149 页",
-    "老式战列舰各舰射击与受损",
+    "第二分队的主炮射击与转向",
     "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=165",
-    "美国海军情报局 1926 年增刊，1931 年重印。把能见度与舰炮射界区别处理。有关 V48 的时刻与英方第十二区舰队报告存在差异。"
+    "美国海军情报局 1926 年增刊，1931 年重印。英文版把回击数量译为齐射轮数，参照德文 PD46 和藤本表按发数。石勒苏益格-荷尔斯泰因号一门十七厘米炮失效。波美拉尼亚号暂时掉出队形，是否挨打存疑。"
   ],
   "GE150": [
     "奥托·格罗斯 · 德国官方战史英译本 · 第 150 页",
@@ -1639,9 +1639,9 @@
   ],
   "GE177": [
     "奥托·格罗斯 · 德国官方战史英译本 · 第 177 页",
-    "鱼雷艇回援无法航行的轻巡洋舰",
+    "黑王子号的最后几分钟与鱼雷艇回援",
     "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=193",
-    "美国海军情报局 1926 年增刊，1931 年重印。关于 S53、S54 与 G88 的任务和接敌。"
+    "美国海军情报局 1926 年增刊，1931 年重印。关于 S53、S54 与 G88 的任务和接敌。图林根号主、副与防雷炮各 10、27、24 发。东弗里斯兰、拿骚、腓特烈大帝号随后投入，拿骚号为避残骸倒车。"
   ],
   "GE178": [
     "奥托·格罗斯 · 德国官方战史英译本 · 第 178 页",
@@ -3202,5 +3202,203 @@
     "雾中听见的炮声",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=152",
     "03 时 47 分记第三轻巡洋舰分队报告交战，03 时 57 分记战列舰对飞艇开火。不同舰只有不同记录。"
+  ],
+  "GN22": [
+    "美国海军情报局 · 第 15 号 · 1917 年第 22 页",
+    "德意志级 · 火炮与司令塔",
+    "https://ncisahistory.org/wp-content/uploads/2019/11/No.-15-German-Navy-Battleships-and-Battle-Cruisers-June-1917.pdf#page=14",
+    "十七厘米炮分两层，上甲板四座炮廓，主甲板炮群十门。首舰的前司令塔是双层，其他同级在司令塔后装有横向指挥位置。战后资料中的小型高射炮改动未倒推至海战时。"
+  ],
+  "GN26": [
+    "美国海军情报局 · 第 15 号 · 第 26 页",
+    "不伦瑞克级 · 四座单装炮塔和十门炮廓炮",
+    "https://ncisahistory.org/wp-content/uploads/2019/11/No.-15-German-Navy-Battleships-and-Battle-Cruisers-June-1917.pdf#page=16",
+    "原文明确上甲板四座十七厘米单装炮塔，可两门向前、两门向后。另十门在主甲板，参考第七图版及黑森号德国联邦档案馆侧视照片。"
+  ],
+  "GN6": [
+    "美国海军情报局 · 第 15 号 · 图版 6",
+    "德意志级 · 侧影、分层甲板与射界",
+    "https://ncisahistory.org/wp-content/uploads/2019/11/No.-15-German-Navy-Battleships-and-Battle-Cruisers-June-1917.pdf#page=41",
+    "参考主炮座、烟囱、两层炮廓和司令塔位置。扫描件跨书脊变形，分段估测，非实测站位。"
+  ],
+  "GN7": [
+    "美国海军情报局 · 第 15 号 · 图版 7",
+    "不伦瑞克级 · 侧影、分层甲板与射界",
+    "https://ncisahistory.org/wp-content/uploads/2019/11/No.-15-German-Navy-Battleships-and-Battle-Cruisers-June-1917.pdf#page=42",
+    "上甲板两对舷侧炮塔，主甲板每舷五门。图中 180 度等为理论扇面，演示炮位另受模型遮蔽限制。"
+  ],
+  "NDE17": [
+    "托尼·迪朱利安 · NavWeaps",
+    "德国 17 cm SK L/40",
+    "https://navweaps.com/Weapons/WNGER_675-40_skc04.php",
+    "一战初速 850 米每秒，炮廓仰角 22 度射程 14,500 米，塔式 30 度射程 17,000 米。炮位表所列不伦瑞克级 2 加 12 与舰型图、装备表 4 加 10 不合，前者仅用于火炮性能。"
+  ],
+  "PD46": [
+    "Unser Pommerland · 1936 年第 2 期 · 第 46 页",
+    "波美拉尼亚号的末战与第二分队主炮发数",
+    "https://pbc.gda.pl/Content/105251/Nr_002.pdf#page=7",
+    "原文明确写二十八厘米炮发数。德意志号 1、黑森号 5、汉诺威号 8、西里西亚号 9。与藤本表相同。英文战史译作齐射，分轮需推演。特刊为二十年后追记。"
+  ],
+  "SHD": [
+    "Deutsche Schutzgebiete · 单舰资料",
+    "石勒苏益格-荷尔斯泰因号 · 弹着与损伤",
+    "https://www.deutsche-schutzgebiete.de/wordpress/projekte/kaiserliche-marine/seiner-majestaet-schiffe/s-m-s-schleswig-holstein-1906/",
+    "记 21 时 32 分受弹，第六炮廓一门十七厘米炮失效。与德方战史的钟点不同。此处用战史时间，对应本模型中左列中炮只代表受损炮位。"
+  ],
+  "SHC": [
+    "日德兰海战百年纪念项目",
+    "石勒苏益格-荷尔斯泰因号 · 左舷受弹",
+    "https://www.jutland1916.com/ship/schleswig-holstein/",
+    "记左舷中弹，主炮因能见度不良没有开火。伤者人数与其他材料有出入。"
+  ],
+  "GE188": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 188 页",
+    "战列线尾部的位置变动",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=204",
+    "美国海军情报局 1926 年增刊，1931 年重印。拿骚号后来插到黑森号与波美拉尼亚号之间。西里西亚号和石勒苏益格-荷尔斯泰因号避让后掉队，从左舷一侧试图追上。"
+  ],
+  "GE191": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 191 页",
+    "第十二驱逐舰区舰队的鱼雷袭击",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=207",
+    "美国海军情报局 1926 年增刊，1931 年重印。黑森号 02 时 07 分对驱逐舰开火并规避，波美拉尼亚号在 10 分爆炸。汉诺威号从其漂浮的后半部右舷通过。"
+  ],
+  "GE192": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 192 页",
+    "左舷的一千五百米和一千米",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=208",
+    "美国海军情报局 1926 年增刊，1931 年重印。石勒苏益格-荷尔斯泰因号 02 时 12 分射击，德国观察三次命中，战史仅对应一发击中英舰。后续为第二群驱逐舰接近。"
+  ],
+  "GE52": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 52 页",
+    "第一次警报后的队尾调动",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=68",
+    "美国海军情报局 1926 年增刊，1931 年重印。B109 的接触报告传至舍尔后，汉诺威号调到队尾。能见度有限，主力先保持航向和速度。"
+  ],
+  "GE110": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 110 页",
+    "第一次回转的例外",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=126",
+    "美国海军情报局 1926 年增刊，1931 年重印。第二分队尚未驶上主力的航向。威斯特法伦号先转，18 时 39 分引导舰队向西。与德方战图 15、16 对照。"
+  ],
+  "GE176": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 176 页",
+    "午夜未能辨认的四烟囱军舰",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=192",
+    "美国海军情报局 1926 年增刊，1931 年重印。黑王子号与第四驱逐舰区舰队的相对位置。过零点不久，拿骚号在主力左侧，与图林根号同时发现一艘四烟囱军舰。"
+  ],
+  "GE182": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 182 页",
+    "利迪亚德号身后意外增长的纵队",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=198",
+    "美国海军情报局 1926 年增刊，1931 年重印。十二艘驱逐舰先后绕过德方前卫。德方认为爆破筒号因应答灯色暴露身份。另查英舰报告 D226、D227。"
+  ],
+  "GE183": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 183 页",
+    "德国纵队前导舰的左右舷射击",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=199",
+    "美国海军情报局 1926 年增刊，1931 年重印。德方记 01 时 05 分威斯特法伦号两舷见敌，右舷十三发、左舷十九发十五厘米炮弹。另有八十八毫米榴霰弹。锅炉爆炸的归因与英方撞沉说矛盾。"
+  ],
+  "GE190": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 190 页",
+    "识别信号迟疑与第十二区舰队",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=206",
+    "美国海军情报局 1926 年增刊，1931 年重印。德国鱼雷艇正在归队，识别敌我困难。记国王号 01 时 47 分、大选帝侯号 02 时 02 分遭遇，转舵避雷。"
+  ],
+  "GE193": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 193 页",
+    "莫尔兹比号的最后一雷与 V4 爆炸",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=209",
+    "美国海军情报局 1926 年增刊，1931 年重印。莫尔兹比号 02 时 37 分发射，42 分冯·德·坦恩号避让。德国战史未将 V4 的初次爆炸归功于第十二区舰队。"
+  ],
+  "D226": [
+    "英国海军部 · 1920 · 第 226 页",
+    "爆破筒号的鱼雷与夜间灯号",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=298",
+    "报告回忆 00 时 15 分改向，十分钟后横越敌列前方，约四五百码处见领舰。"
+  ],
+  "D227": [
+    "英国海军部 · 1920 · 第 227 页",
+    "爆破筒号与鹈鹕号的证词",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=299",
+    "前者记掠过舰艏约两百码、估计六发命中，艇员怀疑骚动号被撞沉。后者记 00 时 40 分见识别灯，灯色与前者不一。"
+  ],
+  "D333": [
+    "英国海军部 · 1920 · 第 333 页",
+    "福克纳号发射后的炮战",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=433",
+    "控制射击，接近队尾后转向北偏东。02 时 20 分再向西南转，试图保持接触。"
+  ],
+  "D334": [
+    "英国海军部 · 1920 · 第 334 页",
+    "独角鲸号鱼雷报告",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=434",
+    "02 时 21 分第一枚，估计三千码。约 25 分再射一枚，认为目标是最后一艘。"
+  ],
+  "D335": [
+    "英国海军部 · 1920 · 第 335 页",
+    "迈那得号舰长的两份报告",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=435",
+    "先向左舷发射一枚，转向后向右舷发射两枚。舰尾四英寸炮开火。手表所记 02 时 28 分另有爆炸，未能对上第二艘沉舰。"
+  ],
+  "D336": [
+    "英国海军部 · 1920 · 第 336 页",
+    "猛攻号的射序与鱼雷设定",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=436",
+    "后两枚短程、前两枚长程，当时最前的一门炮已经无法使用。自报时刻偏晚，与德方战史和分队报告对照。"
+  ],
+  "D337": [
+    "英国海军部 · 1920 · 第 337 页",
+    "猛攻号前部操舵失效",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=437",
+    "海图室左舷中弹起火。值班人员改接舰尾操舵，火势受控后跟在留心号后面。对照信号 1193、1209、1269。"
+  ],
+  "D228": [
+    "英国海军部 · 1920 · 第 228 页",
+    "莫尔兹比号两次鱼雷攻击",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=300",
+    "报告列 17 时 10 分对战列线第三舰发射长程雷。02 时 35 分正西四千码又见四艘旧战列舰，37 分发射高速雷。"
+  ],
+  "D340": [
+    "英国海军部 · 1920 · 第 340 页",
+    "留心号为何没有发射",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=440",
+    "留心号先后两次要避开同伴，后与猛攻号一道归蛋白石号节制。"
+  ],
+  "D230": [
+    "英国海军部 · 1920 · 第 230 页",
+    "纳伯勒号进入第九区舰队",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=302",
+    "00 时 30 分，先将敌舰误认为本方巡洋舰。前卫照射队尾，爆破筒号受损，骚动号被撞或被击沉。天明归队和分遣。"
+  ],
+  "D234": [
+    "英国海军部 · 1920 · 第 234 页",
+    "鹈鹕号的探照灯证词",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=306",
+    "记 00 时 40 分，约三十节，西南航向。01 时 30 分向西偏北，05 时 35 分再次离队，09 时 50 分见大舰队。"
+  ],
+  "D235": [
+    "英国海军部 · 1920 · 第 235 页",
+    "涅里莎号的鱼雷与转舵",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=307",
+    "七千码两枚。23 时 45 分脱离莫尔兹比号，与利迪亚德号同行。00 时 28 分转向西南，01 时 20 分改向西北偏西。"
+  ],
+  "D255": [
+    "英国海军部 · 1920 · 第 255 页",
+    "利迪亚德号临时指挥多舰",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=333",
+    "21 时 57 分命令穆尔瑟姆号返航。04 时 15 分放行月桂号，拂晓才发现有其他舰只掉队跟随，07 时 30 分率本队余舰返航。较早记录的坐标与战图差距大，不作锚点。"
+  ],
+  "D260": [
+    "英国海军部 · 1920 · 第 260 页",
+    "穆尔瑟姆号两次放雷与油舱中弹",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=338",
+    "两次各发射两枚，第一次之后舰艉中弹。后油舱损伤使燃油不足，22 时 15 分开始返航。"
+  ],
+  "D256": [
+    "英国海军部 · 1920 · 第 256 页",
+    "月桂号穿过巨舰尾流",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=334",
+    "目击玛丽女王号沉没，在第五战列舰分队和战列巡洋舰反复经过产生的尾流中打捞幸存者。"
   ]
 }

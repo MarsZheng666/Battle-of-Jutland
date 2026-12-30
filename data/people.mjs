@@ -2,6 +2,7 @@
  // not a claim that the officer was on that ship at every point in time.
 export const people={
  '杰利科':['GB','John Jellicoe','大舰队总司令','B3','ironduke','J D5 C','jellicoe'],
+ '戈德史密斯':['GB','M. L. Goldsmith','第九区舰队分遣队指挥官','D9','lydiard','D255 GE182 C'],
  '杰拉姆':['GB','Thomas Jerram','第二战列舰分队司令','B1','kinggeorgev','C D5'],
  '胡德':['GB','Horace Hood','第三战列巡洋舰分队司令','BC3','invincible','C D V'],
  '希思':['GB','Herbert Heath','第二巡洋舰分队司令','A2','minotaur','C D5'],
@@ -16,6 +17,8 @@ export const people={
  '柯蒂斯':['GB','Berwick Curtis','阿卜迪尔号舰长','DS','abdiel','D298 C'],
  '伯尼':['GB','Cecil Burney','大舰队副司令、第一战列舰分队司令','B6','marlborough','D26 D68 C'],
  '罗珀':['GB','Charles Donnison Roper','无畏惧号舰长','D1','fearless','C D243'],
+ '毛弗':['DE','Franz Mauve','第二战列舰分队司令','G2','deutschland','GE148 GE149 PD46'],
+ '达尔维克':['DE','Gottfried von Dalwigk zu Lichtenfels','第二战列舰分队第二指挥官','G2','hannover','GE148 GE149 PD46'],
  '舍尔':['DE','Reinhard Scheer','公海舰队司令','GF','friedrichdergrosse','S C','scheer'],
  '希佩尔':['DE','Franz Hipper','侦察部队司令','R1','lutzow','C S LZ','hipper'],
  '科赫':['DE','Gottlieb von Koch','第七鱼雷艇区舰队司令','T7',null,'GE164 GE186 GE187 GE232'],

@@ -25,6 +25,7 @@ lion|31/16:28|fire|中部炮位药包燃烧，弹药库隔离|C D|-0.09|0.68|fla
 v27|31/16:32|lost|重创弃艇，己方处置|C H5 G7|-0.22|0.5|scuttle|195|
 nestor|31/16:38|disable|锅炉区域受创后停航|C D241 G7|0.06|0.58|machinery|2520|
 vondertann|31/16:45|engine|右舷炮塔复进困难，停用时点推演|HVT RUVT JCVT|0.013|0|jam|38|P|31/19:30
+moorsom|31/16:56|hit|舰艉油舱附近受损，没有马上失去战斗力，稍后因燃料不足返航|D255 D260 DD|-0.68|0.38|minor|84|
 seydlitz|31/16:57|flood|右舷舰艏中雷，持续进水|C S DD G8|0.74|0.7|torpedo|150|
 barham|31/16:58|hit|B 炮塔附近中弹，备用无线电室和医疗物资库被毁|C D200 BAR G8|0.43|0.56|flash|118|
 nomad|31/17:05|lost|失速后遭公海舰队炮击沉没|C D G8|0.06|0.68|gunfire|155|
@@ -86,12 +87,13 @@ v28|31/19:27:12|hit|舰艏大破口，航速限制到十七至十九节。区舰
 s51|31/19:28:16|hit|一座锅炉和操舵机受损，随区舰队领艇减速撤离|GE132|.08|.61|machinery|322
 s35|31/19:29:42|lost|放雷后被大口径炮弹击断。艇上还有早先救起的 V29 艇员。确切时刻和命中归属有争议|GE132 G26 U DD|0.08|0.75|break|25|||ironduke
 v48|31/19:50|lost|英国第 12 区舰队第一分队近前炮击，最后分钟推演|C D332 D339 H14|0.16|0.58|gunfire|104|
-schleswigholstein|31/20:25|hit|撤退掩护时遭重弹命中|C S G30|0.15|0.32|minor|210|
 calliope|31/20:28:22|hit|撤出前后受到五次打击。确切时刻、先后、口径与射击舰无定论，分配仅供演示|D297 GE145 G30|0.46|0.42|flash|33|||prinzregentluitpold
 calliope|31/20:29:05|hit|在敌方重炮射程内转向|D297 GE145 G30|-0.54|0.38|flash|22|||kaiser
 calliope|31/20:29:49|hit|撤退中再次中弹|D297 GE145 G30|0.21|0.45|flash|45|||kaiser
 calliope|31/20:30:25|turret|德方战史记两炮失效，其中一门位置未定。这里用右舷一门四英寸炮示意|D297 GE145 G30|0.1|0.36|flash|23|S2-4||markgraf
 calliope|31/20:31:42|turret|左舷后部四英寸炮受损的证词。炮位序号与时刻推定|D297 GE145 CLEYE CLPH|-0.328|0.48|minor|80|P4-4||markgraf
+schlesien|31/20:34|hit|弹片损坏辅助观测位置。射击舰、方位和装置位置推演|GE149 PD46 G31|-0.28|0.24|minor|55|||tiger
+schleswigholstein|31/20:35|turret|左舷一处十七厘米炮廓被重弹击中。射击舰存疑，炮位序号按模型示意|GE149 PD46 SHC SHD D389 G31|-0.037|0.37|flash|123|P3-17||princessroyal
 s50|31/20:59|hit|未爆弹破坏一座锅炉、主蒸汽管路及发电机，艇速受限，退出搜索|D176 D181 GE150 GE160|0.016|0.41|dud|16|||dublin
 castor|31/22:05:21|hit|一艘机动艇中弹起火，火光照亮本舰。德方共记七次中弹，英方还报告多处碎片损伤|D303 D305 GE166 G33|0.066|0.46|fire|162|||elbing
 castor|31/22:05:42|hit|右舷第二门四英寸炮下方炸开缺口，消防、通风和传声设施受损|D305 GE166|-0.036|0.35|minor|32|||hamburg
@@ -123,10 +125,14 @@ sparrowhawk|31/23:40|collision|遭布罗克号撞击，舰桥前方受创|C DD|0
 sparrowhawk|31/23:41|collision|竞逐号削去约五英尺舰艉，舵被卡住|C DD|-0.98|0.33|cut|144|
 contest|31/23:41|collision|撞伤雀鹰号舰艉。随后与花环号会合时，航速只剩二十节|C DD D315|0.92|0.08|contact|30|
 fortune|31/23:59|lost|近战中遭德舰集中炮击|C DD|0.27|0.72|gunfire|122|
-blackprince|01/00:09|lost|遭近距离炮击，爆炸沉没|C S GB G35|-0.18|0.95|chain|78|
 rostock|01/00:12|repair|暂时恢复动力。后续电报称可开十七节，与实际平均速度有别|GE198 SG1|0|0|steam|2|
+blackprince|01/00:16|lost|多舰近距离炮击后接连爆炸，实际时刻有不同记载|C S GB G35 GE177|-0.18|0.95|chain|78|
 ardent|01/00:25|lost|遭德舰炮火摧毁|C DD H15|0.12|0.68|gunfire|135|
 s32|01/00:30|repair|以海水作锅炉给水，挣扎着向东逃离，途中数度停车|GE173 GE198|0|0|steam|4|
+petard|01/00:37:12|turret|尾炮失效，受击时刻按射序推演|D227 GE183 SG1|-0.73|0.46|flash|58|X||westfalen
+petard|01/00:37:26|fire|舰艉中弹，油管损坏起火。英舰估计共约六发命中，这里合并示意|D227 D230 GE183 SG1|-0.51|0.41|fire|157|||westfalen
+turbulent|01/00:37:58|turret|德方称首轮毁去尾炮，具体舰号辨识存疑|GE183 D230|-0.69|0.59|flash|45|X||westfalen
+turbulent|01/00:38:50|lost|队尾被照亮，在威斯特法伦号炮火下沉没。是否还遭撞击有不同记载|C D225 D227 D230 D234 GE183|-0.22|0.66|gunfire|80|
 rostock|01/00:50|disable|锅炉给水混入海水，被迫停车。停机钟点推演|GE198 SG1|0|0|steam|230|
 broke|01/00:52:55|hit|舯部中弹，两艇从左后方突然出现。英方记时较晚，开火艇据位置推演|D324 GE178|0.11|0.32|minor|55|||g88
 broke|01/00:53:14|hit|舯部再中一发，左舷后炮还击。德国艇队很快脱离|D324 GE178|-0.1|0.38|minor|65|||g88
@@ -136,9 +142,10 @@ lutzow|01/01:45|lost|撤员后由 G38 发射两枚鱼雷自沉|GE197 SG1 LZ S GB
 tipperary|01/01:46:30|lost|向右倾斜，舰艏没入水面，舰艉翘起|GE198 D328 C DD G35|0.68|0.54|flood|65|
 wiesbaden|01/01:47|lost|长时间漂浮后倾覆，仅有一人生还。取与吕措夫号相近的估计时间|GE197 C D H18|-0.24|0.52|capsize|365|
 elbing|01/02:05|lost|留舰人员弃毁舰艇。最后入水时刻有争议|GE198 D328 SG1 C G36|-0.18|0.6|scuttle|222|
-pommern|01/02:10|lost|鱼雷引爆弹药，舰体断裂|DD C A GB|0.12|1|magazine|58|
+pommern|01/02:10|lost|鱼雷引爆弹药，舰体断裂，残存舰艉倾覆|DD C A GB GE191 D339|0.12|1|magazine|58|
+onslaught|01/02:12:27|hit|海图室左舷中弹，前舰桥毁坏。改用舰尾操舵，随后跟在留心号后面|D336 D337 D340 GE192 SG1|0.44|0.56|flash|188|||schleswigholstein
 v4|01/02:15|lost|舰艏爆炸后弃艇，原因有争议|A C|0.72|0.63|bow|270|
-turbulent|01/02:37|lost|黎明前与德舰接触后失踪|C DD H15|0.21|0.61|gunfire|80|
+nessus|01/02:20:23|hit|前桅根部中弹。具体时刻与射击舰不详|DD GE192|0.38|0.32|minor|42|
 seydlitz|01/02:40|ground|错过霍恩礁灯船，在浅滩搁浅|GE209 SDC G35|0.72|0.51|shoal|660|
 seydlitz|01/02:51|repair|倒车脱浅，舰艏仍在进水|GE209 SDC|0.72|0.51|shoal|1110|
 g40|01/03:32|hit|后轮机附近中弹，蒸汽泄漏，约十分钟后失去动力。拖航中缆绳屡断|GE199 GE200 D225|-0.27|0.45|machinery|204|||champion

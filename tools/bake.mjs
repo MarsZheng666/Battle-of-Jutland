@@ -9,6 +9,7 @@ import {planFor}from '../data/plans.mjs'
 import db from './database.mjs'
 import {constraints}from '../data/limits.mjs'
 import {nightRule,nightStep,acceptedContact,contactPin} from '../data/contacts.mjs'
+import {witnessesFor}from '../src/sim/witnesses.mjs'
 import {createPaths} from '../data/stations.mjs'
 import {clamp,KNOT,NM,DEG,arc,smooth,unproject,gmt} from '../src/sim/geo.mjs'
 import {readTracks,hermite,sample,STRIDE} from '../src/sim/tracks.mjs'
@@ -308,6 +309,9 @@ for(const p of paths){
 }
 const data=Float32Array.from(packed)
 const tracks=readTracks(data,db.ships)
+// L 11 is generated independently of the 250 surface combatants.
+// Maintain ground distance in this inventory, as in the replay range tool.
+witnessesFor({ships:db.ships,byId:{engadine:{track:tracks.engadine}},tracks})
 const d=(s1,s2,t)=>{const a=sample(tracks[s1],t),b=sample(tracks[s2],t);return Math.hypot(a.x-b.x,a.z-b.z)}
 const windows=db.gunfire.map(f=>({from:f.from,to:f.to,time:gmt(f.start),start:Math.round(d(f.from,f.to,f.start)),end:Math.round(d(f.from,f.to,f.end))}))
 const actor=id=>{

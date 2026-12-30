@@ -19,6 +19,7 @@ function width(plan,x){
  return plan.w*mix(v[i],v[i+1],u)
 }
 export function sheer(p,t){
+ if(p.preDread)return p.high.foreRise*smooth(.27,.99,t)+p.high.afterRise*smooth(-.6,-1,t)
  if(p.high){
     const flush=p.raise===0
     // On the flush-decked Derfflinger the long rise starts abaft the
@@ -126,7 +127,7 @@ function hullShell(y,p){
  }
 }
 function deckGuns(p){
- return ['Arethusa','Caroline','Calliope','Cambrian'].includes(p.key)
+ return p.preDread||['Arethusa','Caroline','Calliope','Cambrian'].includes(p.key)
 }
 function sideDetail(y,p){
  const spacing=p.large?2.17:p.med?2.31:2.72
@@ -196,7 +197,7 @@ function deckGear(y,p){
  groundTackle(y,p)
  for(let a of [-1,1]){
    const at=(u,k=0)=>[u*h,deck(p,u*h)+.17,k*a]
-   const lane=x=>p.key==='Abdiel'&&x< -12||deckGuns(p)&&p.second.some(u=>Math.abs(x-u)<2.37)||p.key==='Invincible'&&(a>0?x<4&&x>-25:x>-4&&x<18)
+   const lane=x=>p.preDread&&Math.abs(x)<27.8||p.key==='Abdiel'&&x< -12||deckGuns(p)&&p.second.some(u=>Math.abs(x-u)<2.37)||p.key==='Invincible'&&(a>0?x<4&&x>-25:x>-4&&x<18)
    for(let u of [.856,.793,.725,.6,.31,-.43,-.61,-.721,-.796]){
      const [x,v,z]=at(u,armourWidth(p.recess,u*h,width(p,u*h))*.79)
      if(lane(x)||p.tors.some(t=>Math.hypot(t.x-x,t.z-z)<(p.large?7:p.med?4.5:1.97))||p.banks.some(g=>Math.hypot(g.x-x,g.z-z)<4.3))continue
