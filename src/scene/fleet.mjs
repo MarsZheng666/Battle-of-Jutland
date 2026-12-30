@@ -1,3 +1,4 @@
+import {bearingOfBank}from '../../data/outfit.mjs'
 import * as T from 'three'
 import {hullMaterial} from './steel.mjs'
 import {shipGeometry,geometryKey,disposePlan}from '../models/build.mjs'
@@ -33,6 +34,12 @@ export function rig(geometry,mat,s){
     gun.position.set(t.pivot,t.pitchY,0)
     turrets.push({t,m,gun})
  }
+ const launchers=[]
+ if(geometry.dynamic)for(const b of geometry.banks)if(!b.attached){
+     const m=mesh(b.shell,'Torpedo_'+b.number)
+     m.position.set(b.x,b.height,b.z)
+     launchers.push({b,m})
+ }
  const U=mat.uniforms
  U.country.value=s.fleet==='GB'?0:1;U.longHalf.value=s.plan.h;U.beam.value=s.plan.w
  function place(base,t,display=false){
@@ -59,9 +66,10 @@ export function rig(geometry,mat,s){
      m.rotation.y=-a.angle;gun.rotation.z=a.tilt
      gun.position.x=g.pivot-a.kick
    }
+   for(const {b,m}of launchers)m.rotation.y=-(display?b.home:bearingOfBank(s,b,t))
    root.updateMatrixWorld(true)
  }
- return {root,body,turrets,mat,U,geometry,s,place}
+ return {root,body,launchers,turrets,mat,U,geometry,s,place}
 }
 export class Fleet{
  constructor(shared,maps){

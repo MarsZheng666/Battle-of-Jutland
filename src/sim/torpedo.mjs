@@ -11,8 +11,16 @@ const offset=(p,fwd,stbd)=>({
 const side=(p,q)=>Math.sin(bearing(p,q)-p.bearing)>0?1:-1
 function release(ship,t,q,slot){
  const p=sample(ship.track,t)
- const x=(ship.plan.type==='torpedo'?slot===1?-.45:-.16:.08)*ship.plan.h
- return offset(p,x,hullPoint(ship.plan,x,0,side(p,q))[2])
+ const sign=side(p,q)
+ const trainable=ship.plan.banks.filter(b=>!b.fixed&&(!b.z||Math.sign(b.z)===sign))
+ const bank=trainable[slot]??trainable[0]
+ const angle=arc(bearing(p,q)-p.bearing)
+ const aim=bank?bank.x+Math.cos(angle)*bank.length*.5:.08*ship.plan.h
+ // Local launch station projected to the gunwale. Cruiser submerged tubes
+ // start at the hull rather than the deck; the underwater arm is not drawn.
+ const launch=offset(p,aim,hullPoint(ship.plan,aim,0,sign)[2])
+ launch.bank=bank?.number??null
+ return launch
 }
 export function torpedoAt(torp,t){
  const r=clamp(t-torp.start,0,torp.finish-torp.start)*torp.speedMS
@@ -57,6 +65,6 @@ function solveHit(f,a,b){
 }
 export function solveTorpedo(f,a,b,id){
  const q=f.result==='hit'?solveHit(f,a,b):solveMiss(f,a,b)
- return {...q,id,launchRange:range(q.origin,sample(b.track,q.start)),
+ return {...q,id,mount:q.origin.bank,launchRange:range(q.origin,sample(b.track,q.start)),
    relative:arc(q.heading-q.origin.bearing)/DEG}
 }

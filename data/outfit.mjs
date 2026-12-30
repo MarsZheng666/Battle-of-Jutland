@@ -1,0 +1,204 @@
+// 1916 outfits. The turbine/shaft arrangements and above-water tubes differ
+// within classes. Physical locations are lofting stations, not yard dimensions.
+// References assigned per class in sourceKeys. See docs/舰型与图像.md.
+const four=new Set(['Arethusa','Caroline','Calliope','Cambrian','Birmingham','Weymouth','Birkenhead','Boadicea','Active','Blonde'])
+const three=new Set(['Engadine','M','Faulknor','Marksman','Abdiel','Talisman','Acheron'])
+export function propellerCount(c,s){
+ if(s.id==='prinzregentluitpold')return 2
+ if(s.id==='stettin')return 4
+ if(c.type==='BC')return 4
+ if(c.type==='BB'||c.type==='PD')return s.fleet==='DE'?3:4
+ if(c.type==='CA')return 2
+ if(c.key==='Chatham'||c.key==='Bristol')return s.id==='bristol'?2:4
+ if(four.has(c.key))return 4
+ if(three.has(c.key))return 3
+ return 2
+}
+const openBanks={
+ Arethusa:[-.102,2],Caroline:[-.097,2],Calliope:[-.098,2],Cambrian:[-.094,2],
+ Pillau:[-.012,1],Wiesbaden:[-.105,1]
+}
+export function tubeLayout(c,s){
+ const L=c.length,w=c.beam/2,items=[]
+ const rack=(station,mult,a=0,home=0,fixed=false)=>{
+    items.push({x:station*L,z:a*w,home,mult,fixed,number:items.length,
+      length:s.fleet==='DE'?7.05:6.68,diameter:s.fleet==='DE'?.5:.533})
+ }
+ if(c.type==='TB'){
+    // Single flank tubes behind the forecastle, banks on the centreline
+    // abaft the aft funnel and auxiliary gun position.
+    const pair=c.secondary.includes('6 ×')
+    const large=['B97','G101'].includes(c.key)
+    rack(large?.166:.172,1, .738, .27,true)
+    rack(large?.166:.172,1,-.738,-.27,true)
+    rack(large?-.153:-.108,pair?2:1)
+    rack(large?-.265:-.252,pair?2:1)
+ }else if(c.type==='DL'||c.type==='DD'){
+    const large=c.type==='DL',mult=c.secondary.includes('2 ×')?1:2
+    const short=c.stacks===2
+    rack(large?-.19:short?-.118:-.149,mult)
+    rack(large?-.27:short?-.237:-.251,mult)
+ }else if(openBanks[c.key]){
+    const [station,n]=openBanks[c.key]
+    for(const dir of [-1,1])rack(station,n,dir*.721,dir*.19)
+ }
+ return items
+}
+// A low-speed ship can keep her bank trained on the predicted line. Use
+// circular interpolation to keep both reversal and traversal seekable.
+export function bearingOfBank(ship,bank,t){
+ const shots=ship.releases
+ if(!shots?.length||bank.fixed)return bank.home
+ let last=null,next=null
+ for(const q of shots)if(q.mount===bank.number){
+   if(q.start<=t)last=q
+   else{next=q;break}
+ }
+ if(!last&&!next)return bank.home
+ const angle=q=>q.relative*Math.PI/180
+ const across=(a,b,u)=>{
+   const d=Math.atan2(Math.sin(b-a),Math.cos(b-a)),k=Math.min(1,Math.max(u,0))
+   return a+d*k*k*(3-2*k)
+ }
+ if(next&&last&&next.start-last.start<65)return across(angle(last),angle(next),(t-last.start)/(next.start-last.start))
+ if(next&&t>next.start-34)return across(bank.home,angle(next),(t-next.start+34)/31)
+ if(last&&t<last.start+27)return across(angle(last),bank.home,(t-last.start-3)/24)
+ return bank.home
+}
+// Per-class catalogue entries, keyed into data/sources.json.
+export const sourceKeys={
+ "G37": [
+  "ND37",
+  "NVD"
+ ],
+ "G41": [
+  "ND37",
+  "NVD"
+ ],
+ "V25": [
+  "ND25",
+  "NVD"
+ ],
+ "S31": [
+  "ND31",
+  "NVD"
+ ],
+ "V1": [
+  "ND1"
+ ],
+ "S13": [
+  "ND1"
+ ],
+ "G7": [
+  "ND7"
+ ],
+ "G85": [
+  "ND85",
+  "NVD"
+ ],
+ "V189": [
+  "ND180"
+ ],
+ "G101": [
+  "ND101"
+ ],
+ "B97": [
+  "ND97"
+ ],
+ "Kaiser": [
+  "NDK"
+ ],
+ "Konig": [
+  "NDG"
+ ],
+ "Deutschland": [
+  "NDD"
+ ],
+ "Seydlitz": [
+  "NDS"
+ ],
+ "Wiesbaden": [
+  "NDW"
+ ],
+ "Pillau": [
+  "NDP"
+ ],
+ "Graudenz": [
+  "NDGR"
+ ],
+ "Konigsberg": [
+  "NDST"
+ ],
+ "Bremen": [
+  "NDB"
+ ],
+ "Minotaur": [
+  "NBM"
+ ],
+ "Acasta": [
+  "NBA"
+ ],
+ "Acheron": [
+  "NBAI"
+ ],
+ "Laforey": [
+  "NBL"
+ ],
+ "Faulknor": [
+  "NBF"
+ ],
+ "Marksman": [
+  "NBMA"
+ ],
+ "Abdiel": [
+  "NBMA"
+ ],
+ "Talisman": [
+  "NBT"
+ ],
+ "M": [
+  "NBMD",
+  "NBMR"
+ ],
+ "Yarrow": [
+  "NBMD"
+ ],
+ "Active": [
+  "NBCA"
+ ],
+ "Arethusa": [
+  "NBAR"
+ ],
+ "Caroline": [
+  "NBC"
+ ],
+ "Birmingham": [
+  "NBB"
+ ],
+ "Bristol": [
+  "NBBR"
+ ],
+ "Birkenhead": [
+  "NBBI"
+ ],
+ "Engadine": [
+  "NBE"
+ ],
+ "Indefatigable": [
+  "NPB4384",
+  "NPB4377",
+  "INPH"
+ ],
+ "V43": [
+  "NVD"
+ ],
+ "V48": [
+  "NVD"
+ ],
+ "S49": [
+  "NVD"
+ ],
+ "V67": [
+  "NVD"
+ ]
+}

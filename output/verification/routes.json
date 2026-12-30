@@ -2719,12 +2719,12 @@
       "from": "petard",
       "to": "v29",
       "time": "16:26:32",
-      "distance": 2149,
+      "distance": 2152,
       "max": 3840,
       "valid": true,
-      "launch": "16:24:57",
+      "launch": "16:24:56",
       "angle": -50,
-      "gap": 1905
+      "gap": 1906
     },
     {
       "from": "nestor",
@@ -2735,7 +2735,7 @@
       "valid": true,
       "launch": "16:25:50",
       "angle": -66,
-      "gap": 5581
+      "gap": 5577
     },
     {
       "from": "nestor",
@@ -2746,7 +2746,7 @@
       "valid": true,
       "launch": "16:26:03",
       "angle": -75,
-      "gap": 5595
+      "gap": 5592
     },
     {
       "from": "nicator",
@@ -2757,7 +2757,7 @@
       "valid": true,
       "launch": "16:26:35",
       "angle": -79,
-      "gap": 5248
+      "gap": 5244
     },
     {
       "from": "petard",
@@ -2767,7 +2767,7 @@
       "max": 9800,
       "valid": true,
       "launch": "16:27:00",
-      "angle": -46,
+      "angle": -45,
       "gap": 9556
     },
     {
@@ -2779,7 +2779,7 @@
       "valid": true,
       "launch": "16:30:36",
       "angle": -50,
-      "gap": 7655
+      "gap": 7654
     },
     {
       "from": "nestor",
@@ -2790,7 +2790,7 @@
       "valid": true,
       "launch": "16:34:12",
       "angle": -100,
-      "gap": 3556
+      "gap": 3553
     },
     {
       "from": "nicator",
@@ -2801,7 +2801,7 @@
       "valid": true,
       "launch": "16:34:30",
       "angle": -96,
-      "gap": 2969
+      "gap": 2967
     },
     {
       "from": "petard",
@@ -2812,7 +2812,7 @@
       "valid": true,
       "launch": "16:48:28",
       "angle": 73,
-      "gap": 11681
+      "gap": 11682
     },
     {
       "from": "wiesbaden",
@@ -2823,18 +2823,18 @@
       "valid": true,
       "launch": "18:44:52",
       "angle": 89,
-      "gap": 10200
+      "gap": 10209
     },
     {
       "from": "s54",
       "to": "shark",
       "time": "19:02:00",
-      "distance": 1799,
+      "distance": 1797,
       "max": 4980,
       "valid": true,
       "launch": "19:00:20",
       "angle": -128,
-      "gap": 1810
+      "gap": 1808
     },
     {
       "from": "g41",
@@ -2845,7 +2845,7 @@
       "valid": true,
       "launch": "19:19:44",
       "angle": -67,
-      "gap": 6759
+      "gap": 6758
     },
     {
       "from": "g41",
@@ -2856,7 +2856,7 @@
       "valid": true,
       "launch": "19:19:50",
       "angle": -73,
-      "gap": 6795
+      "gap": 6794
     },
     {
       "from": "g41",
@@ -2866,8 +2866,8 @@
       "max": 10000,
       "valid": true,
       "launch": "19:19:55",
-      "angle": -68,
-      "gap": 6824
+      "angle": -67,
+      "gap": 6823
     },
     {
       "from": "v44",
@@ -2878,7 +2878,7 @@
       "valid": true,
       "launch": "19:20:31",
       "angle": -90,
-      "gap": 5901
+      "gap": 5899
     },
     {
       "from": "v44",
@@ -2888,8 +2888,8 @@
       "max": 10000,
       "valid": true,
       "launch": "19:20:36",
-      "angle": -85,
-      "gap": 5943
+      "angle": -84,
+      "gap": 5940
     },
     {
       "from": "g87",
@@ -2900,7 +2900,7 @@
       "valid": true,
       "launch": "19:21:00",
       "angle": -83,
-      "gap": 6587
+      "gap": 6586
     },
     {
       "from": "g87",
@@ -2911,7 +2911,7 @@
       "valid": true,
       "launch": "19:21:07",
       "angle": -81,
-      "gap": 6645
+      "gap": 6643
     },
     {
       "from": "g86",
@@ -2922,7 +2922,7 @@
       "valid": true,
       "launch": "19:21:22",
       "angle": -85,
-      "gap": 6048
+      "gap": 6046
     },
     {
       "from": "g86",
@@ -2932,8 +2932,8 @@
       "max": 10000,
       "valid": true,
       "launch": "19:21:28",
-      "angle": -82,
-      "gap": 6096
+      "angle": -81,
+      "gap": 6094
     },
     {
       "from": "v44",
@@ -2944,7 +2944,7 @@
       "valid": true,
       "launch": "19:20:45",
       "angle": -97,
-      "gap": 6022
+      "gap": 6020
     },
     {
       "from": "g87",
@@ -2955,7 +2955,7 @@
       "valid": true,
       "launch": "19:21:13",
       "angle": -81,
-      "gap": 6698
+      "gap": 6696
     },
     {
       "from": "v28",
@@ -2966,7 +2966,7 @@
       "valid": true,
       "launch": "19:21:35",
       "angle": -93,
-      "gap": 7283
+      "gap": 7280
     },
     {
       "from": "s51",
@@ -2977,7 +2977,7 @@
       "valid": true,
       "launch": "19:23:10",
       "angle": -91,
-      "gap": 6834
+      "gap": 6832
     },
     {
       "from": "s52",
@@ -2988,7 +2988,7 @@
       "valid": true,
       "launch": "19:23:15",
       "angle": -84,
-      "gap": 6409
+      "gap": 6407
     },
     {
       "from": "s36",
@@ -2999,7 +2999,7 @@
       "valid": true,
       "launch": "19:22:42",
       "angle": -105,
-      "gap": 6262
+      "gap": 6258
     },
     {
       "from": "southampton",
@@ -3016,12 +3016,12 @@
       "from": "spitfire",
       "to": "rostock",
       "time": "23:32:00",
-      "distance": 838,
+      "distance": 837,
       "max": 9800,
       "valid": true,
       "launch": "23:31:03",
-      "angle": 97,
-      "gap": 953
+      "angle": 96,
+      "gap": 950
     },
     {
       "from": "g38",
@@ -3031,7 +3031,7 @@
       "max": 4980,
       "valid": true,
       "launch": "02:04:17",
-      "angle": 96,
+      "angle": 95,
       "gap": 783
     },
     {
@@ -3042,7 +3042,7 @@
       "max": 4980,
       "valid": true,
       "launch": "02:04:20",
-      "angle": 94,
+      "angle": 93,
       "gap": 784
     },
     {
@@ -3054,7 +3054,7 @@
       "valid": true,
       "launch": "02:06:11",
       "angle": -84,
-      "gap": 3352
+      "gap": 3357
     },
     {
       "from": "faulknor",
@@ -3065,7 +3065,7 @@
       "valid": true,
       "launch": "02:06:16",
       "angle": -80,
-      "gap": 3285
+      "gap": 3290
     },
     {
       "from": "obedient",
@@ -3076,7 +3076,7 @@
       "valid": true,
       "launch": "02:06:42",
       "angle": -75,
-      "gap": 3776
+      "gap": 3779
     },
     {
       "from": "obedient",
@@ -3087,7 +3087,7 @@
       "valid": true,
       "launch": "02:06:49",
       "angle": -70,
-      "gap": 3659
+      "gap": 3661
     },
     {
       "from": "onslaught",
@@ -3098,7 +3098,7 @@
       "valid": true,
       "launch": "02:06:50",
       "angle": -89,
-      "gap": 3247
+      "gap": 3249
     },
     {
       "from": "onslaught",
@@ -3109,7 +3109,7 @@
       "valid": true,
       "launch": "02:06:56",
       "angle": -90,
-      "gap": 3166
+      "gap": 3168
     },
     {
       "from": "onslaught",
@@ -3142,7 +3142,7 @@
       "valid": true,
       "launch": "02:08:31",
       "angle": -90,
-      "gap": 1641
+      "gap": 1643
     },
     {
       "from": "marvel",
@@ -3153,7 +3153,7 @@
       "valid": true,
       "launch": "02:08:39",
       "angle": -96,
-      "gap": 1572
+      "gap": 1574
     },
     {
       "from": "marvel",
@@ -3174,7 +3174,7 @@
       "max": 3840,
       "valid": true,
       "launch": "02:08:57",
-      "angle": -103,
+      "angle": -102,
       "gap": 1518
     }
   ],

@@ -98,3 +98,30 @@ test('所有雷迹由本舰位置出发，符合航程限制与命中时点',()=
     }
  }
 })
+
+import {bearingOfBank}from '../data/outfit.mjs'
+import {obstructed}from '../src/sim/training.mjs'
+test('艉轴与水上鱼雷管遵守舰型和单舰差异',()=>{
+ const ships=sim.byId
+ for(const [id,n]of Object.entries({prinzregentluitpold:2,kaiser:3,stettin:4,stuttgart:2,barham:4,onslaught:3,spitfire:2})){
+    assert.equal(ships[id].plan.shafts,n,id)
+ }
+ assert.equal(ships.abdiel.plan.banks.length,0)
+ for(const ship of sim.ships){
+    for(const bank of ship.plan.banks){
+       const shots=(ship.releases||[]).filter(q=>q.mount===bank.number)
+       assert.ok(!bank.fixed||shots.length===0,ship.id)
+       assert.ok(shots.length<=bank.mult,ship.id+' bank '+bank.number)
+       for(const f of shots){
+         assert.ok(Math.abs(arc(bearingOfBank(ship,bank,f.start)-f.relative*DEG))<1e-6,ship.id)
+       }
+    }
+    for(const f of ship.releases||[])if(ship.plan.banks.length)assert.ok(Number.isInteger(f.mount)&&ship.plan.banks[f.mount])
+ }
+})
+test('开火时炮管的方位和高度通过本级上层建筑遮蔽表',()=>{
+ for(const q of salvos)for(const r of q.stars){
+    const gun=q.from.mounts[r.index]
+    assert.ok(!obstructed(gun.mask,r.angle,r.tilt),q.from.id+' '+gun.part.name+' '+r.start)
+ }
+})

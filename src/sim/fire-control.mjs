@@ -1,3 +1,4 @@
+import {setupMount,clearToTrain}from './training.mjs'
 import {Vector3,Quaternion,Euler}from 'three'
 import {emplacement,trainLimits}from '../models/gunnery.mjs'
 import {sample}from './tracks.mjs'
@@ -12,7 +13,7 @@ export function initialiseControl(s){
  s.mounts=s.plan.tors.map((gun,index)=>{
     const part=emplacement(s.plan,gun)
     const fail=s.damage.find(d=>d.disabled.includes(part.name)||d.kind==='abandon'||d.kind==='lost')
-    return {part,index,shots:[],halt:fail?.time??Infinity,axis:[],home:gun.home}
+    return setupMount(s.plan,part,fail?.time??Infinity,index)
  })
  s.mountByName=Object.fromEntries(s.mounts.map(g=>[g.part.name,g]))
 }
@@ -58,9 +59,9 @@ export function buildPaths(s){
 }
 export function gunPose(s,g,t){
  const gun=s.mountByName[g.name],axis=gun?.axis
- if(!axis?.length)return {angle:g.home,tilt:1.6*DEG,kick:0}
+ if(!axis?.length)return {angle:gun?.home??g.home,tilt:1.6*DEG,kick:0}
  const when=Math.min(gun.halt,t),i=lastWhere(axis,'time',when)
- if(i<0||i>=axis.length-1)return {angle:g.home,tilt:1.6*DEG,kick:0}
+ if(i<0||i>=axis.length-1)return {angle:gun?.home??g.home,tilt:1.6*DEG,kick:0}
  const a=axis[i],b=axis[i+1],v=eased((when-a.time)/(b.time-a.time))
  const angle=mix(a.angle,b.angle,v),tilt=mix(a.tilt,b.tilt,v)
  const last=gun.shots[lastWhere(gun.shots,'time',t)],age=t-(last?.time??-Infinity)
@@ -99,9 +100,9 @@ export function align(s,gun,star,window){
     yaw=Math.atan2(local.z,local.x);tilt=Math.asin(clamp(local.y,-1,1))
  }
  if(!trainLimits(g,s.plan,yaw).fire||tilt<-.0874||tilt>s.gun.max*DEG+.002)return null
- const angle=gun.home+arc(yaw-gun.home)
+ const angle=gun.around+arc(yaw-gun.around)
  const key={time:t,angle,tilt,windowEnd:window.end}
- if(!canMove(s,gun,key))return null
+ if(!canMove(s,gun,key)||!clearToTrain(gun,key))return null
  const length=d/(dt*s.gun.velocity)
  const speed=s.gun.velocity*Math.cos(pitch)
  const drag=clamp(speed*dt/d-1,-.05,.997)

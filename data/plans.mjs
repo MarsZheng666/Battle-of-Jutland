@@ -1,3 +1,4 @@
+import {propellerCount,tubeLayout}from './outfit.mjs'
 /**
  * Parametric lines and deck plans. Local positions in metres. X increases toward the bow.
  * Kept separate from the renderer so a replacement drawing only changes one record.
@@ -26,8 +27,10 @@ export const capitalPlans={
    [[32.2,47.3,3,29,-1],[-31.3,44.1,3,27.1,1]],37.7,8.44,5.76,2.71,[43,37,31,22,-23.2,-28.1,-33,-38.4]
  ],
  Indefatigable:[
-   [58.4,[8.25,-6.32],[-16.24,6.28],-57.4],[[28.65,5.57,5.65,25.6],[17.6,5.78,5.55,24.8],[-26.54,6.3,5.85,24.8]],
-   [[35.6,49.6,3,29.44,-1],[-33.16,45.8,3,27.9,1]],41.8,14,5.64,2.82,[46,40.7,35.4,30.2,-27.6,-32.9,-38.2,-43.5]
+   // NPB4384: No. 2 between the wing barbettes. Step and mast stations also
+   // tied to the broadside view, not the shortened Invincible layout.
+   [56.4,[8.16,-6.32],[-16.1,6.28],-57.4],[[25.52,6.18,5.33,23.57],[-3.48,6.48,5.54,19.72],[-30.38,5.1,5.25,19.2]],
+   [[31,52.23,3,31.42,-1],[-45.65,48.92,3,29.91,1]],37.4,18.2,5.64,2.82,[46,40.7,35.4,30.2,-27.6,-32.9,-38.2,-43.5]
  ],
  QE:[
    [52.6,[36.45,0,1],[-46.11,0,1],-61.85],[[11.2,6.64,6.31,26.67],[-1.46,6.74,6.25,26.18]],
@@ -63,11 +66,11 @@ export const capitalPlans={
  ],
  Colossus:[
    [52.45,[3.87,-7],[-10.32,7],[-35.52,0,1],-50.26],[[16.85,5.52,5.36,26.3],[-21.81,5.59,5.31,26.2]],
-   [[9.8,45.8,3,30.05,1],[-27.2,33,1,19]],26.41,5.8,5.03,2.52,[35.27,30.3,25.3,20.3,15.3,-15.64,-20.58,-25.51,-30.42,-35.33]
+   [[9.8,45.8,3,30.05,1],[-27.2,33,1,19]],26.41,5.8,5.03,2.52,[35.27,30.3,25.3,20.3,15.3,-20.58,-25.51,-30.42]
  ],
  Neptune:[
    [52.62,[3.47,-7.05],[-10.85,7.05],[-35.74,0,1],-50.39],[[17.45,6,5.7,25.95],[-21.15,6.07,5.66,25.45]],
-   [[11.13,46.03,3,30.25,1],[-27.31,38.57,3,25.2,1]],26.98,9.32,5.1,2.56,[35,30.15,25.3,20.45,15.6,-14.4,-19.24,-24.1,-28.96,-33.82]
+   [[11.13,46.03,3,30.25,1],[-27.31,38.57,3,25.2,1]],26.98,9.32,5.1,2.56,[35,30.15,25.3,20.45,15.6,-19.24,-24.1,-28.96]
  ],
  StVincent:[
    [51.37,[7.1,-7],[7.1,7],-27.4,-49.47],[[18.3,5.84,5.65,25.55],[-9.63,6.27,5.74,25.74]],
@@ -95,7 +98,7 @@ export const capitalPlans={
  ],
  VonDerTann:[
    [45.33,[1.12,7.19],[-19.94,-7.19],-54.63],[[22.91,6.6,5.96,24.9],[-9.04,6.11,6.11,24.56]],
-   [[29.19,48.73,1,27.6],[-37.4,47.86,1,26.12]],33.8,16.29,5.41,2.55,[40.98,32,23.02,-4,-27]
+   [[29.19,48.73,1,27.6],[-39.96,47.86,1,26.12]],33.8,16.29,5.41,2.55,[40.98,32,23.02,-4,-27]
  ],
  Konig:[
    [44.4,[31.46,0,1],1.34,[-35.17,0,1],-47.41],[[10.28,5.53,5.26,25.9],[-16.35,5.17,5.15,25.83]],
@@ -107,11 +110,11 @@ export const capitalPlans={
  ],
  Helgoland:[
    [52.47,[16.29,8.6],[16.29,-8.6],[-18.22,8.6],[-18.22,-8.6],-50.85],[[14.4,5.03,4.65,25.4],[1.41,5.11,4.66,25.1],[-10.21,5.1,4.68,25.2]],
-   [[24.89,46.6,1,27.2],[-27.4,45.74,1,26.9]],32.61,23.8,5.03,2.54,[42,33,25,6,-5,-32,-39]
+   [[24.89,46.6,1,27.2],[-27.4,45.74,1,26.9]],32.61,27.8,5.03,2.54,[42,33,25,6,-5,-32,-39]
  ],
  Nassau:[
    [45.62,[16,7.66],[16,-7.66],[-16,7.66],[-16,-7.66],-45.2],[[11.06,5.75,5,23.7],[-7.82,5.55,4.98,24.1]],
-   [[22.22,46.2,1,27.94],[-23.51,44.76,1,26.34]],27.52,22.1,4.77,2.39,[36.5,25.4,6,-5,-26.2,-33.2]
+   [[22.22,46.2,1,27.94],[-23.51,44.76,1,26.34]],27.52,24.7,4.77,2.39,[36.5,25.4,6,-5,-26.2,-33.2]
  ],
  Deutschland:[
    [42.39,-39.12],[[9.89,4.95,4.82,23.8],[.44,4.96,4.81,23.8],[-9.27,5.01,4.83,23.26]],
@@ -130,7 +133,7 @@ const stacks={
   Chatham:[12.6,5.5,-3.1,-10.3],Birmingham:[11.3,4.3,-4.8,-11.7],Birkenhead:[9.8,0,-10.3],
   Weymouth:[10.6,2.7,-5.8,-13.1],Bristol:[12,4.1,-3.8,-11.7],Boadicea:[9.2,-5.7],Blonde:[10.1,-6.4],Active:[9.6,-6.8],
   Wiesbaden:[10.3,1.3,-9.7],Pillau:[11.8,2.1,-9.3],Graudenz:[10.3,1,-9.9],Karlsruhe:[12,4,-10],
-  Konigsberg:[11.4,2,-11.4],Bremen:[9.9,-.5,-10.8],Gazelle:[7.2,-6.92],Engadine:[10.7,-4],
+  Konigsberg:[11.4,2,-11.4],Bremen:[9.9,-.5,-10.8],Gazelle:[7.2,-6.92],Engadine:[11.7,3.36],
   Faulknor:[13,4.5,-6.3,-13.4],Marksman:[13.9,6.6,-4.6,-12.8],Abdiel:[13.9,6.6,-4.6,-12.8],
   Acasta:[13.95,4.1,-8.2],Acheron:[11.8,-1.9],Laforey:[11.91,-1.2],Talisman:[13.5,5.6,-7.2],M:[13.12,3.7,-7.72],Yarrow:[12.5,-2.2],
   V1:[12.71,-4.31],G7:[13.36,-3.72],S13:[12.24,-3.66],V189:[10.6,-6.8],V25:[13.48,-3.63],
@@ -147,7 +150,11 @@ function lightPlan(c,s){
  if(c.layout==='AC6')stations=[first,[L*.128,w*.358],[L*.128,-w*.358],[-L*.12,w*.358],[-L*.12,-w*.358],last]
  if(c.layout==='AC4')stations=[first,[L*.071,w*.355],[L*.071,-w*.355],last]
  if(c.layout==='C1')stations=[[-L*.253,0,1],last]
- if(c.type==='AV')stations=[[first,w*.24],[first,-w*.24],[last,w*.224],[last,-w*.224]]
+ if(c.type==='AV'){
+    stations=[[L*.316,w*.195],[L*.316,-w*.195],[-L*.35,w*.17],[-L*.35,-w*.17]]
+    M[0]=[L*.268,L*.277,1,L*.153,-1]
+    M[1]=[-L*.306,L*.16,1,L*.139,1]
+ }
  if(!arm&&c.type!=='AV'){
    if(c.count===3)stations=[first,[-L*.214,0,cr?1:0],last]
    if(c.count===4)stations=[first,[L*.102,w*.36],[L*.102,-w*.36],last]
@@ -156,16 +163,34 @@ function lightPlan(c,s){
      const amount=Math.floor((c.count-2)/2)
      stations=[first]
      for(let i=0;i<amount;i++){
-       const centre=L*(.16-i*.331/(amount-1))
+       const centre=L*(.125-i*.296/(amount-1))
        stations.push([centre,w*.376],[centre,-w*.376])
      }
      if(c.count%2===1)stations.push([-L*.253,0,1])
      stations.push(last)
    }
  }
- const secondary=c.key==='Minotaur'?[35,17,0,-17,-34]:arm?[32,16,-16,-32]:
-     c.layout==='C1'||c.key==='Arethusa'||c.key==='Bristol'?[L*.15,-L*.07,-L*.164]:[]
- return [stations,S,M,L*(arm?.228:.24),L*(arm?.18:cr?.165:.203),arm?5.06:cr?3.86:2.21,arm?2.68:cr?2.34:1.74,secondary]
+ const alt={
+   Minotaur:[36,17,0,-17,-36],Warrior:[10,-10],
+   Edinburgh:[33.1,16.7,.3,-16.1,-32.5],Devonshire:[24,0,-24],
+   Caroline:[.321,.175,-.039,-.164],Calliope:[.321,.175,-.039,-.164],
+   Cambrian:[.156,-.018,-.146],Arethusa:[.149,.004,-.165],
+   Bristol:[.192,.097,.008,-.081,-.17],Acheron:[.047]
+ }
+ const secondary=(alt[c.key]||[]).map(x=>Math.abs(x)<.4?x*L:x)
+ if(!cr){
+   const tb=c.type==='TB',leader=c.type==='DL',long=tb&&c.count===4
+   M[1]=[-L*(tb?long?.214:.196:leader?.23:.205),L*(tb?.206:.157),1,L*.133,1]
+   if(c.count===3){
+     const middle=tb?-.159:c.key==='M'?-.017:c.stacks===3?-.021:-.059
+     stations=[first,[L*middle,0,1],[-.353*L,0,c.key==='M'?1:0]]
+   }
+   if(leader)stations=c.count===6?[[L*.312,w*.247],[L*.312,-w*.247],[L*.013,w*.352],[L*.013,-w*.352],[-L*.345,w*.21],[-L*.345,-w*.21]]:[first,[.016*L,w*.34],[.016*L,-w*.34],last]
+   if(long)stations=[first,[L*.004,w*.346],[L*.004,-w*.346],[-L*.36,0,0]]
+   if(c.key==='Talisman')stations=[[.333*L,.228*w],[.333*L,-.228*w],[L*.028,w*.334],[L*.028,-w*.334],last]
+ }
+ const step=c.type==='AV'?.144:c.type==='TB'?.228:arm?.18:cr?.164:.203
+ return [stations,S,M,L*(arm?.228:c.type==='TB'?.249:.24),L*step,arm?5.06:cr?3.86:2.21,arm?2.68:cr?2.34:1.74,secondary]
 }
 export function planFor(c,s){
  const [guns,stacks,masts,bridge,step,side,raise,second]=capitalPlans[c.key]||lightPlan(c,s)
@@ -174,8 +199,18 @@ export function planFor(c,s){
  const names=large?({HEX:'ABFCED',AC6:'APQRXY'}[c.layout]||c.layout):'APQRSTUVWZYX'
  const tors=guns.map((v,i)=>{
    const [x,z=0,lvl=0]=Array.isArray(v)?v:[v],aft=x<0
-   const home=z?(z<0?-1:1)*(aft?2.28:.86):aft?Math.PI:0
+   let home=z?Math.sign(z)*(aft?2.28:.86):aft?Math.PI:0
    const name=large?names[i]:i===0?'A':i===guns.length-1?'X':names[i]
+   if(large){
+      if(name==='Q'&&['KGV','Orion','Canada','IronDuke','Erin','Konig'].includes(c.key))home=2.04
+      if(c.key==='Konig'&&name==='Q')home=-2.04
+      if(c.key==='Tiger'&&name==='T')home=2.03
+      if(c.key==='Agincourt'&&'CDE'.includes(name))home=({C:2.29,D:-.98,E:1.3})[name]
+      if(z)home=Math.sign(z)*(aft?2.02:1.14)
+      if(c.key==='VonDerTann'&&name==='Q')home=-Math.PI
+   }else if(z)home=Math.sign(z)*(aft?2.01:1.26)
+   else if(Math.abs(x)<.245*c.length)home=1.571
+   if(c.type==='AV')home=Math.sign(z)*(aft?2.79:.35)
    return {x,z,lvl,name,home,aft,barrels:twin?2:1,rangeFinder:!(c.key==='Lion'&&['A','Q'].includes(name))}
  })
  // Individual recognition features, fittings and small visible differences.
@@ -186,6 +221,6 @@ export function planFor(c,s){
    friedrichdergrosse:['flagship','platform'],lutzow:['flagship','tallCowl'],derfflinger:['singleMast'],
    seydlitz:['deepCowl'],tiger:['poleTop'],konig:['flagship'],marlborough:['flagship']
  }
- return {...c,tors,stacksPlan:stacks,masts,bridge,step,side,raise,second,german,large,med,type,
+ return {...c,tors,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,second,german,large,med,type,
    h:c.length*.5,w:c.beam*.5,top:side+raise,flag:s.flag,mod:mods[s.id]||[],id:s.id}
 }

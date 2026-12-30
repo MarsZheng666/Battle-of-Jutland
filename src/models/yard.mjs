@@ -33,8 +33,13 @@ export function chamfer(x,y,z,w,d,bevel=.16){
 }
 export class Yard{
  constructor(level=0){
-  this.level=level;this.pos=[];this.rgb=[];this.index=[];this.tag=[];this.uv=[]
+  this.level=level;this.pos=[];this.rgb=[];this.index=[];this.tag=[];this.uv=[];this.parts=[]
   this.wire=level===0?.053:level===1?.087:.15
+ }
+ // Semantic index spans keep the batched mesh at one draw call. Used by
+ // the offline collection exporter, and the barrel and fitting clearance tests.
+ part(kind,meta={}){
+    this.parts.push({kind,start:this.index.length,...meta})
  }
  vertex(p,c,mat=0,u=0,v=0){
   let shade=shades.get(c)
@@ -127,6 +132,7 @@ export class Yard{
    const geo=new BufferGeometry()
    const put=(name,data,n)=>geo.setAttribute(name,new BufferAttribute(new Float32Array(data),n))
    put('position',this.pos,3);put('color',this.rgb,3);put('surface',this.tag,1);put('uv',this.uv,2)
+   geo.userData.parts=this.parts.map((p,i)=>({...p,count:(this.parts[i+1]?.start??this.index.length)-p.start})).filter(p=>p.count>0)
    geo.setIndex(this.index);geo.computeVertexNormals();geo.computeBoundingSphere()
    return geo
  }

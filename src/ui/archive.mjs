@@ -1,3 +1,4 @@
+import {sourceKeys}from '../../data/outfit.mjs'
 import {$,ic,esc,idButton,flag,dir,outLink,profile,chapterNo}from './shared.mjs'
 import {days,gmt,positionText,range,compass}from '../sim/geo.mjs'
 import {nations,roles,nativeName,titleOf}from '../sim/campaign.mjs'
@@ -34,6 +35,7 @@ const citeKeys=(s,sim,chosen)=>{
  if(s.fleet==='DE')keys.add(s.plan.large?'GN':'GA')
  for(const k of chosen.split(' '))keys.add(k)
  if(s.gun.source)keys.add(s.gun.source)
+ for(const key of sourceKeys[s.spec.key]||[])keys.add(key)
  for(const a of s.damage.concat(s.windows,sim.combat.torpedoes.filter(v=>v.from===s.id||v.to===s.id)))for(const k of a.refs)keys.add(k)
  return [...keys]
 }
@@ -183,7 +185,7 @@ export class Archive{
      ${cells([['所属',nations[s.fleet]],['编队',s.formation.title+(s.flag?' · 指挥舰':'')],['编队指挥',esc(s.formation.command)],['舰长',esc(s.captain)],[s.commission?'服役':'建成',s.commission||s.completed?(s.commission||s.completed)+' 年':'未核实']])}
     </section>
     <section><h3>技术诸元<small>舰级代表值</small></h3>
-     ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',cd.stacks+' 座']])}
+     ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',cd.stacks+' 座'],['推进轴',s.plan.shafts+' 轴'],['甲板鱼雷管',s.plan.banks.map(b=>b.mult===1?'单管':'双联').join(' · ')||'未列或水下式']])}
      <small>尺度按舰级归纳，设计、常备与实载状态存在差异。原图不足的细部为艺术性复原。</small>
     </section>
     ${concealed?'':`<section><h3>${formation?'编队行动':'日德兰战历'}</h3><p>${summary}</p>

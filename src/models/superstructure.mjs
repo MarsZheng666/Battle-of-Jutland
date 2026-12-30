@@ -45,7 +45,7 @@ function finder(y,p,x,v,z,k,w=5){
 }
 function bridge(y,p){
  const k=unit(p),x=p.bridge,v=deck(p,x)-.086,w=p.w,c=skin(p),u=p.mod,j=p.german
- const towerDepth=(j?8.21:8.8)*k
+ const towerDepth=(j?7.28:8.38)*k
  const tier=p.large?3:p.med?3:p.type==='torpedo'?1:2
  const depth=(u.includes('extendedBridge')?12.57:p.german?9.89:11.23)*k
  const beam=Math.min(w*1.33,13.23*k),armour=p.large?1:.687
@@ -69,7 +69,7 @@ function bridge(y,p){
    y.drum(rx,v+4.82*k,0,3.42*k,.49*k,col.plate,16,3.23*k)
    if(!y.level)finder(y,p,rx,v+5.32*k,0,.76*k,p.german?5.7:3.86)
  }
- const wings=Math.min(p.w*1.76,17.78*k)
+ const wings=Math.min(p.w*1.76,(j&&p.large?14.05:16.11)*k)
  y.block(x,top-.32*k,0,towerDepth,wings,.48*k,col.ring,.31,1,col.deck)
  const wh=top+.14*k
  const cabinWidth=(u.includes('flagship')?.69:.603)*wings
@@ -100,7 +100,7 @@ function bridge(y,p){
 }
 function funnel(y,p,fp,i){
  const [x,d,w,h]=fp,l=y.level,k=unit(p),g=p.german
- const v=deck(p,x)-.18,r=d*.5,b=w*.5,c=tint(skin(p),g?.87:.927),rake=p.type==='torpedo'?.068:p.med?.041:0
+ const v=deck(p,x)-.18,r=d*.5,b=w*.5,c=tint(skin(p),g?.87:.927),rake=p.type==='tender'?.176:p.type==='torpedo'?.068:p.med?.041:0
  const n=[30,16,10,6][l],rx=t=>x-rake*(t-v)
  const circle=(t,f=1)=>oval(rx(t),t,0,r*f,b*f,n)
  const band=(base,top,r0,r1,shade,inv=false)=>y.band(circle(base,r0),circle(top,r1),shade,true,0,inv)
@@ -141,7 +141,7 @@ function funnel(y,p,fp,i){
    if(!l){
      const a=[x+dx*.5,boot+.38*k,dz*1.125],b0=[rx(h)+dx*.5,h-1.12*k,dz*1.125]
      y.tube(a,b0,.097*k,col.bolt,6)
-     for(let d of [1,-1])y.cable([rx(t)+d*.59*r,t-1.3*k,s*b*.933],[x+d*.99*r,v+.42*k,s*p.w*.67],.046*k,col.plate)
+     for(let d of [1,-1])y.cable([rx(t)+d*.59*r,t-1.3*k,s*b*.933],[x+d*.99*r,v+.42*k,s*(p.large?p.w*.306:p.w*.62)],.046*k,col.plate)
    }
  }
  if(!l)ladder(y,x+r*1.013,boot,0,h-.35,-1,.046)
@@ -196,7 +196,7 @@ function mast(y,p,mp,idx){
    for(let s of sides){
     y.cable([x,h-.34*k,0],[x,top-6.83*k,p.w*.42*s],y.wire*.599)
     y.cable([x,top-.16*k,.22*s],[x,p.top+1.63*k,p.w*.87*s],y.wire*.87)
-    y.cable([x,top-.39*k,.21*s],[x+(main?1:-1)*p.h*.231,p.top+.94*k,.664*p.w*s],y.wire*.74)
+    y.cable([x,top-.39*k,.21*s],[x+(main?-1:1)*p.h*.044,v+.94*k,.641*p.w*s],y.wire*.74)
    }
    if(!main){
      y.tube([x,top-4*k,0],[x-p.h*.163,top+2.5*k,0],.146*k,col.plate,6,.084*k)
@@ -227,13 +227,30 @@ function utilityDeck(y,p){
  const small=p.type==='torpedo',w=p.w,wing=p.tors.some(t=>t.z!==0&&p.large)
  if(p.type==='tender'){
     const v=p.side
-    // Large canvas-covered seaplane hangar, two boat cranes.
-    y.block(-25.5,v,0,23,10.49,6.58,col.plate,.033,1,0x77776e)
-    y.block(-25.5,v+6.48,0,23.84,10.88,.82,col.canvas,.05,.88)
-    for(let s of sides){
-       if(!l)for(let i=0;i<9;i++)y.tube([-36+i*2.58,v,s*5.33],[-36+i*2.58,v+6.51,s*5.33],.096,col.bolt,5)
-       y.tube([-10,v,s*3.86],[-10,v+15,s*3.86],.33,col.gun,9,.21)
-       y.tube([-10,v+12,s*3.86],[-27,v+13,s*5.67],.137,col.plate,6)
+    // Engadine after the permanent 1915 hangar conversion. A clear bay
+    // separates the after guns from the hangar. Open at the stern end.
+    y.part('hangar')
+    const stern=-28.32,fore=-.55,beam=5.36
+    for(const s of sides){
+       y.block(-14.435,v,s*beam,fore-stern,.18,6.39,col.plate,.044)
+       for(let i=0;i<=12;i++){
+          const x=stern+i*2.311
+          y.block(x,v,s*(beam+.135),.165,.141,6.59,col.bolt,.17)
+          if(!l&&i>0&&i%2)y.tube([x+1.01,v+1.18,s*beam],[x+1.01,v+1.18,s*(beam+.153)],.155,col.black,6)
+       }
+       y.tube([stern-.66,v,s*4.23],[stern-.66,v+9.77,s*4.23],.178,col.gun,9,.114)
+       y.tube([stern-.66,v+2.04,s*4.23],[stern-7.86,v+8.56,s*5.52],.128,col.plate,7)
+       y.cable([stern-.66,v+9.74,s*4.23],[stern-7.86,v+8.56,s*5.52],.065)
+       y.cable([stern-7.86,v+8.56,s*5.52],[stern-7.86,v+4.34,s*5.52],.054)
+    }
+    y.block(fore,v,0,.24,10.72,6.51,col.plate,.12)
+    y.block(-14.43,v+6.38,0,28.1,11.18,.332,col.bolt,.023,.996,0x797b76)
+    for(let s of sides)y.block(stern,v,s*4.21,.36,2.35,6.49,col.bolt,.1)
+    y.block(-22.47,v+.1,0,.16,10.38,6.35,col.dark)
+    if(l<2){
+       y.drum(-4,v+6.68,0,.433,.91,col.gun,10)
+       y.tube([-4,v+7.59,0],[-4.85,v+8.8,-1.54],.113,col.dark,7)
+       y.rail([[-7,v+6.72,-4.94],[fore,v+6.72,-4.94],[fore,v+6.72,4.94],[-7,v+6.72,4.94]],.826,1.87,y.wire)
     }
  }
  if(!small){
@@ -267,7 +284,7 @@ function utilityDeck(y,p){
  }
  if(l>1)return
  if(!small){
-   const places=p.key==='Agincourt'?[29,-17]:wing?[p.masts[0][0]-2.1,rear]:p.large?
+   const places=p.type==='tender'?[5.41]:p.key==='IronDuke'?[12.7,.13,-30.44]:p.key==='Konig'?[16.44,-16.3]:p.key==='Agincourt'?[29,-17]:wing?[p.masts[0][0]-2.1,rear]:p.large?
      (p.stacksPlan.length===1?[x1-.77,-11.4]:p.stacksPlan.map(t=>t[0])):p.med?[12.82,-12.6]:[4.22,-9.8]
    for(let i=0;i<places.length;i++)for(let s of sides){
       const x=places[i],sz=(p.large?10.4:9.31)*k,v=deck(p,x)+k*1.75,z=(p.large?.666:.738)*w*s
@@ -284,7 +301,7 @@ function utilityDeck(y,p){
       }
    }
    if(p.large||p.med){
-     const x=wing?rear-1.77:Math.min(-5,x2),u=deck(p,x)
+     const x=p.key==='Tiger'?x1+2.18:wing?rear-1.77:['KGV','Orion','IronDuke','Konig','Erin','Canada'].includes(p.key)?rear+2.43:Math.min(-5,x2),u=deck(p,x)
      for(let s of sides){
         const z=s*w*.42,h=u+9.64*k
         y.tube([x,u-1,z],[x,h,z],.416*k,col.plate,9,.312*k)
@@ -316,10 +333,13 @@ function colours(y,p){
  }
 }
 export function superstructure(y,p){
+ y.part('bridge')
  const bridgePoint=bridge(y,p)
+ y.part('utility')
  utilityDeck(y,p)
- p.stacksPlan.forEach((s,i)=>funnel(y,p,s,i))
- p.masts.forEach((s,i)=>mast(y,p,s,i))
+ p.stacksPlan.forEach((s,i)=>{y.part('funnel',{i});funnel(y,p,s,i)})
+ p.masts.forEach((s,i)=>{y.part('mast',{i});mast(y,p,s,i)})
+ y.part('rig')
  if(y.level<2&&p.masts[1][2]===0){colours(y,p)}
  if(y.level<2&&p.masts[1][2]!==0){
     const [[x1,h1],[x2,h2]]=p.masts
@@ -328,8 +348,8 @@ export function superstructure(y,p){
         const z=p.w*u*(.256+j*.082)
         y.cable([x1,h1*.935,z],[x2,h2*.893,z*.83],y.wire*.888,col.cable,2.41+j*.32)
       }
-      y.cable([x1,h1*.91,0],[p.h*.917,p.top+1.81,u*.5],y.wire*.682,col.cable,1.6)
-      y.cable([x2,h2*.931,0],[-p.h*.923,p.side+1.49,u*.5],y.wire*.68,col.cable,1.17)
+      y.cable([x1,h1*.91,0],[p.h*.917,p.top+4.06,u*.5],y.wire*.682,col.cable,.57)
+      y.cable([x2,h2*.931,0],[-p.h*.923,p.side+4.57,u*.5],y.wire*.68,col.cable,.17)
     }
     colours(y,p)
  }

@@ -466,5 +466,233 @@
     "战斗队形示意图 45A",
     "https://www.naval-history.net/WW1Book-RN3-P45A.jpg",
     "以图上真北、磁北与码标尺核读相对站位。相邻附图采用不同截时和简化方法，不能按同一绝对坐标逐点照录。"
+  ],
+  "ND37": [
+    "Navypedia",
+    "G37 large torpedo boats (1915)",
+    "https://www.navypedia.org/ships/germany/ger_dd_g37.htm",
+    "G37 与 G41 两批的机舱、主尺度与鱼雷管架。"
+  ],
+  "ND25": [
+    "Navypedia",
+    "V25 large torpedo boats (1914)",
+    "https://www.navypedia.org/ships/germany/ger_dd_v25.htm",
+    "V25 级两具单管和两座双联装，留意各艇改装日期。"
+  ],
+  "ND31": [
+    "Navypedia",
+    "S31 large torpedo boats (1914 - 1915)",
+    "https://www.navypedia.org/ships/germany/ger_dd_s31.htm",
+    "S31 一组的主炮与甲板鱼雷管。"
+  ],
+  "ND1": [
+    "Navypedia",
+    "V1 large torpedo boats (1912 - 1913)",
+    "https://navypedia.org/ships/germany/ger_dd_v1.htm",
+    "V1 级四具单装发射管。"
+  ],
+  "ND7": [
+    "Navypedia",
+    "G7 large torpedo boats (1912)",
+    "https://navypedia.org/ships/germany/ger_dd_g7.htm",
+    "G7 一组的火炮、四具单管和推进装置。"
+  ],
+  "ND85": [
+    "Navypedia",
+    "G85 large torpedo boats (1915 - 1916)",
+    "https://www.navypedia.org/ships/germany/ger_dd_g85.htm",
+    "按 G85 至 G91 批次，不套用后一批的火炮。"
+  ],
+  "ND180": [
+    "Navypedia",
+    "V180 large torpedo boats (1910 - 1911)",
+    "https://www.navypedia.org/ships/germany/ger_dd_v180.htm",
+    "V189 所在批次的推进与鱼雷管配置。"
+  ],
+  "ND101": [
+    "Navypedia",
+    "G101 destroyers (1915)",
+    "https://www.navypedia.org/ships/germany/ger_dd_g101.htm",
+    "G101 一组的炮位、单装及双联装发射管。"
+  ],
+  "ND97": [
+    "Navypedia",
+    "B97 destroyers (1915)",
+    "https://navypedia.org/ships/germany/ger_dd_b97.htm",
+    "B97 设计及 105 毫米炮的改装问题。"
+  ],
+  "NDK": [
+    "Navypedia",
+    "KAISER battleships (1912 - 1913)",
+    "https://www.navypedia.org/ships/germany/ger_bb_kaiser12.htm",
+    "皇帝级三轴。柳特波德摄政王号未装中央主机，实为双轴。"
+  ],
+  "NDG": [
+    "Navypedia",
+    "KÖNIG battleships (1914)",
+    "https://www.navypedia.org/ships/germany/ger_bb_koenig.htm",
+    "国王级设计、动力和主副炮。"
+  ],
+  "NDD": [
+    "Navypedia",
+    "DEUTSCHLAND battleships (1906 - 1908)",
+    "https://www.navypedia.org/ships/germany/ger_bb_deutschland.htm",
+    "注意战后改装差异。"
+  ],
+  "NDS": [
+    "Navypedia",
+    "SEYDLITZ battlecruiser (1913)",
+    "https://navypedia.org/ships/germany/ger_bb_seydlitz.htm",
+    "四轴推进、主炮配置与副炮口径。"
+  ],
+  "NDW": [
+    "Navypedia",
+    "WIESBADEN light cruisers (1915)",
+    "https://www.navypedia.org/ships/germany/ger_cr_wiesbaden.htm",
+    "威斯巴登级舰体、设备及鱼雷配置。"
+  ],
+  "NDP": [
+    "Navypedia",
+    "PILLAU light cruisers (1914 - 1915)",
+    "https://navypedia.org/ships/germany/ger_cr_pillau.htm",
+    "皮劳级双轴与 150 毫米主炮。"
+  ],
+  "NDGR": [
+    "Navypedia",
+    "GRAUDENZ light cruisers (1914 - 1915)",
+    "https://navypedia.org/ships/germany/ger_cr_graudenz.htm",
+    "格劳登茨级 105 毫米主炮的战时配置。"
+  ],
+  "NDST": [
+    "Navypedia",
+    "KÖNIGSBERG light cruisers (1907 - 1908)",
+    "https://navypedia.org/ships/germany/ger_cr_koenigsberg.htm",
+    "同级舰中有涡轮机和往复式机两种配置。斯德丁号四轴，斯图加特号双轴。"
+  ],
+  "NDB": [
+    "Navypedia",
+    "BREMEN light cruisers (1904 - 1907)",
+    "https://www.navypedia.org/ships/germany/ger_cr_hamburg.htm",
+    "不来梅级参战舰的动力与鱼雷武器。"
+  ],
+  "NBM": [
+    "Navypedia",
+    "MINOTAUR 1 class armoured cruisers (3, 1908 - 1909)",
+    "https://www.navypedia.org/ships/uk/brit_cr_minotaur.htm",
+    "弥诺陶洛斯级双轴、双联主炮、舷侧单装副炮。"
+  ],
+  "NBA": [
+    "Navypedia",
+    "ACASTA destroyers (20, 1912 - 1914)",
+    "https://navypedia.org/ships/uk/brit_dd_acasta.htm",
+    "阿卡斯塔级两具单装发射管。部分同级舰主炮型号不同。"
+  ],
+  "NBAI": [
+    "Navypedia",
+    "ACHERON destroyers (29, 1910 - 1916)",
+    "https://navypedia.org/ships/uk/brit_dd_australian_i.htm",
+    "阿刻戎级各建造厂的动力配置和武备。"
+  ],
+  "NBL": [
+    "Navypedia",
+    "LAFOREY destroyers (22, 1913 - 1916)",
+    "https://navypedia.org/ships/uk/brit_dd_laforey.htm",
+    "拉福里级双轴。不同建造厂烟囱布置有别。"
+  ],
+  "NBF": [
+    "Navypedia",
+    "FAULKNOR leaders (4, 1914 - 1915)",
+    "https://www.navypedia.org/ships/uk/brit_dd_faulknor.htm",
+    "福克纳级驱逐领舰的三轴推进、火炮和鱼雷管。"
+  ],
+  "NBMA": [
+    "Navypedia",
+    "LIGHTFOOT leaders (7, 1915 - 1916)",
+    "https://navypedia.org/ships/uk/brit_dd_marksman.htm",
+    "阿卜迪尔号在 1915 年 9 月改装布雷设施时撤下鱼雷管和两门 102 毫米炮。"
+  ],
+  "NBT": [
+    "Navypedia",
+    "TALISMAN destroyers (4, 1916)",
+    "https://navypedia.org/ships/uk/brit_dd_talisman.htm",
+    "护符级驱逐舰的主炮和发射管。"
+  ],
+  "NBMD": [
+    "Navypedia",
+    "\"M\" destroyers (MIRANDA) (13, 1914-1915)",
+    "https://navypedia.org/ships/uk/brit_dd_m.htm",
+    "海军部 M 级三轴与亚罗双轴等厂别差异。"
+  ],
+  "NBMR": [
+    "Navypedia",
+    "repeat \"M\" destroyers (MANDATE) (91, 1915 - 1917)",
+    "https://navypedia.org/ships/uk/brit_dd_thornycroft_m.htm",
+    "后续批次驱逐舰的武备与动力。"
+  ],
+  "NBCA": [
+    "Navypedia",
+    "ACTIVE scout cruisers (3, 1911 - 1913)",
+    "https://www.navypedia.org/ships/uk/brit_cr_active.htm",
+    "主动级侦察巡洋舰的动力及主炮。"
+  ],
+  "NBAR": [
+    "Navypedia",
+    "ARETHUSA light cruisers (8, 1914 - 1915)",
+    "https://www.navypedia.org/ships/uk/brit_cr_arethusa_1.htm",
+    "阿瑞图萨级轻巡洋舰的主炮与舷侧双联发射架。"
+  ],
+  "NBC": [
+    "Navypedia",
+    "CAROLINE light cruisers (6, 1914 - 1915)",
+    "https://www.navypedia.org/ships/uk/brit_cr_caroline.htm",
+    "取改装增配 152 毫米炮之前的舰级布局。"
+  ],
+  "NBB": [
+    "Navypedia",
+    "BIRMINGHAM light cruisers (4, 1914 - 1922)",
+    "https://navypedia.org/ships/uk/brit_cr_birmingham.htm",
+    "伯明翰级的舰体和武备。"
+  ],
+  "NBBR": [
+    "Navypedia",
+    "BRISTOL light cruisers (5, 1910)",
+    "https://www.navypedia.org/ships/uk/brit_cr_bristol.htm",
+    "格洛斯特号装四轴，区别于首舰。"
+  ],
+  "NBBI": [
+    "Navypedia",
+    "BIRKENHEAD light cruisers (2, 1915 - 1916)",
+    "https://www.navypedia.org/ships/uk/brit_cr_birkenhead.htm",
+    "伯肯黑德级 140 毫米炮和水下发射管。"
+  ],
+  "NBE": [
+    "Navypedia",
+    "seaplane carriers converted from merchant vessels in WWI (11)",
+    "https://www.navypedia.org/ships/uk/brit_aux_iav.htm",
+    "1915 年采用固定机库并配置四门 76 毫米炮。"
+  ],
+  "NPB4384": [
+    "皇家格林尼治博物馆 · NPB4384",
+    "不倦号艇甲板与舰桥设计图",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-58341",
+    "原图标称 1∶48。烟囱相对间距和两个桅座的对照依据。"
+  ],
+  "NPB4377": [
+    "皇家格林尼治博物馆 · NPB4377",
+    "不倦号舷侧线图",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-58334",
+    "1908 年设计图。参照舰艏龙骨过渡与舰艉收束，不以设计图推定所有战时设备。"
+  ],
+  "INPH": [
+    "Benjidog · 影像解读",
+    "不倦号舷侧照片与 P、Q 炮塔",
+    "https://www.benjidog.co.uk/battleships/HMS%20Indefatigable.php",
+    "中烟囱与两座翼炮的前后关系，战时 18 英寸发射管配置。照片拍摄日期有疑。"
+  ],
+  "NVD": [
+    "Naval Encyclopedia",
+    "1913 型德国鱼雷艇",
+    "https://naval-encyclopedia.com/ww1/germany/v25-class-torpedo-boat.php",
+    "前部两具单管与后部双联管。精确位置及各艇的细小差别按比例推演。"
   ]
 }

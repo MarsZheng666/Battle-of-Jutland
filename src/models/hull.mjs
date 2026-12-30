@@ -1,3 +1,4 @@
+import {propulsion}from './propulsion.mjs'
 import {oval,chamfer,col,tint,WOOD,GLASS,IRON,NET,WATER} from './yard.mjs'
 import {mix,clamp,smooth,seed,TAU} from '../sim/geo.mjs'
 // Half-breadth coefficients at waterline stations. Fore-and-aft asymmetric curves.
@@ -89,7 +90,15 @@ function hullShell(y,p){
  }
  if(!low)for(let s of [-1,1]){
     const edge=forms.filter(f=>Math.abs(f.x/p.h)<.99).map(f=>[f.x,f.h+.03,s*f.upper])
-    y.rail(edge,1.07,p.large?2.42:2.33,y.level?.086:.046)
+    // Gaps for gun sponsons and trainable above-water torpedo batteries.
+    y.part('rails')
+    if(p.large||p.med)y.rail(edge,1.07,2.42,y.level?.086:.046)
+    else for(let j=0;j<edge.length-1;j++){
+       const l=edge[j][0],h=edge[j+1][0]
+       const nearby=(u,d)=>u>=l-d&&u<h+d
+       if(p.banks.some(g=>nearby(g.x,1.8))||p.tors.some(g=>g.z*s>0&&nearby(g.x,1.62)))continue
+       y.rail([edge[j],edge[j+1]],.921,2.31,y.level?.073:.039)
+    }
  }
 }
 function sideDetail(y,p){
@@ -175,25 +184,15 @@ function deckGear(y,p){
        y.drum(x,v+.65*s,z,.55*s,.23*s,col.ring,8,.4*s,col.bolt)
      }
    }
-   // Shaft lines, bosses, propellers and lower plating are visible on the archive stand.
-   const count=(p.large||p.med)?p.german?1:2:1
-   for(let j=0;j<count;j++){
-     const x=-h*(.862-j*.076),v=-d*.725,z=(.277+j*.26)*b*a
-     y.tube([x,v,z],[x+h*.274,v-.058*d,z*.78],.29*s,col.ring,9,.55*s)
-     y.tube([x-s,v,z],[x+.7*s,v,z],s*.37,col.brass,9,s*.54)
-     for(let k=0;k<3;k++){
-       const u=k*TAU/3
-       y.tube([x,v,z],[x+.39*s,v+Math.cos(u)*d*.233,z+Math.sin(u)*d*.233],.2*s,col.brass,6,.42*s)
-     }
-   }
  }
- y.block(-h*.912,-d*.91,0,.071*p.h,.56*s,d*.68,col.copper,.6,1.35)
+ propulsion(y,p)
+ y.part('staff')
  for(let sign of [-1,1]){
    const xpos=p.h*(sign===1?.963:-.951),v=deck(p,xpos)
    y.tube([xpos,v,0],[xpos+sign*.64*s,v+(sign>0?4.43:7.7)*s,0],.088*s,col.plate,6,.059*s)
  }
 }
 export function buildHull(y,p){
- hullShell(y,p)
- if(y.level<2){sideDetail(y,p);deckGear(y,p)}
+ y.part('hull');hullShell(y,p)
+ if(y.level<2){y.part('plating');sideDetail(y,p);y.part('fittings');deckGear(y,p)}
 }

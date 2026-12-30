@@ -15,7 +15,7 @@ Lion|狮|BC|213.4|27|9.9|26690|27.5|8|343|16 × 102 mm · 2 × 533 mm 鱼雷管|
 QueenMary|玛丽女王|BC|213.4|27.2|9.9|27200|28|8|343|102 mm 速射炮 · 2 × 533 mm 鱼雷管|229|3|ABQX|queenmary
 Tiger|虎|BC|214.6|27.6|9.9|28960|28|8|343|12 × 152 mm · 4 × 533 mm 鱼雷管|229|3|ABTY|tiger
 Invincible|无敌|BC|172.8|23.9|9.1|17530|25.5|8|305|102 mm 速射炮 · 457 mm 鱼雷管|152|3|APQX|invincible indomitable inflexible
-Indefatigable|不倦|BC|179.8|24.4|9.1|18800|25|8|305|102 mm 速射炮 · 2 × 533 mm 鱼雷管|152|3|APQX|indefatigable newzealand
+Indefatigable|不倦|BC|179.8|24.4|9.1|18800|25|8|305|102 mm 速射炮 · 2 × 457 mm 鱼雷管|152|3|APQX|indefatigable newzealand
 Konig|国王|BB|175.4|29.5|9.2|25796|21|10|305|14 × 150 mm · 5 × 500 mm 鱼雷管|350|2|ABQXY|konig grosserkurfurst kronprinz markgraf
 Kaiser|皇帝|BB|172.4|29|9.1|24724|21|10|305|14 × 150 mm · 5 × 500 mm 鱼雷管|350|2|AEFXY|kaiser kaiserin prinzregentluitpold friedrichdergrosse
 Helgoland|黑尔戈兰|BB|167.2|28.5|8.9|22808|20.5|12|305|14 × 150 mm · 6 × 500 mm 鱼雷管|300|3|HEX|ostfriesland thuringen helgoland oldenburg

@@ -6,10 +6,12 @@ export function emplacement(p,t){
  const bore=.001*p.calibre,k=p.large?Math.sqrt(bore/.343):p.med?(p.key==='Minotaur'?.74:.59):bore>.12?.386:.305
  const w=big?10*k:7.1*k,d=big?10.45*k:6.8*k,h=(big?3.59:5.3)*k
  const foot=deck(p,t.x)-.02
- const rim=foot+.13+(big?.953:.17)*k+t.lvl*(big?4.48:2.53)*k**.6
- const length=bore*(p.german&&p.large?48:p.type==='torpedo'?39:43)
+ const rim=foot+(big?.13:.362)+(big?.953:.17)*k+t.lvl*(big?4.48:p.type==='torpedo'?1.99:3.5)*k**.6
+ // Bore length includes the section inside the gunhouse. The visible
+ // run here starts at the trunnion, forward of the breech.
+ const length=bore*(p.german&&p.large?42:p.type==='torpedo'?35:p.large?38:39)
  const pitchY=h*(big?.454:.59)
- return {...t,big,bore,k,w,d,h,foot,rim,length,pitchY,separation:t.barrels===2?k*1.83:0,pivot:d*.31}
+ return {...t,big,bore,k,w,d,h,foot,rim,length,pitchY,separation:t.barrels===2?(p.german?1.35:p.calibre===381?1.245:p.med?1.07:1.24):0,pivot:d*.31}
 }
 export function trainLimits(t,p,desired){
  const a=arc(desired),dir=Math.sign(t.z),ab=Math.abs(a)
@@ -19,19 +21,19 @@ export function trainLimits(t,p,desired){
    const span=p.key==='Indefatigable'?21:p.key==='Invincible'?9:
         p.key==='VonDerTann'?16:p.layout==='AEFXY'?14:0
    if(cross&&span&&Math.abs(ab-Math.PI/2)<span*DEG)return {yaw:a,fire:true}
-   const lo=(wing?t.name==='P'?40:30:p.large?25:13)*DEG
-   const hi=(wing?t.name==='P'?150:140:p.large?155:166)*DEG
+   const lo=(wing?t.name==='P'?58:39:p.layout==='HEX'?41:p.large?48:31)*DEG
+   const hi=(wing?t.name==='P'?143:128:p.layout==='HEX'?139:p.large?137:151)*DEG
    return {yaw:dir*clamp(dir*a,lo,hi),fire:dir*a>=lo&&dir*a<=hi}
  }
  if((p.large||p.med)&&(Math.abs(t.x)<p.length*.175||t.name==='Q'||t.name==='T'||p.key==='Agincourt'&&t.name==='E')){
-   const bearing=clamp(ab,30*DEG,150*DEG)
-   return {yaw:(a>=0?1:-1)*bearing,fire:ab>=30*DEG&&ab<=150*DEG}
+   const [near,far]=({Konig:[39,141],IronDuke:[48,142],Tiger:[36,141]})[p.key]||[38,142]
+   return {yaw:(a>=0?1:-1)*clamp(ab,near*DEG,far*DEG),fire:ab>=near*DEG&&ab<=far*DEG}
  }
  if(!p.large&&!p.med&&Math.abs(t.x)<p.length*.244){
    const bearing=clamp(ab,39*DEG,141*DEG)
    return {yaw:(a>=0?1:-1)*bearing,fire:ab>=39*DEG&&ab<=141*DEG}
  }
- const angle=t.aft?Math.PI:0,max=(p.large?150:137)*DEG
+ const angle=t.aft?Math.PI:0,max=(p.large?t.lvl?p.key==='Konig'?124:p.key==='Colossus'?121:p.german?130:138:150:137)*DEG
  const delta=arc(a-angle)
  return {yaw:angle+clamp(delta,-max,max),fire:Math.abs(delta)<max}
 }
@@ -116,7 +118,7 @@ function addAt(y,part,x,y0,z,yaw=0,tilt=0){
 export function armament(y,p,dynamic=true){
  return p.tors.map(t0=>{
    const t=emplacement(p,t0),h=new Yard(y.level),bar=new Yard(y.level)
-   fixedBarbette(y,p,t)
+   y.part('mount',{name:t.name});fixedBarbette(y,p,t)
    turretShell(h,p,t);barrelBank(bar,p,t)
    if(!dynamic){
      addAt(y,h,t.x,t.rim,t.z,t.home)
@@ -126,39 +128,43 @@ export function armament(y,p,dynamic=true){
    return {...t,shell:h.geo(),barrelsGeometry:bar.geo()}
  })
 }
-export function secondary(y,p){
- const l=y.level,big=p.large||p.med,small=p.type==='torpedo'
- if(l>2)return
- for(const x of p.second)for(const s of [-1,1]){
-   const ported=p.large&&(!p.german&&['QE','IronDuke','Erin','Canada','Revenge','Tiger','Agincourt'].includes(p.key)||p.german||p.key==='Edinburgh')
-   const batteryLow=ported&&x>p.step&&p.raise>0
-   const base=deck(p,x)+(batteryLow?-2.67:.066),h=base+(big?1.28:.99)
-   const w=(ported?hullPoint(p,x,h,s)[2]-s*.52:p.w*.69*s),r=ported?1.43:p.med?1.66:1.06
-   const dir=x/Math.max(1,Math.abs(x)),arm=ported?5.32:p.med?6.23:3.88
-   const a=[x,h,w],b=[x+dir*arm*.33,h+.175,w+s*arm*.96]
-   if(ldist(p,x,w)<(big?5.9:2.4)&&!batteryLow)continue
-   if(l<2){
-     y.drum(x,base,w,r*1.08,h-base+.81,col.ring,10,r,col.plate)
-     y.drum(x,h-.52,w,r*1.035,.37,col.shadow,10)
-     y.block(x+.11*dir,h-.48,w+s*r*.76,1.32,.72,1.01,col.plate,.38)
-     if(ported)y.drum(x,h+.97,w,r*1.17,.18,col.plate,9,r*1.16,col.bolt)
-     else if(!l)y.drum(x,h+.82,w,.36,.27,col.ring,9,.42,col.bolt)
-   }
-   y.tube(a,b,ported?.275:.235,col.gun,l?5:8,ported?.151:.126)
-   if(!l)y.tube(b,[b[0]+dir*.075,b[1],b[2]+s*.117],.089,col.black,7)
+
+
+function trainableTubes(b,rack){
+ const {length:L,diameter:dia,mult}=rack,l=b.level
+ const x=L*.5,r=dia*.598,n=l?7:12
+ // Twin or single tube frames, breech closures, collars, firing manifold,
+ // trainer's seat and the guide spindle on the foundation pivot.
+ b.block(-.15,-.13,0,L*.57,.78*mult,.244,col.plate,.13,.94,col.gun)
+ for(let i=0;i<mult;i++){
+    const z=(i-(mult-1)*.5)*.778
+    const axis=u=>[x*u,.281,z]
+    b.tube(axis(-.93),axis(.989),r,col.plate,n,r*.958)
+    b.tube(axis(-1),axis(-.928),r*1.158,col.ring,n)
+    b.tube(axis(.957),axis(1.01),r*1.106,col.gun,n)
+    b.tube(axis(1.01),axis(1.016),r*.844,col.black,n)
+    if(l)continue
+    for(const u of [-.82,-.471,-.039,.51,.77])b.tube(axis(u),axis(u+.038),r*1.106,col.bolt,n)
+    b.tube(axis(-1.016),axis(-.99),r*.861,col.bolt,n)
+    b.tube([-.5,.61,z],[1.3,.61,z],.065,col.ring,6)
  }
- if(small||p.type==='cruiser'){
-   const mult=['G101','B97','V43','G37','V48','G41','V67','S49','S31','G85','V25'].includes(p.key)?2:p.key==='M'?2:2
-   const X=small?[-.15*p.length,-.27*p.length]:[-.122*p.length]
-   for(let x of X)for(let s of (small?[0]:[-1,1])){
-     const z=s*.59*p.w,v=deck(p,x)
-     y.drum(x,v,z,1.13,.71,col.plate,8)
-     for(let i=0;i<mult;i++){
-       const a=z+(i-(mult-1)*.5)*.698
-       y.tube([x-2.76,v+.89,a-.26],[x+2.76,v+.89,a+.26],.32,col.ring,7)
-       if(!l)y.tube([x+2.66,v+.89,a+.25],[x+2.83,v+.89,a+.27],.37,col.shadow,8)
-     }
-   }
+ if(l<2){
+    b.block(-.53,.516,0,.34,.81,.237,col.gun,.31)
+    b.tube([-.52,.583,0],[-.52,1.158,0],.086,col.gun,7)
+    b.tube([-.82,1.144,0],[-.217,1.144,0],.071,col.ring,6)
+    b.drum(-1.13,.67,0,.24,.135,col.boat,7)
  }
 }
-function ldist(p,x,z){return Math.min(...p.tors.map(t=>Math.hypot(t.x-x,t.z-z)))}
+export function torpedoTubes(y,p,dynamic){
+ if(y.level>2)return []
+ return p.banks.map(bank=>{
+   const {x,z,mult,number,home}=bank
+   const b=new Yard(y.level),v=deck(p,x)
+   y.part('tubeBank',{x,z,mult,number})
+   y.drum(x,v-.07,z,bank.fixed?.37:.835,.441,col.ring,y.level?8:13,bank.fixed?.332:.69)
+   y.drum(x,v+.37,z,bank.fixed?.37:.973,.184,col.gun,y.level?8:13)
+   trainableTubes(b,bank)
+   if(!dynamic||bank.fixed){addAt(y,b,x,v+.66,z,home);return {...bank,attached:true}}
+   return {...bank,height:v+.66,shell:b.geo()}
+ })
+}
