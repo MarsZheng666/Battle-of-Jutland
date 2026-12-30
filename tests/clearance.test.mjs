@@ -39,7 +39,7 @@ test('爆破筒号攻击、旗舰接员、两军以内侧舷对射的黎明雷�
  assert.ok(Math.abs(arc(other.bearing-310*DEG))<15*DEG)
  const escorts=db.transfers.filter(v=>v.a==='lutzow'&&v.time>86400)
  assert.equal(escorts.length,4)
- for(const t of [92900,93305]){
+ for(const t of [91400,92020]){
    const q=escorts.map(i=>({id:i.b,u:at(i.b,t)}))
    for(let j=0;j<q.length;j++)for(let k=0;k<j;k++){
       const u=q[j],v=q[k]

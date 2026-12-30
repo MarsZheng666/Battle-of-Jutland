@@ -24,7 +24,8 @@ export function bursts(d){
    case 'chain':return [burst(0,d.at,.85),burst(1.83,.37,.91)]
    case 'split':case 'magazine':return [burst(0,d.at,1)]
    case 'scuttle':
-     if(d.ship==='elbing')return []
+     if(d.ship==='elbing')return [burst(0,d.at,.47,'impact')]
+     if(d.ship==='rostock')return [burst(0,-.34,.71,'impact'),burst(5,.33,.76,'impact')]
      if(d.ship==='lutzow')return [burst(0,d.at,.95,'impact'),burst(3.5,.49,.89,'impact')]
      return [burst(0,d.at,.63,'impact')]
    case 'blast':return [burst(.38,.52,.75,'impact')]

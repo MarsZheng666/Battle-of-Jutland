@@ -7,6 +7,7 @@ import {solveTorpedo}from '../src/sim/torpedo.mjs'
 import {hull,world,clearance,check}from './contact-audit.mjs'
 import {planFor}from '../data/plans.mjs'
 import db from './database.mjs'
+import {constraints}from '../data/limits.mjs'
 import {nightRule,nightStep,acceptedContact,contactPin} from '../data/contacts.mjs'
 import {createPaths} from '../data/stations.mjs'
 import {clamp,KNOT,NM,DEG,arc,smooth,unproject,gmt} from '../src/sim/geo.mjs'
@@ -27,6 +28,11 @@ for(const [j,o]of paths.entries()){
  o.len=c.length
  o.speed=c.speed*KNOT*.992
  o.near=o.len*.5+15
+ const ceilings=constraints[o.s.id]
+ if(ceilings)o.ceiling=time.map(t=>ceilings.reduce((v,[a,b,speed])=>{
+    const next=KNOT*speed*.987
+    return v+(Math.min(next,v)-v)*smooth(a,b,t)
+ },o.speed))
  o.dying*=60;o.lostAt*=60;o.endOfLife*=60;o.castOff*=60
  for(let i=0;i<N;i++){
    const [e,n]=o.path(time[i]/60),k=j*N+i
@@ -42,13 +48,13 @@ function cap(p){
  x1[0]=x[base];z1[0]=z[base]
  for(let i=1;i<N;i++){
    const k=base+i,dx=x[k]-x1[i-1],dz=z[k]-z1[i-1],ds=dx*dx+dz*dz
-   const l=p.speed*(time[i]-time[i-1]),f=ds>l*l?l/Math.sqrt(ds):1
+   const l=(p.ceiling?.[i]??p.speed)*(time[i]-time[i-1]),f=ds>l*l?l/Math.sqrt(ds):1
    x1[i]=x1[i-1]+dx*f;z1[i]=z1[i-1]+dz*f
  }
  let u=x[base+N-1],v=z[base+N-1]
  for(let i=N-1;i>=0;i--){
    const k=base+i,dx=x[k]-u,dz=z[k]-v
-   const l=(time[i+1]-time[i])*p.speed,ds=dx*dx+dz*dz,f=ds>l*l?l/Math.sqrt(ds):1
+   const l=(time[i+1]-time[i])*(p.ceiling?.[i+1]??p.speed),ds=dx*dx+dz*dz,f=ds>l*l?l/Math.sqrt(ds):1
    u+=dx*f;v+=dz*f
    x[k]=(u+x1[i])*.5;z[k]=(v+z1[i])*.5
  }
@@ -104,7 +110,7 @@ function pin(p){
  // Respect the pinned interval and spend distance on the approach/departure
  // side instead of moving the point of contact to satisfy the speed cap.
  function bound(i,j){
-    const k=base+i,h=base+j,dx=x[k]-x[h],dz=z[k]-z[h],l=Math.abs(time[i]-time[j])*p.speed
+    const k=base+i,h=base+j,dx=x[k]-x[h],dz=z[k]-z[h],l=Math.abs(time[i]-time[j])*(p.ceiling?.[Math.max(i,j)]??p.speed)
     if(dx*dx+dz*dz>l*l){
        const f=l/Math.hypot(dx,dz)
        x[k]=x[h]+dx*f;z[k]=z[h]+dz*f
@@ -220,7 +226,7 @@ for(const p of paths){
 for(const q of db.transfers){
  const a=paths.find(p=>p.s.id===q.a).index*N,b=paths.find(p=>p.s.id===q.b).index*N
  for(let i=0;i<N;i++){
-    const t=time[i],f=smooth(q.time-(q.ease??408),q.time,t)*(1-smooth(q.end,q.end+(q.ease??395),t))
+    const t=time[i],f=smooth(q.time-(q.ease??408),q.time,t)*(1-smooth(q.end,q.end+(q.castOff??q.ease??395),t))
     if(!f)continue
     const r=q.azimuth*DEG
     x[b+i]+=f*(x[a+i]+q.side*q.offset*Math.cos(r)+(q.fore||0)*Math.sin(r)-x[b+i])
@@ -253,8 +259,8 @@ for(const p of paths){
     let wish=use?target+arc(guide.heading-target)*use:target
     const tied=db.transfers.find(q=>(p.s.id===q.b||p.s.id===q.a)&&time[i]>=q.time-160&&time[i]<=q.end+160)
     if(tied){
-       const snap=tied.ease?Math.min(140,.8*tied.ease):160
-       const fade=tied.b==='g38'?smooth(tied.end+34,tied.end+119,time[i]):smooth(tied.end+14,tied.end+snap,time[i])
+       const snap=tied.snap??(tied.ease?Math.min(140,.8*tied.ease):160)
+       const fade=tied.b==='g38'?smooth(tied.end+34,tied.end+119,time[i]):smooth(tied.end+14,tied.end+(tied.release??snap),time[i])
        const w=smooth(tied.time-snap,tied.time-Math.min(35,snap*.23),time[i])*(1-fade)
        wish+=w*arc(tied.azimuth*DEG-wish)
     }

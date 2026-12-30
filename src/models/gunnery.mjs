@@ -23,7 +23,9 @@ export function trainLimits(t,p,desired){
  if(t.secondary)return {yaw:desired,fire:Math.abs(arc(desired-t.home))<=39*DEG&&Math.abs(Math.sin(desired))>.61}
  const a=arc(desired),dir=Math.sign(t.z),ab=Math.abs(a)
  if(dir){
-   if(p.poop&&Math.abs(t.x)>p.length*.25){
+   // Faulknor has four separate end guns, two abreast at each end.
+   // D324 describes firing the port after gun at the port quarter.
+   if((p.poop||p.key==='Faulknor')&&Math.abs(t.x)>p.length*.25){
      const mid=t.x<0?Math.PI:0
      const off=dir*(t.x<0?-1:1)*arc(a-mid)
      return {yaw:a,fire:off>=-6*DEG&&off<138*DEG}

@@ -11,6 +11,7 @@ export function damageState(s,t,q={}){
     q.severity=Math.max(q.severity,a.power)
     if(age<a.duration&&emitsHeat(a))q.fires.push(a)
     if(a.kind==='disable'||a.kind==='lost'||a.kind==='abandon')q.deadMachinery=true
+    if(a.kind==='repair'&&a.style==='steam')q.deadMachinery=false
     if(a.style==='cut')q.stern=smooth(0,3,age)
     if(a.style==='foregone'){
        q.foregone=smooth(0,a.duration,age)

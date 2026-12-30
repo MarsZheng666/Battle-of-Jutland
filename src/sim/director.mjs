@@ -68,7 +68,7 @@ export class Director{
    this.tour=new Tour(sim.db)
    this.cues=sim.db.chron.map((q,i)=>{
      const start=q.time,end=sim.db.chron[i+1]?.time||q.time+600
-     const seq=cues[q.time]||direction[q.shot]
+     const seq=cues[q.time]||direction[q.shot]||direction.line
      const loss=sim.byId[q.ship].loss
      return {id:q.ship,start,end,seq,loss}
    })

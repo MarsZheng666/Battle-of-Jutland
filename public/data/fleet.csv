@@ -79,7 +79,7 @@ badger,HMS Badger,獾,GB,第1驱逐舰区舰队,Charles D. Roper,Charles Albert 
 lizard,HMS Lizard,蜥蜴,GB,第1驱逐舰区舰队,Charles D. Roper,Edward Brooke,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Lizard_(1911)
 goshawk,HMS Goshawk,苍鹰,GB,第1驱逐舰区舰队,Charles D. Roper,Dashwood Fowler Moir,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Goshawk_(1911)
 lapwing,HMS Lapwing,田凫,GB,第1驱逐舰区舰队,Charles D. Roper,Alexander Hugh Gye,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Lapwing_(1911)
-tipperary,HMS Tipperary,蒂珀雷里,GB,第4驱逐舰区舰队,Charles J. Wintour,Charles John Wintour,Faulknor,100.97,9.9,3.6,1770,30,6,102,4 × 533 mm 鱼雷管,,1916.06.01 02:00:00,https://en.wikipedia.org/wiki/HMS_Tipperary
+tipperary,HMS Tipperary,蒂珀雷里,GB,第4驱逐舰区舰队,Charles J. Wintour,Charles John Wintour,Faulknor,100.97,9.9,3.6,1770,30,6,102,4 × 533 mm 鱼雷管,,1916.06.01 01:46:30,https://en.wikipedia.org/wiki/HMS_Tipperary
 spitfire,HMS Spitfire,喷火,GB,第4驱逐舰区舰队,Charles J. Wintour,Clarence Walter Eyre Trelawney,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Spitfire_(1912)
 sparrowhawk,HMS Sparrowhawk,雀鹰,GB,第4驱逐舰区舰队,Charles J. Wintour,Sydney Hopkins,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,1916.06.01 09:10:00,https://en.wikipedia.org/wiki/HMS_Sparrowhawk_(1912)
 garland,HMS Garland,花环,GB,第4驱逐舰区舰队,Charles J. Wintour,Reginald Stannus Goff,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Garland_(1913)
@@ -172,15 +172,15 @@ pommern,SMS Pommern,波美拉尼亚,DE,第2战列舰分队 · 第3、4支队,Fra
 hannover,SMS Hannover,汉诺威,DE,第2战列舰分队 · 第3、4支队,Franz Mauve / Gottfried von Dalwigk,Wilhelm Heine,Deutschland,127.6,22.2,8.2,13191,18,4,280,14 × 170 mm · 6 × 450 mm 鱼雷管,240,,https://en.wikipedia.org/wiki/SMS_Hannover
 schlesien,SMS Schlesien,西里西亚,DE,第2战列舰分队 · 第3、4支队,Franz Mauve / Gottfried von Dalwigk,Friedrich Behncke,Deutschland,127.6,22.2,8.2,13191,18,4,280,14 × 170 mm · 6 × 450 mm 鱼雷管,240,,https://en.wikipedia.org/wiki/SMS_Schlesien
 schleswigholstein,SMS Schleswig-Holstein,石勒苏益格-荷尔斯泰因,DE,第2战列舰分队 · 第3、4支队,Franz Mauve / Gottfried von Dalwigk,Eduard Varrentrapp,Deutschland,127.6,22.2,8.2,13191,18,4,280,14 × 170 mm · 6 × 450 mm 鱼雷管,240,,https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein
-lutzow,SMS Lützow,吕措夫,DE,第1侦察集群,Franz Hipper,Victor Harder,Lutzow,210.4,29,9.2,26741,26.4,8,305,14 × 150 mm · 4 × 600 mm 鱼雷管,300,1916.06.01 02:05:00,https://en.wikipedia.org/wiki/SMS_L%C3%BCtzow
+lutzow,SMS Lützow,吕措夫,DE,第1侦察集群,Franz Hipper,Victor Harder,Lutzow,210.4,29,9.2,26741,26.4,8,305,14 × 150 mm · 4 × 600 mm 鱼雷管,300,1916.06.01 01:45:00,https://en.wikipedia.org/wiki/SMS_L%C3%BCtzow
 derfflinger,SMS Derfflinger,德弗林格,DE,第1侦察集群,Franz Hipper,Johannes Hartog,Derfflinger,210.4,29,9.2,26600,26.5,8,305,12 × 150 mm · 4 × 500 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Derfflinger
 seydlitz,SMS Seydlitz,塞德利茨,DE,第1侦察集群,Franz Hipper,Moritz von Egidy,Seydlitz,200.6,28.5,9.3,24988,26.5,10,280,12 × 150 mm · 4 × 500 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Seydlitz
 moltke,SMS Moltke,毛奇,DE,第1侦察集群,Franz Hipper,Johannes von Karpf,Moltke,186.6,29.4,9.2,22979,25.5,10,280,12 × 150 mm · 4 × 500 mm 鱼雷管,270,,https://en.wikipedia.org/wiki/SMS_Moltke
 vondertann,SMS Von der Tann,冯·德·坦恩,DE,第1侦察集群,Franz Hipper,Hans Zenker,VonDerTann,171.7,26.6,9.2,19370,24.8,8,280,10 × 150 mm · 4 × 450 mm 鱼雷管,250,,https://en.wikipedia.org/wiki/SMS_Von_der_Tann
 frankfurt,SMS Frankfurt,法兰克福,DE,第2侦察集群,Friedrich Boedicker,Thilo von Trotha,Wiesbaden,145.3,13.9,5.8,5180,27.5,8,150,4 × 500 mm 鱼雷管（含水下双管位）,60,,https://en.wikipedia.org/wiki/SMS_Frankfurt
-elbing,SMS Elbing,埃尔宾,DE,第2侦察集群,Friedrich Boedicker,Rudolf Madlung,Pillau,135.3,13.6,5.98,4390,27.5,8,150,2 × 500 mm 鱼雷管,,1916.06.01 03:40:00,https://en.wikipedia.org/wiki/SMS_Elbing
+elbing,SMS Elbing,埃尔宾,DE,第2侦察集群,Friedrich Boedicker,Rudolf Madlung,Pillau,135.3,13.6,5.98,4390,27.5,8,150,2 × 500 mm 鱼雷管,,1916.06.01 02:05:00,https://en.wikipedia.org/wiki/SMS_Elbing
 pillau,SMS Pillau,皮劳,DE,第2侦察集群,Friedrich Boedicker,Konrad Mommsen,Pillau,135.3,13.6,5.98,4390,27.5,8,150,2 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_Pillau
-wiesbaden,SMS Wiesbaden,威斯巴登,DE,第2侦察集群,Friedrich Boedicker,Fritz Reiß,Wiesbaden,145.3,13.9,5.8,5180,27.5,8,150,4 × 500 mm 鱼雷管（含水下双管位）,60,1916.06.01 04:00:00,https://en.wikipedia.org/wiki/SMS_Wiesbaden
+wiesbaden,SMS Wiesbaden,威斯巴登,DE,第2侦察集群,Friedrich Boedicker,Fritz Reiß,Wiesbaden,145.3,13.9,5.8,5180,27.5,8,150,4 × 500 mm 鱼雷管（含水下双管位）,60,1916.06.01 01:47:00,https://en.wikipedia.org/wiki/SMS_Wiesbaden
 stettin,SMS Stettin,斯德丁,DE,第4侦察集群,Ludwig von Reuter,Friedrich Rebensburg,Konigsberg,115.3,13.2,5.3,3814,24,10,105,450 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_Stettin
 munchen,SMS München,慕尼黑,DE,第4侦察集群,Ludwig von Reuter,Oscar Böcker,Bremen,111.1,13.3,5.6,3278,22,10,105,450 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_M%C3%BCnchen
 frauenlob,SMS Frauenlob,弗劳恩洛布,DE,第4侦察集群,Ludwig von Reuter,Georg Hoffman,Gazelle,105,12.4,5.4,2706,21.5,10,105,450 mm 鱼雷管,,1916.05.31 22:23:00,https://en.wikipedia.org/wiki/SMS_Frauenlob_(1902)

@@ -1699,9 +1699,9 @@
   ],
   "D328": [
     "英国海军部 · 1920 · 第 328 页",
-    "喷火号的夜间队形记忆",
+    "蒂珀雷里号沉没证词与喷火号报告",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=428",
-    "原图笔记丢失，时位都不精确。见次页接战记录。"
+    "承上页，幸存者称约 01 时 45 分不久弃舰，一分钟左右沉没，半小时后见两条德国小艇。以下喷火号原图丢失，回忆的时位不确。"
   ],
   "D329": [
     "英国海军部 · 1920 · 第 329 页",
@@ -1822,5 +1822,65 @@
     "Marne 与第十一驱逐舰区舰队的部署",
     "https://www.historyofwar.org/articles/weapons_HMS_Marne_1915.html",
     "分舰条目辨识从斯卡帕湾出航的四舰。以海军部第 5 页核对分队及数量。四篇文章同一作者。"
+  ],
+  "D182": [
+    "英国海军部 · 1920 · 第 182 页",
+    "都柏林号失散与再次接敌",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=234",
+    "航海长阵亡，海图与记录受损，难作推算船位。04 时 10 分见疑似敌舰很快消失，06 时 30 分救起一人。"
+  ],
+  "D225": [
+    "英国海军部 · 1920 · 第 225 页",
+    "第十三区舰队指挥官的晨间战报",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=297",
+    "迷雾中接近，03 时 30 分辨明后开火，约三千码。有两条雷迹经过冠军号。04 时 30 分、05 时及 06 时的打捞与分遣。"
+  ],
+  "D315": [
+    "英国海军部 · 1920 · 第 315 页",
+    "花环号与竞赛号穿过艇队",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=415",
+    "夜袭记录在前页起。艇长记约 02 时 25 分遇四艇，竞赛号限速二十节。观察到敌艇中弹，结果尚无对应德方战损证明。"
+  ],
+  "D323": [
+    "英国海军部 · 1920 · 第 323 页",
+    "布罗克号与雀鹰号相撞",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=423",
+    "右舵卡死，电传失灵，使用舰艉操舵机构倒车脱离。午夜转向北方慢速航行。"
+  ],
+  "D324": [
+    "英国海军部 · 1920 · 第 324 页",
+    "布罗克号幸存人员再次遇袭",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=424",
+    "两艇逼近，一艇照射并射击。英舰能及时还击的只有左舷后炮。英方记时 01 时 15 分，与 S53 的撤人窗口重叠。"
+  ],
+  "GE208": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 208 页",
+    "返航中东弗里斯兰号触雷",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=224",
+    "美国海军情报局 1926 年增刊，1931 年重印。德国战史将此雷归于 5 月 4 日阿卜迪尔号所布的雷障，人员与舱室进水情况见该页。"
+  ],
+  "GE210": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 210 页",
+    "英方搜索失散舰只",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=226",
+    "美国海军情报局 1926 年增刊，1931 年重印。英国军舰在烟雾中重新寻找德国舰只。都柏林号电报续见下页。"
+  ],
+  "GE211": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 211 页",
+    "都柏林号的报位与误判",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=227",
+    "美国海军情报局 1926 年增刊，1931 年重印。德国战史将该舰所见舰影解释为罗斯托克号和两艘掩护艇。基于领航员阵亡与海图受损，该报位可信度有限。"
+  ],
+  "LYN": [
+    "丹麦海事局 · Dansk Fyrliste 2018",
+    "Lyngvig Fyr · 灯塔定位",
+    "https://www.f-a.dk/wp-content/uploads/2019/01/Dansk_Fyrliste_2018.pdf#page=29",
+    "仅用作陆地灯塔参照，战时 S32 距灯塔两海里的记载见德方电报 2066，方位未定。"
+  ],
+  "LN77": [
+    "国际联盟条约集 · 第 20 卷",
+    "丹麦灯船位置，1923 年",
+    "https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2020/v20.pdf#page=77",
+    "格罗迪布等灯船战后标位仅为推演参照。水道和灯船站位可能迁移，不能直接当作 1916 年航标。"
   ]
 }

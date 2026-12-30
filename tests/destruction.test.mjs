@@ -68,3 +68,57 @@ test('拖缆和靠帮系索跟随实际舰位，在撤离后脱离',()=>{
    }
  }
 })
+
+import {shots}from '../data/storyboard.mjs'
+import {range,NM,arc,DEG,bearing}from '../src/sim/geo.mjs'
+import {torpedoAt}from '../src/sim/torpedo.mjs'
+test('每个历史节点、预切与片尾都能选择有目标的镜头',()=>{
+ const dir=new Director(sim)
+ for(const e of db.chron){
+   for(const t of [e.time-1,e.time,e.time+1,e.time+13, (e.time+(db.chron[e.id+1]?.time||db.end))*.5]){
+     if(t<db.start||t>db.end)continue
+     const c=dir.cue(t)
+     assert.ok(sim.byId[c.id]&&(shots[c.name]||c.name==='chart')&&Number.isFinite(c.k),e.title+' '+t)
+   }
+ }
+})
+test('近距离交手中，英舰损管与德方救助艇各自作用',()=>{
+ const ship=sim.byId.broke
+ const actual=ship.mounts.filter(q=>q.shots.some(f=>f.time>88000))
+ assert.deepEqual(actual.map(q=>q.part.name),['X'])
+ const r=sim.byId.rostock
+ const t0=sim.db.transfers.filter(q=>q.a===r.id)
+ assert.deepEqual(t0.map(q=>q.b),['v71','v73'])
+ for(let i=0;i<2;i++){
+   for(const [t,dead]of [[101400,true],[92200,false],[90000,true],[87700,false],[86500,true]]){
+      assert.equal(state('rostock',t).deadMachinery,dead)
+   }
+ }
+ assert.ok(Math.abs(range(sim.at('dublin',101400),sim.at('rostock',101400))/NM-1)<.14)
+ for(const x of ['v71','v73'])assert.ok(range(sim.at(x,95100),sim.at('rostock',95100))<2700)
+})
+test('SG1 信号 2015、2062，D225 近失与拖航',()=>{
+ const L=sim.byId.lutzow
+ assert.equal(L.loss.time,92700)
+ const a=sim.combat.torpedoes.filter(f=>f.from==='g40'&&f.to==='champion')
+ assert.equal(a.length,2)
+ for(let i=0;i<a.length;i++){
+    const f=a[i],s=sim.byId.champion
+    let best=Infinity,station=0
+    for(let t=f.start;t<f.finish;t+=.2){
+       const ship=sim.at(s.id,t),pt=torpedoAt(f,t)
+       const r=range(pt,ship),angle=arc(bearing(ship,pt)-ship.bearing)
+       if(Math.abs(r*Math.sin(angle))<best){
+          best=Math.abs(r*Math.sin(angle));station=r*Math.cos(angle)
+       }
+    }
+    assert.ok(best<3&&station*(i?-1:1)>s.plan.h&&Math.abs(station)<s.plan.h+50)
+ }
+ const line=db.assists.find(q=>q.b==='g40')
+ assert.equal(line.a,'g37')
+ for(let t=line.time+200;t<db.end;t+=8){
+    const p=sim.at(line.a,t),q=sim.at(line.b,t)
+    assert.ok(Math.abs(range(p,q)-235)<14,t.toString())
+    if(q.speed>3)assert.ok(Math.abs(arc(bearing(q,p)-q.bearing))<10*DEG,t.toString())
+ }
+})

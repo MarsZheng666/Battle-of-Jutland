@@ -560,32 +560,45 @@
   },
   {
     "id": 43,
-    "ship": "g38",
-    "target": "lutzow",
-    "release": "02:04:17",
-    "distance": 783,
-    "angle": 96,
-    "length": 767,
-    "arrival": "02:05:00",
-    "side": -1,
+    "ship": "s53",
+    "target": "broke",
+    "release": "00:54:13",
+    "distance": 655,
+    "angle": -68,
+    "length": 4980,
+    "arrival": "00:58:49",
+    "side": 0,
     "contacts": [],
-    "nearest": "lutzow 02:04:58 32.4"
+    "nearest": "broke 00:54:54 17.8"
   },
   {
     "id": 44,
     "ship": "g38",
     "target": "lutzow",
-    "release": "02:04:20",
+    "release": "01:44:17",
     "distance": 784,
-    "angle": 93,
-    "length": 768,
-    "arrival": "02:05:03",
+    "angle": 95,
+    "length": 767,
+    "arrival": "01:45:00",
     "side": -1,
     "contacts": [],
-    "nearest": "lutzow 02:05:01 32.2"
+    "nearest": "lutzow 01:44:58 32.7"
   },
   {
     "id": 45,
+    "ship": "g38",
+    "target": "lutzow",
+    "release": "01:44:20",
+    "distance": 784,
+    "angle": 93,
+    "length": 768,
+    "arrival": "01:45:03",
+    "side": -1,
+    "contacts": [],
+    "nearest": "lutzow 01:45:01 32.5"
+  },
+  {
+    "id": 46,
     "ship": "faulknor",
     "target": "hessen",
     "release": "02:06:11",
@@ -598,7 +611,7 @@
     "nearest": "hessen 02:09:12 63.5"
   },
   {
-    "id": 46,
+    "id": 47,
     "ship": "faulknor",
     "target": "hessen",
     "release": "02:06:16",
@@ -611,7 +624,7 @@
     "nearest": "hessen 02:09:12 50.5"
   },
   {
-    "id": 47,
+    "id": 48,
     "ship": "obedient",
     "target": "hannover",
     "release": "02:06:42",
@@ -624,7 +637,7 @@
     "nearest": "hannover 02:10:01 158.0"
   },
   {
-    "id": 48,
+    "id": 49,
     "ship": "obedient",
     "target": "hannover",
     "release": "02:06:49",
@@ -637,7 +650,7 @@
     "nearest": "hannover 02:09:54 136.5"
   },
   {
-    "id": 49,
+    "id": 50,
     "ship": "onslaught",
     "target": "konig",
     "release": "02:06:50",
@@ -650,7 +663,7 @@
     "nearest": null
   },
   {
-    "id": 50,
+    "id": 51,
     "ship": "onslaught",
     "target": "konig",
     "release": "02:06:56",
@@ -663,7 +676,7 @@
     "nearest": "konig 02:09:49 7.8"
   },
   {
-    "id": 51,
+    "id": 52,
     "ship": "onslaught",
     "target": "konig",
     "release": "02:07:01",
@@ -676,7 +689,7 @@
     "nearest": "konig 02:09:54 3.2"
   },
   {
-    "id": 52,
+    "id": 53,
     "ship": "onslaught",
     "target": "konig",
     "release": "02:07:06",
@@ -689,7 +702,7 @@
     "nearest": "konig 02:09:51 144.1"
   },
   {
-    "id": 53,
+    "id": 54,
     "ship": "marvel",
     "target": "pommern",
     "release": "02:08:31",
@@ -702,7 +715,7 @@
     "nearest": "pommern 02:09:47 171.7"
   },
   {
-    "id": 54,
+    "id": 55,
     "ship": "marvel",
     "target": "pommern",
     "release": "02:08:39",
@@ -715,7 +728,7 @@
     "nearest": "pommern 02:09:48 22.0"
   },
   {
-    "id": 55,
+    "id": 56,
     "ship": "marvel",
     "target": "pommern",
     "release": "02:08:57",
@@ -728,7 +741,7 @@
     "nearest": null
   },
   {
-    "id": 56,
+    "id": 57,
     "ship": "marvel",
     "target": "pommern",
     "release": "02:08:50",
@@ -739,5 +752,96 @@
     "side": -1,
     "contacts": [],
     "nearest": "pommern 02:09:58 38.2"
+  },
+  {
+    "id": 58,
+    "ship": "v45",
+    "target": "garland",
+    "release": "02:30:42",
+    "distance": 2988,
+    "angle": 110,
+    "length": 4980,
+    "arrival": "02:35:18",
+    "side": 0,
+    "contacts": [],
+    "nearest": null
+  },
+  {
+    "id": 59,
+    "ship": "g40",
+    "target": "champion",
+    "release": "03:30:29",
+    "distance": 2638,
+    "angle": 91,
+    "length": 4980,
+    "arrival": "03:35:05",
+    "side": 0,
+    "contacts": [],
+    "nearest": "champion 03:32:55 15.6"
+  },
+  {
+    "id": 60,
+    "ship": "g40",
+    "target": "champion",
+    "release": "03:30:42",
+    "distance": 2512,
+    "angle": 95,
+    "length": 4980,
+    "arrival": "03:35:18",
+    "side": 0,
+    "contacts": [],
+    "nearest": "champion 03:33:05 21.5"
+  },
+  {
+    "id": 61,
+    "ship": "v45",
+    "target": "obdurate",
+    "release": "03:31:23",
+    "distance": 2551,
+    "angle": 89,
+    "length": 4980,
+    "arrival": "03:35:59",
+    "side": 0,
+    "contacts": [],
+    "nearest": null
+  },
+  {
+    "id": 62,
+    "ship": "v45",
+    "target": "obdurate",
+    "release": "03:31:31",
+    "distance": 2482,
+    "angle": 92,
+    "length": 4980,
+    "arrival": "03:36:07",
+    "side": 0,
+    "contacts": [],
+    "nearest": null
+  },
+  {
+    "id": 63,
+    "ship": "v71",
+    "target": "rostock",
+    "release": "04:24:12",
+    "distance": 864,
+    "angle": -101,
+    "length": 864,
+    "arrival": "04:25:00",
+    "side": -1,
+    "contacts": [],
+    "nearest": "rostock 04:24:58 30.1"
+  },
+  {
+    "id": 64,
+    "ship": "v73",
+    "target": "rostock",
+    "release": "04:24:11",
+    "distance": 948,
+    "angle": 109,
+    "length": 958,
+    "arrival": "04:25:05",
+    "side": 1,
+    "contacts": [],
+    "nearest": "rostock 04:25:03 28.0"
   }
 ]

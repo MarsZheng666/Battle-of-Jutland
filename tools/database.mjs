@@ -1,3 +1,4 @@
+import {direction,cues,shots}from '../data/storyboard.mjs'
 /** The static export contains facts and original Chinese narrative, no external HTML. */
 import {contacts,assists,transfers} from '../data/contacts.mjs'
 import {ranges}from './ranges.mjs'
@@ -40,6 +41,15 @@ const refset=(s)=>s.trim().split(' ').map(k=>{if(!sources[k]&&/^[GH]\d+$/.test(k
 const chron=table('chronology').map(([s,c,ship,title,detail,src,note,shot],id)=>{
  assert(byID[ship]&&shot,ship);return {id,time:time(s),chapter:+c,ship,title,detail,refs:refset(src),note:note.replace(/^~/,''),approx:note[0]==='~',shot}
 })
+for(const q of chron){
+ const seq=cues[q.time]||direction[q.shot]
+ assert(seq?.length,'Unknown camera for '+q.title+' ('+q.shot+')')
+ for(const track of seq){
+    const [key,id]=track.split('@')
+    assert(shots[key]||key==='chart',key)
+    if(id)assert(byID[id]||id==='short184'||id==='fjord',id)
+ }
+}
 for(let k=1;k<chron.length;k++)assert(chron[k-1].time<chron[k].time,chron[k].title)
 const chapters=json('chapters').map(([title,en,_,summary],i)=>({id:i,title,en,summary,time:chron.find(e=>e.chapter===i).time}))
 const damage=table('incidents').map(([ship,s,kind,desc,src,at,power,style,duration,disabled,recovery,shooter])=>{

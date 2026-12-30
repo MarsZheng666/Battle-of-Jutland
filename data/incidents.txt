@@ -87,29 +87,41 @@ elbing|31/22:23:11|hit|无线电室被毁。德方称一发命中，按英方接
 stettin|31/22:25:02|hit|探照灯和命令传达设备受损，指挥官一度想转向放雷|GE167 D176 G34|0.367|0.29|minor|39|||dublin
 stettin|31/22:25:31|hit|蒸汽管路破裂，逸出的蒸汽遮住了视线，分队司令转向|GE167 D176 G34|0.14|0.32|minor|81|||dublin
 tipperary|31/23:31|disable|集中炮击后燃烧，停航|C DD H15|0.44|0.93|fire|7620|
-rostock|31/23:32|disable|左舷中雷，失去动力|DD C S G35|0.12|0.66|torpedo|180|
+s32|31/23:31:13|hit|舰桥附近中弹，英军第四区舰队中具体射击舰无法确认|GE173 GE198 G35|0.41|0.29|minor|36|||garland
+s32|31/23:31:37|disable|主蒸汽管破坏，在燃烧的英国军舰附近停航。战后汇总与这次接战的命中数不同|GE173 GE198 G35|0.024|0.53|machinery|254|||garland
+rostock|31/23:32|disable|左舷中雷，进水并损伤主电台，动力时断时续|DD C S G35 GE173 GE198 SG1|0.12|0.66|torpedo|180|
 elbing|31/23:33|collision|波森号撞入右后舷，机舱进水，失去动力|C DD S H15|-0.52|0.57|waterline|840|
 posen|31/23:33|collision|规避中舰艏撞上埃尔宾号|C S DD|0.95|0.08|contact|22|
 spitfire|31/23:37|collision|与拿骚号左舷擦撞，舰艏开裂，炮口气浪摧毁舰桥及首座烟囱|C DD|0.67|0.64|blast|360|
 nassau|31/23:37|collision|左舷舰艏撞上喷火号，损失外板|C DD|0.57|0.29|contact|98|
-broke|31/23:40|collision|中弹后舵机失灵，撞上雀鹰号，脱开后仅能航行十节|C DD|0.92|0.48|fire|390|
+broke|31/23:40|collision|中弹后舵机失灵，撞上雀鹰号，脱开后仅能航行十节。此后再接敌时只有左舷后炮能及时还击|C DD D323 D324|0.92|0.48|fire|390|A P Q R S
 sparrowhawk|31/23:40|collision|遭布罗克号撞击，舰桥前方受创|C DD|0.51|0.56|contact|1800|
 sparrowhawk|31/23:41|collision|竞逐号削去约五英尺舰艉，舵被卡住|C DD|-0.98|0.33|cut|144|
-contest|31/23:41|collision|撞伤雀鹰号舰艉|C DD|0.92|0.08|contact|30|
+contest|31/23:41|collision|撞伤雀鹰号舰艉。随后与花环号会合时，航速只剩二十节|C DD D315|0.92|0.08|contact|30|
 fortune|31/23:59|lost|近战中遭德舰集中炮击|C DD|0.27|0.72|gunfire|122|
 blackprince|01/00:09|lost|遭近距离炮击，爆炸沉没|C S GB G35|-0.18|0.95|chain|78|
+rostock|01/00:12|repair|暂时恢复动力。后续电报称可开十七节，与实际平均速度有别|GE198 SG1|0|0|steam|2|
 ardent|01/00:25|lost|遭德舰炮火摧毁|C DD H15|0.12|0.68|gunfire|135|
-lutzow|01/01:45|abandon|舰艏深陷，弃舰撤员|LZ GB S|0.78|0.72|waterline|1200|
-tipperary|01/02:00|lost|燃烧数小时后沉没|C DD G35|0.15|0.54|flood|172|
-lutzow|01/02:05|lost|撤员后由 G38 发射鱼雷自沉|LZ S GB|0.2|0.77|scuttle|205|
+s32|01/00:30|repair|以海水作锅炉给水，挣扎着向东逃离，途中数度停车|GE173 GE198|0|0|steam|4|
+rostock|01/00:50|disable|锅炉给水混入海水，被迫停车。停机钟点推演|GE198 SG1|0|0|steam|230|
+broke|01/00:52:55|hit|舯部中弹，两艇从左后方突然出现。英方记时较晚，开火艇据位置推演|D324 GE178|0.11|0.32|minor|55|||g88
+broke|01/00:53:14|hit|舯部再中一发，左舷后炮还击。德国艇队很快脱离|D324 GE178|-0.1|0.38|minor|65|||g88
+rostock|01/01:18|repair|轮机重新运转，在 S54 拖带下向南航行，最多约十节|GE198 SG1|0|0|steam|4|
+lutzow|01/01:20|abandon|锅炉熄火，甲板上的人员退往舰艉，先送伤员|GE197 LZ GB S|0.78|0.72|waterline|1500|
+lutzow|01/01:45|lost|撤员后由 G38 发射两枚鱼雷自沉|GE197 SG1 LZ S GB|0.2|0.77|scuttle|205|
+tipperary|01/01:46:30|lost|向右倾斜，舰艏没入水面，舰艉翘起|GE198 D328 C DD G35|0.68|0.54|flood|65|
+wiesbaden|01/01:47|lost|长时间漂浮后倾覆，仅有一人生还。取与吕措夫号相近的估计时间|GE197 C D H18|-0.24|0.52|capsize|365|
+elbing|01/02:05|lost|留舰人员弃毁舰艇。最后入水时刻有争议|GE198 D328 SG1 C G36|-0.18|0.6|scuttle|222|
 pommern|01/02:10|lost|鱼雷引爆弹药，舰体断裂|DD C A GB|0.12|1|magazine|58|
 v4|01/02:15|lost|舰艏爆炸后弃艇，原因有争议|A C|0.72|0.63|bow|270|
 turbulent|01/02:37|lost|黎明前与德舰接触后失踪|C DD H15|0.21|0.61|gunfire|80|
-elbing|01/03:40|lost|重创后被本舰人员凿沉|C G36|-0.18|0.6|scuttle|222|
-wiesbaden|01/04:00|lost|长时间漂流后沉没|C D H18|-0.24|0.52|flood|365|
-rostock|01/04:25|lost|无法拖回，己方弃毁|C GB G36|-0.11|0.54|scuttle|222|
+g40|01/03:32|hit|后轮机附近中弹，蒸汽泄漏，约十分钟后失去动力。拖航中缆绳屡断|GE199 GE200 D225|-0.27|0.45|machinery|204|||champion
+g40|01/03:42|disable|因漏汽停车，由 G37 拖带，参见信号 2062。系缆时间与换缆过程未明|GE200 GE209 SG1|-0.31|0.36|waterline|120|
+rostock|01/04:03|abandon|撤到随行艇上。撤员先后顺序推演|GE200 SG1|0.1|0.25|rescue|938|
+rostock|01/04:25|lost|无法拖回，撤员后由 V71 与 V73 加速沉没|GE200 GE211 SG1 C GB G36|-0.11|0.54|scuttle|222|
 ostfriesland|01/05:20|flood|返航途中触雷，带伤返港|C S G36|0.6|0.43|torpedo|120|
 sparrowhawk|01/06:05|structure|碰撞受创的前段从断口脱落|D A2|0.51|0.65|foregone|128|
 warrior|01/07:45|abandon|失去浮力，恩加丁号靠帮撤人|A2 D C|-0.61|0.38|rescue|1800|
 warrior|01/08:15|lost|人员撤离后弃舰漂流，沉没时刻不详|A2 C D|-0.42|0.29|adrift|17280|
+s32|01/08:40|disable|再也不能靠自身动力航行，在林维灯塔附近抛锚，等待拖带|GE209 SG1|0|0|steam|50|
 sparrowhawk|01/09:10|lost|拖缆断裂，神射手号救人后将其击沉|A2 D321 H18|0.12|0.45|gunfire|208|

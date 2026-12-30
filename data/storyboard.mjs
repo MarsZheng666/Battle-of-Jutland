@@ -34,6 +34,7 @@ export const shots={
  closing:[127,2.46,.214,29,.11,.069,7,.33]
 }
 export const direction={
+ profile:['ferry','profile','overhead'],
  chart:['chart','column','rise'],line:['column','passage','profile','rise'],scout:['van','surface','recon'],
  sea:['surface','reverse','horizon','chase'],bridge:['bridge','passage','van'],salvo:['gunnery','salvo','surface','column'],
  attack:['attack','rise','surface'],hit:['hit','gunnery','chase'],loss:['loss','wideLoss','escape'],
@@ -51,10 +52,10 @@ export const cues={
  66540:['gunnery','column'],66780:['rise','chart','column'],68040:['reverse','hit'],68100:['overhead','column','chart'],
  69420:['rise','chart','overhead'],69600:['attack','surface'],69780:['column','chart'],70500:['profile','horizon'],
  71700:['twilight','column'],72420:['twilight','surface','escape'],73140:['light','twilight','salvo'],74100:['twilight','escape'],
- 75600:['chart','light'],80580:['loss','wideLoss','light'],86400:['horizon','light','reverse'],92700:['profile','horizon'],
+ 75600:['chart','light'],80580:['loss','wideLoss','light'],86400:['horizon','light','reverse'],89555:['salvo@broke','light@g88'],90540:['ferry','profile','overhead'],91080:['rise','chase@s54'],91200:['ferry','overhead','reverse'],92700:['loss','wideLoss'],
  94860:['column','chart'],96300:['ferry@marlborough','profile@fearless','chart'],97800:['ferry','column@revenge','escape'],
  99840:['rise','column'],100500:['chart','bridge'],106800:['chart','van'],124260:['profile','column'],
- 94200:['wideLoss','loss'],95940:['rise','chart','profile'],99000:['chart','horizon'],122400:['closing','escape'],129600:['closing']
+ 94200:['wideLoss','loss'],95940:['rise','chart','profile'],99000:['chart','horizon'],99020:['launch','salvo@champion'],99120:['hit','horizon@champion','surface@champion'],101400:['light','ferry@rostock','chase'],117300:['rise','chase@g40'],122400:['closing','escape'],129600:['closing']
 }
 export const opening=56884.245
 export const viewOptions=[

@@ -112,7 +112,7 @@ const [le,ln]=entangled(175)
 const withdrawn=passage([[175,le,ln,.116,.01,-92],[203,le+2,ln-27,.41,-2.28,-81],
  [309,le-43,ln-419,-1.78,-4.02,-113],[511,le-551,ln-1225,-2.8,-3.99,-125],
  [1210,le-3005,ln-3644,-3.6,-3.22,-138],[2500,le-8393,ln-6570,-4.51,-1.88,-157]])
-add('broke',b,t=>t<0?bro(t):t<175?entangled(t):withdrawn(t),[-815,-393])
+add('broke',b,t=>t<0?bro(t):t<175?entangled(t):withdrawn(t),[-815,-393,1030,1304])
 const aft=sh(60)
 const xx=aft[0]-44.25,zz=aft[1]-17
 add('contest',b,passage([
@@ -133,7 +133,7 @@ add('rostock',[84720,-3.808,-63.506,133],passage([
  [-157,-1086,-64,7.46,.3],[-49,-314,0,6.56,0],[0,0,0,6,0],
  [61,240,25,1.75,.6,18],[125,293,54,.092,.023,19],
  [765,352,69,.092,.023,19]
-]),[-506,-140])
+]),[-506,-140,370,932])
 export const nightRule=id=>rules[id]
 export const contactPin=(id,t)=>!!rules[id]?.at(t)?.pin
 
@@ -141,6 +141,9 @@ export const contactPin=(id,t)=>!!rules[id]?.at(t)?.pin
 // Longitude of Warrior at abandonment is disputed. Use a slower inferred
 // tow. Preserve the eyewitness sequence and the scale of the hulls.
 export const transfers=[
+ {a:'elbing',b:'s53',time:90540,end:91500,side:-1,azimuth:173,offset:13.17,ease:295,castOff:343,release:89,refs:['GE197','GE198','SG1']},
+ {a:'rostock',b:'v71',time:101160,end:101760,side:-1,azimuth:171,offset:13.28,ease:392,snap:158,castOff:304,refs:['GE200','SG1']},
+ {a:'rostock',b:'v73',time:101227,end:101684,side:1,azimuth:171,offset:13.28,ease:297,refs:['GE200','SG1']},
  {a:'marlborough',b:'fearless',time:96300,end:96480,side:-1,azimuth:340,offset:24.46,ease:162,refs:['SG1','D68','D243']},
  {a:'revenge',b:'fearless',time:97740,end:97800,side:-1,azimuth:340,offset:24.3,ease:119,refs:['D26','D68','D243']},
  {a:'lutzow',b:'g39',time:68280,end:68460,side:1,azimuth:250,offset:20.56,refs:['C','SG31','LZ']},
@@ -148,11 +151,15 @@ export const transfers=[
  // Crew transfer is documented by Scheer. Sides, exact times and order
  // are inferred. Keep rescue craft on opposite quarters, away from A turret.
  ...['g40','v45','g37','g38'].map((b,i)=>({
-   a:'lutzow',b,time:92700+i*22,end:93600-i*56,
-   side:i===0||i===2?1:-1,azimuth:262,offset:20.52,fore:i<2?43:-47,refs:['S','LZ']
+   a:'lutzow',b,time:91200+i*22,end:[92285,92350,92240,92228][i],ease:430,castOff:i===3?395:368,snap:155,release:i===2?99:74,
+   side:i===0||i===2?1:-1,azimuth:262,offset:20.52,fore:i<2?43:-47,refs:['S','LZ','GE197','SG1']
  }))
 ]
 export const assists=[
+ {a:'s54',b:'rostock',time:90900,end:100740,refs:['GE198','GE200','SG1']},
+ // H2062 identifies G37. Breaks and replacement times of the
+ // hawsers are unknown. Use an uninterrupted tow in this solution.
+ {a:'g37',b:'g40',time:100500,end:129600,refs:['GE199','GE200','GE209','SG1']},
  {a:'engadine',b:'warrior',time:72000,end:113850,along:114300,off:116100,side:1,refs:['C','D','A2']},
  {a:'marksman',b:'sparrowhawk',time:112800,end:117090,along:117510,off:118500,side:1,astern:true,refs:['D','A2']},
  {a:'defender',b:'onslow',time:69300,end:129600,refs:['C','D']}

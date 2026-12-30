@@ -53,7 +53,7 @@ const warwounded=curve([[1828,-6.43,-2.47],[1830,-7.04,-2.39],[1840,-9.23,-1.32]
 const hoodScreen=curve([[1640,-6.33,10.15],[1700,1,5.33],[1721,6.78,.8],[1737,4.24,-1.92],[1742,4.76,-2.47],[1752,6.6,-1.81],[1800,7.35,.12],[1840,8.33,6.23]])
 const reuter=curve([[1510,10,-41],[1600,5.02,-27.2],[1633,-.01,-18.4],[1642,.66,-21.1],[1652,-1.34,-21.35],[1710,-3.1,-17.67],[1745,-7.74,-9.54],[1815,-8.44,-2.87],[1855,-10.34,-9.66],[1920,-6.41,-11.53],[2000,-13.63,-20.18],[2100,-17.95,-32.64],[2150,-14.83,-43.63],[2205,-12.22,-46.33],[2223,-10.52,-50.22],[2235,-8.99,-51.44],[2300,-6.9,-56.8],[2400,1,-68.3]])
 // A ship disabled at sea continues to drift. Tows are separate routes, not a freeze of an entire group.
-const crippled=curve([[1833,2.45,-4.25],[1843,1.24,-5.71],[1855,-.55,-6.89],[1920,-3.44,-8.15],[1938,-3.94,-10.72],[2000,-4.67,-14.43],[2100,-4.85,-23.2],[2200,-4.5,-31.1],[2300,-3.95,-38],[2400,-3.42,-42.16],[2500,-3.25,-45.14],[2545,-3.94,-45.34],[2605,-4.077,-45.36]])
+const crippled=curve([[1833,2.45,-4.25],[1843,1.24,-5.71],[1855,-.55,-6.89],[1920,-3.44,-8.15],[1938,-3.94,-10.72],[2000,-4.67,-14.43],[2100,-4.85,-23.2],[2200,-4.5,-31.1],[2300,-3.95,-38],[2400,-3.42,-43.37],[2410,-3.33,-44.34],[2424,-3.19,-44.81],[2440,-3.25,-45.14],[2525,-3.94,-45.34],[2545,-4.077,-45.36]])
 // Reconstruct two transfers from C and German signals 1860,1898–1900,1933–1938.
 // A short stop out of the column. The exact positions are not attested.
 const transfer=curve([[2110,-16,-30],[2129,-16.07,-34.8],[2144,-14.41,-38.58],[2151,-13.65,-40.21],[2155,-13.57,-40.36],[2158,-13.56,-40.38],[2201,-13.35,-40.81],[2212,-11.8,-44.25],[2230,-9.33,-48.67],[2248,-6.62,-52.24]])
@@ -61,15 +61,15 @@ const helmMoltke=t=>insert(t,hipper(t-2.094),transfer(t),2124,2143,2220,2300)
 const chase=curve([[1600,-9.42,-7.6],[1610,-6.35,-11.23],[1616,-4.48,-12.62],[1620,-3.79,-13.71],[1624,-2.8,-14.24],[1627,-2.57,-15.11],[1630,-2.03,-15.75],[1633,-1.01,-15.84],[1636,-.98,-16.76],[1639,-1.04,-17.97],[1645,-2.48,-18.65],[1657,-5.5,-16.65],[1712,-8,-10.38],[1742,-11.46,1.7]])
 function lastEscort(t,id) {
   const west=id==='v45'||id==='g40',north=id==='g37'||id==='g40'
-  const x=west?-.212:.235,y=north?.217:-.209
+  const x=west?-.212:id==='g37'?.09:.235,y=north?(id==='g37'?.317:.217):-.209
   const pull=add(crippled(t),x,y)
   if(id==='g38'){
     const fire=launch(t)
-    return patch(t,pull,fire,2558,2603)
+    return patch(t,pull,fire,2538,2543)
   }
   return pull
 }
-const launch=curve([[2558,-3.79,-45.59],[2601,-3.73,-45.69],[2603,-3.91,-45.76],[2605,-4.17,-45.8],[2607,-4.47,-45.86],[2616,-6.97,-47.29],[2626,-7.22,-50.48]])
+const launch=curve([[2538,-3.79,-45.59],[2541,-3.73,-45.69],[2543,-3.91,-45.76],[2545,-4.17,-45.8],[2547,-4.47,-45.86],[2550,-4.34,-46.69],[2556,-2.81,-49.18]])
 const petard=curve([[1612,-6.14,-12.41],[1618,-4.38,-13.77],[1625,-4.31,-15.8],[1627,-4.08,-16.11],[1630,-3.12,-16.55],[1638,-3.25,-18.34],[1644,-3.65,-17.52],[1648,-2.9,-16.59],[1651,-2.21,-16.1],[1656,-2.82,-15.53],[1705,-5.25,-15.09],[1720,-8,-13.66],[1742,-12.61,-4.19]])
 // Brooks, pp. 44–45. Seydlitz's evasive helm and the intercept are fitted
 // to the reported starboard bow strike. Individual helm angles are unknown.
@@ -112,7 +112,11 @@ import {nightSearch}from './night-search.mjs'
 const missions=nightSearch({add,curve,insert,patch,minute,smoothAt,night})
 import {cruiserScreen}from './van.mjs'
 const van=cruiserScreen({curve,add,grand,cromarty,minute,patch,port})
-const getBase=(s,t)=>missions(s,t,van(s,t,regularStation(s,t)))
+import {rescueRoutes}from './rescue.mjs'
+import {escapeRoutes}from './escape.mjs'
+const escape=escapeRoutes({curve,add,patch,minute,smoothAt})
+const rescue=rescueRoutes({curve,add,patch,minute,smoothAt})
+const getBase=(s,t)=>rescue(s,t,escape(s,t,missions(s,t,van(s,t,regularStation(s,t)))))
 const regularStation=(s,t)=>{
  const {unit,order:o,id}=s
  const [a,b]=fleetOffset(o)
@@ -318,7 +322,7 @@ const regularStation=(s,t)=>{
        return patch(t,come,add(helmMoltke(t),.038+.43*f,.022+.25*f),1902,1952)
    }
    p=patch(t,p,add(crippled(t),a*.87,b*1.5+(o%2?.54:-.52)),1845,1933)
-   if(id!=='s32')p=patch(t,p,lastEscort(t,id),2450,2534)
+   if(id!=='s32')p=patch(t,p,lastEscort(t,id),2431,2508)
    return patch(t,p,add(night(t-93-o),a,b),2606,3050)
  }
  case 'T2':{
@@ -338,7 +342,7 @@ const regularStation=(s,t)=>{
    p=add(hipper(k+1.66),1.51+a,-1.92+b)
    if(id==='v45'||id==='g37'){
      p=patch(t,p,add(crippled(t),id==='v45'?.29:.55,id==='v45'?-.32:.67),1835,1902)
-     p=patch(t,p,lastEscort(t,id),2450,2534)
+     p=patch(t,p,lastEscort(t,id),2431,2508)
      return patch(t,p,add(night(t-93-o),a,b),2606,3050)
    }
    if(o>=4)return insert(t,p,add(crippled(t),.95+(o-5)*.31,.61-(o-5)*.31),1848,1903,1941,2013)
@@ -374,7 +378,7 @@ function origin(s){
  return port(s)
 }
 export function createPaths(db){
- const portsUsed={},drift=['wiesbaden','rostock','nestor','nomad','shark','v27','v48','tipperary']
+ const portsUsed={},drift=['wiesbaden','nestor','nomad','shark','v27','v48','tipperary']
  return db.ships.map((s,serial)=>{
   const key=s.id==="regensburg"?"jadeFirst":origin(s)
   const [x,y,width,dep,off]=ports[key]||[0,0,1,0,0],i=portsUsed[key]??0
@@ -405,7 +409,7 @@ export function createPaths(db){
        p=jadeLane(p,t)
     }
     if(t>dying-.55)p=blend(p,originAt,smooth(dying-.55,dying+.06,t))
-    if(s.fleet==='DE'&&s.unit!=='T2'&&!sink&&t>minute(3230)){
+    if(s.fleet==='DE'&&s.unit!=='T2'&&!escape.late.has(s.id)&&!rescue.late.includes(s.id)&&!sink&&t>minute(3230)){
       const j=serial%99
       const home=[72.51+(j%10-4.5)*.24,-185.14+(Math.floor(j/10)-4)*.255]
       p=patch(t,p,home,3300,3555)
