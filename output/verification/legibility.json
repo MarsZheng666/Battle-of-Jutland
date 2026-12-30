@@ -1,0 +1,823 @@
+{
+  "base": "http://127.0.0.1:1935/",
+  "date": "2026-12-30T13:04:19.463Z",
+  "errors": [],
+  "issues": [],
+  "reads": [
+    {
+      "size": "1920x1080",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "1920x1080",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 44
+    },
+    {
+      "size": "1920x1080",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 48
+    },
+    {
+      "size": "1920x1080",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "1920x1080",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "1920x1080",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 12
+    },
+    {
+      "size": "1920x1080",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "19:13 — 19:55",
+      "labels": 88
+    },
+    {
+      "size": "1366x768",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "1366x768",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 34
+    },
+    {
+      "size": "1366x768",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 35
+    },
+    {
+      "size": "1366x768",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "1366x768",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "1366x768",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 12
+    },
+    {
+      "size": "1366x768",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 14:00 15:00 16:00 17:00 18:00 19:00 20:00 22:00 6.01 02:00 12:00",
+      "scroll": 0,
+      "interval": "19:13 — 19:55",
+      "labels": 47
+    },
+    {
+      "size": "1024x600",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 19:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "1024x600",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 19:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 24
+    },
+    {
+      "size": "1024x600",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 19:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 24
+    },
+    {
+      "size": "1024x600",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 19:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "1024x600",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 19:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "1024x600",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 19:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 7
+    },
+    {
+      "size": "1024x600",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 19:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:13 — 19:55",
+      "labels": 28
+    },
+    {
+      "size": "820x1180",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "820x1180",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 34
+    },
+    {
+      "size": "820x1180",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 38
+    },
+    {
+      "size": "820x1180",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "820x1180",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "820x1180",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 12
+    },
+    {
+      "size": "820x1180",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:13 — 19:55",
+      "labels": 60
+    },
+    {
+      "size": "768x1024",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "768x1024",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 30
+    },
+    {
+      "size": "768x1024",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 30
+    },
+    {
+      "size": "768x1024",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "768x1024",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "768x1024",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 12
+    },
+    {
+      "size": "768x1024",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:13 — 19:55",
+      "labels": 49
+    },
+    {
+      "size": "667x375",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "667x375",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 12
+    },
+    {
+      "size": "667x375",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 14
+    },
+    {
+      "size": "667x375",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "667x375",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "667x375",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 5
+    },
+    {
+      "size": "667x375",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:13 — 19:55",
+      "labels": 15
+    },
+    {
+      "size": "568x320",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "568x320",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 8
+    },
+    {
+      "size": "568x320",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 5
+    },
+    {
+      "size": "568x320",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "568x320",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "568x320",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 2
+    },
+    {
+      "size": "568x320",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 10,
+      "interval": "19:13 — 19:55",
+      "labels": 4
+    },
+    {
+      "size": "512x320",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "512x320",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 8
+    },
+    {
+      "size": "512x320",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 3
+    },
+    {
+      "size": "512x320",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 10,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "512x320",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "512x320",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 2
+    },
+    {
+      "size": "512x320",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 10,
+      "interval": "19:13 — 19:55",
+      "labels": 2
+    },
+    {
+      "size": "430x932",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "430x932",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 16
+    },
+    {
+      "size": "430x932",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 17
+    },
+    {
+      "size": "430x932",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "430x932",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "430x932",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 10
+    },
+    {
+      "size": "430x932",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:13 — 19:55",
+      "labels": 28
+    },
+    {
+      "size": "390x844",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "390x844",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 15
+    },
+    {
+      "size": "390x844",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 14
+    },
+    {
+      "size": "390x844",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "390x844",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "390x844",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 9
+    },
+    {
+      "size": "390x844",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:13 — 19:55",
+      "labels": 21
+    },
+    {
+      "size": "375x667",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "375x667",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 10
+    },
+    {
+      "size": "375x667",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 8
+    },
+    {
+      "size": "375x667",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "375x667",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "375x667",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 8
+    },
+    {
+      "size": "375x667",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 15:00 16:00 18:00 20:00 6.01 12:00",
+      "scroll": 0,
+      "interval": "19:13 — 19:55",
+      "labels": 8
+    },
+    {
+      "size": "320x568",
+      "name": "opening",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 0
+    },
+    {
+      "size": "320x568",
+      "name": "tactical",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "15:48 — 16:02",
+      "labels": 7
+    },
+    {
+      "size": "320x568",
+      "name": "command",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "16:47 GMT",
+      "labels": 2
+    },
+    {
+      "size": "320x568",
+      "name": "text",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "320x568",
+      "name": "sub",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 0
+    },
+    {
+      "size": "320x568",
+      "name": "mapSub",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "19:00 — 次日 14:20",
+      "labels": 4
+    },
+    {
+      "size": "320x568",
+      "name": "battle",
+      "issues": [],
+      "ticks": "5.30 16:00 18:00 20:00 12:00",
+      "scroll": 0,
+      "interval": "19:13 — 19:55",
+      "labels": 1
+    }
+  ],
+  "actions": {
+    "home": [
+      56884.245,
+      false,
+      "director",
+      "guide",
+      4,
+      "5 月 31 日 15:48:04 GMT，第一轮重炮齐射"
+    ],
+    "fromStart": [
+      -22707.337704779424,
+      true,
+      "director",
+      "guide",
+      0,
+      "5 月 30 日 17:41:32 GMT，封锁线两端"
+    ],
+    "film": [
+      59165,
+      false,
+      "director",
+      "guide",
+      5,
+      "5 月 31 日 16:26:05 GMT，玛丽女王号爆炸"
+    ],
+    "command": [
+      59165,
+      false,
+      "command",
+      "guide",
+      5,
+      "5 月 31 日 16:26:05 GMT"
+    ],
+    "again": [
+      59165,
+      false,
+      "director",
+      "guide",
+      5,
+      "5 月 31 日 16:26:05 GMT，玛丽女王号爆炸"
+    ],
+    "follow": [
+      56913,
+      false,
+      "follow",
+      "guide",
+      4,
+      "5 月 31 日 15:48:33 GMT，第一轮重炮齐射"
+    ],
+    "afterLoss": [
+      71700,
+      false,
+      "director",
+      "guide",
+      12,
+      "5 月 31 日 19:55:00 GMT，向西寻找舍尔"
+    ]
+  },
+  "version": "159.0.8154.113"
+}

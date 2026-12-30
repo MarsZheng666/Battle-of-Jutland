@@ -1,3 +1,5 @@
+// The ends of Invincible stayed above the surface beyond its loss.
+export const stillVisible=(ship,t)=>!ship.loss||ship.loss.style==='adrift'||t<ship.lossAt+(ship.loss.style==='split'?3400:ship.loss.duration)
 import {clamp,lastWhere,smooth}from './geo.mjs'
 import {emitsHeat,secondBlast}from './destruction.mjs'
 export function damageState(s,t,q={}){
@@ -88,7 +90,7 @@ export function damageState(s,t,q={}){
        q.split=a*(.81+.57*a)
        q.sink=a*49+decay*80
        q.gap=a*(7+u*6);q.list=-.052-v*.14
-       q.lost=age>loss.duration;q.visible=age<3400
+       q.lost=age>loss.duration;q.visible=stillVisible(s,t)
        break
     }
     case 'double':

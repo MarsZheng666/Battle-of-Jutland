@@ -82,7 +82,22 @@ export class Timeline{
    }
    el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up)
    el.addEventListener('pointerleave',()=>{if(!this.drag)this.tip.classList.remove('on')})
-   this.handled=-1
+   this.handled=null
+   // A change of locale, font, speed or dock width changes the actual space.
+   this.ticks=[...$('notches').querySelectorAll('.tick')]
+   this.resizeTicks=new ResizeObserver(()=>this.spaceLabels())
+   for(const element of [el,...this.ticks])this.resizeTicks.observe(element)
+   this.spaceLabels()
+ }
+ spaceLabels(){
+   const rects=this.ticks.map(node=>node.getBoundingClientRect())
+   const kept=[]
+   for(const i of [0,11,9,3,5,7,1,8,10,4,6,2]){
+      const b=rects[i]
+      const visible=kept.every(a=>b.right+9<a.left||b.left>a.right+9)
+      if(visible)kept.push(b)
+      this.ticks[i].style.visibility=visible?'visible':'hidden'
+   }
  }
  point(e,dropped=false){
    const r=this.rail.getBoundingClientRect(),x=clamp(e.clientX-r.left,0,r.width)
@@ -105,8 +120,9 @@ export class Timeline{
     const current=timeToX(t)
     $('railFill').style.width=current+'%'
     $('scrubber').style.left=current+'%'
-    if(Math.floor(t)!==this.handled){
-      this.handled=Math.floor(t)
+    const key=Math.floor(t)*2+Number(!!this.app.command)
+    if(key!==this.handled){
+      this.handled=key
       this.rail.setAttribute('aria-valuenow',Math.floor(t))
       this.rail.setAttribute('aria-valuetext',days(t)+' '+gmt(t)+' GMT'+(this.app.command?'':'，'+e.title))
       $('hour').textContent=gmt(t)

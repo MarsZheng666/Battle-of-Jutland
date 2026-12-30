@@ -28,8 +28,8 @@ const ink=(g,s,x,y,col,outline=3.5)=>{
  if(outline){g.lineWidth=outline;g.strokeStyle='#091a23dc';g.strokeText(s,x,y);g.lineWidth=1}
  g.fillStyle=col;g.fillText(s,x,y)
 }
-const scaleSize=z=>{
- let n=115/z/1000,base=10**Math.floor(Math.log10(n))
+const scaleSize=(z,length=115)=>{
+ let n=length/z/1000,base=10**Math.floor(Math.log10(n))
  return base*(n/base<1.55?1:n/base<3.5?2:n/base<7.5?5:10)
 }
 export function getCommand(sim,key){
@@ -183,11 +183,36 @@ export class Chart{
      ink(g,format(lon,true),mix(p.x,q.x,75/h)+6,84,'#9fb9c3a4',0)
    }
  }
- scale(g,clean){
-    const km=scaleSize(this.z),L=km*1000*this.z,x=clean?27:Math.max(22,this.w*.032)
-    const y=this.h-(clean?29:this.h<660?145:195)
+ placeScale(g,bounds){
+    const edge=Math.max(17,this.w*.032),bottom=Math.round((bounds?.lowerBound??this.h)-17)
+    const min=(bounds?.header??0)+32
+    const blocks=this.typography
+    g.font=mapFont(11,true)
+    const narrow=this.w<580||this.h<450
+    for(const size of narrow?[75,48]:[115,76,46]){
+      const km=scaleSize(this.z,size),L=km*1000*this.z
+      const text=(km<1?Math.round(km*1000)+' m':Number(km.toPrecision(4))+' km')+(size>=75?'  /  '+(km/1.852).toPrecision(2)+' nmi':'')
+      const w=Math.ceil(Math.max(g.measureText(text).width,L))
+      const fits=(x,y)=>!blocks.some(r=>r.l<x+w+4&&r.r>x-4&&r.t<y+8&&r.b>y-24)
+      const options=[bottom]
+      if(bounds){
+        const dock=blocks.find(r=>r.id==='transport')
+        for(let y=(dock?.t??this.h)-13;y>=min;y-=19)if(Math.abs(y-bottom)>6)options.push(y)
+      }
+      for(const y of options){
+        if(y<min)continue
+        for(let x=edge;x<=this.w-w-12;x+=22)if(fits(x,y)){
+           const box={l:x-5,r:x+w+5,t:y-25,b:y+9,id:'distance'}
+           blocks.push(box)
+           return {text,x,y,L,box}
+        }
+      }
+    }
+    return null
+ }
+ scale(g,{text,L,x,y}){
     g.font=mapFont(11,true);g.textAlign='left'
-    ink(g,(km<1?Math.round(km*1000)+' m':km+' km')+'  /  '+(km/1.852).toPrecision(2)+' nmi',x,y-8,'#d0d8d8')
+    ink(g,text,x,y-8,'#d0d8d8')
     for(let j=0;j<4;j++){
        g.fillStyle=j%2?'#10212a':'#aebec4';g.fillRect(x+j*L/4,y,L/4,3)
     }
@@ -387,7 +412,7 @@ export class Chart{
     }
  }
 
- draw({layers,focus,mode,hover,sea=null,command=null,clean=false,readout=false}){
+ draw({layers,focus,mode,hover,sea=null,command=null,clean=false,bounds=null}){
    const {w,h,g,sim,ratio:r}=this,t=sim.time
    g.setTransform(r,0,0,r,0,0);g.lineWidth=1;g.lineJoin='round'
    this.clear()
@@ -414,13 +439,8 @@ export class Chart{
    const target=focus.state.target
    if(!side&&target&&keep.includes(target)){keep.splice(keep.indexOf(target),1);keep.unshift(target)}
    if(keep.includes(focus)){keep.splice(keep.indexOf(focus),1);keep.unshift(focus)}
-   if(!clean){
-      const bot=h-(h<670?81:104)
-      this.typography.push({l:0,t:bot,r:w,b:h})
-      if(readout)this.typography.push({l:0,t:0,r:Math.min(475,w*.36)+25,b:Math.min(380,h*.5)})
-      if(layers.rose)this.typography.push({l:w-190,t:64,r:w,b:302})
-      this.typography.push({l:w-483,t:bot-82,r:w,b:bot})
-   }
+   if(bounds&&!clean)this.typography.push(...bounds.blocks)
+   this.ruler=layers.rose&&!sea?this.placeScale(g,bounds):null
    for(const s of keep){
       const p=s.state
       this.points.set(s.id,this.screen(p.x,p.z,sea?(s.air?p.heave:0)+s.plan.top+Math.min(13,s.plan.h*.08):0))
@@ -443,7 +463,7 @@ export class Chart{
       if(coarse&&s!==focus&&s.id!==hover&&!s.flag)continue
       this.label(g,s,focus,hover)
    }
-   if(layers.rose&&!sea)this.scale(g,clean)
+   if(this.ruler)this.scale(g,this.ruler)
  }
  pilotNote(g,p,str,col){
    if(!p.visible)return

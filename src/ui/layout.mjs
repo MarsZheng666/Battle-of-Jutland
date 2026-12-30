@@ -1,7 +1,8 @@
+import {captionSlices,subtitlePage}from './captions.mjs'
 import {annotated}from './mentions.mjs'
 import {$,ic,flag,idButton,iButton,profile,makeRose,chapterNo,dir,esc}from './shared.mjs'
 import {transport,speeds,rateName}from './timeline.mjs'
-import {viewOptions}from '../../data/storyboard.mjs'
+import {opening,viewOptions}from '../../data/storyboard.mjs'
 import {commanders,orders}from '../../data/commands.mjs'
 import {layerTypes}from './chart.mjs'
 import {days,dateString,gmt,positionText,compass,clamp,pad,lastWhere}from '../sim/geo.mjs'
@@ -21,22 +22,26 @@ export function shell(){
  ${iButton('fullscreen','Maximize','全屏（F）')}
  </div>
  </header>
+ <div id="briefing">
  <aside id="narrative" aria-label="逐时解说">
    <div class="kicker"><i></i><span id="number"></span><em></em><span id="interval"></span></div>
    <h1 id="headline"></h1>
    <p id="copy"></p>
-   <button data-act="notes" id="notes">${ic('ScrollText',16)}<span>事件详解</span>${ic('ChevronRight',14)}</button>
+   <div class="storyLinks"><button data-act="notes" id="notes">${ic('ScrollText',16)}<span>事件详解</span>${ic('ChevronRight',14)}</button>
+   <button data-act="begin" id="prologue" hidden title="按导览速度从序章播放全战役">${ic('CirclePlay',17)}从序章观看</button></div>
  </aside>
+ <div id="orders"></div>
+ </div>
  <div id="instrument">
     <div id="rose">${makeRose()}<div id="azimuth"></div></div>
     <div id="meteo"></div>
  </div>
- <div id="subtitle" role="note" aria-label="中文字幕"></div>
+ <button id="subtitle" data-act="notes" title="查看完整解说" aria-label="中文字幕"></button>
  <div id="chartTools" hidden>
     <div class="cart"><span class="uk">英</span><span class="de">德</span><span class="sel">焦点</span></div>
     <div class="strip">${iButton('zoomIn','Plus','放大海图', '',18)}${iButton('zoomOut','Minus','缩小海图','',18)}${iButton('recenter','LocateFixed','重置海图，跟随焦点','',18)}</div>
  </div>
- <div id="commandBar"></div><div id="orders"></div>
+ <div id="commandBar"></div>
  <div id="coordinates"></div>
  <div id="statusRow">
    <button id="subject" title="打开舰艇详情（I）" data-act="subject"></button>
@@ -81,6 +86,7 @@ export function controls(app){
  document.body.classList.toggle('pure',app.clean)
  document.body.classList.toggle('brief',app.commentary!=='panel'&&mode!=='command')
  $('rose').hidden=!app.layers.rose
+ $('prologue').hidden=app.running||app.t!==opening||mode!=='director'||!!app.director.handle
  $('meteo').hidden=!app.layers.wind
  $('fps').hidden=!app.stats
  $('sea').hidden=app.mapping
@@ -101,17 +107,35 @@ export function information(app,subject,shot){
    app.lastChapter=cid
    const goal=sim.db.chapters[c.id+1]
    const label=command?command.role:chapterNo(c.id)
+   const dayChange=goal&&days(goal.time)!==days(c.time)?'次日 ':''
    $('number').textContent=label
-   $('interval').textContent=command?gmt(command.latest.t,false)+' GMT':gmt(c.time,false)+(goal?' — '+gmt(goal.time,false):' GMT')
+   $('interval').textContent=command?gmt(command.latest.t,false)+' GMT':gmt(c.time,false)+(goal?' — '+dayChange+gmt(goal.time,false):' GMT')
    const name=command?command.name:c.title
    $('headline').innerHTML=annotated(sim,name,false)
    $('headline').classList.toggle('long',name.length>6)
    $('copy').innerHTML=annotated(sim,command?command.latest.content:e.detail,!command)
    $('notes').querySelector('span').textContent=command?'情报记录':e.chapter===15?'战役总结':'事件详解'
-   $('subtitle').innerHTML=commentary==='subtitle'&&!command?annotated(sim,e.detail,false):''
+   app.pageId=null
+   $('subtitle').textContent=''
    $('narrative').hidden=commentary!=='panel'&&!command
    $('subtitle').hidden=commentary!=='subtitle'||!!command
    app.audio.setScript(command?command.latest.content:e.detail)
+ }
+ if(commentary==='subtitle'&&!command){
+   const limit=innerWidth<=512?clamp(Math.floor((innerWidth-105)/14)*2-1,24,46):innerWidth<761?52:Infinity
+   if(!app.pageId||app.pageId.limit!==limit){
+     app.pageId={limit,i:-1,parts:captionSlices(e.detail,limit)}
+   }
+   const now=app.director.tour.fromTime(t),a=app.director.tour.fromTime(e.time)
+   const b=app.director.tour.fromTime(sim.db.chron[e.id+1]?.time??sim.db.end)
+   const {parts}=app.pageId
+   const pos=app.audio.utterance&&app.audio.spokenAt!=null?app.audio.spokenAt:clamp((now-a)/Math.max(1,b-a))*e.detail.length
+   const i=subtitlePage(parts,e.detail.length,pos)
+   if(i!==app.pageId.i){
+      app.pageId.i=i
+      $('subtitle').innerHTML='<span>'+annotated(sim,parts[i],false)+'</span>'+(parts.length>1?'<small>'+(i+1)+' / '+parts.length+'</small>':'')
+      $('subtitle').setAttribute('aria-label',parts[i]+' · 打开完整解说')
+   }
  }
  if(subject.id!==app.lastSubject){
    app.lastSubject=subject.id;app.position=null

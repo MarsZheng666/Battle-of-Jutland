@@ -2,6 +2,7 @@ import './ui/exhibit.css'
 import './ui/transport.css'
 import './ui/archive.css'
 import './ui/adapt.css'
+import {stillVisible}from './sim/damage.mjs'
 import {Campaign,titleOf,roles}from './sim/campaign.mjs'
 import {Director,mapModes}from './sim/director.mjs'
 import {NorthSea}from './scene/renderer.mjs'
@@ -9,6 +10,7 @@ import {loadTextures}from './scene/atmosphere.mjs'
 import {Chart,defaultLayers,getCommand}from './ui/chart.mjs'
 import {Sound}from './audio/sound.mjs'
 import {shell,controls,information,menus,popPosition}from './ui/layout.mjs'
+import {DisplayBounds}from './ui/bounds.mjs'
 import {Timeline,speeds}from './ui/timeline.mjs'
 import {Archive}from './ui/archive.mjs'
 import {$,ic,esc,dir,idButton}from './ui/shared.mjs'
@@ -43,6 +45,7 @@ class Exhibition{
     this.db=db
     this.t=opening;this.speed='guide';this.running=false;this.slow=false
     this.timeline=new Timeline(this)
+    this.bounds=new DisplayBounds(()=>this.refresh(false))
     this.archive=new Archive(this)
     this.commander='jellicoe'
     this.layers={...defaultLayers(),...pref.layers}
@@ -166,7 +169,7 @@ class Exhibition{
        this.director.set('follow',id)
        this.sim.seek(this.t,id);this.director.frame(this.t,this.director.cue(this.t))
     }
-    if(key!=='director'&&!mapModes.has(key)&&this.t>=this.sim.byId[id].lossAt+(this.sim.byId[id].loss?.duration??0)){
+    if(key!=='director'&&!mapModes.has(key)&&!stillVisible(this.sim.byId[id],this.t)){
        this.seek(this.sim.byId[id].lossAt-20)
        this.notify('已定位到该舰损失前 20 秒。')
     }
@@ -539,7 +542,14 @@ class Exhibition{
     }else this.t=t
  }
  draw(){
-    const sim=this.sim,d=this.director,t=this.t,mode=d.mode
+    const sim=this.sim,d=this.director,t=this.t
+    const followed=sim.byId[d.focus]
+    if(followed&&this.sea&&!mapModes.has(d.mode)&&d.mode!=='director'&&d.mode!=='free'&&!stillVisible(followed,t)){
+       d.set('director',sim.event(t).ship)
+       this.cut=true;this.controlDirty=true
+       if(!this.clean)this.notify(titleOf(followed)+'已沉没，已恢复导演视角。')
+    }
+    const mode=d.mode
     const cue=d.pinned(d.cue(t),t),aut=mode==='director'
     const cmd=mode==='command'
     if(cmd){
@@ -572,16 +582,19 @@ class Exhibition{
     }
     this.cut=false
     const shot=d.frame(t,cue,this.clean)
+    const reset=this.controlDirty||this.lastChapter==null||sim.now!==this.previousEvent||this.focus.id!==this.lastSubject
     if(this.controlDirty){controls(this);this.controlDirty=false}
+    this.previousEvent=sim.now
     if(!map)this.sea.draw(sim,shot)
+    information(this,this.focus,shot)
+    const bounds=this.bounds.measure(reset,this.clean)
     if(map||this.enhanced&&!this.clean){
        const layer=map&&this.clean?{name:true,track:true,aim:this.layers.aim,shell:this.layers.shell,fish:this.layers.fish,rose:true}:this.layers
        $('chart').hidden=false
        this.chart.draw({mode,focus:this.focus,layers:layer,hover:this.hover,sea:map?null:this.sea,
-          command:this.command,clean:this.clean,readout:this.commentary==='panel'||cmd})
+          command:this.command,clean:this.clean,bounds})
     }else $('chart').hidden=true
     this.timeline.update(t,sim.now,sim.weather)
-    information(this,this.focus,shot)
     if(this.captions){
        const mark=cmd?this.command.latest:sim.now
        $('interval').textContent=gmt(mark.time??mark.t,false)+' GMT'

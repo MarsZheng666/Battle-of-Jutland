@@ -8,7 +8,7 @@
  .vesselRow{height:84px}.filters,select,.paper .sheetTop small,.subnav button,.paper section small{font-size:16px}
  #statusRow .glass,#layers{height:54px}#layers{width:56px}.actions{gap:17px}
  #subject .outline{width:180px}.ensign{width:35px}
- #number{font-size:19px}#interval,#meteo,#notes,.utc,#azimuth{font-size:16px}
+ #number{font-size:19px}#interval,#meteo,#notes,#prologue,.utc,#azimuth{font-size:16px}
  .playback{gap:17px}.playback .ib{width:31px}.playback #play{width:70px}
  .toc,#speed{font-size:17px}#speed{height:43px}
  #transport{gap:42px}
@@ -16,7 +16,7 @@
 @media(max-width:1320px){
  #transport{gap:19px}.railBox{margin-left:4px}
  .instant{min-width:108px}.playback{gap:4px}#speed{min-width:62px}
- #narrative{width:307px}.wordmark{gap:9px}
+ #briefing{width:307px}.wordmark{gap:9px}
  #chartTools{bottom:calc(var(--dock) + 94px)}
  .topTools{gap:4px}
  #copy{letter-spacing:.04em;line-height:1.86}
@@ -36,12 +36,11 @@
  .railBox{margin-right:12px}#speed{min-width:46px;padding:0 6px}
  .utc{letter-spacing:.016em}.instant{min-width:104px}
  #hour{font-size:21px}
- #notches .tick2,#notches .tick8,#notches .tick10{visibility:hidden}
  #subject{gap:8px}#subject em{font-size:11px}
  #subject .outline{width:79px}.actions{gap:8px}
  .glass,#layers{height:40px}
  #scale button,#mapModes button{padding:0 12px;font-size:12px}
- #narrative{width:274px}
+ #briefing{width:274px}
  #headline{font-size:36px}
  #recover span{display:none}
  .paper{width:95vw;height:93dvh}
@@ -53,16 +52,15 @@
  :root{--header:65px;--dock:87px}
  .wordmark img{height:40px}
  .wordmark b{font-size:21px}
- #narrative{top:calc(var(--header) + 4.9vh);width:min(27vw,330px)}
+ #briefing{top:calc(var(--header) + 4.9vh);width:min(27vw,330px)}
  #headline{font-size:36px;margin:10px 0 12px}
  #headline.long{font-size:30px}
  #copy{font-size:13.5px;line-height:1.77}
- #notes{margin-top:10px;font-size:12px}
+ #notes,#prologue{margin-top:10px;font-size:12px}
  #subject .outline{max-height:38px}
  #statusRow{bottom:calc(var(--dock) + 22px)}
  #rose svg{width:95px}#instrument{gap:5px}
  #coordinates{top:calc(var(--header) + 185px)}
- #orders{top:calc(var(--header) + 40vh)}
  #chartTools{bottom:calc(var(--dock) + 94px)}
  #popup .selectRow{padding:9px 10px}
  .sheetTop{padding:13px 23px}
@@ -76,7 +74,7 @@
  :root{--header:66px;--side:19px;--gutter:24px;--dock:99px}
  .wordmark img{height:37px}.wordmark b{font-size:18px}.wordmark small{font-size:8px}
  nav{gap:17px}nav .icon{display:none}nav button{font-size:13px}
- #narrative{width:255px}
+ #briefing{width:255px}
  #subject .outline,#subject>.spine{display:none}
  #subject b{font-size:15px;gap:6px}#subject em{display:none}
  #subject .designation>span{font-size:11px}
@@ -96,7 +94,7 @@
  .sailNums .fix{font-size:11px}
  .rightText{padding:19px}
  #commandBar{left:51%;top:calc(var(--header) + 14px)}
- .command #narrative{top:calc(var(--header) + 85px)}
+ .command #briefing{top:calc(var(--header) + 85px)}
  #commandBar button{padding:0 11px;font-size:13px}
 }
 @media(max-width:760px){
@@ -110,13 +108,13 @@
  nav button{padding:0 3px}
  nav button.active:after{right:0;left:0}
  .topTools{gap:0}.topTools .ib{width:29px}.topTools .v,#fullscreen{display:none}
- #narrative{top:calc(var(--header) + 28px);width:min(66vw,323px)}
+ #briefing{top:calc(var(--header) + 28px);width:min(66vw,323px)}
  .kicker{font-size:12px;gap:10px}
  #interval{font-size:10px}
  #headline{font-size:31px;margin:8px 0 12px}
  #headline.long{font-size:26px}
  #copy{font-size:13px;line-height:1.74}
- #notes{margin-top:7px;font-size:12px}
+ #notes,#prologue{margin-top:7px;font-size:12px}
  #rose svg{width:72px}#azimuth{font-size:10px}
  #instrument{top:calc(var(--header) + 27px);gap:4px;right:12px}
  #meteo,#coordinates{display:none!important}
@@ -139,7 +137,6 @@
  #notches .twilight{bottom:calc(56% + 6px)}
  #notches .twilight svg{width:11px;height:11px}
  #notches .tick{font-size:9px}
- #notches .tick1,#notches .tick4,#notches .tick6{visibility:hidden}
  .instant{grid-area:2/1;min-width:81px;gap:4px}
  .playback{grid-area:2/2;justify-self:center;gap:7px}
  .playback #play{width:42px}.playback .ib{width:24px}
@@ -155,7 +152,7 @@
  .cart{font-size:10px;gap:8px}
  .cart span{gap:4px}
  .strip{width:32px;background:#0a1e2ee9}.strip .ib{width:30px;height:32px}
- .command #narrative{top:calc(var(--header) + 66px)}
+ .command #briefing{top:calc(var(--header) + 66px)}
  #commandBar{height:35px;white-space:nowrap}
  #orders{display:none}
  #message{bottom:calc(var(--dock) + 127px);max-width:89vw;width:max-content}
@@ -197,7 +194,7 @@
 }
 @media(max-width:475px){
  .wordmark img{display:none}nav{gap:10px}
- #narrative{top:calc(var(--header) + 21px)}
+ #briefing{top:calc(var(--header) + 21px)}
  #headline{font-size:28px;margin:7px 0}
  #headline.long{font-size:23px}
  .command #rose{display:none}
@@ -210,13 +207,13 @@
  #mapModes button,#scale button{padding:0 6px}
 }
 @media(max-width:386px){.wordmark small,#view>.icon:first-child,#subject .outline,#subject .spine{display:none}.playback{gap:1px}.topTools .ib{width:26px}nav{gap:6px}#transport{gap:0 7px}.actions{gap:4px}#view{font-size:11px;gap:1px;padding:0 6px}#hour{font-size:16px}}
-@media(max-height:590px) and (min-width:600px){
+@media(max-height:590px) and (min-width:512px){
  :root{--header:48px;--dock:63px;--gutter:19px;--side:17px}
  .wordmark img{height:31px}.wordmark b{font-size:16px}.wordmark small{font-size:7px;margin-top:2px}
  #headline,#headline.long{font-size:25px;margin:5px 0 0}
  #copy,#meteo,#azimuth,#coordinates,#orders{display:none}
- #notes{font-size:11px;margin-top:2px}
- #narrative{top:calc(var(--header) + 13px)}
+ #notes,#prologue{font-size:11px;margin-top:2px}
+ #briefing{top:calc(var(--header) + 13px)}
  #instrument{top:calc(var(--header) + 12px)}
  #rose svg{width:70px}
  #statusRow{bottom:calc(var(--dock) + 9px);gap:7px;flex-direction:row;align-items:center}
@@ -229,13 +226,13 @@
  .actions{width:auto}
  #popup{max-height:calc(100dvh - 55px)}
  .contents{max-height:calc(100dvh - 138px)}
- .command #narrative{top:calc(var(--header) + 63px)}
+ .command #briefing{top:calc(var(--header) + 63px)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 
 /* A narrow landscape phone has space along the bottom for a single row. */
-@media (min-width:600px) and (max-width:760px) and (max-height:590px) {
+@media (min-width:512px) and (max-width:760px) and (max-height:590px) {
  #transport {display:flex;align-items:center;gap:10px;padding:0 var(--side);height:var(--dock)}
  .railBox {min-width:0;flex:1;margin:0 6px 0 4px}
  .instant {min-width:85px}
@@ -247,16 +244,16 @@
 }
 @media(max-width:760px){
  .command #orders {display:none}
- body:not(.command) #orders:not([hidden]) {display:block;top:initial;bottom:calc(var(--dock) + 123px);width:auto;max-width:calc(100vw - 32px);padding:5px 9px;font-size:11px}
+ body:not(.command) #orders:not([hidden]) {display:grid;gap:4px;width:auto;max-width:100%;padding:6px 9px;font-size:11px}
 }
-@media(max-height:590px) and (min-width:600px){
- body:not(.command) #orders:not([hidden]) {bottom:calc(var(--dock) + 48px);left:var(--side);width:auto;max-width:50vw;font-size:10px;top:initial;display:block}
+@media(max-height:590px) and (min-width:512px){
+ body:not(.command) #orders:not([hidden]) {width:auto;max-width:100%;font-size:11px;margin-top:5px;padding:5px 8px;line-height:1.4;display:grid;gap:3px}
 }
 
 @media(max-width:375px){
  .motionKeys label i{display:none}
 }
-@media(max-height:590px) and (min-width:600px){
+@media(max-height:590px) and (min-width:512px){
  #popup.layers{max-height:calc(100dvh - 22px);width:min(604px,100vw - 26px);padding:12px 16px}
  .layers .gridCheck.infoKeys{grid-template-columns:repeat(4,1fr);column-gap:10px}
  .layers .gridCheck.motionKeys{grid-template-columns:1fr 1fr;margin:4px 0 2px;padding:0 0 5px}
@@ -264,3 +261,87 @@
  #popup.layers p{margin:5px 0;max-width:100%}
  #popup.layers h3{margin:0;padding-bottom:4px;font-size:16px}
 }
+
+/* The order follows the commentary in normal flow. Long entries scroll
+   within the column without covering the ship, subtitle or transport. */
+#briefing{max-height:calc(100dvh - var(--header) - var(--dock) - clamp(37px,6.6vh,103px) - 124px)}
+#briefing.scrollable{pointer-events:auto;overflow-y:auto;overscroll-behavior:contain;padding-right:6px}
+#briefing.scrollable #headline{margin-left:0;white-space:normal}
+#briefing:has(#narrative[hidden]) #orders{margin-top:0}
+#orders b{line-height:1.5}
+#narrative button{white-space:nowrap}
+@media(max-width:950px){
+ .command #briefing{max-height:calc(100dvh - var(--dock) - var(--header) - 198px)}
+ .storyLinks{gap:11px}
+ #prologue::before{margin-right:3px}
+}
+@media(max-width:760px){
+ #briefing,.command #briefing{max-height:calc(100dvh - var(--dock) - var(--header) - 190px)}
+ .command #briefing{max-height:calc(100dvh - var(--dock) - var(--header) - 210px)}
+ #orders{margin-top:7px}
+ #orders b{font-size:11px}
+ #prologue,#notes{gap:5px;letter-spacing:.04em}
+ #prologue::before{margin-right:6px}
+ #subject{max-width:100%}
+ #subject b{letter-spacing:.035em}
+ .brief #briefing{width:calc(100vw - 116px)}
+ .mapping #subtitle{left:calc(50% - 17px);max-width:calc(100vw - 84px);font-size:13px;padding:8px 11px}
+}
+@media(max-width:386px){
+ #subject em,.kicker>i{display:none}
+ #briefing{width:calc(100vw - 102px)}
+ #rose svg{width:60px}
+ #instrument{right:10px}
+ #orders{line-height:1.5}
+ .storyLinks{gap:10px}
+ .storyLinks button .icon:last-child{display:none}
+}
+@media(max-height:670px) and (max-width:760px){
+ #briefing{top:calc(var(--header) + 14px);max-height:calc(100dvh - var(--header) - var(--dock) - 145px)}
+ #copy{font-size:12px;line-height:1.52}
+ #headline,#headline.long{font-size:23px;margin:4px 0 6px}
+ #notes,#prologue{min-height:26px;margin-top:4px}
+ #orders{line-height:1.44}
+}
+@media(max-height:590px) and (min-width:512px){
+ #briefing{width:min(53vw,316px);max-height:calc(100dvh - var(--dock) - var(--header) - 76px)}
+ .command #briefing{top:calc(var(--header) + 55px);max-height:calc(100dvh - var(--dock) - var(--header) - 118px)}
+ #subtitle,.mapping #subtitle{left:50%;bottom:calc(var(--dock) + 58px);font-size:12px;line-height:1.45;max-width:calc(100vw - 120px);padding:5px 8px}
+ .cart{display:none}
+ #subject b{font-size:13px}
+ #subject{min-width:0}
+ #subject em,.actions #recover{display:none}
+ .actions{flex-shrink:0}
+ #commandBar{height:32px;top:calc(var(--header) + 10px)}
+ #commandBar button{padding:0 10px}
+ .brief #briefing{width:min(64vw,330px)}
+ #briefing #headline{font-size:21px}
+ #briefing .storyLinks{gap:12px}
+}
+@media(max-height:590px) and (min-width:512px) and (max-width:615px){
+ #view{font-size:11px;padding:0 6px;gap:4px}
+ #view>.icon:first-child,#subject>.icon{display:none}
+ #subject .designation b{font-size:12px;gap:4px;letter-spacing:0}
+ #scale button,#mapModes button{padding:0 6px}
+ .playback .ib{width:19px}
+ #transport{gap:6px}
+}
+@media(min-width:512px) and (max-height:365px){
+ .mapping #rose svg{width:40px}
+ .mapping #instrument{top:calc(var(--header) + 6px)}
+ .mapping #chartTools .strip .ib{height:29px}
+ .mapping #chartTools{bottom:calc(var(--dock) + 51px)}
+ #orders b{font-size:11px}
+}
+@media(max-width:386px) and (max-height:650px){
+ #briefing{width:calc(100vw - 96px)}
+ body:not(.command) #orders:not([hidden]){padding:5px 6px;letter-spacing:.016em}
+ #headline{margin:3px 0 5px}
+}
+@media(max-height:700px) and (min-width:951px){
+ #headline,#headline.long{font-size:29px}
+ #notes,#prologue{margin-top:5px}
+ #orders{font-size:12px;line-height:1.48;margin-top:7px;padding:7px 11px}
+ #orders b{font-size:12px}
+}
+
