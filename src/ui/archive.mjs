@@ -1,3 +1,4 @@
+import {silhouette}from '../../data/model-notes.mjs'
 import {ranks}from '../../data/colours.mjs'
 import {sourceKeys}from '../../data/outfit.mjs'
 import {$,ic,esc,idButton,flag,dir,outLink,profile,chapterNo}from './shared.mjs'
@@ -162,6 +163,9 @@ export class Archive{
  inspect(s){
    const [summary,refs,formation]=historyFor(s)
    const cd=s.spec,q=s.state,now=this.sim.time
+   const recognition=silhouette(s),ht=s.plan.high
+   const leaf=ht?Math.floor(ht.page/2)+3:0
+   const fieldNote=ht?`<p>英方识别资料估计，前烟囱口距设计水线约 ${ht.funnels[0].toFixed(1)} 米，下桅顶约 ${ht.lower.toFixed(1)} 米。全桅高度另据照片推演。</p>${outLink(this.db.sources.GN[2]+'#page='+leaf,'GN 识别册 · 印刷页 '+ht.page)}`:''
    const parts=s.hits?.map((n,i)=>n==null?'':(i?'中小口径':'大口径')+' '+n+' 发').filter(Boolean).join(' · ')
    const damage=s.damage.map(a=>jumpAt(a.time,a.desc,s,a,a.recover?'两处命中合为一轮是推演。复射时点不详，推演至 '+gmt(a.recover,false)+' 恢复。':'')).join('')
    const wins=s.windows.map(a=>{
@@ -177,6 +181,7 @@ export class Archive{
      <div class="standButtons">
        <small>${ic('Orbit',15)} 舰型复原</small>
        ${[['three','三维'],['side','侧视'],['top','俯视']].map(([id,label])=>idButton('stand',label,id,id==='three'?'active':'')).join('')}
+       <button type="button" data-act="gauge" aria-pressed="false" title="在侧视和俯视图标出比例尺和炮位">标尺</button>
      </div>
      <div id="modelView" aria-label="独立三维模型"></div>
      <div class="standInfo"><span>拖动旋转 · 滚轮缩放 · 右键平移 · 双击重置</span><span>${cd.length} m</span></div>
@@ -198,6 +203,8 @@ export class Archive{
      ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',cd.stacks+' 座'],['推进轴',s.plan.shafts+' 轴'],['甲板鱼雷管',s.plan.banks.map(b=>b.mult===1?'单管':'双联').join(' · ')||'未列或水下式']])}
      <small>尺度按舰级归纳，设计、常备与实载状态存在差异。原图不足的细部为艺术性复原。</small>
     </section>
+    ${recognition?`<section class="hullNotes"><h3>舰型辨识<small>1916 年 · 据图推演</small></h3>
+     <p>${esc(recognition)}</p>${fieldNote}<small>标尺在侧视和俯视图上显示主炮位置。数字按模型顺序标示，字母沿用英舰炮位名。馆藏照片可能摄于其他年份。</small></section>`:''}
     ${concealed?'':`<section><h3>${formation?'编队行动':'日德兰战历'}</h3><p>${summary}</p>
       ${formation?'<small>此段只说明所在编队的任务，不能据此认定该舰单独参战的时刻和战果。</small>':''}
       ${related}
@@ -223,14 +230,25 @@ export class Archive{
  }
  modelUnavailable(s){
     $('modelView').innerHTML=profile(s.plan)
-    for(const b of this.panel.querySelectorAll('[data-act="stand"]'))b.disabled=true
+    for(const b of this.panel.querySelectorAll('[data-act="stand"],[data-act="gauge"]'))b.disabled=true
     this.panel.querySelector('.standInfo span').textContent='WebGL 2 不可用，仅显示舰型识别轮廓。'
  }
  view(mode){
-   this.stand?.view(mode)
+   if(!this.stand?.actor)return
+   if(mode==='three')this.stand.annotated=false
+   if(this.stand.mode!==mode||!this.gaugeClick)this.stand.view(mode)
+   else this.stand.draw()
+   this.panel.querySelector('[data-act="gauge"]').setAttribute('aria-pressed',String(this.stand.annotated))
    for(const b of this.panel.querySelectorAll('[data-act="stand"]'))b.classList.toggle('active',b.dataset.key===mode)
  }
 
+ gauge(){
+   if(!this.stand?.actor)return
+   this.stand.annotated=!this.stand.annotated
+   this.gaugeClick=true
+   this.view(this.stand.flatMode?this.stand.mode:'side')
+   this.gaugeClick=false
+ }
  notes(){
    const sim=this.sim,c=sim.chapter,e=sim.now,next=sim.db.chron[e.id+1],s=sim.byId[e.ship]
    const snap=sim.at(e.ship,e.time),other=s.windows.find(w=>e.time>=w.start&&e.time<w.end)

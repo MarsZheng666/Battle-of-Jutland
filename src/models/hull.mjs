@@ -18,6 +18,13 @@ function width(plan,x){
  return plan.w*mix(v[i],v[i+1],u)
 }
 export function sheer(p,t){
+ if(p.high){
+    const flush=p.raise===0
+    // On the flush-decked Derfflinger the long rise starts abaft the
+    // bridge. Seydlitz has a second, abrupt break before the last turret.
+    const f=flush?.546*smooth(-.55,.29,t)+.454*smooth(.31,1,t):smooth(.43,1,t)
+    return f*p.high.foreRise+(p.key==='Seydlitz'?(t*p.h< -51.56?1:0):smooth(-.39,-1,t))*p.high.afterRise
+ }
  const up=p.large?1.45:p.med?1:.82
  const levelDeck=p.raise===0
  return up*(Math.pow(clamp((t-.57)/.43),2.1)+(levelDeck?.99*smooth(-.35,1,t):.29*smooth(-.67,-1,t)))
@@ -39,6 +46,7 @@ function hullShell(y,p){
  const base=low?farBlue:blue,bl=tint(base,.87)
  const list=far?[-1,-.947,-.8,-.56,-.24,0,.35,.61,.79,1]:y.level===2?[...stations]:stations.flatMap((t,i)=>i?[mix(stations[i-1],t,.5),t]:[t])
  if(!low&&p.recess)for(const [x]of p.recess)list.push(x/p.h)
+ if(p.key==='Seydlitz')list.push(-51.56/p.h-.00012,-51.56/p.h+.00012)
  if(p.poop)for(const x of p.poop)list.push(2*x-.00012,2*x+.00012)
  if(p.raise&&Math.abs(p.step)<p.h){list.push(p.step/p.h-.00012,p.step/p.h+.00012);list.sort((a,b)=>a-b)}
  const forms=list.map(t=>{
@@ -111,7 +119,7 @@ function hullShell(y,p){
        const l=edge[j][0],h=edge[j+1][0]
        const nearby=(u,d)=>u>=l-d&&u<h+d
        if(p.banks.some(g=>nearby(g.x,3.98))||p.tors.some(g=>g.z*s>0&&nearby(g.x,p.large?6.779:p.med?4.66:1.9)))continue
-       y.rail([edge[j],edge[j+1]],p.large?1.07:.921,2.31,y.level?.073:.041)
+       y.rail([edge[j],edge[j+1]],p.key==='Nassau'&&h>32?.382:p.large?1.07:.921,2.31,y.level?.073:.041)
     }
  }
 }

@@ -1,3 +1,6 @@
+import {seabridge}from './seabridge.mjs'
+import {poleGear,aerialHeight}from '../../data/high-seas.mjs'
+import {pole}from './poles.mjs'
 import {watch}from './watch.mjs'
 import {dreadnought}from './dreadnought-works.mjs'
 import {cats,battlecruiser}from './battlecruisers.mjs'
@@ -157,6 +160,7 @@ function funnel(y,p,fp,i){
 function mast(y,p,mp,idx){
  const [x,h,legs,spot,sign=-1]=mp,k=unit(p),l=y.level,c=tint(skin(p),.899)
  if(legs===0)return
+ if(poleGear(p))return pole(y,p,mp,idx)
  const upper=(p.german?.312:.337)*k,lower=(p.german?.562:.689)*k
  const v=deck(p,x)
  const main=idx===0,wide=main?1:.76
@@ -372,8 +376,8 @@ function colours(y,p){
 export function superstructure(y,p){
  y.part('bridge')
  const tools={windows,ladder,finder,boat}
- const bridgePoint=p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
- if(!cats(p)&&!p.battery){
+ const bridgePoint=p.high?seabridge(y,p,tools):p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
+ if(!cats(p)&&!p.battery&&!p.high){
    y.part('utility')
    utilityDeck(y,p)
  }
@@ -387,11 +391,11 @@ export function superstructure(y,p){
     for(let u of [-1,1]){
       for(let j=0;j<(y.level?1:3);j++){
         const z=p.w*u*(.256+j*.082)
-        y.cable([x1,h1*.935,z],[x2,h2*.893,z*.83],y.wire*.888,col.cable,2.41+j*.32)
+        y.cable([x1,aerialHeight(p,0),z],[x2,aerialHeight(p,1),z*.83],(y.level?.049:.028),col.cable,2.41+j*.32)
       }
       const stem=p.h*.963,stern=-p.h*.951,k=p.large?1:p.type==='torpedo'?.53:.76
-      y.cable([x1,h1*.91,0],[stem+.57*k,deck(p,stem)+3.91*k,u*.064*k],y.wire*.682,col.cable,.57)
-      y.cable([x2,h2*.931,0],[stern-.377*k,deck(p,stern)+4.551*k,u*.064*k],y.wire*.68,col.cable,.17)
+      if(u===1)y.cable([x1,h1*.91,0],[stem+.57*k,deck(p,stem)+3.91*k,0],y.level?.018:.012,col.ring,.57)
+      if(u===1)y.cable([x2,h2*.931,0],[stern-.377*k,deck(p,stern)+4.551*k,0],y.level?.023:.014,col.cable,.17)
     }
     colours(y,p)
  }

@@ -255,6 +255,7 @@ class Exhibition{
       case 'close':a.close();break
       case 'resetFilter':a.clear();break
       case 'stand':a.view(key);break
+      case 'gauge':a.gauge();break
       case 'omniscient':
         a.close(false)
         this.mode('tactical',this.sim.event(this.t).ship)

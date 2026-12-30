@@ -103,7 +103,7 @@ function bridge(y,p,{windows,ladder,finder}){
     }
     y.drum(bridge+.31,u+.037,0,.379,1.284,0x5c4940,9,.328,col.brass)
  }
- return [nose-.628,u+1.987,.57]
+ return [nose-.628,u+1.987,1.469]
 }
 
 

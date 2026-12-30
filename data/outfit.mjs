@@ -67,6 +67,9 @@ export function bearingOfBank(ship,bank,t){
 }
 // Per-class catalogue entries, keyed into data/sources.json.
 export const sourceKeys={
+ "Helgoland": ["GN","GA"],
+ "Nassau": ["GN","GA"],
+ "Braunschweig": ["GN","GA"],
  "G37": [
   "ND37",
   "NVD",
@@ -107,15 +110,23 @@ export const sourceKeys={
   "ND97"
  ],
  "Kaiser": [
+  "GN",
+  "GA",
   "NDK"
  ],
  "Konig": [
+  "GN",
+  "GA",
   "NDG"
  ],
  "Deutschland": [
+  "GN",
+  "GA",
   "NDD"
  ],
  "Seydlitz": [
+  "GN",
+  "GA",
   "NDS",
   "GNE",
   "SP16"
@@ -263,15 +274,23 @@ export const sourceKeys={
   "GC"
  ],
  "Moltke": [
+  "GN",
+  "GA",
   "GNE"
  ],
  "VonDerTann": [
+  "GN",
+  "GA",
   "GNE"
  ],
  "Lutzow": [
+  "GN",
+  "GA",
   "GNE"
  ],
  "Derfflinger": [
+  "GN",
+  "GA",
   "GNE"
  ],
  "Revenge": [

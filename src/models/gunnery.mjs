@@ -5,13 +5,13 @@ export function emplacement(p,t){
  const big=p.large||p.med
  const bore=.001*p.calibre,k=p.large?Math.sqrt(bore/.343):p.med?(p.key==='Minotaur'?.74:.59):bore>.12?.386:.305
  const early=p.key==='Invincible'||p.key==='Indefatigable'
- const w=big?(early?9.24:10)*k:7.1*k,d=big?(early?9.73:10.45)*k:6.8*k,h=(big?early?3.37:3.59:5.3)*k
+ const w=big?(early?9.24:10)*k:7.1*k,d=big?(early?9.73:10.45)*k:6.8*k,h=(p.high?2.841:big?early?3.37:3.59:5.3)*k
  const foot=deck(p,t.x)-.02
- const rim=foot+(big?.13:.362)+(big?.953:.17)*k+t.lvl*(big?4.48:p.type==='torpedo'?1.99:3.5)*k**.6
+ const pitchY=h*(big?.454:.59)
+ const rim=t.axis!=null?Math.max(foot+.317*k,t.axis-pitchY):foot+(big?.13:.362)+(big?.953:.17)*k+t.lvl*(big?4.48:p.type==='torpedo'?1.99:3.5)*k**.6
  // Bore length includes the section inside the gunhouse. The visible
  // run here starts at the trunnion, forward of the breech.
  const length=bore*(p.german&&p.large?42:p.type==='torpedo'?35:p.large?38:39)
- const pitchY=h*(big?.454:.59)
  return {...t,big,bore,k,w,d,h,foot,rim,length,pitchY,separation:t.barrels===2?(p.german?1.35:p.calibre===381?1.245:p.med?1.07:1.24):0,pivot:d*.31}
 }
 export function trainLimits(t,p,desired){
@@ -44,7 +44,7 @@ export function trainLimits(t,p,desired){
    const bearing=clamp(ab,39*DEG,141*DEG)
    return {yaw:(a>=0?1:-1)*bearing,fire:ab>=39*DEG&&ab<=141*DEG}
  }
- const angle=t.aft?Math.PI:0,max=(p.large?t.lvl?p.key==='Konig'?124:p.key==='Colossus'?121:p.german?130:138:150:137)*DEG
+ const angle=t.aft?Math.PI:0,max=(p.key==='Konig'&&t.aft?124:p.large?t.lvl?p.key==='Konig'?124:p.key==='Colossus'?121:p.german?130:138:150:137)*DEG
  const delta=arc(a-angle)
  return {yaw:angle+clamp(delta,-max,max),fire:Math.abs(delta)<max}
 }

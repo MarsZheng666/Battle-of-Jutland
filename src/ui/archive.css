@@ -125,3 +125,21 @@ figcaption small{font-size:11px}
 .paper .jump>span{flex:auto;min-width:0;line-height:1.68}
 .paper .jump>span small{display:block;line-height:1.65;margin-top:4px;color:#a7bcc6;letter-spacing:.02em;font-size:.91em}
 .paper .jump>time,.paper .jump>.icon{flex:none}
+
+
+.standButtons button[aria-pressed=true]{background:#b6c4cd0e;border-color:#bea5706e;color:var(--gold)}
+#modelView .gauge{position:absolute;width:100%;height:100%;display:block;inset:0;pointer-events:none}
+.gauge path,.gauge circle{stroke:#d7bd8c;stroke-width:1;fill:none}
+.gauge .baseline{stroke:#b7cdd5;stroke-opacity:.53;stroke-dasharray:10 6 2 6}
+.gauge .leader{stroke-opacity:.9}
+.gauge circle{fill:#e6c990;stroke:#2e393e}
+.gauge text{fill:#ead5a9;stroke:#182b37;stroke-width:3;paint-order:stroke;text-anchor:middle;font:500 12px/1 var(--mono)}
+.gauge text.legend{text-anchor:start}
+.gauge text.caption{fill:#b4c7ce;text-anchor:end;font:11px var(--sans);letter-spacing:.09em}
+.hullNotes .sourceLink{display:inline-flex;margin:0 0 13px}
+@media(max-width:490px){
+ .standButtons{gap:2px}
+ .standButtons button{padding-inline:7px}
+ .standButtons small{display:flex;align-items:center;gap:5px}
+}
+@media(max-width:370px){.standButtons small .icon{display:none}}

@@ -1,3 +1,4 @@
+import {highSeas}from './high-seas.mjs'
 import {sixInch,returns}from './dreadnoughts.mjs'
 import {cruiser,cruisers}from './german-cruisers.mjs'
 import {propellerCount,tubeLayout}from './outfit.mjs'
@@ -11,6 +12,10 @@ import {propellerCount,tubeLayout}from './outfit.mjs'
  *           fore + aft mast [x,height,legs,spotting platform height,foot orientation],
  *           bridge centre x, foc'sle step x, freeboard, foc'sle height increment, secondary stations]
  */
+function germanPlan(key,guns,stacks,stays,bridge,step,second){
+ const {funnels,heights,lower,side,raise}=highSeas[key]
+ return [guns,stacks.map((v,i)=>[...v,funnels[i]]),stays.map((x,i)=>[x,heights[i],1,lower*(i?.946:1)]),bridge,step,side,raise,second]
+}
 export const capitalPlans={
  Lion:[
    // Turret spacing from NPB5846/47 (magazine and trunk centres) checked
@@ -89,50 +94,50 @@ export const capitalPlans={
  ],
  // ONI No.15 plates (PDF leaves 48–50). In particular the after stack in
  // Moltke and Seydlitz is between, rather than abaft, the wing barbettes.
- Derfflinger:[
-   [55.53,[42.5,0,1],[-31.6,0,1],-56.49],[[13.77,6.64,5.72,24.5],[-12.34,6.57,5.48,20.21]],
-   [[25.03,49.56,1,29.54],[-21.48,46.7,1,27.17]],29.62,-120,5.54,0,[32.6,20.8,7.29,-5.56,-18.33,-31.2]
- ],
- Lutzow:[
-   [55.21,[42.24,0,1],[-31.94,0,1],-56.13],[[13.4,6.69,5.63,24.8],[-12.58,6.52,5.41,20.42]],
-   [[24.33,49.61,1,29.63],[-21.97,46.74,1,27.35]],29.21,-120,5.61,0,[34.11,23.47,12.83,2.19,-8.45,-19.09,-29.74]
- ],
- Seydlitz:[
-   [49.67,[8.52,7.96],[-17.5,-7.96],[-45.4,0,1],-57.9],[[26.05,6.81,6.5,22.32],[-3.58,6.73,6.35,20.8]],
-   [[34.08,49.4,1,30.48],[-33.21,47.4,1,28.34]],37.98,17.31,5.43,2.66,[40.11,32.14,23.38,3.41,-5.27,-14.11]
- ],
- Moltke:[
-   [48.06,[13.08,8.16],[-11.8,-8.16],[-43.11,0,1],-54.55],[[26.35,6.79,6.45,21.11],[1.3,6.27,5.96,19.61]],
-   [[32.11,48.95,1,29.85],[-31.08,47.93,1,27.11]],35.01,19.08,5.45,2.68,[37.86,29.46,21.17,9.44,1.43,-6.87]
- ],
- VonDerTann:[
-   [45.33,[1.12,7.19],[-19.94,-7.19],-54.63],[[22.91,6.6,5.96,24.9],[-9.04,6.11,6.11,24.56]],
-   [[29.19,48.73,1,27.6],[-39.96,47.86,1,26.12]],33.8,16.29,5.41,2.55,[40.98,32,23.02,-4,-27]
- ],
- Konig:[
-   [44.4,[31.46,0,1],-1.41,[-33.96,0,1],-47.89],[[10.28,5.53,5.26,25.9],[-16.35,5.17,5.15,25.83]],
-   [[17.42,48.42,1,31.76],[-21.14,46.5,1,27.44]],21.51,-27.5,5.36,2.6,[40.5,30.8,21.1,11.4,1.7,-8,-17.7]
- ],
- Kaiser:[
-   [52.29,[7.21,8.37],[-9.07,-8.37],[-35.93,0,1],-50.45],[[20.87,6.16,5.83,25.08],[-17.52,6.15,5.79,24.81]],
-   [[27.5,48.94,1,29.83],[-24.55,46.18,1,27.99]],32.45,13.56,5.49,2.62,[43,34.8,26.6,18.4,-1,-24.3,-31.4]
- ],
- Helgoland:[
-   [52.47,[15.21,8.93],[15.21,-8.93],[-18.22,8.93],[-18.22,-8.93],-50.85],[[13.66,5.03,4.13,25.4],[1.41,5.11,4.66,25.1],[-10.21,5.1,4.68,25.2]],
-   [[24.89,46.6,1,27.2],[-27.4,45.74,1,26.9]],32.61,27.8,5.03,2.54,[42,33,25,6,-5,-32,-39]
- ],
- Nassau:[
-   [45.62,[13.7,8.34],[13.7,-8.34],[-14.43,8.34],[-14.43,-8.34],-45.2],[[6.71,5.6,4.72,23.7],[-6.72,5.55,4.72,24.1]],
-   [[24.17,46.2,1,27.94],[-23.51,44.76,1,26.34]],27.52,24.7,4.77,2.39,[36.5,25.4,6,-5,-26.2,-33.2]
- ],
- Deutschland:[
-   [42.39,-39.12],[[9.89,4.95,4.82,23.8],[.44,4.96,4.81,23.8],[-9.27,5.01,4.83,23.26]],
-   [[19.63,42.37,1,25.3],[-19.72,41.47,1,24]],24.48,15.92,4.89,2.49,[26.76,18.53,10.32,2.2,-6,-14.25,-22.42]
- ],
- Braunschweig:[
-   [41.6,-40],[[10.85,4.87,4.74,23.56],[1.56,4.82,4.7,23.56],[-8.22,4.85,4.7,23.21]],
-   [[19.97,42.23,1,25],[-18.74,41.03,1,24.2]],24.48,16.36,4.88,2.49,[26.9,19.6,12.3,5,-2.3,-9.6,-16.9]
- ]
+ Derfflinger:germanPlan('Derfflinger',
+   [55.53,[42.5,0,1],[-31.6,0,1],-56.49],[[13.77,6.64,5.72],[-12.34,6.57,5.48]],
+   [25.03,-21.48],29.62,-120,[32.6,20.8,7.29,-5.56,-18.33,-31.2]
+ ),
+ Lutzow:germanPlan('Lutzow',
+   [55.21,[42.24,0,1],[-31.94,0,1],-56.13],[[13.4,6.69,5.63],[-12.58,6.52,5.41]],
+   [24.33,-21.97],29.21,-120,[34.11,23.47,12.83,2.19,-8.45,-19.09,-29.74]
+ ),
+ Seydlitz:germanPlan('Seydlitz',
+   [49.67,[8.52,7.96],[-17.5,-7.96],[-45.4,0,1],-57.9],[[26.05,6.81,6.5],[-3.58,6.73,6.35]],
+   [34.08,-33.21],37.98,17.31,[40.11,32.14,23.38,3.41,-5.27,-14.11]
+ ),
+ Moltke:germanPlan('Moltke',
+   [48.06,[13.08,8.16],[-11.8,-8.16],[-43.11,0,1],-54.55],[[26.35,6.79,6.45],[1.3,6.27,5.96]],
+   [32.11,-31.08],35.01,-38.04,[37.86,29.46,21.17,9.44,1.43,-6.87]
+ ),
+ VonDerTann:germanPlan('VonDerTann',
+   [45.33,[1.12,7.19],[-19.94,-7.19],-54.63],[[22.91,6.6,5.96],[-9.04,6.11,6.11]],
+   [29.19,-39.96],33.8,16.29,[40.98,32,23.02,-4,-27]
+ ),
+ Konig:germanPlan('Konig',
+   [44.4,[31.46,0,1],-1.41,[-33.96,0,1],-47.89],[[10.28,5.53,5.26],[-16.35,5.17,5.15]],
+   [17.42,-21.14],21.51,-27.5,[40.5,30.8,21.1,11.4,1.7,-8,-17.7]
+ ),
+ Kaiser:germanPlan('Kaiser',
+   [52.29,[7.21,8.37],[-9.07,-8.37],[-35.93,0,1],-50.45],[[20.87,6.16,5.83],[-17.52,6.15,5.79]],
+   [27.5,-24.55],32.45,-29.8,[43,34.8,26.6,18.4,-1,-24.3,-31.4]
+ ),
+ Helgoland:germanPlan('Helgoland',
+   [44.63,[17.62,8.93],[17.62,-8.93],[-16.09,8.93],[-16.09,-8.93],-42.27],[[10.32,5.03,4.13],[1.41,5.11,4.66],[-9.58,5.1,4.68]],
+   [27.3,-27.4],32.29,27.8,[42,33,25,6,-5,-32,-39]
+ ),
+ Nassau:germanPlan('Nassau',
+   [45.62,[13.7,8.34],[13.7,-8.34],[-14.43,8.34],[-14.43,-8.34],-45.2],[[6.71,5.6,4.72],[-6.72,5.55,4.72]],
+   [24.17,-23.51],27.52,24.7,[36.5,25.4,6,-5,-26.2,-33.2]
+ ),
+ Deutschland:germanPlan('Deutschland',
+   [42.39,-39.12],[[9.89,4.95,4.82],[0.44,4.96,4.81],[-9.27,5.01,4.83]],
+   [19.63,-19.72],24.48,15.92,[26.76,18.53,10.32,2.2,-6,-14.25,-22.42]
+ ),
+ Braunschweig:germanPlan('Braunschweig',
+   [41.6,-40],[[10.85,4.87,4.74],[1.56,4.82,4.7],[-8.22,4.85,4.7]],
+   [19.97,-18.74],24.48,16.36,[26.9,19.6,12.3,5,-2.3,-9.6,-16.9]
+ )
 }
 
 // Profile specific funnel stations (% length), forward of stern is positive, 0 at midship.
@@ -228,7 +233,7 @@ export function planFor(c,s){
    else if(Math.abs(x)<.245*c.length)home=1.571
    if(cruiser(c.key)&&z&&Math.abs(x)>c.length*.25)home=Math.sign(z)*(aft?Math.PI-.081:.081)
    if(c.type==='AV')home=Math.sign(z)*(aft?2.79:.35)
-   return {x,z,lvl,name,home,aft,barrels:twin?2:1,rangeFinder:!(c.key==='Lion'&&['A','Q'].includes(name))}
+   return {x,z,lvl,name,home,aft,axis:highSeas[c.key]?.axes[i],barrels:twin?2:1,rangeFinder:!(c.key==='Lion'&&['A','Q'].includes(name))}
  })
  // Individual recognition features, fittings and small visible differences.
  const mods={
@@ -239,7 +244,7 @@ export function planFor(c,s){
    seydlitz:['deepCowl'],tiger:['poleTop'],konig:['flagship'],marlborough:['flagship']
  }
  const battery=sixInch(c.key)
- return {...c,tors,poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
+ return {...c,tors,high:highSeas[c.key],poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
    battery,recess:battery?returns(battery):null,second:battery?[...battery.ports.map(v=>v[0]),battery.deck[0]]:second,german,large,med,type,
    h:c.length*.5,w:c.beam*.5,top:side+raise,flag:s.flag,mod:mods[s.id]||[],id:s.id}
 }

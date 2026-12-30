@@ -1,3 +1,4 @@
+import {StandGauge}from './stand-gauge.mjs'
 import * as T from 'three'
 import {common,updateSky}from './atmosphere.mjs'
 import {Fleet}from './fleet.mjs'
@@ -19,6 +20,7 @@ export class Stand{
     u.uShowroom.value=1
     const f=this.fleet=new Fleet(u,maps)
     this.scene=f.scene
+    this.gauge=new StandGauge()
     this.camera=new T.PerspectiveCamera(27,1,.01,2000)
     this.flat=new T.OrthographicCamera(-100,100,100,-100,.01,2000)
     this.observe=new ResizeObserver(()=>this.draw())
@@ -60,7 +62,7 @@ export class Stand{
  }
  show(box,s){
     this.hide()
-    this.s=s;box.appendChild(this.canvas)
+    this.s=s;this.annotated=false;box.append(this.canvas,this.gauge.dom)
     this.actor=this.fleet.stand(s)
     this.scene.add(this.actor.root)
     this.light()
@@ -101,7 +103,7 @@ export class Stand{
        this.fleet.geometry.clear()
        this.r.renderLists.dispose()
     }
-    this.canvas.remove();this.s=null
+    this.canvas.remove();this.gauge.dom.remove();this.s=null
  }
  view(mode){
     if(!this.s)return
@@ -137,5 +139,6 @@ export class Stand{
     if(this.mode==='top')cam.up.set(0,0,1)
     cam.lookAt(0,y,0);cam.updateProjectionMatrix()
     this.r.render(this.scene,cam)
+    this.gauge.draw(this,cam)
  }
 }

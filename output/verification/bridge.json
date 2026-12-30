@@ -43,12 +43,10 @@
    0.72
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 42.84,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "orion@0",
@@ -61,12 +59,10 @@
    0.72
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 42.55,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Orion@0",
@@ -81,12 +77,10 @@
    0.72
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 42.55,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "ironduke@0",
@@ -96,7 +90,7 @@
   "eye": [
    24.83818,
    23.207,
-   0.57
+   1.469
   ],
   "rays": 87,
   "blocked": 0,
@@ -113,7 +107,7 @@
   "eye": [
    22.698420000000002,
    21.887,
-   0.57
+   1.469
   ],
   "rays": 87,
   "blocked": 0,
@@ -161,7 +155,7 @@
   "eye": [
    24.83818,
    23.207,
-   0.57
+   1.469
   ],
   "rays": 87,
   "blocked": 0,
@@ -199,12 +193,10 @@
    0.72
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 36.71,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "colossus@0",
@@ -217,12 +209,10 @@
    0.72
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 38.04,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Neptune@0",
@@ -237,7 +227,7 @@
   "rays": 87,
   "blocked": 1,
   "near": 0,
-  "closest": 37.8,
+  "closest": 41.34,
   "angles": {
    "rig": 1
   }
@@ -250,7 +240,7 @@
   "eye": [
    24.83818,
    23.207,
-   0.57
+   1.469
   ],
   "rays": 87,
   "blocked": 0,
@@ -269,12 +259,10 @@
    0.72
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 38.04,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Agincourt@0",
@@ -287,12 +275,10 @@
    0.72
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 45.29,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "lion@0",
@@ -302,7 +288,7 @@
   "eye": [
    33.874,
    21.947,
-   0.52
+   1.631
   ],
   "rays": 87,
   "blocked": 0,
@@ -318,7 +304,7 @@
   "eye": [
    33.874,
    21.947,
-   0.52
+   1.631
   ],
   "rays": 87,
   "blocked": 0,
@@ -334,7 +320,7 @@
   "eye": [
    34.634,
    21.837,
-   0.52
+   1.631
   ],
   "rays": 87,
   "blocked": 0,
@@ -350,13 +336,15 @@
   "eye": [
    34.344,
    21.907,
-   0.52
+   1.631
   ],
   "rays": 87,
-  "blocked": 0,
+  "blocked": 1,
   "near": 0,
-  "closest": 99,
-  "angles": {}
+  "closest": 45.07,
+  "angles": {
+   "skids": 1
+  }
  },
  {
   "key": "newzealand@0",
@@ -369,12 +357,10 @@
    0.72
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 37.6,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "indefatigable@0",
@@ -387,12 +373,10 @@
    0.72
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 37.6,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "invincible@0",
@@ -407,7 +391,7 @@
   "rays": 87,
   "blocked": 1,
   "near": 0,
-  "closest": 38.06,
+  "closest": 40.58,
   "angles": {
    "rig": 1
   }
@@ -425,7 +409,7 @@
   "rays": 87,
   "blocked": 1,
   "near": 0,
-  "closest": 38.06,
+  "closest": 40.58,
   "angles": {
    "rig": 1
   }
@@ -443,7 +427,7 @@
   "rays": 87,
   "blocked": 1,
   "near": 0,
-  "closest": 38.06,
+  "closest": 40.58,
   "angles": {
    "rig": 1
   }
@@ -456,7 +440,7 @@
   "eye": [
    25.48153,
    22.797000000000004,
-   0.57
+   1.469
   ],
   "rays": 87,
   "blocked": 0,
@@ -472,7 +456,7 @@
   "eye": [
    25.48153,
    22.797000000000004,
-   0.57
+   1.469
   ],
   "rays": 87,
   "blocked": 0,
@@ -488,7 +472,7 @@
   "eye": [
    25.48153,
    22.797000000000004,
-   0.57
+   1.469
   ],
   "rays": 87,
   "blocked": 0,
@@ -504,7 +488,7 @@
   "eye": [
    25.48153,
    22.797000000000004,
-   0.57
+   1.469
   ],
   "rays": 87,
   "blocked": 0,
@@ -589,12 +573,10 @@
    0.6155999999999999
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 24.76,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Minotaur@0",
@@ -623,12 +605,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 24.96,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Arethusa@0",
@@ -643,12 +623,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 24.96,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Caroline@0",
@@ -663,12 +641,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 24.98,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "southampton@0",
@@ -681,12 +657,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 25.75,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Birmingham@0",
@@ -700,12 +674,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 25.8,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Chatham@0",
@@ -718,12 +690,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 25.75,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "falmouth@0",
@@ -736,12 +706,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 25.5,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Weymouth@0",
@@ -754,12 +722,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 25.5,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Birkenhead@0",
@@ -773,12 +739,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 25.75,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Bristol@0",
@@ -791,12 +755,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 25.5,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "calliope@0",
@@ -809,12 +771,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 24.95,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Cambrian@0",
@@ -828,12 +788,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 24.95,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Boadicea@0",
@@ -847,12 +805,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 21.67,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Active@0",
@@ -865,12 +821,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 21.67,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Blonde@0",
@@ -883,12 +837,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 21.67,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Abdiel@0",
@@ -901,11 +853,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 1,
   "near": 0,
-  "closest": 19.39,
+  "closest": 20.78,
   "angles": {
-   "rig": 3
+   "rig": 1
   }
  },
  {
@@ -928,11 +880,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 1,
   "near": 0,
-  "closest": 13.19,
+  "closest": 13.79,
   "angles": {
-   "rig": 3
+   "rig": 1
   }
  },
  {
@@ -946,12 +898,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 21.67,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "tipperary@0",
@@ -966,7 +916,7 @@
   "rays": 87,
   "blocked": 2,
   "near": 0,
-  "closest": 19.87,
+  "closest": 20.59,
   "angles": {
    "rig": 2
   }
@@ -997,12 +947,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 14.94,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "broke@0",
@@ -1017,7 +965,7 @@
   "rays": 87,
   "blocked": 2,
   "near": 0,
-  "closest": 19.87,
+  "closest": 20.59,
   "angles": {
    "rig": 2
   }
@@ -1069,12 +1017,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 15.39,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "lydiard@0",
@@ -1087,12 +1033,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 15.04,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Laforey@0",
@@ -1107,12 +1051,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 15.04,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "castor@0",
@@ -1125,12 +1067,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 24.95,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "kempenfelt@0",
@@ -1143,11 +1083,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 1,
   "near": 0,
-  "closest": 19.39,
+  "closest": 20.78,
   "angles": {
-   "rig": 3
+   "rig": 1
   }
  },
  {
@@ -1164,12 +1104,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 15.25,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "faulknor@0",
@@ -1184,7 +1122,7 @@
   "rays": 87,
   "blocked": 2,
   "near": 0,
-  "closest": 19.87,
+  "closest": 20.59,
   "angles": {
    "rig": 2
   }
@@ -1200,11 +1138,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 1,
   "near": 0,
-  "closest": 19.39,
+  "closest": 20.78,
   "angles": {
-   "rig": 3
+   "rig": 1
   }
  },
  {
@@ -1218,12 +1156,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 24.95,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Talisman@0",
@@ -1237,12 +1173,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 18.29,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Engadine@0",
@@ -1255,12 +1189,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 17.18,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "konig@0",
@@ -1268,9 +1200,9 @@
    "konig"
   ],
   "eye": [
-   24.09579,
-   17.092000000000002,
-   0.72
+   21.028000000000002,
+   16.913999999999998,
+   1.648
   ],
   "rays": 87,
   "blocked": 0,
@@ -1286,9 +1218,9 @@
    "markgraf"
   ],
   "eye": [
-   24.09579,
-   17.092000000000002,
-   0.72
+   21.028000000000002,
+   16.913999999999998,
+   1.648
   ],
   "rays": 87,
   "blocked": 0,
@@ -1302,17 +1234,15 @@
    "kaiser"
   ],
   "eye": [
-   35.87888,
-   17.242,
-   0.72
+   32.474,
+   16.767,
+   1.648
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 38.72,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "prinzregentluitpold@0",
@@ -1320,17 +1250,15 @@
    "prinzregentluitpold"
   ],
   "eye": [
-   35.87888,
-   17.242,
-   0.72
+   32.474,
+   16.767,
+   1.648
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 38.72,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "kaiserin@0",
@@ -1338,17 +1266,15 @@
    "kaiserin"
   ],
   "eye": [
-   35.87888,
-   17.242,
-   0.72
+   32.474,
+   16.767,
+   1.648
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 38.72,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "friedrichdergrosse@0",
@@ -1356,17 +1282,15 @@
    "friedrichdergrosse"
   ],
   "eye": [
-   35.87888,
-   17.242,
-   0.72
+   32.474,
+   16.767,
+   1.648
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 38.72,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "ostfriesland@0",
@@ -1374,17 +1298,15 @@
    "ostfriesland"
   ],
   "eye": [
-   36.03888,
-   16.702,
-   0.72
+   32.129,
+   16.666,
+   1.648
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 36.93,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Helgoland@0",
@@ -1394,17 +1316,15 @@
    "oldenburg"
   ],
   "eye": [
-   36.03888,
-   16.702,
-   0.72
+   32.129,
+   16.666,
+   1.648
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 36.93,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "posen@0",
@@ -1412,9 +1332,9 @@
    "posen"
   ],
   "eye": [
-   30.94888,
-   16.292,
-   0.72
+   27.874000000000002,
+   16.038,
+   1.648
   ],
   "rays": 87,
   "blocked": 0,
@@ -1430,9 +1350,9 @@
    "westfalen"
   ],
   "eye": [
-   30.94888,
-   16.292,
-   0.72
+   27.874000000000002,
+   16.038,
+   1.648
   ],
   "rays": 87,
   "blocked": 0,
@@ -1446,9 +1366,9 @@
    "deutschland"
   ],
   "eye": [
-   27.90888,
-   16.512,
-   0.72
+   23.626,
+   18.433,
+   1.648
   ],
   "rays": 87,
   "blocked": 0,
@@ -1462,9 +1382,9 @@
    "hessen"
   ],
   "eye": [
-   27.90888,
-   16.502000000000002,
-   0.72
+   23.983,
+   18.74,
+   1.648
   ],
   "rays": 87,
   "blocked": 0,
@@ -1480,9 +1400,9 @@
    "schleswigholstein"
   ],
   "eye": [
-   27.90888,
-   16.512,
-   0.72
+   23.626,
+   18.433,
+   1.648
   ],
   "rays": 87,
   "blocked": 0,
@@ -1496,9 +1416,9 @@
    "hannover"
   ],
   "eye": [
-   27.90888,
-   16.512,
-   0.72
+   23.626,
+   18.433,
+   1.648
   ],
   "rays": 87,
   "blocked": 0,
@@ -1512,9 +1432,9 @@
    "lutzow"
   ],
   "eye": [
-   31.79579,
-   15.384369033480743,
-   0.72
+   29.421,
+   16.159,
+   1.648
   ],
   "rays": 87,
   "blocked": 0,
@@ -1528,15 +1448,17 @@
    "derfflinger"
   ],
   "eye": [
-   32.20579,
-   15.32055716253798,
-   0.72
+   29.777,
+   15.959000000000001,
+   1.648
   ],
   "rays": 87,
-  "blocked": 0,
+  "blocked": 1,
   "near": 0,
-  "closest": 99,
-  "angles": {}
+  "closest": 62.65,
+  "angles": {
+   "rig": 1
+  }
  },
  {
   "key": "Seydlitz@0",
@@ -1544,9 +1466,9 @@
    "seydlitz"
   ],
   "eye": [
-   40.56579,
-   17.222,
-   0.72
+   37.543,
+   18.409,
+   1.648
   ],
   "rays": 87,
   "blocked": 0,
@@ -1560,17 +1482,15 @@
    "moltke"
   ],
   "eye": [
-   37.59579,
-   17.262,
-   0.72
+   35.08899999999999,
+   17.29,
+   1.648
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 43.36,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "VonDerTann@0",
@@ -1578,17 +1498,15 @@
    "vondertann"
   ],
   "eye": [
-   36.38579,
-   17.092000000000002,
-   0.72
+   32.964999999999996,
+   18.296,
+   1.648
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 38.22,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "frankfurt@0",
@@ -1603,7 +1521,7 @@
   "rays": 87,
   "blocked": 1,
   "near": 0,
-  "closest": 27.8,
+  "closest": 29.45,
   "angles": {
    "rig": 1
   }
@@ -1622,7 +1540,7 @@
   "rays": 87,
   "blocked": 1,
   "near": 0,
-  "closest": 27.37,
+  "closest": 29.07,
   "angles": {
    "rig": 1
   }
@@ -1640,7 +1558,7 @@
   "rays": 87,
   "blocked": 1,
   "near": 0,
-  "closest": 27.8,
+  "closest": 29.45,
   "angles": {
    "rig": 1
   }
@@ -1656,12 +1574,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 20.09,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Bremen@0",
@@ -1675,12 +1591,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 17.3,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "Gazelle@0",
@@ -1693,11 +1607,11 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 1,
   "near": 0,
-  "closest": 18.18,
+  "closest": 19.3,
   "angles": {
-   "rig": 2
+   "rig": 1
   }
  },
  {
@@ -1711,12 +1625,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 20.09,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "rostock@0",
@@ -1729,12 +1641,10 @@
    0.51264
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 0,
   "near": 0,
-  "closest": 25.23,
-  "angles": {
-   "rig": 2
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "regensburg@0",
@@ -1749,7 +1659,7 @@
   "rays": 87,
   "blocked": 1,
   "near": 0,
-  "closest": 27.53,
+  "closest": 29.19,
   "angles": {
    "rig": 1
   }
@@ -1765,12 +1675,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 12.38,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "G37@0",
@@ -1785,12 +1693,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 12.38,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "S31@0",
@@ -1807,12 +1713,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 12.4,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "b98@0",
@@ -1825,12 +1729,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 17.35,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "G101@0",
@@ -1846,12 +1748,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 15.79,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "B97@0",
@@ -1868,12 +1768,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 17.35,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "s53@0",
@@ -1886,12 +1784,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 12.4,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "V67@0",
@@ -1906,11 +1802,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 2,
+  "blocked": 1,
   "near": 0,
-  "closest": 12.92,
+  "closest": 13.79,
   "angles": {
-   "rig": 2
+   "rig": 1
   }
  },
  {
@@ -1926,11 +1822,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 1,
   "near": 0,
-  "closest": 13.03,
+  "closest": 13.9,
   "angles": {
-   "rig": 3
+   "rig": 1
   }
  },
  {
@@ -1946,7 +1842,7 @@
   "rays": 87,
   "blocked": 2,
   "near": 0,
-  "closest": 13.16,
+  "closest": 13.61,
   "angles": {
    "rig": 2
   }
@@ -1965,12 +1861,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 12.4,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "G41@0",
@@ -1983,11 +1877,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 2,
   "near": 0,
-  "closest": 13.14,
+  "closest": 13.59,
   "angles": {
-   "rig": 3
+   "rig": 2
   }
  },
  {
@@ -2001,11 +1895,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 1,
   "near": 0,
-  "closest": 10.57,
+  "closest": 10.56,
   "angles": {
-   "rig": 3
+   "rig": 1
   }
  },
  {
@@ -2024,11 +1918,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 1,
   "near": 0,
-  "closest": 10.48,
+  "closest": 10.47,
   "angles": {
-   "rig": 3
+   "rig": 1
   }
  },
  {
@@ -2045,11 +1939,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 1,
   "near": 0,
-  "closest": 10.57,
+  "closest": 10.56,
   "angles": {
-   "rig": 3
+   "rig": 1
   }
  },
  {
@@ -2063,11 +1957,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 2,
   "near": 0,
-  "closest": 13.14,
+  "closest": 13.59,
   "angles": {
-   "rig": 3
+   "rig": 2
   }
  },
  {
@@ -2083,12 +1977,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 12.4,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "s24@0",
@@ -2101,11 +1993,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 1,
   "near": 0,
-  "closest": 10.57,
+  "closest": 10.56,
   "angles": {
-   "rig": 3
+   "rig": 1
   }
  },
  {
@@ -2125,11 +2017,11 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 1,
   "near": 0,
-  "closest": 10.57,
+  "closest": 10.56,
   "angles": {
-   "rig": 3
+   "rig": 1
   }
  },
  {
@@ -2143,12 +2035,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 5,
+  "blocked": 0,
   "near": 0,
-  "closest": 11.1,
-  "angles": {
-   "rig": 5
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "v28@0",
@@ -2161,12 +2051,10 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 12.16,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "V25@0",
@@ -2182,11 +2070,9 @@
    0.36648
   ],
   "rays": 87,
-  "blocked": 3,
+  "blocked": 0,
   "near": 0,
-  "closest": 12.16,
-  "angles": {
-   "rig": 3
-  }
+  "closest": 99,
+  "angles": {}
  }
 ]

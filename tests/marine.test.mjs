@@ -1,3 +1,7 @@
+import {recognition}from '../data/high-seas.mjs'
+import {deck}from '../src/models/hull.mjs'
+import {emplacement}from '../src/models/gunnery.mjs'
+import {davitPost}from '../src/models/seabridge.mjs'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import fs from 'node:fs'
@@ -55,4 +59,32 @@ test('第五战列舰分队与两级无畏舰的炮廓和露天炮位',()=>{
   const beam=id=>lightStations(plan(id)).length
   assert.equal(beam('barham'),beam('warspite')+2)
   assert.equal(beam('valiant'),beam('malaya'))
+})
+
+test('GN 识别册页码、英尺换算及战前形态',()=>{
+  for(const s of db.ships.filter(s=>s.fleet==='DE'&&recognition[s.class])){
+    const p=plan(s.id),[page,fore,lower,freeboard,axes]=recognition[s.class]
+    assert.equal(p.high.page,page)
+    assert.equal(p.stacksPlan.length,p.stacks)
+    assert.equal(p.stacksPlan[0][3],fore*.3048)
+    assert.equal(p.masts[0][3],lower*.3048)
+    assert.equal(p.masts[0][2],1)
+    if(freeboard)for(const [j,x] of [p.h,0,-p.h].entries()){
+       if(freeboard[j])assert.ok(Math.abs(deck(p,x)-.3048*freeboard[j])<.235,p.id+' deck '+j)
+    }
+    for(const [j,m]of p.tors.entries()){
+       const station=emplacement(p,m)
+       assert.ok(station.rim>station.foot+.214)
+       if(axes?.[j])assert.ok(Math.abs(station.rim+station.pitchY-.3048*axes[j])<.878,p.id+' gun '+j)
+    }
+    const port=davitPost(p,-1),star=davitPost(p,1)
+    assert.ok(port.z<0&&star.z>0)
+    if(p.key==='Kaiser'){
+       assert.ok(port.x>0&&star.x<0)
+       assert.equal(p.high.diameter,26.75*.0254)
+    }
+  }
+  const s=plan('seydlitz')
+  assert.ok(deck(s,50)-deck(s,0)>2)
+  assert.ok(deck(s,0)-deck(s,-58)>2)
 })

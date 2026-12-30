@@ -174,7 +174,7 @@ function navigation(y,p,tools){
     y.drum(x-.477,roof,0,.79,1.03,0x5a5140,12,.613,col.brass)
     y.drum(x-.477,roof+1.04,0,.461,.174,col.brass,9,.37,col.black)
  }
- return [bow-.476,roof+1.926,.52]
+ return [bow-.476,roof+1.926,1.631]
 }
 
 

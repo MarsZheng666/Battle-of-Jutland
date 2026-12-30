@@ -478,25 +478,25 @@
   {
    "key": "Konig",
    "id": "konig",
-   "count": 1520,
+   "count": 1339,
    "data": {}
   },
   {
    "key": "Konig",
    "id": "grosserkurfurst",
-   "count": 282,
+   "count": 137,
    "data": {}
   },
   {
    "key": "Konig",
    "id": "kronprinz",
-   "count": 221,
+   "count": 76,
    "data": {}
   },
   {
    "key": "Konig",
    "id": "markgraf",
-   "count": 716,
+   "count": 553,
    "data": {}
   },
   {
@@ -562,7 +562,7 @@
   {
    "key": "Nassau",
    "id": "westfalen",
-   "count": 1029,
+   "count": 1066,
    "data": {}
   },
   {
@@ -574,7 +574,7 @@
   {
    "key": "Braunschweig",
    "id": "hessen",
-   "count": 279,
+   "count": 287,
    "data": {}
   },
   {
@@ -604,7 +604,7 @@
   {
    "key": "Derfflinger",
    "id": "derfflinger",
-   "count": 2296,
+   "count": 2298,
    "data": {}
   },
   {
