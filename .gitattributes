@@ -1,0 +1,24 @@
+# Keep source diffs stable across Windows and Linux. Don't filter binary assets.
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.md text eol=lf
+*.mjs text eol=lf
+*.js text eol=lf
+*.py text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.svg text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.csv text eol=crlf
+*.bin binary
+*.hdr binary
+*.glb binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.wav binary
+*.mp3 binary
+*.woff2 binary

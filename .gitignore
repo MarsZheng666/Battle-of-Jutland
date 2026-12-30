@@ -24,3 +24,15 @@ output/playwright/v*/**/*.webp
 output/playwright/v*/**/*.webm
 output/playwright/v*/**/*.mp4
 output/playwright/v*/**/*.wav
+
+# Local working material, manual try-outs and private settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+output/playwright/first.jpg
+output/playwright/local*/
+

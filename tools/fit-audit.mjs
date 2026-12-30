@@ -8,6 +8,7 @@ import {shipGeometry,geometryKey,disposePlan}from '../src/models/build.mjs'
 import {gunPose}from '../src/sim/fire-control.mjs'
 import {bearingOfBank}from '../data/outfit.mjs'
 import {DEG,gmt}from '../src/sim/geo.mjs'
+fs.mkdirSync('output/tmp',{recursive:true})
 const args=process.argv.slice(2),ids=args.filter(x=>!x.startsWith('--'))
 const runAtSea=args.includes('--sea'),verbose=args.includes('--verbose')
 const db=JSON.parse(fs.readFileSync('public/data/battle.json'))
