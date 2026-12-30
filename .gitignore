@@ -36,3 +36,6 @@ Thumbs.db
 output/playwright/first.jpg
 output/playwright/local*/
 
+# Standalone model libraries have a separate downloadable distribution
+output/models/
+output/model-packs/

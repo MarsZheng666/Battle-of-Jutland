@@ -1,0 +1,3437 @@
+{
+  "cases": [
+    {
+      "file": "original/kinggeorgev.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/kinggeorgev.glb",
+      "boundsMm": 0.84989,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/kinggeorgev.glb",
+      "boundsMm": 1.19911,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/ajax.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/ajax.glb",
+      "boundsMm": 0.84989,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/ajax.glb",
+      "boundsMm": 1.19911,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/erin.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/erin.glb",
+      "boundsMm": 1.28939,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/erin.glb",
+      "boundsMm": 1.19434,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/orion.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/orion.glb",
+      "boundsMm": 1.29914,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/orion.glb",
+      "boundsMm": 0.3109,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/monarch.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/monarch.glb",
+      "boundsMm": 1.29914,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/monarch.glb",
+      "boundsMm": 0.3109,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/ironduke.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/ironduke.glb",
+      "boundsMm": 0.61579,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/ironduke.glb",
+      "boundsMm": 1.04753,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/royaloak.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/royaloak.glb",
+      "boundsMm": 1.02553,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/royaloak.glb",
+      "boundsMm": 0.92771,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/superb.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/superb.glb",
+      "boundsMm": 0.26373,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/superb.glb",
+      "boundsMm": 0.34708,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/canada.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 28,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/canada.glb",
+      "boundsMm": 0.5973,
+      "matrixDelta": 0,
+      "pivots": 28,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/canada.glb",
+      "boundsMm": 0.7326,
+      "matrixDelta": 0,
+      "pivots": 28,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/benbow.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/benbow.glb",
+      "boundsMm": 0.61579,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/benbow.glb",
+      "boundsMm": 1.04753,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/bellerophon.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/bellerophon.glb",
+      "boundsMm": 0.26373,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/bellerophon.glb",
+      "boundsMm": 0.34708,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/temeraire.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/temeraire.glb",
+      "boundsMm": 0.26373,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/temeraire.glb",
+      "boundsMm": 0.34708,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/vanguard.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 40,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/vanguard.glb",
+      "boundsMm": 0.55812,
+      "matrixDelta": 0,
+      "pivots": 40,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/vanguard.glb",
+      "boundsMm": 1.03694,
+      "matrixDelta": 0,
+      "pivots": 40,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/colossus.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 44,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/colossus.glb",
+      "boundsMm": 0.20488,
+      "matrixDelta": 0,
+      "pivots": 44,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/colossus.glb",
+      "boundsMm": 0.21254,
+      "matrixDelta": 0,
+      "pivots": 44,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/collingwood.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 40,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/collingwood.glb",
+      "boundsMm": 0.55812,
+      "matrixDelta": 0,
+      "pivots": 40,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/collingwood.glb",
+      "boundsMm": 1.03694,
+      "matrixDelta": 0,
+      "pivots": 40,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/neptune.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 44,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/neptune.glb",
+      "boundsMm": 0.33655,
+      "matrixDelta": 0,
+      "pivots": 44,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/neptune.glb",
+      "boundsMm": 0.62082,
+      "matrixDelta": 0,
+      "pivots": 44,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/stvincent.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 40,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/stvincent.glb",
+      "boundsMm": 0.55812,
+      "matrixDelta": 0,
+      "pivots": 40,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/stvincent.glb",
+      "boundsMm": 1.03694,
+      "matrixDelta": 0,
+      "pivots": 40,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/marlborough.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/marlborough.glb",
+      "boundsMm": 0.61579,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/marlborough.glb",
+      "boundsMm": 1.04753,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/revenge.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/revenge.glb",
+      "boundsMm": 1.02553,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/revenge.glb",
+      "boundsMm": 0.92771,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/hercules.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 44,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/hercules.glb",
+      "boundsMm": 0.20488,
+      "matrixDelta": 0,
+      "pivots": 44,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/hercules.glb",
+      "boundsMm": 0.21254,
+      "matrixDelta": 0,
+      "pivots": 44,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/agincourt.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/agincourt.glb",
+      "boundsMm": 1.54322,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/agincourt.glb",
+      "boundsMm": 0.44348,
+      "matrixDelta": 0,
+      "pivots": 36,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/lion.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/lion.glb",
+      "boundsMm": 0.31263,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/lion.glb",
+      "boundsMm": 0.70898,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/princessroyal.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/princessroyal.glb",
+      "boundsMm": 0.31263,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/princessroyal.glb",
+      "boundsMm": 0.70898,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/queenmary.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/queenmary.glb",
+      "boundsMm": 1.57739,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/queenmary.glb",
+      "boundsMm": 0.9991,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/tiger.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/tiger.glb",
+      "boundsMm": 0.95246,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/tiger.glb",
+      "boundsMm": 0.92078,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/newzealand.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/newzealand.glb",
+      "boundsMm": 0.37426,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/newzealand.glb",
+      "boundsMm": 0.37426,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/indefatigable.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/indefatigable.glb",
+      "boundsMm": 0.37426,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/indefatigable.glb",
+      "boundsMm": 0.37426,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/invincible.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/invincible.glb",
+      "boundsMm": 1.09572,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/invincible.glb",
+      "boundsMm": 1.09572,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/inflexible.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/inflexible.glb",
+      "boundsMm": 1.09572,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/inflexible.glb",
+      "boundsMm": 1.09572,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/indomitable.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/indomitable.glb",
+      "boundsMm": 1.09572,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/indomitable.glb",
+      "boundsMm": 1.09572,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/barham.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/barham.glb",
+      "boundsMm": 1.00831,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/barham.glb",
+      "boundsMm": 0.66264,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/valiant.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/valiant.glb",
+      "boundsMm": 1.00831,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/valiant.glb",
+      "boundsMm": 0.66264,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/warspite.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/warspite.glb",
+      "boundsMm": 1.00831,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/warspite.glb",
+      "boundsMm": 0.66264,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/malaya.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/malaya.glb",
+      "boundsMm": 1.00831,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/malaya.glb",
+      "boundsMm": 0.66264,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/defence.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/defence.glb",
+      "boundsMm": 0.47943,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/defence.glb",
+      "boundsMm": 0.44714,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/warrior.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/warrior.glb",
+      "boundsMm": 1.04318,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/warrior.glb",
+      "boundsMm": 0.06011,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/dukeofedinburgh.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/dukeofedinburgh.glb",
+      "boundsMm": 1.04318,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/dukeofedinburgh.glb",
+      "boundsMm": 0.06011,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/minotaur.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/minotaur.glb",
+      "boundsMm": 0.47943,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/minotaur.glb",
+      "boundsMm": 0.44714,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/hampshire.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/hampshire.glb",
+      "boundsMm": 0.16123,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/hampshire.glb",
+      "boundsMm": 0.78718,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/shannon.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/shannon.glb",
+      "boundsMm": 0.47943,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/shannon.glb",
+      "boundsMm": 0.44714,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/galatea.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/galatea.glb",
+      "boundsMm": 0.14819,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/galatea.glb",
+      "boundsMm": 0.14819,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/phaeton.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/phaeton.glb",
+      "boundsMm": 0.14819,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/phaeton.glb",
+      "boundsMm": 0.14819,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/cordelia.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/cordelia.glb",
+      "boundsMm": 1.03529,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/cordelia.glb",
+      "boundsMm": 1.03529,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/southampton.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/southampton.glb",
+      "boundsMm": 0.40229,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/southampton.glb",
+      "boundsMm": 0.40229,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/birmingham.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/birmingham.glb",
+      "boundsMm": 0.99354,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/birmingham.glb",
+      "boundsMm": 0.99354,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/dublin.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/dublin.glb",
+      "boundsMm": 0.40229,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/dublin.glb",
+      "boundsMm": 0.40229,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/falmouth.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/falmouth.glb",
+      "boundsMm": 0.19844,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/falmouth.glb",
+      "boundsMm": 0.19844,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/yarmouth.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/yarmouth.glb",
+      "boundsMm": 0.19844,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/yarmouth.glb",
+      "boundsMm": 0.19844,
+      "matrixDelta": 0,
+      "pivots": 18,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/birkenhead.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/birkenhead.glb",
+      "boundsMm": 0.40229,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/birkenhead.glb",
+      "boundsMm": 0.40229,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/gloucester.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/gloucester.glb",
+      "boundsMm": 0.71264,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/gloucester.glb",
+      "boundsMm": 0.93292,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/calliope.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/calliope.glb",
+      "boundsMm": 0.1539,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/calliope.glb",
+      "boundsMm": 0.1539,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/constance.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/constance.glb",
+      "boundsMm": 0.1539,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/constance.glb",
+      "boundsMm": 0.1539,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/boadicea.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/boadicea.glb",
+      "boundsMm": 0.51758,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/boadicea.glb",
+      "boundsMm": 0.51758,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/active.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/active.glb",
+      "boundsMm": 0.51758,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/active.glb",
+      "boundsMm": 0.51758,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/blanche.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/blanche.glb",
+      "boundsMm": 0.52458,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/blanche.glb",
+      "boundsMm": 0.52458,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/abdiel.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/abdiel.glb",
+      "boundsMm": 0.5871,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/abdiel.glb",
+      "boundsMm": 0.72124,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/oak.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/oak.glb",
+      "boundsMm": 0.51092,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/oak.glb",
+      "boundsMm": 0.55266,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/fearless.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/fearless.glb",
+      "boundsMm": 0.51758,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/fearless.glb",
+      "boundsMm": 0.51758,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/tipperary.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 16,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/tipperary.glb",
+      "boundsMm": 0.56769,
+      "matrixDelta": 0,
+      "pivots": 16,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/tipperary.glb",
+      "boundsMm": 0.56769,
+      "matrixDelta": 0,
+      "pivots": 16,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/spitfire.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/spitfire.glb",
+      "boundsMm": 0.30178,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/spitfire.glb",
+      "boundsMm": 0.28567,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/broke.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 16,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/broke.glb",
+      "boundsMm": 0.56769,
+      "matrixDelta": 0,
+      "pivots": 16,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/broke.glb",
+      "boundsMm": 0.56769,
+      "matrixDelta": 0,
+      "pivots": 16,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/ophelia.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/ophelia.glb",
+      "boundsMm": 0.54339,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/ophelia.glb",
+      "boundsMm": 0.54339,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/lydiard.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/lydiard.glb",
+      "boundsMm": 0.46815,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/lydiard.glb",
+      "boundsMm": 0.52862,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/liberty.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/liberty.glb",
+      "boundsMm": 0.46815,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/liberty.glb",
+      "boundsMm": 0.52862,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/castor.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/castor.glb",
+      "boundsMm": 0.1539,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/castor.glb",
+      "boundsMm": 0.1539,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/kempenfelt.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/kempenfelt.glb",
+      "boundsMm": 0.392,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/kempenfelt.glb",
+      "boundsMm": 0.05715,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/moon.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/moon.glb",
+      "boundsMm": 0.61464,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/moon.glb",
+      "boundsMm": 0.61464,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/faulknor.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 16,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/faulknor.glb",
+      "boundsMm": 0.56769,
+      "matrixDelta": 0,
+      "pivots": 16,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/faulknor.glb",
+      "boundsMm": 0.56769,
+      "matrixDelta": 0,
+      "pivots": 16,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/marksman.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/marksman.glb",
+      "boundsMm": 0.392,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/marksman.glb",
+      "boundsMm": 0.05715,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/champion.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/champion.glb",
+      "boundsMm": 0.1539,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/champion.glb",
+      "boundsMm": 0.1539,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/termagant.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/termagant.glb",
+      "boundsMm": 0.35771,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/termagant.glb",
+      "boundsMm": 0.35771,
+      "matrixDelta": 0,
+      "pivots": 14,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/engadine.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/engadine.glb",
+      "boundsMm": 0.69132,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/engadine.glb",
+      "boundsMm": 0.5553,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/konig.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/konig.glb",
+      "boundsMm": 0.44999,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/konig.glb",
+      "boundsMm": 0.44999,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/grosserkurfurst.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/grosserkurfurst.glb",
+      "boundsMm": 0.44999,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/grosserkurfurst.glb",
+      "boundsMm": 0.44999,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/kaiser.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/kaiser.glb",
+      "boundsMm": 0.93462,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/kaiser.glb",
+      "boundsMm": 0.93462,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/prinzregentluitpold.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/prinzregentluitpold.glb",
+      "boundsMm": 0.93462,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/prinzregentluitpold.glb",
+      "boundsMm": 0.93462,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/kaiserin.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/kaiserin.glb",
+      "boundsMm": 0.93462,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/kaiserin.glb",
+      "boundsMm": 0.93462,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/friedrichdergrosse.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/friedrichdergrosse.glb",
+      "boundsMm": 0.93462,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/friedrichdergrosse.glb",
+      "boundsMm": 0.93462,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/ostfriesland.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 28,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/ostfriesland.glb",
+      "boundsMm": 1.04612,
+      "matrixDelta": 0,
+      "pivots": 28,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/ostfriesland.glb",
+      "boundsMm": 1.04612,
+      "matrixDelta": 0,
+      "pivots": 28,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/thuringen.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 28,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/thuringen.glb",
+      "boundsMm": 1.04612,
+      "matrixDelta": 0,
+      "pivots": 28,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/thuringen.glb",
+      "boundsMm": 1.04612,
+      "matrixDelta": 0,
+      "pivots": 28,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/posen.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/posen.glb",
+      "boundsMm": 0.51205,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/posen.glb",
+      "boundsMm": 0.51205,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/rheinland.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/rheinland.glb",
+      "boundsMm": 0.51205,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/rheinland.glb",
+      "boundsMm": 0.51205,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/deutschland.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/deutschland.glb",
+      "boundsMm": 0.45315,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/deutschland.glb",
+      "boundsMm": 0.21057,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/hessen.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/hessen.glb",
+      "boundsMm": 0.8064,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/hessen.glb",
+      "boundsMm": 0.50822,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/pommern.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/pommern.glb",
+      "boundsMm": 0.45315,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/pommern.glb",
+      "boundsMm": 0.21057,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/hannover.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/hannover.glb",
+      "boundsMm": 0.45315,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/hannover.glb",
+      "boundsMm": 0.21057,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/schlesien.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/schlesien.glb",
+      "boundsMm": 0.45315,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/schlesien.glb",
+      "boundsMm": 0.21057,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/schleswigholstein.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/schleswigholstein.glb",
+      "boundsMm": 0.45315,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/schleswigholstein.glb",
+      "boundsMm": 0.21057,
+      "matrixDelta": 0,
+      "pivots": 34,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/lutzow.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/lutzow.glb",
+      "boundsMm": 1.58819,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/lutzow.glb",
+      "boundsMm": 1.58819,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/derfflinger.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/derfflinger.glb",
+      "boundsMm": 1.58819,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/derfflinger.glb",
+      "boundsMm": 1.58819,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/seydlitz.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/seydlitz.glb",
+      "boundsMm": 0.23708,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/seydlitz.glb",
+      "boundsMm": 0.23708,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/moltke.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/moltke.glb",
+      "boundsMm": 0.22605,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/moltke.glb",
+      "boundsMm": 0.22605,
+      "matrixDelta": 0,
+      "pivots": 24,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/vondertann.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/vondertann.glb",
+      "boundsMm": 1.12262,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/vondertann.glb",
+      "boundsMm": 1.12262,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/frankfurt.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/frankfurt.glb",
+      "boundsMm": 0.95945,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/frankfurt.glb",
+      "boundsMm": 0.95945,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/elbing.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/elbing.glb",
+      "boundsMm": 0.62524,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/elbing.glb",
+      "boundsMm": 0.62524,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/wiesbaden.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/wiesbaden.glb",
+      "boundsMm": 0.95945,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/wiesbaden.glb",
+      "boundsMm": 0.95945,
+      "matrixDelta": 0,
+      "pivots": 20,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/stettin.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/stettin.glb",
+      "boundsMm": 0.59628,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/stettin.glb",
+      "boundsMm": 0.59628,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/munchen.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/munchen.glb",
+      "boundsMm": 0.13754,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/munchen.glb",
+      "boundsMm": 0.13754,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/frauenlob.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/frauenlob.glb",
+      "boundsMm": 0.61086,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/frauenlob.glb",
+      "boundsMm": 0.61086,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/stuttgart.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/stuttgart.glb",
+      "boundsMm": 0.59628,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/stuttgart.glb",
+      "boundsMm": 0.59628,
+      "matrixDelta": 0,
+      "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/rostock.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/rostock.glb",
+      "boundsMm": 0.48646,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/rostock.glb",
+      "boundsMm": 0.48646,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/regensburg.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/regensburg.glb",
+      "boundsMm": 0.57619,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/regensburg.glb",
+      "boundsMm": 0.57619,
+      "matrixDelta": 0,
+      "pivots": 26,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/g39.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/g39.glb",
+      "boundsMm": 0.23834,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/g39.glb",
+      "boundsMm": 0.22761,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/g40.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/g40.glb",
+      "boundsMm": 0.23834,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/g40.glb",
+      "boundsMm": 0.22761,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/s32.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/s32.glb",
+      "boundsMm": 0.31269,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/s32.glb",
+      "boundsMm": 0.31269,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/b98.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/b98.glb",
+      "boundsMm": 0.13622,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/b98.glb",
+      "boundsMm": 0.13622,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/g101.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/g101.glb",
+      "boundsMm": 0.13757,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/g101.glb",
+      "boundsMm": 0.13757,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/b112.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/b112.glb",
+      "boundsMm": 0.13622,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/b112.glb",
+      "boundsMm": 0.13622,
+      "matrixDelta": 0,
+      "pivots": 12,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/s53.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/s53.glb",
+      "boundsMm": 0.33604,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/s53.glb",
+      "boundsMm": 0.33604,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/v71.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/v71.glb",
+      "boundsMm": 0.43671,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/v71.glb",
+      "boundsMm": 0.32935,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/g88.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/g88.glb",
+      "boundsMm": 0.46723,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/g88.glb",
+      "boundsMm": 0.23292,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/v48.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/v48.glb",
+      "boundsMm": 0.59474,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/v48.glb",
+      "boundsMm": 0.10867,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/s54.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/s54.glb",
+      "boundsMm": 0.33604,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/s54.glb",
+      "boundsMm": 0.33604,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/g42.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/g42.glb",
+      "boundsMm": 0.48841,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/g42.glb",
+      "boundsMm": 0.48841,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/g11.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/g11.glb",
+      "boundsMm": 0.16636,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/g11.glb",
+      "boundsMm": 0.48799,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/v2.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/v2.glb",
+      "boundsMm": 0.09455,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/v2.glb",
+      "boundsMm": 0.39805,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/g8.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/g8.glb",
+      "boundsMm": 0.16636,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/g8.glb",
+      "boundsMm": 0.48799,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/g41.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/g41.glb",
+      "boundsMm": 0.48841,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/g41.glb",
+      "boundsMm": 0.48841,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/v44.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/v44.glb",
+      "boundsMm": 0.33604,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/v44.glb",
+      "boundsMm": 0.33604,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/s24.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/s24.glb",
+      "boundsMm": 0.29425,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/s24.glb",
+      "boundsMm": 0.21252,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/s15.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/s15.glb",
+      "boundsMm": 0.29425,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/s15.glb",
+      "boundsMm": 0.21252,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/v189.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/v189.glb",
+      "boundsMm": 0.17068,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/v189.glb",
+      "boundsMm": 0.16485,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/v28.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/v28.glb",
+      "boundsMm": 0.38729,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/v28.glb",
+      "boundsMm": 0.59639,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/v27.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/v27.glb",
+      "boundsMm": 0.38729,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/v27.glb",
+      "boundsMm": 0.59639,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/fjord.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 2,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/fjord.glb",
+      "boundsMm": 0.5828,
+      "matrixDelta": 0,
+      "pivots": 2,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/fjord.glb",
+      "boundsMm": 0.38924,
+      "matrixDelta": 0,
+      "pivots": 2,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/short184.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 3,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/short184.glb",
+      "boundsMm": 0.09562,
+      "matrixDelta": 0,
+      "pivots": 3,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/short184.glb",
+      "boundsMm": 0.13111,
+      "matrixDelta": 0,
+      "pivots": 3,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/l11.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/l11.glb",
+      "boundsMm": 0.58983,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/l11.glb",
+      "boundsMm": 0.58983,
+      "matrixDelta": 0,
+      "pivots": 6,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "validator": "2.0.0-dev.3.10",
+  "info": "All raw models checked. Compressed models decoded before validation. Bounds and node transforms compared after reading the binary files."
+}
