@@ -120,7 +120,9 @@ const rescue=rescueRoutes({curve,add,patch,minute,smoothAt})
 const passages=passageRoutes({curve,patch,insert,minute,smoothAt,add,night,lineB})
 import {minelayerRoute}from './barrier.mjs'
 const abdiel=minelayerRoute({call,lineB,curve,patch,smoothAt,add,minute})
-const getBase=(s,t)=>rescue(s,t,escape(s,t,passages(s,t,missions(s,t,van(s,t,regularStation(s,t))))))
+import {coveringAttack}from './flotilla-attack.mjs'
+const cover=coveringAttack({curve,insert,minute,add})
+const getBase=(s,t)=>rescue(s,t,escape(s,t,passages(s,t,missions(s,t,van(s,t,cover(s,t,regularStation(s,t)))))))
 const regularStation=(s,t)=>{
  const {unit,order:o,id}=s
  const [a,b]=fleetOffset(o)

@@ -1942,5 +1942,311 @@
     "轻足型七舰的型线资料",
     "https://www.rmg.co.uk/collections/objects/rmgc-object-59701",
     "目录用于核实舰型关系，不据此声称已按造船厂型线逐肋重建。"
+  ],
+  "NB6VII": [
+    "Tony DiGiulian · NavWeaps",
+    "英国 BL 6 英寸 Mk VII",
+    "https://www.navweaps.com/Weapons/WNBR_6-45_mk7.php",
+    "铁公爵级、虎号用重装药，初速取 846 米每秒。副炮回转和持续供弹速度按人工装填估算。"
+  ],
+  "NB6XII": [
+    "Tony DiGiulian · NavWeaps",
+    "英国 BL 6 英寸 Mk XII",
+    "https://www.navweaps.com/Weapons/WNBR_6-45_mk12.php",
+    "伊丽莎白女王级与复仇级炮廓炮，853 米每秒。炮架仰角按 PIX 取 14 度，供弹与射程按限制估算。"
+  ],
+  "GE126": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 126 页",
+    "反转前的拥堵与舍尔旗舰的例外",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=142",
+    "美国海军情报局 1926 年增刊，1931 年重印。战列巡洋舰突击令、转向下令时刻、国王号、大选帝侯号、黑尔戈兰号受击情况。"
+  ],
+  "GE127": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 127 页",
+    "战列线重新列队",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=143",
+    "美国海军情报局 1926 年增刊，1931 年重印。皇后号和柳特波德摄政王号、边境伯爵号与皇储号的次序变化，国王号离队放烟。皇帝号和边境伯爵号后续受击。"
+  ],
+  "GE138": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 138 页",
+    "第三战列舰分队战损回顾",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=154",
+    "美国海军情报局 1926 年增刊，1931 年重印。德方按舰统计命中、人员与火炮状况，与英国各舰自行判断命中区分。"
+  ],
+  "D73": [
+    "英国海军部 · 1920 · 第 73 页",
+    "赫拉克勒斯号的两段主炮交战",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=95",
+    "18 时许多次受雾影响，19 时 12 分向第二艘战列巡洋舰射击，报距约 9000 码。"
+  ],
+  "D74": [
+    "英国海军部 · 1920 · 第 74 页",
+    "赫拉克勒斯号所见残骸与雷击",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=96",
+    "记录声称命中及 19 时 31 分后的鱼雷艇接触。"
+  ],
+  "D79": [
+    "英国海军部 · 1920 · 第 79 页",
+    "巨人号射击时序与目标变换",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=105",
+    "18 时 30 分对主力、两分钟后转向巡洋舰，约 19 时复射，随后改对付冲来的鱼雷艇和德弗林格级。"
+  ],
+  "D80": [
+    "英国海军部 · 1920 · 第 80 页",
+    "巨人号受击和后续射击",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=106",
+    "信号甲板、火灾和弹片。口径及射手仍需与德方记录对照。"
+  ],
+  "D85": [
+    "英国海军部 · 1920 · 第 85 页",
+    "复仇号舰长报告与雷击",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=111",
+    "早期报告写五艘战巡，转射第四艘疑冯·德·坦恩号，19 时 15 分左右报距九千码放雷。应对读第 382 页。"
+  ],
+  "D89": [
+    "英国海军部 · 1920 · 第 89 页",
+    "海王星号的视界与断续开火",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=117",
+    "被圣文森特号短暂遮住，继而射击战列舰、失去动力的巡洋舰和战列巡洋舰。"
+  ],
+  "D90": [
+    "英国海军部 · 1920 · 第 90 页",
+    "海王星号转射鱼雷艇",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=118",
+    "一轮十二英寸炮火，随后使用四英寸炮。所见击沉和潜艇均属舰上判断。"
+  ],
+  "D91": [
+    "英国海军部 · 1920 · 第 91 页",
+    "阿金库尔号加入火线",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=119",
+    "主力展开时，友舰挡住射线，18 时 24 分方得开炮。"
+  ],
+  "D92": [
+    "英国海军部 · 1920 · 第 92 页",
+    "阿金库尔号先后四次转换火力",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=120",
+    "目标识别、距离、烟雾与友舰遮挡、对鱼雷艇的六英寸炮火。"
+  ],
+  "D94": [
+    "英国海军部 · 1920 · 第 94 页",
+    "圣文森特号的射击报告",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=122",
+    "所见第三艘有效目标、烟幕、弹耗和转向时舰艇互相遮蔽。"
+  ],
+  "D95": [
+    "英国海军部 · 1920 · 第 95 页",
+    "科林伍德号对准巡洋舰",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=123",
+    "报告只见敌炮火，难以辨清远处大舰。"
+  ],
+  "D96": [
+    "英国海军部 · 1920 · 第 96 页",
+    "科林伍德号对自身记录时间的评述",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=124",
+    "舰长自述未专记事件时间。后续所见巡洋舰是否仍为首次目标没有定论。"
+  ],
+  "D97": [
+    "英国海军部 · 1920 · 第 97 页",
+    "科林伍德号向战列巡洋舰射击",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=127",
+    "旗舰侧面显露，英方舰员在塞德利茨与德弗林格间有不同判断。"
+  ],
+  "D99": [
+    "英国海军部 · 1920 · 第 99 页",
+    "皇家橡树号的战斗报告",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=129",
+    "18 时 45 分下令后视界受阻未能开火。19 时先用六英寸炮，十五英寸主炮射击战巡，报耗三十九发和八十四发。"
+  ],
+  "D100": [
+    "英国海军部 · 1920 · 第 100 页",
+    "马尔伯勒号中雷",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=130",
+    "18 时 54 分，右倾七度，柴油机室、液压系统与锅炉舱进水，减至十七节。"
+  ],
+  "D101": [
+    "英国海军部 · 1920 · 第 101 页",
+    "马尔伯勒号的反击",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=131",
+    "中雷之后四轮与十四轮射击，19 时 10 分与 24 分发射鱼雷。舰上对命中的判断不等同于对方的战损。"
+  ],
+  "D120": [
+    "英国海军部 · 1920 · 第 120 页",
+    "第四战列舰分队射击摘要表（一）",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=154",
+    "五舰从 18 时 30 分至 19 时 20 分的开火、中断、测距和目标。"
+  ],
+  "D121": [
+    "英国海军部 · 1920 · 第 121 页",
+    "第四战列舰分队射击摘要表（二）",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=155",
+    "继续至 22 时 35 分。表格区分口径与转移目标，战果须交叉核查。"
+  ],
+  "D122": [
+    "英国海军部 · 1920 · 第 122 页",
+    "斯特迪关于能见度与规避的报告",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=156",
+    "第四支队临时改变航向，在雾中停止射击。"
+  ],
+  "D123": [
+    "英国海军部 · 1920 · 第 123 页",
+    "第四支队主炮弹药消耗",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=157",
+    "本鲍号、先锋号、柏勒洛丰号与大胆号总弹耗，未分解为每次目标射击的发数。"
+  ],
+  "D110": [
+    "英国海军部 · 1920 · 第 110 页",
+    "第 2 战列舰分队接战",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=144",
+    "炮火与友军舰体遮挡、巡洋舰身份和早期目标的报告。"
+  ],
+  "D111": [
+    "英国海军部 · 1920 · 第 111 页",
+    "猎户座号、君主号与雷霆号的射击",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=145",
+    "18 时 32 分起，舰上测距、射击表尺和观测判断并不相同。"
+  ],
+  "D112": [
+    "英国海军部 · 1920 · 第 112 页",
+    "第二次主力舰接触",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=146",
+    "阿贾克斯号受轻巡干扰，君主号和猎户座号的战斗距离，百夫长号、乔治五世国王号的射击。"
+  ],
+  "D113": [
+    "英国海军部 · 1920 · 第 113 页",
+    "19 时 17 分至 21 时 07 分的目标判断",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=147",
+    "君主号未及开火、猎户座号奉令转向、征服者号迎击鱼雷艇。"
+  ],
+  "D124": [
+    "英国海军部 · 1920 · 第 124 页",
+    "第 4 战列舰分队报告",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=158",
+    "交战分段、战列巡洋舰与主力展开。"
+  ],
+  "D125": [
+    "英国海军部 · 1920 · 第 125 页",
+    "对鱼雷攻击的观察",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=159",
+    "第 4 战列舰分队的驱逐舰来袭判断。"
+  ],
+  "D126": [
+    "英国海军部 · 1920 · 第 126 页",
+    "炮塔与射击指挥的目标判断",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=160",
+    "部分炮塔人员以为瞄准漂流巡洋舰，实际指挥目标更远。"
+  ],
+  "D127": [
+    "英国海军部 · 1920 · 第 127 页",
+    "本鲍号炮术战斗记录",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=161",
+    "见敌后未开火的时段。18 时 29 分 X 塔测距，两次平均 16,000 码。18 时 30 分以前二塔开火。"
+  ],
+  "D128": [
+    "英国海军部 · 1920 · 第 128 页",
+    "本鲍号各炮塔报耗与误测",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=162",
+    "19 时 49 分各塔报耗合计 38 发，分队报告第 123 页为 40 发。明细多记 18 时 36 分一轮。"
+  ],
+  "D129": [
+    "英国海军部 · 1920 · 第 129 页",
+    "本鲍号的最后两次射击",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=163",
+    "20 时 57 分六英寸炮一轮。次日向飞艇发射主炮一发、副炮一发。"
+  ],
+  "GE112": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 112 页",
+    "第 1 半队抵达受损的吕措夫号",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=128",
+    "美国海军情报局 1926 年增刊，1931 年重印。G39 接希佩尔。另一节记 V48、S54 与可能是鲨鱼号的英艇接战，G42 救援未果。钟点及击沉舰身份不能据此确定。"
+  ],
+  "GE117": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 117 页",
+    "威斯巴登号和 V48 的雷击归属",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=133",
+    "美国海军情报局 1926 年增刊，1931 年重印。德方认为巨人号遭遇的艇可能是 V48。马尔伯勒号中雷有 V48 和威斯巴登号两说，译者亦提出异议。"
+  ],
+  "GE128": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 128 页",
+    "战列巡洋舰冲向英国战列线",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=144",
+    "美国海军情报局 1926 年增刊，1931 年重印。德弗林格号左舷副炮损坏，第四炮塔被击穿。对巨人号支队最近距离约七千米。塞德利茨号后部中弹。"
+  ],
+  "GE129": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 129 页",
+    "海战第 3 次回转中的重创",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=145",
+    "美国海军情报局 1926 年增刊，1931 年重印。复仇号的鱼雷和冯·德·坦号后司令塔。德弗林格号约 19 时 23 分第三炮塔座圈中弹，同时前司令塔受击。"
+  ],
+  "GE130": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 130 页",
+    "第 6、第 9、第 3 区舰队进入攻击",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=146",
+    "美国海军情报局 1926 年增刊，1931 年重印。塞德利茨号 19 时 27 分最后一座炮塔右炮和一门副炮受击。德舰集结、分遣与分队次序。"
+  ],
+  "GE131": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 131 页",
+    "第 11 半队十一枚鱼雷",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=147",
+    "美国海军情报局 1926 年增刊，1931 年重印。G41、G86 中弹，前者发射两枚，同半队另外三艇各三枚。第 9 区舰队中 V28、S51、S36 各一枚，V26 两枚，其他艇各三枚。"
+  ],
+  "GE132": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 132 页",
+    "第 9 区舰队二十枚鱼雷与 S35 损失",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=148",
+    "美国海军情报局 1926 年增刊，1931 年重印。分队小计为一、七、十二。S35 载有 V29 获救艇员，中重弹断裂，V28 和 S51 受创。S54 约 19 时 45 分又发射一枚。"
+  ],
+  "GE133": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 133 页",
+    "后续鱼雷攻击与英国反击",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=149",
+    "美国海军情报局 1926 年增刊，1931 年重印。德第 3 区舰队与英国驱逐舰群接战，G88 向起初被误认作轻巡洋舰的目标发射一枚鱼雷。"
+  ],
+  "D195": [
+    "英国海军部 · 1920 · 第 195 页",
+    "第 5 战列舰分队对战果和鱼雷的判断",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=255",
+    "对雷击的记录约 19 时 18 分。对照受击舰 18 时 54 分的记载。"
+  ],
+  "D201": [
+    "英国海军部 · 1920 · 第 201 页",
+    "巴勒姆号舰长报告",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=265",
+    "射击三烟囱巡洋舰及从右数第二艘国王级，临近交战结束的具体时间与分队报告、德方记录有别。"
+  ],
+  "D209": [
+    "英国海军部 · 1920 · 第 209 页",
+    "勇士号复射",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=279",
+    "19 时 10 分起射击，19 时 18 分记马尔伯勒号受击，19 时 28 分右舷六英寸炮开火。"
+  ],
+  "D210": [
+    "英国海军部 · 1920 · 第 210 页",
+    "勇士号转移副炮目标",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=280",
+    "19 时 35 分改向一艘大驱逐舰或区舰队领舰射击，命中及沉没判断未经对方证实。"
+  ],
+  "D219": [
+    "英国海军部 · 1920 · 第 219 页",
+    "马来亚号的远射鱼雷与最后两门右舷副炮",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=291",
+    "18 时 05 分向第三舰发射鱼雷，约 12,900 码。19 时 20 分向队尾开火。19 时 25 至 40 分用右舷仅剩的两门六英寸炮并打了两轮十五英寸炮。"
+  ],
+  "NB92X": [
+    "NavWeaps · Tony DiGiulian",
+    "英制 9.2 英寸 Mk X",
+    "https://navweaps.com/Weapons/WNBR_92-47_mk10.php",
+    "武士级、爱丁堡公爵级。海军炮座仰角上限十五度，2crh 弹射程按 15,500 码折算。"
+  ],
+  "NB92XI": [
+    "NavWeaps · Tony DiGiulian",
+    "英制 9.2 英寸 Mk XI",
+    "https://www.navweaps.com/Weapons/WNBR_92-50_mk11.php",
+    "弥诺陶洛斯级。表内 16,200 码与括号内换算值不一致，取原单位重算为 14,813 米。"
+  ],
+  "WAR1": [
+    "奥尔德姆地方史研究团体 · 公开战记转录",
+    "武士号所述的两舰集中射击",
+    "https://www.pixnet.co.uk/Oldham-hrg/World-War1/jutland/fighting-at-jutland/arbuthnots-squadron-warrior1.html",
+    "所述两舰在极远距离各发三轮，均短后停射。与第 602、605 号信号对看，开火分钟和具体落点保留不确定性。"
   ]
 }

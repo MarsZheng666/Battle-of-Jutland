@@ -322,7 +322,7 @@ function utilityDeck(y,p){
  }
  if(l>1)return
  if(!small){
-   const places=p.key==='Invincible'?[18.86,-32.2]:p.type==='tender'?[5.41]:p.key==='IronDuke'?[12.7,.13,-30.44]:p.key==='Konig'?[16.44,-16.3]:p.key==='Agincourt'?[29,-17]:wing?[p.masts[0][0]-2.1,rear]:p.large?
+   const places=p.key==='Invincible'?[18.86,-32.2]:p.type==='tender'?[5.41]:p.key==='IronDuke'?[12.7,.13,-30.44]:p.key==='Konig'?[16.44,-16.3]:p.key==='Agincourt'?[29,-21.61]:wing?[p.masts[0][0]-2.1,rear]:p.large?
      (p.stacksPlan.length===1?[x1-.77,-11.4]:p.stacksPlan.map(t=>t[0])):p.med?[12.82,-12.6]:p.key==='Arethusa'?[7.28,-9.8]:[4.22,-9.8]
    for(let i=0;i<places.length;i++)for(let s of sides){
       const x=places[i],sz=(p.large?10.4:9.31)*k,v=deck(p,x)+k*1.75,z=(p.large?.666:.738)*w*s
@@ -344,7 +344,8 @@ function utilityDeck(y,p){
      for(let s of sides){
         const z=s*w*(p.key==='Invincible'?.296:.42),h=u+9.64*k
         y.tube([x,u-1,z],[x,h,z],.416*k,col.plate,9,.312*k)
-        const tip=[x+(wing?1:1)*12.51*k,h-.961*k,z+s*1.22]
+        // Stow the fall clear of D turret's training arc.
+        const tip=[x+(p.key==='Agincourt'?7.89:12.51)*k,h-.961*k,z+s*1.22]
         y.tube([x,h-3.41*k,z],tip,.188*k,col.gun,7,.114*k)
         y.cable([x,h,z],tip,.079)
         y.cable([x,h,z],[x-3.92*k,u+.5,z],.056)

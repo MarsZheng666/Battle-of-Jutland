@@ -37,7 +37,7 @@ export function damageState(s,t,q={}){
        const factor=a.kind==='abandon'?.056:a.kind==='disable'?.008:.016
        const u=smooth(0,Math.min(a.style==='rescue'?1800:2400,a.duration*3.5),age)
        q.trim-=a.at*factor*u
-       q.list+=u*(a.ship==='marlborough'?.106:.036)
+       q.list+=u*(a.ship==='marlborough'?.122:.036)
        if(a.ship==='malaya')q.list+=.034*smooth(0,1500,age)
        q.sink+=s.spec.draught*u*(a.kind==='abandon'?.34:.102)
     }
@@ -72,6 +72,13 @@ export function damageState(s,t,q={}){
     }
     q.sinking=true;q.progress=u
     switch(loss.style){
+    case 'break':
+       // S35. Hull fracture at impact, no attributed magazine event.
+       q.fracture=loss.at;q.gap=4.6*smooth(0,.78,u)
+       q.split=.892*smooth(.004,.75,u)
+       q.list=-.234*v
+       q.sink+=H*(.08*v+1.16*smooth(.26,1,u))
+       break
     case 'split':{
        q.fracture=0
        const a=smooth(.032,.73,u),decay=smooth(1900,3400,age)

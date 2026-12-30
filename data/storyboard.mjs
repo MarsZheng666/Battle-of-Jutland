@@ -53,7 +53,7 @@ export const cues={
  60900:['overhead','reverse'],61020:['passage','profile'],62400:['reverse','horizon'],
  64800:['chart','column','rise'],65700:['column','chart','rise'],65940:['recon','rise'],66240:['opening2','profile'],
  66540:['gunnery','column'],66780:['rise','chart','column'],68040:['reverse','hit'],68100:['overhead','column','chart'],
- 69420:['rise','chart','overhead'],69600:['attack','surface'],69780:['column','chart'],70500:['profile','horizon'],
+ 69420:['rise','chart','overhead'],69600:['attack','surface'],69780:['column','chart','hit@derfflinger'],69900:['salvo','surface'],70032:['rise','attack'],70182:['loss','wideLoss'],70500:['profile','horizon'],
  71700:['twilight','column'],72420:['twilight','surface','escape'],73140:['light','twilight','salvo'],74100:['twilight','escape'],
  75600:['chart','light'],80580:['loss','wideLoss','light'],86400:['horizon','light','reverse'],89555:['salvo@broke','light@g88'],90540:['ferry','profile','overhead'],91080:['rise','chase@s54'],91200:['ferry','overhead','reverse'],92700:['loss','wideLoss'],
  94860:['column','chart'],96300:['ferry@marlborough','profile@fearless','chart'],97800:['ferry','column@revenge','escape'],

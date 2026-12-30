@@ -30,7 +30,7 @@ for(const s of db.ships){
  done.add(s.class)
  const g=shipGeometry(db.classes[s.class],s,0),bvh=new MeshBVH(g.body,{indirect:true})
  const result=out.classes[s.class]={}
- for(const t of g.guns){
+ for(const t of [...g.guns,...g.casemates.filter(u=>u.six)]){
    const ranges=result[t.name]=[]
    for(let i=0;i<360;i++){
       let mask=0

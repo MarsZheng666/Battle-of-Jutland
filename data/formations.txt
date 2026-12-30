@@ -28,7 +28,7 @@ D11|第11驱逐舰区舰队|James Hawksley|castor|*castor ossory martial magic m
 D12|第12驱逐舰区舰队|Anselan J. B. Stirling|faulknor|*faulknor obedient mindful marvel onslaught maenad narwhal nessus noble *marksman opal nonsuch menace munster maryrose
 D13|第13驱逐舰区舰队|James U. Farie|champion|*champion obdurate nerissa termagant moresby nestor nomad nicator onslow narborough pelican petard turbulent
 AV|战列巡洋舰队 · 水上飞机母舰|David Beatty|engadine|engadine
-G3|第3战列舰分队 · 第5、6支队|Paul Behncke / Hermann Nordmann|scheer|*konig grosserkurfurst kronprinz markgraf *kaiser prinzregentluitpold kaiserin
+G3|第3战列舰分队 · 第5、6支队|Paul Behncke / Hermann Nordmann|scheer|*konig grosserkurfurst markgraf kronprinz *kaiser prinzregentluitpold kaiserin
 GF|公海舰队旗舰|Reinhard Scheer|scheer|*friedrichdergrosse
 G1|第1战列舰分队 · 第1、2支队|Ehrhard Schmidt / Walter Engelhardt|scheer|*ostfriesland thuringen helgoland oldenburg *posen rheinland nassau westfalen
 G2|第2战列舰分队 · 第3、4支队|Franz Mauve / Gottfried von Dalwigk|scheer|*deutschland hessen pommern *hannover schlesien schleswigholstein

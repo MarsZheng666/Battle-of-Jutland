@@ -18,6 +18,7 @@ export function bursts(d){
  if(d.kind==='collision'&&d.style!=='blast')return []
  const burst=(delay,at,gain,kind='blast')=>({delay,at,gain,kind})
  switch(d.style){
+   case 'break':return [burst(0,d.at,.78,'impact')]
    case 'dud':return [burst(0,d.at,.38,'strike')]
    case 'double':return [burst(0,d.at,.56),burst(secondBlast,.57,1.03)]
    case 'forward':return [burst(0,d.at,1),burst(1.85,.1,.69)]

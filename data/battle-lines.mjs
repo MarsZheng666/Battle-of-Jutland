@@ -89,9 +89,9 @@ const pivot=at(1833),turn=2.82,second=at(1855),third=at(1917)
 const a0=[-3.1,-1.21],a1=[-5.84,-4.52]
 const a2=[-1.67,-3.34]
 function move(v,r,d){return add(v,...fwd(r,d))}
-function circle(pos,bearing,age,R=.227){
+function circle(pos,bearing,age,R=.227,side=1){
  const a=Math.PI*clamp(age/turn)
- return move(move(pos,bearing,Math.sin(a)*R),bearing+90,(1-Math.cos(a))*R)
+ return move(move(pos,bearing,Math.sin(a)*R),bearing+side*90,(1-Math.cos(a))*R)
 }
 function transit(p0,p1,u,span,dir0,dir1,v0,v1){
  const a=clamp(u/span),s=a*a*(3-2*a)
@@ -109,10 +109,16 @@ export function reversal(t,i){
  if(t<second+turn)return circle(again,254,t-second)
  const e1=circle(again,254,turn)
  const final=move(a2,76,-gap)
- if(t<third)return transit(e1,final,t-second-turn,third-second-turn,74,82,.269,.23)
- if(t<third+turn)return circle(final,82,t-third)
+ const start3=third-(i===2?.37:i===8?.329:0)
+ if(t<start3)return transit(e1,final,t-second-turn,start3-second-turn,74,82,.269,.23)
+ // GE126–127 and G24–26, 33. Scheer's flagship is the exception
+ // to his starboard order. Give her the other side of the water.
+ if(i===7&&t<third+turn)return circle(final,82,t-third,.227,-1)
+ if(t<start3+turn)return circle(final,82,t-start3)
  const e2=circle(final,82,turn)
- return move(e2,262,(t-third-turn)*.267)
+ const z=move(e2,262,(t-third-turn)*.267+(third-start3)*.267*(1-phase(1920,1930,t)))
+ if(i===7)return move(z,352,.908*(1-phase(1920,1936,t)))
+ return z
 }
 export function germanDeployment(scheer,elbe,night,t,i,mauve){
  const old=i>=16,lead=t-i*1.09
@@ -123,7 +129,11 @@ export function germanDeployment(scheer,elbe,night,t,i,mauve){
  p=add(p,0,2.58*phase(1645,1815,lead))
  if(t>=pivot-31)p=t>pivot?reversal(t,i):blend(p,reversal(t,i),smooth(pivot-31,pivot-3,t))
  if(old&&t<at(1115))p=blend(add(elbe(t-(i-16)*1.2),0,-.3),p,phase(730,1115,t))
- const k=old?i:15-i
+ // In daylight Markgraf followed Grosser Kurfürst, Kronprinz was
+ // fourth. Compare the files G24 and G33. The relative times during
+ // re-forming (including Kaiserin/Prinzregent) are interpolated.
+ const slot=[0,1,3,2,4,6,5,7][i]??i
+ const k=old?i:15-slot
  if(old&&t>=at(1919)&&t<at(2210)){
    const trail=mauve(t-(21-i)*.963)
    // C figs. 41–43. After the intervention the columns turn together.
@@ -143,7 +153,23 @@ export function germanDeployment(scheer,elbe,night,t,i,mauve){
       const follow=lagged(night,t,k,pitch)
       ordered=blend(ordered,follow,phase(1950,2015,t)*(1-phase(2118,2157,t)))
    }
+   if(slot!==i){
+      const beyond=phase(1920,1934,t)
+      // Only interpolate position in the re-forming file. A separate
+      // transverse displacement keeps the ships on independent courses.
+      p=move(p,256,(slot-i)*.269*beyond)
+   }
    p=blend(p,ordered,phase(1920,1958,t))
+ }
+ if(i<7&&t>at(1911)&&t<at(1946)){
+   const slip=phase(1917,1925,t)*(1-phase(1930,1946,t))
+   const straggle=phase(1918,1924,t)*(1-phase(1934,1943,t))
+   if(i===0)p=move(p,61,.216*slip)
+   if(i===1)p=move(p,166,.163*straggle)
+   if(i===2)p=move(p,166,.309*straggle)
+   if(i===3)p=move(p,346,.067*straggle)
+   if(i===5)p=move(p,346,.177*phase(1920,1926,t)*(1-phase(1930,1946,t)))
+   if(i===6)p=move(p,166,.138*slip+.095*phase(1912,1917,t)*(1-phase(1917,1922,t)))
  }
  // H2001, 03:08 GMT. For the common change of course apply the
  // same displacement to all divisions, not the time lag of the file.

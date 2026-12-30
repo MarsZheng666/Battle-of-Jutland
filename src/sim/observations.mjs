@@ -8,5 +8,7 @@ export function compareObservation(sim,r){
     azimuth=arc(bearing(a,b)-a.bearing)/DEG
     if(metres!==null)difference=model-metres
  }
- return {...r,metres,model,azimuth,difference}
+ const alternateModel=r.alternate?range(sim.at(r.ship,r.time),sim.at(r.alternate,r.time)):null
+ const alternateDifference=alternateModel===null||metres===null?null:alternateModel-metres
+ return {...r,metres,model,azimuth,difference,alternateModel,alternateDifference}
 }

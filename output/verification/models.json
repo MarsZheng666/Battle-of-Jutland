@@ -103,7 +103,7 @@
     "secondary": 12,
     "tubes": 0,
     "shafts": 4,
-    "triangles": 95765,
+    "triangles": 96725,
     "stand": [],
     "rest": []
   },
@@ -115,7 +115,7 @@
     "secondary": 14,
     "tubes": 0,
     "shafts": 4,
-    "triangles": 88992,
+    "triangles": 90144,
     "stand": [],
     "rest": []
   },
@@ -151,7 +151,7 @@
     "secondary": 12,
     "tubes": 0,
     "shafts": 4,
-    "triangles": 95607,
+    "triangles": 96567,
     "stand": [],
     "rest": []
   },
@@ -247,7 +247,7 @@
     "secondary": 12,
     "tubes": 0,
     "shafts": 4,
-    "triangles": 95607,
+    "triangles": 96567,
     "stand": [],
     "rest": []
   },
@@ -259,7 +259,7 @@
     "secondary": 14,
     "tubes": 0,
     "shafts": 4,
-    "triangles": 89070,
+    "triangles": 90222,
     "stand": [],
     "rest": []
   },
@@ -403,7 +403,7 @@
     "secondary": 14,
     "tubes": 0,
     "shafts": 4,
-    "triangles": 98362,
+    "triangles": 99514,
     "stand": [],
     "rest": []
   },
@@ -415,7 +415,7 @@
     "secondary": 14,
     "tubes": 0,
     "shafts": 4,
-    "triangles": 97024,
+    "triangles": 98176,
     "stand": [],
     "rest": []
   },
@@ -427,7 +427,7 @@
     "secondary": 14,
     "tubes": 0,
     "shafts": 4,
-    "triangles": 96980,
+    "triangles": 98132,
     "stand": [],
     "rest": []
   },
@@ -439,7 +439,7 @@
     "secondary": 14,
     "tubes": 0,
     "shafts": 4,
-    "triangles": 97058,
+    "triangles": 98210,
     "stand": [],
     "rest": []
   },
@@ -1836,7 +1836,7 @@
     "rest": []
   },
   {
-    "id": "kronprinz",
+    "id": "markgraf",
     "key": "Konig",
     "issues": [],
     "barrelCount": 10,
@@ -1848,7 +1848,7 @@
     "rest": []
   },
   {
-    "id": "markgraf",
+    "id": "kronprinz",
     "key": "Konig",
     "issues": [],
     "barrelCount": 10,

@@ -6,9 +6,11 @@ export function ranges(text,byID,sources){
  for(const line of text.trim().split(/\r?\n/)){
     if(!line||line.startsWith('#'))continue
     if(line[0]==='@'){
-      const [ship,page,offset,target,...desc]=line.slice(1).split(' ')
+      const [ship,page,offset,pair,...desc]=line.slice(1).split(' ')
+      const [target,alternate,extra]=pair.split('+')
+      assert(!extra&&(!alternate||byID[alternate]),line)
       assert(byID[ship]&&sources[page]&&Number.isFinite(+offset)&&(target==='-'||byID[target])&&desc.length,line)
-      group={ship,page,offset:+offset,target:target==='-'?null:target,object:desc.join(' ')}
+      group={ship,page,alternate,offset:+offset,target:target==='-'?null:target,object:desc.join(' ')}
       result[ship]??=[]
       continue
     }

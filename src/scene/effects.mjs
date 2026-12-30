@@ -347,12 +347,12 @@ export class Effects{
        .688*(1-smooth(0,6,d)),3,d,i+27,.42*roll(j))
     }
  }
- smokeScreen(ship){
+ smokeScreen(ship,start,end){
    const {time,base,windX,windZ,p}=this
    const hdg=ship.state.bearing
    for(let m=Math.floor(time);m>time-136;m-=2){
      const u=time-m
-     if(m<69370||m>70120||m>=ship.lossAt)continue
+     if(m<start||m>end||m>=ship.lossAt)continue
      const q=sample(ship.track,m,this.q)
      const x=q.x-base.x+windX*u*.86,z=q.z-base.z+windZ*u*.86
      const size=28+u*.89
@@ -445,7 +445,13 @@ export class Effects{
    }
    // Smoke can remain on screen even when its source has sunk or moved off frame.
    for(let s of sim.ships){
-     if(s.unit==='T9'&&sim.time>=69370&&sim.time<=70256)this.smokeScreen(s)
+     // GE 127. Lead ships lay smoke to screen the crowded turn.
+     if(s.unit==='T9'&&sim.time>=70024&&sim.time<=70660)this.smokeScreen(s,70024,70524)
+     if(s.unit==='T6'&&s.order<4&&sim.time>=69934&&sim.time<=70426)this.smokeScreen(s,69934,70290)
+     if(s.unit==='T3'&&s.id!=='v48'&&sim.time>=71220&&sim.time<=71806)this.smokeScreen(s,71220,71670)
+     if(['g37','v45','g40','g38'].includes(s.id)&&sim.time>=67870&&sim.time<=68716)this.smokeScreen(s,67870,68580)
+     if(s.id==='konig'&&sim.time>=69540&&sim.time<=69916)this.smokeScreen(s,69540,69780)
+     if(s.id==='kaiser'&&sim.time>=70080&&sim.time<=70456)this.smokeScreen(s,70080,70320)
      for(let h of s.damage){
        const e=sim.time-h.time
        if(e<0||e>Math.max(h.duration+44,195))continue

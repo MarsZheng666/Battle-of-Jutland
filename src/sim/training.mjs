@@ -18,7 +18,7 @@ function envelope(plan,g){
 export function setupMount(p,part,failure,index){
  const around=trainReference(part,p)
  const home=around+arc(part.home-around)
- return {part,index,overWing:p.key==='Invincible'&&part.z!==0,shots:[],halt:failure,axis:[],home,around,mask:envelope(p,part)}
+ return {part,index,overWing:!part.secondary&&['Invincible','Colossus','Neptune'].includes(p.key)&&part.z!==0?p.key:null,shots:[],halt:failure,axis:[],home,around,mask:envelope(p,part)}
 }
 export function obstructed(mask,angle,tilt){
  const v=angle/DEG+720,i=Math.floor(v)

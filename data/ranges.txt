@@ -1,5 +1,5 @@
 # Printed order retained. Clock in afternoon GMT and fractions of a minute as printed.
-# @ship Dpage clock-shift-in-seconds target-code reading-of-object
+# @ship Dpage clock-shift-in-seconds target-code[+alternative] reading-of-object
 # time | yards, ~ estimated, - no reading | translated note | local bearing, green positive
 # Shift for early NZ follows D160 first contact and two explosions only.
 # The target code represents our comparative geometry, NOT a confirmed target.
@@ -377,9 +377,9 @@
 @princessroyal D388 0 schleswigholstein 三烟囱舰
 8.31.5|9500|第 152 页称疑属黑尔戈兰级或波美拉尼亚号同级
 8.32.47|9850
-@revenge D382 0 konig 左端首舰，疑属皇帝级
+@revenge D382 0 konig+derfflinger 左端首舰，疑属皇帝级
 7.5|11000|约在此时开火。修正减八百码，继而用指挥仪速射
-@revenge D382 0 kronprinz 左起第四舰，疑属皇帝级
+@revenge D382 0 kronprinz+vondertann 左起第四舰，疑属皇帝级
 7.30|9500|末次距离，约在烟幕遮蔽前。两段共十六轮
 @benbow D382 0 - 四舰，疑属皇帝级
 6.41|-|见四舰在右舷正横

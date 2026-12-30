@@ -57,14 +57,16 @@ const damage=table('incidents').map(([ship,s,kind,desc,src,at,power,style,durati
  if(recovery)assert(disabled&&time(recovery)>time(s),ship)
  return {ship,shooter:shooter||undefined,time:time(s),recover:recovery?time(recovery):undefined,kind,desc,refs:refset(src),at:+at,power:+power,style,duration:+duration,disabled:disabled?.split(' ').filter(Boolean)||[]}
 }).sort((a,b)=>a.time-b.time)
-const gunfire=table('fire').map(([a,b,from,to,km,src,note,count,mount,waves])=>{
+const gunfire=table('fire').map(([a,b,from,to,km,src,note,count,mount,waves,station,aim])=>{
  assert(byID[from]&&byID[to],from+' '+to)
  let start=time(a),end=time(b);assert(end>start)
  const secondary=mount==='secondary'||undefined
  assert(!mount||secondary)
- const salvo=waves?.split(' ').map(Number)
+ const salvo=(waves||undefined)?.split(' ').map(Number)
  if(salvo)assert.equal(salvo.length,+count)
- return {from,to,start,end,secondary,salvo,count:count?+count:undefined,reportedKm:+km||null,refs:refset(src),note}
+ assert(!aim||aim==='short')
+ const stations=(station||undefined)?.split(' ')
+ return {from,to,start,end,secondary,stations,aim:aim||undefined,salvo,count:count?+count:undefined,reportedKm:+km||null,refs:refset(src),note}
 })
 const torpedoes=table('torpedoes').map(([from,to,s,speed,range,result,src,note,bias,slot,at,delay,launch])=>{
  assert(byID[from]&&byID[to]);return {from,to,time:time(s),speed:+speed,range:+range,result,refs:refset(src),note,

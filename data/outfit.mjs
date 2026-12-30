@@ -239,11 +239,13 @@ export const sourceKeys={
   "INV4N"
  ],
  "IronDuke": [
+  "NB6VII",
   "P",
   "ID",
   "PK18"
  ],
  "QE": [
+  "NB6XII",
   "NPA6505",
   "WA6",
   "WA6B",
@@ -304,6 +306,7 @@ export const sourceKeys={
   "GNE"
  ],
  "Revenge": [
+  "NB6XII",
   "RV6",
   "RVW",
   "RVL",

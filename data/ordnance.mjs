@@ -4,6 +4,10 @@
 // German tubes: speed and range anchors, flight is numerical inference.
 // Machinery limits are independent of practical spotting and rate of fire.
 export const guns={
+ // WNBR 9.2in, 2crh. Use yards in the source to avoid the Mk XI
+ // metric transcription discrepancy. Training and cycle are approximations.
+ NB92XI:{range:14813,velocity:881,train:3,raise:5,max:15,cycle:24},
+ NB92X:{range:14173,velocity:847,train:3,raise:5,max:15,cycle:24},
  NBR38:{range:22360,velocity:747,train:2,raise:5,max:20,cycle:34,
    arc:[[4570,6.62,2.55],[9140,14.39,5.71],[13720,23.5,9.68],[18290,34.26,14.62],[22400,45.37,20.05]]},
  NBR34:{range:21780,velocity:762,train:2,raise:3,max:20,cycle:34,
@@ -20,6 +24,7 @@ export const guns={
  NDE28B:{range:18830,velocity:820,train:2.8,raise:3,max:30,cycle:36}
 }
 const ordnance={
+ 'Warrior Edinburgh':'NB92X','Minotaur':'NB92XI',
  'QE Revenge':'NBR38','Orion Lion':'NBR34L','KGV Erin IronDuke QueenMary Tiger':'NBR34',
  'Bellerophon Indefatigable Invincible':'NBR30','StVincent Neptune Colossus':'NBR30B',
  'Helgoland Konig Kaiser Derfflinger Lutzow':'NDE30','Seydlitz Moltke':'NDE28',
@@ -46,6 +51,8 @@ export function battery(c,ship){
 // own ballistic table, independent of their turrets. NavWeaps NDE15.
 // The rate of manual laying is inferred, not a design specification.
 export function caseBattery(spec){
+ if(spec.key==='IronDuke')return {range:11720,velocity:846,cycle:12,train:2.45,raise:3,max:15,calibre:152,kick:.256,source:'NB6VII'}
+ if(['Revenge','QE'].includes(spec.key))return {range:11750,velocity:853,cycle:12,train:2.45,raise:3,max:14,calibre:152,kick:.256,source:'NB6XII'}
  // PX Mark I low-angle, separate ammunition. Inferred handling & range.
  if(spec.type==='CL')return {range:11100,velocity:805,cycle:6,train:7.55,raise:8.5,max:20,calibre:102,kick:.277,source:'NBR4'}
  const later=['Konig','Seydlitz','Derfflinger','Lutzow'].includes(spec.key)

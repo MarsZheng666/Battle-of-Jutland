@@ -22,8 +22,18 @@ import {passingShips}from './crossing.mjs'
 function cluster(v,screen){
  const {time:t,from,to,window}=v
  const arm=window.secondary?from.sideGun:from.gun
- const [a,b,dt]=findPair(from,to,t,arm)
- const id=v.id+7,h=v.hit,hdg=bearing(a,b),side=Math.sin(hdg-b.bearing)
+ let [a,b,dt]=findPair(from,to,t,arm)
+ // A dispatch can record a check at extreme range: generate water impacts
+ // without inventing a hit or displacing the distant target. WAR1, D15.
+ if(window.aim==='short'&&!v.hit){
+    const intent=Math.min(range(a,b)-290,arm.range*.945)
+    dt=flight(arm,intent)
+    const q=sample(to.track,t+dt),k=intent/range(a,q)
+    b={...q,x:mix(a.x,q.x,k),z:mix(a.z,q.z,k)}
+ }
+ // Salvo scatter belongs to one engagement. Adding an earlier dispatch
+ // must not silently change later impacts or whether a gun can bear.
+ const id=(from.serial*4999+window.start*17+v.ordinal*103+to.serial*97)%100000+7,h=v.hit,hdg=bearing(a,b),side=Math.sin(hdg-b.bearing)
  const longAxisX=Math.sin(b.bearing),longAxisZ=-Math.cos(b.bearing)
  const stars=[],calibre=arm.calibre||from.spec.calibre,ao=to.spec.length*.5,ac=to.spec.beam*.5
  const dist=range(a,b)
@@ -33,6 +43,7 @@ function cluster(v,screen){
  for(const [j,gun]of from.mounts.entries()){
     if(stars.length>=limit)break
     if(!!gun.arm!==!!window.secondary)continue
+    if(window.stations&&!window.stations.includes(gun.part.name))continue
     const delta=seed(id*113+j*7.3)
     const damage=v.hits?.[stars.length]||(!stars.length?h:null),hit=!!damage
     const start=t+(window.secondary?stars.length:j)*.086
@@ -54,7 +65,10 @@ function cluster(v,screen){
  return {...v,time,a,b,arm,calibre,dt,stars,hdg}
 }
 function firingTimes(f,special,from){
- const cycle=(f.secondary?from.sideGun:from.gun).cycle
+ // Twin mounts fire one gun per half-salvo. Bound the shorter interval
+ // only when a dispatch supplies the number of salvoes (e.g. D101).
+ const half=f.count&&!f.secondary&&from.plan.tors.every(t=>t.barrels===2)
+ const cycle=(f.secondary?from.sideGun:from.gun).cycle*(half?.67:1)
  // A (McCartney), citing Staff and the German report, records thirteen
  // salvos. Their exact timing and the allocation of the hits are uncertain.
  const opening=f.start===56880

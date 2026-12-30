@@ -13,14 +13,34 @@ const side=x=>x===null?'—':(x>=0?'右':'左')+Math.round(Math.abs(x))+'°'
 const cleanTime=t=>gmt(t).replace(/:00$/,'')
 const tint=(r)=>r.difference===null?'':Math.abs(r.difference)>2000?'noticeGap':''
 const steps=(lo,hi,n)=>Array.from({length:n},(_,i)=>lo+i*(hi-lo)/(n-1))
+// Isolated estimates thirty minutes apart have no continuous series.
+// Three comparable bars put the two alternative ship identifications
+// on the same kilometre axis as the converted reading, for each time.
+function comparisons(obs){
+ const scale=Math.ceil(Math.max(...obs.flatMap(o=>[o.model,o.metres,o.alternateModel]))/5000)*5
+ const x=d=>88+547*d/1000/scale
+ const keys=[['metres','original'],['model','estimate'],['alternateModel','alternate']]
+ return `<div class="rangePlot rangeAlternatives"><div><span>原表折算</span><span>战列舰</span><span class="alternate">战列巡洋舰</span><em>千米</em></div>
+ <svg viewBox="0 0 705 210" role="img" aria-label="两次观测下，原表与两类目标距离的对比。数值详见下表。">
+ ${Array.from({length:1+scale/5},(_,i)=>`<path d="M${x(i*5000)} 8v170"/><text x="${x(i*5000)}" y="201" text-anchor="middle">${i*5}</text>`).join('')}
+ ${obs.map((r,i)=>`<text x="72" y="${53+91*i}" text-anchor="end">${gmt(r.time).slice(0,5)}</text>
+ ${keys.map(([k,c],j)=>`<g class="${c}" data-row="${i}" transform="translate(0 ${23+91*i+23*j})">
+  <rect x="88" y="-5" height="10" width="${x(r[k])-88}"/><circle data-row="${i}" cx="${x(r[k])}" cy="0" r="4"/><text x="${x(r[k])+11}" y="5">${km(r[k])}</text>
+ </g>`).join('')}`).join('')}
+ </svg><output id="rangeHint">选择任一条形，定位原表对应读数</output></div>`
+}
+
+
 function graph(observations){
+ if(observations.length===2&&observations.every(o=>o.alternate))return comparisons(observations)
  const times=observations.map(v=>v.time),start=Math.min(...times),stop=Math.max(...times)
- const values=observations.flatMap(v=>[v.metres,v.model]).filter(v=>v!==null)
+ const alternate=observations.some(v=>v.alternate)
+ const values=observations.flatMap(v=>[v.metres,v.model,v.alternateModel]).filter(v=>v!==null)
  if(stop===start||!values.length)return ''
  const lo=Math.floor(Math.min(...values)/2000)*2,hi=Math.ceil(Math.max(...values)/2000)*2
  const xx=t=>47+(t-start)/(stop-start)*620,yy=d=>18+(hi-d/1000)/Math.max(1,hi-lo)*130
- const paths=['metres','model'].map(k=>{
-    const kind=k==='metres'?'original':'estimate'
+ const paths=['metres','model',...(alternate?['alternateModel']:[])].map(k=>{
+    const kind=k==='metres'?'original':k==='alternateModel'?'alternate':'estimate'
     let points='',line='',prev=null
     for(const [i,row]of observations.entries()){
       const t=row.time,v=row[k]
@@ -34,7 +54,7 @@ function graph(observations){
     }
     return `<g class="${kind}"><path d="${line}"/>${points}</g>`
  }).reverse().join('')
- return `<div class="rangePlot"><div><span>原表折算</span><span>比对舰心距</span><em>千米</em></div>
+ return `<div class="rangePlot"><div><span>原表折算</span><span>${alternate?'战列舰':'比对舰心距'}</span>${alternate?'<span class="alternate">战列巡洋舰</span>':''}<em>千米</em></div>
  <svg viewBox="0 0 705 177" role="img" aria-label="距离随时间变化，横轴为校时后 GMT，纵轴为千米。逐项读数见对照表。">
  ${steps(lo,Math.max(lo+1,hi),5).map(d=>`<path d="M47 ${yy(d*1000)}h620"/><text x="34" y="${yy(d*1000)+5}" text-anchor="end">${d}</text>`).join('')}
  ${steps(start,stop,5).map(t=>`<path d="M${xx(t)} 18v130"/><text x="${xx(t)}" y="171" text-anchor="middle">${gmt(t,stop-start<300)}</text>`).join('')}
@@ -57,16 +77,16 @@ export function rangeBook(book,ship,index=null){
  const distance=p=>Math.min(...p.rows.map(r=>Math.abs(r.time-sim.time)))
  const now=select.find(p=>p.i===index)||select.reduce((p,q)=>distance(p)<=distance(q)?p:q)
  const rows=now.rows,s=sim.byId[ship]
- const detail=r=>`${gmt(r.time)}　${r.yards===null?'无读数':km(r.metres)+' km'} ／ ${r.target?titleOf(sim.byId[r.target])+' '+km(r.model)+' km':'未比对'}`
- const links=['D381',...pages,...({newzealand:['D160','D161'],princessroyal:['D151','D152','D389']}[ship]||[])].map(k=>outLink(db.sources[k][2],k)).join('')
+ const detail=r=>`${gmt(r.time)}　${r.yards===null?'无读数':km(r.metres)+' km'} ／ ${r.target?titleOf(sim.byId[r.target])+' '+km(r.model)+' km':'未比对'}${r.alternate?' ／ '+titleOf(sim.byId[r.alternate])+' '+km(r.alternateModel)+' km':''}`
+ const links=['D381',...pages,...({revenge:['D85','GE129'],newzealand:['D160','D161'],princessroyal:['D151','D152','D389']}[ship]||[])].map(k=>outLink(db.sources[k][2],k)).join('')
  const row=(r,i)=>{
    const shift=r.offset?`<small>${r.offset>0?'+':'−'}${Math.abs(r.offset)/60} 分</small>`:''
    return `<tr data-row="${i}"><td>${idButton('locate','<time>'+gmt(r.time)+'</time> '+ic('Crosshair',13),ship+'|'+r.time)}${shift}</td>
    <td>${esc(r.clock)}<small>${outLink(db.sources[r.page][2],r.page)}</small></td>
    <td>${r.estimate?'约 ':''}${r.yards??'—'}<small>${r.train!=null?side(r.train):''}</small></td>
-   <td class="measured">${km(r.metres)}</td><td class="restored">${km(r.model)}${r.train!=null?'<small>'+side(r.azimuth)+'</small>':''}</td>
-   <td class="${tint(r)}">${r.difference>0?'+':''}${km(r.difference)}</td>
-   <td>${esc(r.object)}<small>${r.target?'比对 '+titleOf(sim.byId[r.target]):'未选比对舰'}</small></td><td>${esc(r.note||'')}</td></tr>`
+   <td class="measured">${km(r.metres)}</td><td class="restored">${km(r.model)}${r.alternate?'<small class="alternate">'+km(r.alternateModel)+'</small>':''}${r.train!=null?'<small>'+side(r.azimuth)+'</small>':''}</td>
+   <td class="${tint(r)}">${r.difference>0?'+':''}${km(r.difference)}${r.alternate?'<small class="alternate">'+(r.alternateDifference>0?'+':'')+km(r.alternateDifference)+'</small>':''}</td>
+   <td>${esc(r.object)}<small>${r.target?'比对 '+titleOf(sim.byId[r.target]):'未选比对舰'}</small>${r.alternate?'<small class="alternate">另比 '+titleOf(sim.byId[r.alternate])+'</small>':''}</td><td>${esc(r.note||'')}</td></tr>`
  }
  book.frame('炮术记录对读','31 May 1916　 /　Gunnery records',`<div class="rangeControls">
   <label>报告舰<select id="observer">${Object.keys(db.ranges).map(k=>`<option value="${k}" ${k===ship?'selected':''}>${titleOf(sim.byId[k])}</option>`).join('')}</select></label>
@@ -77,7 +97,7 @@ export function rangeBook(book,ship,index=null){
   <div class="rangeProfile">${graph(rows)}
    <div><h3>${now.title}<small>${rows.length} 条记录</small></h3>
     <p>英方记录含测距、火炮表尺与估计值。识别目标有分歧，右栏比对舰按战史和队形推定。差值为复原距离减原表折算值，超过 2 千米的偏差标为赭色。</p>
-    <p>${ship==='newzealand'?'以初次交火和两次殉爆为锚点，早段钟时试减六分钟，向北奔驶后沿用原刊。':ship==='princessroyal'?'前传令站的钟点按上下行补全时、分。战斗报告另有时刻订正，见第 389 页。':'原时按午后钟点录入。依报告次序保留同时和倒序读数。'} 记录中的命中判断出自本舰，需与损伤报告互证。</p>
+    <p>${ship==='revenge'?'11 月补报 D382 由战后笔记整理，无方位，疑为皇帝级。这里用回转前队列的首舰和第四舰对照。早期战报 D85 判断为战巡，故另列一组。原表时刻未作修正。':ship==='newzealand'?'以初次交火和两次殉爆为锚点，早段钟时试减六分钟，向北奔驶后沿用原刊。':ship==='princessroyal'?'前传令站的钟点按上下行补全时、分。战斗报告另有时刻订正，见第 389 页。':'原时按午后钟点录入。依报告次序保留同时和倒序读数。'} 记录中的命中判断出自本舰，需与损伤报告互证。</p>
     <div class="logRefs">原卷 ${links}</div>
    </div>
   </div>

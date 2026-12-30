@@ -20,6 +20,7 @@ export function trainLimits(t,p,desired){
     const rel=Math.sign(t.z)*arc(desired)/DEG
     return {yaw:desired,fire:rel>=(t.bow?3:t.front?10:42)&&rel<=(t.bow?109:t.front?130:146)}
  }
+ if(t.six)return {yaw:desired,fire:Math.abs(arc(desired-t.home))<=(t.inCase?24:35)*DEG&&Math.sign(t.z)*Math.sin(desired)>.568}
  if(t.secondary)return {yaw:desired,fire:Math.abs(arc(desired-t.home))<=39*DEG&&Math.abs(Math.sin(desired))>.61}
  const a=arc(desired),dir=Math.sign(t.z),ab=Math.abs(a)
  if(dir){

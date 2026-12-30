@@ -43,7 +43,8 @@ function segment(g,a,b){
 // shots or artificial jumps are introduced by the intermediate attitudes.
 function over(gun,a,b){
  if(!gun.overWing)return []
- const u=gun.part.z<0?[-265,-214]:[-85,-34]
+ const broad=gun.overWing!=='Invincible'
+ const u=broad?(gun.part.z<0?[-248,-191]:[-72,-14]):gun.part.z<0?[-265,-214]:[-85,-34]
  const da=a.angle/DEG,db=b.angle/DEG
  if(Math.max(da,db)<=u[0]||Math.min(da,db)>=u[1])return []
  return (db>da?u:u.reverse()).filter(i=>i>Math.min(da,db)&&i<Math.max(da,db))

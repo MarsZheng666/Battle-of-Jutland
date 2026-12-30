@@ -20,6 +20,13 @@ try{
  await page.selectOption('#observer','tiger')
  assert.equal(await page.locator('#rangePeriod').inputValue(),'4')
  await save('tiger-dusk')
+ await page.selectOption('#observer','revenge')
+ assert.equal(await page.locator('.gunnery tbody .alternate').count(),6)
+ assert.equal(await page.locator('.rangePlot g.alternate circle').count(),2)
+ await save('revenge')
+ await page.setViewportSize({width:390,height:844})
+ await save('revenge-mobile')
+ await page.setViewportSize({width:1440,height:900})
  await page.selectOption('#observer','newzealand')
  await page.selectOption('#rangePeriod','0')
  for(const [w,h]of [[1920,1080],[1366,768],[1024,768],[800,600],[390,844],[667,375]]){

@@ -80,3 +80,12 @@ test('受档案约束的沉没海区与投影距离',()=>{
  const mean=records.reduce((a,r)=>a+Math.abs(compareObservation(sim,r).difference),0)/records.length
  assert.ok(records.length>=190&&mean<1200,'mean printed vs reconstructed '+mean)
 })
+test('复仇号 D382 与 D85 两种目标假说，按原刊时刻独立对读',()=>{
+ const [first,last]=data.ranges.revenge.map(v=>compareObservation(sim,v))
+ assert.deepEqual([first.target,first.alternate,last.target,last.alternate],['konig','derfflinger','kronprinz','vondertann'])
+ for(const v of [first,last]){
+    assert.equal(v.alternateModel,range(sim.at('revenge',v.time),sim.at(v.alternate,v.time)))
+    assert.equal(v.alternateDifference,v.alternateModel-v.metres)
+    assert.ok(v.model!==v.alternateModel)
+ }
+})

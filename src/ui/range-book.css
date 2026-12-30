@@ -73,3 +73,19 @@
 .gunnery td button{min-height:32px}
 }
 .gunnery .rangeProfile>div:only-child{grid-column:1/-1}
+
+
+.rangePlot .alternate,.gunnery td small.alternate{color:#b0d4be}
+.gunnery td:nth-child(-n+6) small.alternate{font:inherit;margin-top:4px}
+.rangePlot>div{flex-wrap:wrap;row-gap:3px}
+.rangePlot output{white-space:normal;min-height:20px;height:auto}
+
+.rangeAlternatives text{font:500 17px var(--mono)}
+.rangeAlternatives g{cursor:pointer}
+.rangeAlternatives g.lit text{fill:#fff}
+.rangeAlternatives rect{fill:currentColor;opacity:.7}
+.rangeAlternatives g.lit rect{opacity:.98}
+@media(max-width:540px){
+ .rangeAlternatives>div{gap:4px 12px;padding:0}
+ .rangeAlternatives text{font-size:21px}
+}
