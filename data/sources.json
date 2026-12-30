@@ -2029,9 +2029,9 @@
   ],
   "D94": [
     "英国海军部 · 1920 · 第 94 页",
-    "圣文森特号的射击报告",
+    "圣文森特号 · 两次射击",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=122",
-    "所见第三艘有效目标、烟幕、弹耗和转向时舰艇互相遮蔽。"
+    "先后向停航的巡洋舰和战列巡洋舰射击。单舰报 88 发穿甲弹、8 发普通弹，分队表多列两发。"
   ],
   "D95": [
     "英国海军部 · 1920 · 第 95 页",
@@ -2091,7 +2091,7 @@
     "英国海军部 · 1920 · 第 123 页",
     "第四支队主炮弹药消耗",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=157",
-    "本鲍号、先锋号、柏勒洛丰号与大胆号总弹耗，未分解为每次目标射击的发数。"
+    "本鲍号、前卫号、柏勒洛丰号与无畏勇士号总弹耗，未分解为每次目标射击的发数。"
   ],
   "D110": [
     "英国海军部 · 1920 · 第 110 页",
@@ -2914,5 +2914,233 @@
     "TS Engadine · 改装前动力",
     "https://www.doverferryphotosforums.co.uk/ts-engadine-past-present/",
     "表列民船时期动力，不能据此推定本次出航的实际输出。"
+  ],
+  "GE111": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 111 页",
+    "第一次战斗转向中的掉队",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=127",
+    "国王号从后舰重复的信号得知命令。边境伯爵号轴承发热，停车一部。"
+  ],
+  "D69": [
+    "英国海军部 · 1920 · 第 69 页",
+    "英国第一战列舰分队弹药消耗表",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=91",
+    "伯尼，报告第 29 条。主炮弹 829 发，副炮弹 357 发，鱼雷 3 枚。其下见马尔伯勒号 A 塔右炮内管受损。"
+  ],
+  "D93": [
+    "英国海军部 · 1920 · 第 93 页",
+    "阿金库尔号弹药统计与飞艇报告",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=121",
+    "主炮 144 发，副炮 111 发，另有高射炮 7 发。03 时 52 分六英寸炮和三英寸高射炮射击飞艇。"
+  ],
+  "MBK": [
+    "D. M. Sullivan、D. Nottelmann · Helion 2023",
+    "From Ironclads to Dreadnoughts · Markgraf 条",
+    "https://www.casematepublishers.com/9781804511848/from-ironclads-to-dreadnoughts/",
+    "ISBN 9781804511848。根据书中引舰内记录的可检索摘段，德方 19 时 35 分左舷第六炮廓受击，20 时 14 分另有一发。链接为出版信息，未取得原始舰内日志。"
+  ],
+  "JMG": [
+    "日德兰海战百年纪念项目",
+    "Markgraf · 战斗经过",
+    "https://www.jutland1916.com/ship/markgraf/",
+    "首轮交火、猎户座号第四轮射击、阿金库尔号疑似命中。所列时刻混用时制，不能全表直接换算。"
+  ],
+  "LHD": [
+    "WarHistory · SMS Lützow",
+    "The Skagerrak Battle · 结构损伤条目 21–24",
+    "https://warhistory.org/zh/article/sms-lutzow-the-skagerrak-battle",
+    "与第 112 页德国官方战史及英国第二战列舰分队战报对读。用德方 20 时 15 至 17 分一组四次命中重建两座前塔、后部救护所及供电线损坏，发射舰归属未决。"
+  ],
+  "MNG": [
+    "Navy General Board",
+    "边境伯爵号在日德兰的战斗",
+    "https://www.navygeneralboard.com/hms-agincourt/",
+    "对读阿金库尔号交战及德方 20 时 14 分的受击，发射舰为推定。"
+  ],
+  "D70": [
+    "英国海军部 · 1920 · 第 70 页",
+    "马尔伯勒号炮术日志 · 展开与开火",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=92",
+    "七度横倾、炮塔内装填困难及 18 时 17 分起射七轮。第二目标距离约 10,500 码。"
+  ],
+  "D71": [
+    "英国海军部 · 1920 · 第 71 页",
+    "马尔伯勒号炮术日志 · 主炮故障",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=93",
+    "18 时 25 分五轮，27 分副炮加入，A 塔右炮损坏。39 分一轮。中雷后 19 时 03 至 05 分四轮，12 至 18 分十四轮。"
+  ],
+  "D72": [
+    "英国海军部 · 1920 · 第 72 页",
+    "马尔伯勒号 · 防御雷击与飞艇",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=94",
+    "19 时 22 分以副炮对付驱逐舰，主炮向群艇打一轮。次晨以三英寸炮、X 和 Y 炮塔射击飞艇，主炮四发。"
+  ],
+  "D84": [
+    "英国海军部 · 1920 · 第 84 页",
+    "复仇号展开初期的射击目标",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=110",
+    "18 时 17 分展开，在能见度不佳时向战列舰和一艘看似四座烟囱的受损巡洋舰射击。"
+  ],
+  "NB4VII": [
+    "NavWeaps · Tony DiGiulian",
+    "英国 BL 4 英寸 Mk VII",
+    "https://www.navweaps.com/Weapons/WNBR_4-50_mk7.php",
+    "早期无畏舰反鱼雷艇炮。采用普通装药表列初速和 15 度射程。未套用高射炮的减装药。"
+  ],
+  "NB6XIII": [
+    "NavWeaps · Tony DiGiulian",
+    "英国 BL 6 英寸 Mk XIII",
+    "https://navweaps.com/Weapons/WNBR_6-50_mk13.php",
+    "阿金库尔号的六英寸炮，最大仰角曾提高，演示按 15° 档。战斗持续射速低于炮手单项操练成绩。"
+  ],
+  "NB6XVII": [
+    "NavWeaps · Tony DiGiulian",
+    "英国 BL 6 英寸 Mk XVII",
+    "https://navweaps.com/Weapons/WNBR_6-50_mk17.php",
+    "加拿大号副炮，最大射程随炮架仰角限制变化。按 15° 档推演，保留改装日期不详的提示。"
+  ],
+  "WGB1": [
+    "Royal Museums Greenwich",
+    "NPA6832 · Bellerophon (1907)",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-50790",
+    "馆目作舷内侧视，网页所附小图图框作飞桥层甲板。按图框识别，限供布置校对。"
+  ],
+  "WGB2": [
+    "Royal Museums Greenwich",
+    "NPA6833 · Bellerophon (1907)",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-50791",
+    "馆目作飞桥层。所附图框作上甲板，量取炮座中心和甲板两端比例，不能直接判定 1916 年副炮位置。"
+  ],
+  "WGB3": [
+    "Naval Encyclopedia",
+    "Bellerophon class · modifications",
+    "https://naval-encyclopedia.com/ww1/uk/bellerophon-class.php",
+    "移设和撤除四英寸炮、早期防空炮。与竣工武备表互校。"
+  ],
+  "WGB4": [
+    "Imperial War Museums · via Commons",
+    "Q 68562 · Bellerophon, Scapa Flow",
+    "https://commons.wikimedia.org/wiki/File:3_inch_AA_gun_on_HMS_Bellerophon_Scapa_Flow_WWI_IWM_Q_68562.jpg",
+    "两座后主炮塔之间的三英寸高射炮和露天平台。照片日期不足以确定架设细节。"
+  ],
+  "WGS1": [
+    "Royal Museums Greenwich",
+    "NPA8842 · Collingwood, upper deck",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-52800",
+    "1∶48 竣工图。中心线、炮座和舷侧关系。"
+  ],
+  "WGS2": [
+    "Royal Museums Greenwich",
+    "NPA8843 · Collingwood, flying deck",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-52801",
+    "飞桥层。和上甲板对读两座烟囱与炮座的关系。"
+  ],
+  "WGS3": [
+    "Royal Museums Greenwich",
+    "NPA8844 · Collingwood, shelter deck",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-52802",
+    "桅脚、棚甲板、艇架。"
+  ],
+  "WGS4": [
+    "Royal Museums Greenwich",
+    "NPA8847 · Collingwood, rigging",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-52805",
+    "竖向比例和桅杆方向。"
+  ],
+  "WGS5": [
+    "Naval Encyclopedia",
+    "St Vincent class · service modifications",
+    "https://naval-encyclopedia.com/ww1/uk/st-vincent-class.php",
+    "战前与战时的炮塔顶炮、测距仪及火控改装。数量与其他汇编有别。"
+  ],
+  "WGS6": [
+    "University of Dundee · Vanguard 100",
+    "HMS Vanguard 100 Survey Report, figs 40–41, 81–82",
+    "https://discovery.dundee.ac.uk/ws/portalfiles/portal/20675272/HMS_Vanguard_100_Survey_Report_201865b4b606164bc1c9.pdf#page=83",
+    "残骸与档案对读。主炮塔位置、后飞桥副炮、后来撤去的塔顶炮。沉没于 1917 年，不能直接代表参战当日。"
+  ],
+  "WGN1": [
+    "Royal Museums Greenwich",
+    "N18594 · Neptune, starboard detail",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-1186210",
+    "舷侧飞桥下的加劲梁、双层四英寸炮位及后主炮塔位置。"
+  ],
+  "WGN2": [
+    "Royal Museums Greenwich",
+    "N18593 · Neptune, starboard quarter",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-1186209",
+    "前后三脚桅、高位艇架和后部轮廓。"
+  ],
+  "WGN3": [
+    "Naval Encyclopedia",
+    "HMS Neptune · refits",
+    "https://naval-encyclopedia.com/ww1/uk/hms-neptune.php",
+    "副炮防护、艇架调整和鱼雷管撤除。"
+  ],
+  "WGN4": [
+    "Navypedia",
+    "Neptune battleship",
+    "https://navypedia.org/ships/uk/brit_bb1_neptune11.htm",
+    "技术数据和早期改装，和同级示意图、舰影互校。"
+  ],
+  "WGC1": [
+    "Royal Museums Greenwich",
+    "Colossus (1910) · shelter deck",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-1162196",
+    "馆目用于识别图种。未取得全分辨率原图，结构复原采用其他列出的图照。"
+  ],
+  "WGC2": [
+    "Naval Encyclopedia",
+    "Colossus class · service modifications",
+    "https://naval-encyclopedia.com/ww1/uk/colossus-class.php",
+    "舰桥与指挥仪位置差异、前烟囱增高、后部副炮变化。记述未细分 5 月改装日。"
+  ],
+  "WGC3": [
+    "Brassey’s Naval Annual 1915 · via Commons",
+    "Neptune, Hercules and Colossus",
+    "https://commons.wikimedia.org/wiki/File:Colossus_class_diagrams_Brasseys_1915.jpg",
+    "识别翼炮塔与后部背负炮塔。合绘，不作逐舰尺度依据。"
+  ],
+  "WGC4": [
+    "R. A. Burt · reproductions by Combrig",
+    "Colossus, plan and elevation, p. 1",
+    "https://combrig-models.com/images/stories/instructions/is70628_Colossus_1911.pdf#page=1",
+    "依图上炮座占总长比例布设，参照照片修正 1911 年样貌。线图不收录于发行包。"
+  ],
+  "WGS7": [
+    "R. A. Burt · reproductions by Combrig",
+    "Vanguard, plan and elevation, p. 1",
+    "https://combrig-models.com/images/stories/instructions/is70626_Vanguard.pdf#page=1",
+    "对读科林伍德号原图，校核艉部甲板间距，各炮塔顶的早期配置不沿用。"
+  ],
+  "D75": [
+    "英国海军部 · 1920 · 第 75 页",
+    "赫拉克勒斯号 · 黎明对空射击和弹药明细",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=97",
+    "03 时 50 分以四英寸、三磅炮射击，未见效果。末段逐项列出各弹种数量。"
+  ],
+  "D81": [
+    "英国海军部 · 1920 · 第 81 页",
+    "巨人号 · 6 月 1 日凌晨所见",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=107",
+    "约 03 时 43 分在左后方看到，16,000 码。03 时 55 分记舰队发射两三发十二英寸弹，未指明本舰开火。"
+  ],
+  "FJ0": [
+    "海军造船大佐藤本喜久雄 · 海軍砲術学校 资料展示",
+    "日德兰海战的舰船工程研究 · 出处与图版说明",
+    "https://navgunschl2.sakura.ne.jp/tenji/20-fujimoto_jutland.html",
+    "日本海军造船军官战后整理，包含主力舰、巡洋舰与驱逐舰两卷。不能当作随舰日志。"
+  ],
+  "FJ51": [
+    "藤本喜久雄 · 主力舰篇 · 第 51 页",
+    "英国各主力舰发射弹数",
+    "https://navgunschl2.sakura.ne.jp/tenji/fujimoto/Fujimoto_Jutland_No1_BW.pdf#page=57",
+    "校勘参照。部分数字与英方单舰报告有差别。报告未存的损失舰数字尤须审慎。未计入其他弹种，空栏不代表零。"
+  ],
+  "FJ52": [
+    "藤本喜久雄 · 主力舰篇 · 第 52 页",
+    "德国主力舰主副炮发射弹数",
+    "https://navgunschl2.sakura.ne.jp/tenji/fujimoto/Fujimoto_Jutland_No1_BW.pdf#page=58",
+    "30.5 厘米炮各舰复算比印表多 21 发，保留异文。依舰名及原列的主炮、15 或 17 厘米炮转录，其他小口径、照明弹和沉舰缺项另论。空栏不直接记为零。"
   ]
 }

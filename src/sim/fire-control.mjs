@@ -177,3 +177,37 @@ export function align(s,gun,star,window,blocked){
  gun.shots.push(key)
  return star
 }
+
+// A salvo may include both guns on a twin mounting. The companion round
+// shares the firing instant, rotation and bore elevation. Its independent
+// muzzle and small velocity dispersion produce a separate splash. A hit is
+// never inserted here. The target and the screen retain physical clearance.
+export function paired(s,star,blocked,target,sign){
+ const gun=s.mounts[star.index],g=gun.part,arm=gun.arm||s.gun,t=star.start
+ if(g.barrels!==2||!star.side)return null
+ const key=gun.shots.at(-1),before=gun.shots.at(-2)
+ if(!key||key.time!==t||before&&t-before.time<arm.cycle*.60)return null
+ const q=prepare(s,t)
+ if(q.disabled.includes(g.name+'右炮')||q.disabled.includes(g.name+'左炮'))return null
+ const side=-star.side
+ B.set(-Math.sin(star.angle),0,Math.cos(star.angle)).multiplyScalar(2*side*g.separation).applyQuaternion(rot)
+ B.x+=star.muzzle.x;B.y+=star.muzzle.y;B.z+=star.muzzle.z
+ const muzzle={x:B.x,y:B.y,z:B.z},r=range(star.muzzle,star)
+ const dx=Math.sin(star.azimuth),dz=-Math.cos(star.azimuth)
+ for(const dev of [sign,-sign,sign*1.75,-sign*1.75]){
+    const d=r+dev*Math.min(146,Math.max(39,r*.008))
+    if(d<40||d>arm.range+15)continue
+    const dt=flight(arm,d),x=B.x+d*dx,z=B.z+d*dz,b=sample(target.track,t+dt)
+    const u=(x-b.x)*Math.sin(b.bearing)-(z-b.z)*Math.cos(b.bearing)
+    const w=(z-b.z)*Math.sin(b.bearing)+(x-b.x)*Math.cos(b.bearing)
+    if(Math.abs(w)<target.spec.beam*.5+9&&Math.abs(u)<target.spec.length*.5+16)continue
+    if(t+dt>target.lossAt)continue
+    const drag=clamp(arm.velocity*Math.cos(star.pitch)*dt/d-1,-.05,.997)
+    const arc=(1+drag)*d*Math.tan(star.pitch)+muzzle.y
+    const companion={...star,muzzle,side,id:star.index+s.mounts.length,paired:true,hit:false,x,z,y:0,time:t+dt,arc,drag}
+    if(blocked(companion))continue
+    key.side=0
+    return companion
+ }
+ return null
+}

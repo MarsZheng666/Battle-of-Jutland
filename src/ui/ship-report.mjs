@@ -1,3 +1,4 @@
+import {expenditureAt,sideCalibre}from '../sim/expenditure.mjs'
 import {gunPose}from '../sim/fire-control.mjs'
 import {nativeName,titleOf}from '../sim/campaign.mjs'
 import {DEG,arc,range,bearing,days,gmt,compass}from '../sim/geo.mjs'
@@ -64,6 +65,37 @@ export function sisterShips(s,sim,locked){
  if(!sisters.length)return ''
  return `<details class="sisters"><summary>同级参战舰　${sisters.length} 艘</summary><div>${sisters.map(t=>ident(t)).join('')}</div></details>`
 }
+
+const tally=(v,k)=>v?.[k]??'—'
+function roundBook(sim,s,t){
+ const a=s.ammo,f=s.figures,aux=s.mounts.filter(gun=>gun.arm&&gun.part.secondary)
+ if(!a&&!f&&!aux.length)return ''
+ const now=expenditureAt(s,t),total=expenditureAt(s),side=sideCalibre(s)
+ const title=k=>k==='main'?'主炮':k==='secondary'?'副炮':'鱼雷'
+ const keys=['main',...(side?['secondary']:[]),...(a?.tubes!=null||total.tubes?['tubes']:[])]
+ const head=`<thead><tr><th scope="col">武备</th>${a?'<th scope="col">报告</th>':''}${f?'<th scope="col">藤本表</th>':''}<th scope="col">演示</th><th scope="col">已发</th></tr></thead>`
+ const rows=keys.map(k=>`<tr><th scope="row">${title(k)}</th>${a?`<td>${tally(a,k)}</td>`:''}${f?`<td>${tally(f,k)}</td>`:''}<td>${total[k]}</td><td>${now[k]}</td></tr>`).join('')
+ const linked=[...new Set([a?.refs[0],a?.refs[1],f?.source].filter(Boolean))]
+ const label=k=>k==='FJ51'||k==='FJ52'?'藤本原表':k.startsWith('D')?'海军部第 '+k.slice(1)+' 页':k
+ const refs=linked.map(k=>outLink(sim.db.sources[k][2],label(k))).join('')
+ const coords=aux.map(g=>{
+    const v=g.part,q=gunPose(s,v,t),done=now.byMount[v.name]||0,n=total.byMount[v.name]||0
+    const stale=s.state.lost||s.state.adrift||s.state.sinking
+    return `<tr><th scope="row">${esc(v.name)}</th><td>${v.z>0?'右舷':'左舷'}</td><td>${stale?'—':heading(arc(q.angle)/DEG)}</td><td>${done} / ${n}</td></tr>`
+ }).join('')
+ const coverage=f?.source==='FJ52'&&s.spec.calibre===305?'藤本表 30.5 厘米炮分舰合计 2,445，原表小计 2,424，相差 21 发。':''
+ const info=[a?.note,f?.note,coverage].filter(Boolean)
+ return `<div class="roundBook"><h4>用弹对照<small>${days(t)} ${gmt(t)} GMT</small></h4>
+   <div class="mountScroll"><table class="ammoTable" aria-label="逐舰用弹与本展对照">${head}<tbody>${rows}</tbody></table></div>
+   <small>炮弹按发、鱼雷按枚。${a?'报告取所列英方资料。':''}${f?'藤本表为战后汇编。':''}横线表示未列数值。演示列为全程复原数，已发列统计至当前时刻。演示中的 0 只表示未编排此项。</small>
+   ${info.length?`<p class="shipVariant">${info.map(esc).join(' ')}</p>`:''}
+   <div class="yardRefs">${refs}${f?'<a download href="./data/ammunition.csv">对照表 CSV</a>':''}</div>
+   ${aux.length?`<details class="secondaryBook"><summary>副炮火控 · ${side} mm　${aux.length} 处</summary>
+    <small>${s.sideGun.velocity} m/s　演示射程 ${(s.sideGun.range/1000).toFixed(2)} km　${s.sideGun.source?outLink(sim.db.sources[s.sideGun.source][2],'射表参考'):''}</small>
+    <div class="mountScroll"><table class="ammoTable"><thead><tr><th>炮位</th><th>所在舷</th><th>相对方向</th><th>已发 / 全程</th></tr></thead><tbody>${coords}</tbody></table></div>
+    <small>按模型中可独立转动的副炮归纳。各炮位的发射次序为推演。</small></details>`:''}
+  </div>`
+}
 export function gunnery(sim,s,t){
  const gun=s.gun,q=s.state
  const data=[['演示初速',number(gun.velocity)+' m/s'],['仰角上限',gun.max+'°'],['演示射程',(gun.range/1000).toFixed(2)+' km']]
@@ -72,7 +104,7 @@ export function gunnery(sim,s,t){
     const set=s.mountByName[g.name]?.shots||[]
     const latest=set.findLast(o=>o.time<=t)
     const status=q.lost?'已沉没':q.adrift?'弃舰':q.sinking?'停止射击':d.includes(g.name)?'停用':d.includes(g.name+'右炮')?'右炮停用':d.includes(g.name+'左炮')?'左炮停用':
-      latest&&latest.time>t-2.53?'刚开火':'—'
+      latest&&latest.time>t-2.53?'刚开火':s.damage.some(x=>x.manual===g.name&&x.time<=t)?'曾转手动':'—'
     const pose=q.lost||q.adrift||q.sinking
     return `<tr><th scope="row">${esc(g.name)}<small>×${g.barrels}</small></th><td>${pose?'—':heading(arc(a.angle)/DEG)}</td><td>${pose?'—':(a.tilt/DEG).toFixed(1)+'°'}</td><td>${pose?'—':dir(q.bearing+a.angle)}</td><td>${status}</td></tr>`
  }).join('')
@@ -84,6 +116,7 @@ export function gunnery(sim,s,t){
     ${shortInfo(data)}<small>${gun.source?outLink(sim.db.sources[gun.source][2],'射表参考 · '+gun.source):'同类火炮代表值。'} 实际射程还受炮架、弹种及火控条件约束。</small>
     <div class="mountScroll"><table class="mountTable"><thead><tr><th>炮位</th><th>相对方向</th><th>仰角</th><th>真方位</th><th>状态</th></tr></thead><tbody>${rows}</tbody></table></div>
     <small>左右以舰艏为准，不计波浪引起的瞬时倾斜。字母与标尺图对应。横线表示当前没有显示故障或射击提示。</small>
+    ${roundBook(sim,s,t)}
     ${near||after?`<h4>最近的射击演示</h4>${near?pivot(near):''}${after?pivot(after):''}`:''}
   </section>`
 }

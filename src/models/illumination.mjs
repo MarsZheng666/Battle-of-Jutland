@@ -41,6 +41,10 @@ export function lightStations(p){
        angled(ahead?f[0]+2.91:p.bridge-2.67,ahead?f[3]-8.69:v+5.791,2.97,ahead?3.56:5.43,.91,ahead?f[0]:p.bridge-1.27)
        angled(a-.98,aft+7.36,3.15,3.24,1.81,a)
      }
+   }else if(p.shelter){
+       const x=p.shelter.station
+       post(x-.429,p.top+5.256,s*(p.key==='Neptune'?6.12:6.424),s*.913,.78,null,false)
+       post(p.shelter.offset?-28.55:-8.363,p.shelter.walk,s*(p.shelter.offset?3.52:3.739),s*2.11,.815,null,false)
    }else if(p.early){
        const inv=p.key==='Invincible',old=p.id==='indomitable'
        post(p.masts[0][0]+(inv?-.61:1.45),v+5.147,s*(inv?6.89:7.02),1.04*s,.81,null,false)

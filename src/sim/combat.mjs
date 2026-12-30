@@ -1,7 +1,7 @@
 import {arc,mix,smooth,range,bearing,seed,DEG,TAU,lastWhere} from './geo.mjs'
 import {sample}from './tracks.mjs'
 import {flight}from './ballistics.mjs'
-import {align,buildPaths,initialiseControl}from './fire-control.mjs'
+import {align,paired,buildPaths,initialiseControl}from './fire-control.mjs'
 export {battery}from '../../data/ordnance.mjs'
 export {flight,shellAt,elevate}from './ballistics.mjs'
 const torpedoTypes=['torpedo','scuttle','capsize','magazine']
@@ -26,7 +26,7 @@ function cluster(v,screen){
  // A dispatch can record a check at extreme range: generate water impacts
  // without inventing a hit or displacing the distant target. WAR1, D15.
  if(window.aim==='short'&&!v.hit){
-    const intent=Math.min(range(a,b)-290,arm.range*.945)
+    const intent=Math.min(range(a,b)-Math.max(290,from.plan.h*1.9+to.plan.h+range(a,b)*.016),arm.range*.945)
     dt=flight(arm,intent)
     const q=sample(to.track,t+dt),k=intent/range(a,q)
     b={...q,x:mix(a.x,q.x,k),z:mix(a.z,q.z,k)}
@@ -49,7 +49,7 @@ function cluster(v,screen){
     const start=t+(window.secondary?stars.length:j)*.086
     let u=(seed(id*7.315+j*3.5)-.5)*(ao*1.73+Math.min(175,dist*.013))
     let w=(delta-.5)*(.017*dist+59)
-    const part=hit&&damage.kind==='turret'&&damage.disabled.length===1?to.mountByName[damage.disabled[0]]?.part:null
+    const part=hit&&damage.kind==='turret'&&damage.disabled.length===1?to.mountByName[damage.disabled[0].replace(/[左右]炮$/,'')]?.part:null
     if(hit){
       u=part?part.x:ao*damage.at;w=part?part.z-ac*.104*Math.sign(side):(damage.style==='waterline'?.94:.21)*ac*-Math.sign(side)
     }else if(Math.abs(w)<ac+8&&Math.abs(u)<ao+17)w=Math.sign(w||1)*(ac+10+19*seed(id*1.7+j))
@@ -61,6 +61,17 @@ function cluster(v,screen){
     if(star)stars.push(star)
  }
  if(!stars.length)return null
+ // Unspecified salvoes represent alternating half-salvo fire. A dispatch
+ // total or firing log may justify additional rounds on the same bearing.
+ if(window.paired&&limit>stars.length){
+    const slots=stars.length
+    for(let k=0;k<slots&&stars.length<limit;k++){
+       const j=(k+v.ordinal)%slots
+       const other=paired(from,stars[j],blocked,to,(j+v.ordinal)%2?1:-1)
+       if(other)stars.push(other)
+    }
+    stars.sort((a,b)=>a.start-b.start)
+ }
  const time=stars[0].start
  return {...v,time,a,b,arm,calibre,dt,stars,hdg}
 }

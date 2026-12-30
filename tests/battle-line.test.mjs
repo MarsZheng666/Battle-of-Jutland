@@ -57,7 +57,7 @@ test('极远距离射击按舰炮射程落在目标前方。所有窗口均有�
    assert.ok(a.length>0,f.from+' → '+f.to+' '+f.start)
    if(f.count)assert.equal(a.length,f.count,f.from+' '+f.start)
    if(!f.aim)continue
-   assert.equal(a.length,3)
+   assert.equal(a.length,({warrior:3,defence:3,collingwood:6,marlborough:10})[f.from])
    for(const q of a){
       const target=sim.at(f.to,q.time+q.dt)
       const distance=Math.hypot(q.a.x-target.x,q.a.z-target.z)

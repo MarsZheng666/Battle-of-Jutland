@@ -1,3 +1,4 @@
+import {wingWorks}from './wing-works.mjs'
 import {earlyWorksDeck}from './early-works.mjs'
 import {seabridge}from './seabridge.mjs'
 import {leaders,leaderDeck}from './leaders.mjs'
@@ -177,13 +178,13 @@ function mast(y,p,mp,idx){
  if(legs===3){
    for(let s of sides){
     const f=main&&p.mod.includes('foreStruts')?.76:1
-    const dz=p.key==='Invincible'&&!main?4.03:p.med?4.76:6.61
+    const dz=p.key==='Invincible'&&!main?4.03:p.shelter?(idx===0?3.93:4.36):p.med?4.76:6.61
     y.tube([x+sign*6.44*k,v,k*dz*s],[x,top,0],.521*k*f,col.plate,l?5:9,.39*k*f)
     if(l<2)y.cable([x+sign*3.22*k,(v+top)*.5,s*dz*k*.5],[x,(v+top)*.5,0],.149*k,c)
    }
  }
  if(main||legs===3||p.german&&p.large){
-   const w=k*(main?6.18:4.1)*(p.german?.76:1)
+   const w=k*(main?6.18:p.shelter?5.103:4.1)*(p.german?.76:1)
    const a=[x,top,0],abi=main?2.94:1.62
    y.block(x,top-.4*k,0,w*.86,w,.43*k,col.gun,.27,1,col.deck)
    y.block(x,top,0,w*.74,w*.87,abi*k,c,.34,.95,col.plate)
@@ -191,7 +192,7 @@ function mast(y,p,mp,idx){
       windows(y,p,x,top+(abi-.86)*k,0,w*.78,w*.901,.59*k)
       y.block(x,top+abi*k,0,w*.866,w,.24*k,col.ring,.396,1,col.bolt)
       for(let s of sides)y.tube([x,top-2.63*k,0],[x,top-.3*k,s*w*.435],.119*k,col.bolt,6)
-      if(main&&p.large)finder(y,p,x+.62*k,top+(abi+.24)*k,0,.749*k,4.68)
+      if(main&&p.large&&!p.shelter)finder(y,p,x+.62*k,top+(abi+.24)*k,0,.749*k,4.68)
    }
  }else if(l<2){
     y.drum(x,top,0,1.93*k,.47*k,col.bolt,12)
@@ -380,8 +381,8 @@ function colours(y,p){
 export function superstructure(y,p){
  y.part('bridge')
  const tools={windows,ladder,finder,boat}
- const bridgePoint=p.early?earlyWorksDeck(y,p,tools):p.high?seabridge(y,p,tools):p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
- if(!cats(p)&&!p.battery&&!p.high&&!p.early){
+ const bridgePoint=p.shelter?wingWorks(y,p,tools):p.early?earlyWorksDeck(y,p,tools):p.high?seabridge(y,p,tools):p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
+ if(!cats(p)&&!p.battery&&!p.high&&!p.early&&!p.shelter){
    y.part('utility')
    utilityDeck(y,p)
  }

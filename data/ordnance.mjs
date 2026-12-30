@@ -51,6 +51,9 @@ export function battery(c,ship){
 // own ballistic table, independent of their turrets. NavWeaps NDE15.
 // The rate of manual laying is inferred, not a design specification.
 export function caseBattery(spec){
+ if(['Bellerophon','StVincent','Neptune','Colossus'].includes(spec.key))return {range:10610,velocity:873,cycle:9.6,train:4.5,raise:6,max:15,calibre:102,kick:.207,source:'NB4VII'}
+ if(spec.key==='Agincourt')return {range:12320,velocity:844,cycle:16.3,train:2.6,raise:3,max:15,calibre:152,kick:.254,source:'NB6XIII'}
+ if(spec.key==='Canada')return {range:12500,velocity:885,cycle:15.5,train:2.6,raise:3,max:15,calibre:152,kick:.242,source:'NB6XVII'}
  if(spec.key==='IronDuke')return {range:11720,velocity:846,cycle:12,train:2.45,raise:3,max:15,calibre:152,kick:.256,source:'NB6VII'}
  if(['Revenge','QE'].includes(spec.key))return {range:11750,velocity:853,cycle:12,train:2.45,raise:3,max:14,calibre:152,kick:.256,source:'NB6XII'}
  // PX Mark I low-angle, separate ammunition. Inferred handling & range.

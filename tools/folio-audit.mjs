@@ -66,7 +66,7 @@ try{
  await page.locator('[data-filter=q]').fill('lion')
  assert.equal(await page.locator('[data-key=lion] .condition').first().textContent(),'未掌握')
  await select('.roster [data-key=lion]')
- assert.equal(await page.locator('.sailNums,.mountTable,.contactBox,[data-chapter=service],[data-act=follow]').count(),0)
+ assert.equal(await page.locator('.sailNums,.roundBook,.mountTable,.contactBox,[data-chapter=service],[data-act=follow]').count(),0)
  await photo('limited')
  await select('[data-act=omniscient]')
  assert.equal(await page.locator('.mountTable').count(),1)
@@ -82,10 +82,16 @@ try{
            const txt=r.innerText
            const broken=/undefined|NaN|无效数据/.test(txt)
            const has=!!r.querySelector('.lateShip')
-           const ok=has===!s.loss&&(!has||txt.includes(s.later.note))&&!broken&&a.stand.actor&&txt.includes(s.build.launched)&&r.querySelectorAll('.folio button').length===6&&
+           const table=r.querySelector('.roundBook')
+           const bearing=!!(s.ammo||s.figures||s.mounts.some(g=>g.arm))
+           const n=s.salvos.filter(q=>!q.window.secondary).flatMap(q=>q.stars)
+           const total=table?.querySelector('tbody tr:first-child td:nth-last-child(2)')?.innerText
+           const tally=table?.querySelector('tbody tr:first-child td:last-child')?.innerText
+           const counts=!table||String(n.length)===total&&String(n.filter(a=>a.start<=jutland.t).length)===tally
+           const ok=!!table===bearing&&counts&&has===!s.loss&&(!has||txt.includes(s.later.note))&&!broken&&a.stand.actor&&txt.includes(s.build.launched)&&r.querySelectorAll('.folio button').length===6&&
              r.querySelectorAll('.mountTable tbody tr').length===s.plan.tors.length&&r.clientWidth>=r.scrollWidth-1
            a.close(false)
-           return {id,ok:!!ok,broken}
+           return {id,ok:!!ok,broken,counts,bearing}
         },id)
         report.checked.push(id)
         if(!entry.ok)report.problems.push(entry)

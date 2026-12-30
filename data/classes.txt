@@ -4,11 +4,11 @@ Erin|爱尔兰|BB|170.5|27.7|8.7|23130|21|10|343|16 × 152 mm · 4 × 533 mm 鱼
 Orion|猎户座|BB|177.1|27|8.4|22560|21|10|343|16 × 102 mm · 3 × 533 mm 鱼雷管|305|2|ABQXY|orion monarch conqueror thunderer
 IronDuke|铁公爵|BB|189.8|27.4|9|25401|21.25|10|343|12 × 152 mm · 4 × 533 mm 鱼雷管|305|2|ABQXY|ironduke benbow marlborough
 Revenge|复仇|BB|189.2|27|9.3|28450|21|8|381|14 × 152 mm · 4 × 533 mm 鱼雷管|330|1|ABXY|royaloak revenge
-Bellerophon|柏勒洛丰|BB|160.3|25.1|8.2|19100|21|10|305|16 × 102 mm · 3 × 457 mm 鱼雷管|254|2|APQXY|bellerophon superb temeraire
+Bellerophon|柏勒洛丰|BB|160.3|25.1|8.2|19100|21|10|305|12 × 102 mm · 3 × 457 mm 鱼雷管|254|2|APQXY|bellerophon superb temeraire
 Canada|加拿大|BB|201.4|28|8.8|29080|22.75|10|356|16 × 152 mm · 4 × 533 mm 鱼雷管|229|2|ABQXY|canada
-StVincent|圣文森特|BB|163.4|25.6|8.5|19900|21|10|305|20 × 102 mm · 3 × 457 mm 鱼雷管|254|2|APQXY|stvincent collingwood vanguard
-Colossus|巨人|BB|166.3|26|8.2|20350|21|10|305|16 × 102 mm · 3 × 533 mm 鱼雷管|279|2|AEFXY|colossus hercules
-Neptune|海王星|BB|166.4|25.9|8.5|19980|21|10|305|16 × 102 mm · 3 × 457 mm 鱼雷管|254|2|AEFXY|neptune
+StVincent|圣文森特|BB|163.4|25.6|8.5|19900|21|10|305|14 × 102 mm · 3 × 457 mm 鱼雷管|254|2|APQXY|stvincent collingwood vanguard
+Colossus|巨人|BB|166.3|26|8.2|20350|21|10|305|16 × 102 mm · 3 × 533 mm 鱼雷管|279|2|APQXY|colossus hercules
+Neptune|海王星|BB|166.4|25.9|8.5|19980|21|10|305|16 × 102 mm · 3 × 457 mm 鱼雷管|254|2|APQXY|neptune
 Agincourt|阿金库尔|BB|204.7|27.1|9.1|28300|22|14|305|20 × 152 mm · 3 × 533 mm 鱼雷管|229|2|ABCDEFG|agincourt
 QE|伊丽莎白女王|BB|196.2|27.6|9.3|27940|24|8|381|14 × 152 mm · 4 × 533 mm 鱼雷管|330|2|ABXY|barham valiant warspite malaya
 Lion|狮|BC|213.4|27|9.9|26690|27.5|8|343|16 × 102 mm · 2 × 533 mm 鱼雷管|229|3|ABQX|lion princessroyal

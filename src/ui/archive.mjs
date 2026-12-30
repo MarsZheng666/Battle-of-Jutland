@@ -1,3 +1,5 @@
+import {ammunitionKeys}from '../sim/expenditure.mjs'
+import {wingNote}from '../../data/wing-decks.mjs'
 import {commander,shipyard,sisterShips,liveSummary,gunnery,sections}from './ship-report.mjs'
 import {people}from '../../data/people.mjs'
 import {annotated,mentions}from './mentions.mjs'
@@ -49,6 +51,8 @@ const citeKeys=(s,sim,chosen)=>{
  for(const k of chosen.split(' '))keys.add(k)
  if(s.build){keys.add(s.build.source);if(s.build.powerSource)keys.add(s.build.powerSource);if(s.build.compare)keys.add(s.build.compare)}
  if(s.later)for(const k of s.later.refs)keys.add(k)
+ if(s.sideGun?.source)keys.add(s.sideGun.source)
+ for(const k of ammunitionKeys(s))keys.add(k)
  if(s.gun.source)keys.add(s.gun.source)
  if(s.sideGun?.source)keys.add(s.sideGun.source)
  for(const key of sourceKeys[s.spec.key]||[])keys.add(key)
@@ -105,6 +109,9 @@ export class Archive{
     for(const b of nav.children)b.setAttribute('aria-current',String(b.dataset.key===active))
  }
  show(type,id,fromBack=false){
+    // A time seek and an inspection can run within the same frame.
+    // Materialise the new state before taking the archive snapshot.
+    if(this.sim.time!==this.app.t)this.sim.seek(this.app.t,this.app.director.focus||this.sim.event(this.app.t).ship)
     const before=!!this.type
     if(!before){
        this.lastActive=document.activeElement
@@ -235,7 +242,7 @@ export class Archive{
    if(s.visitor)return this.witness(s)
    const [summary,refs,formation]=historyFor(s)
    const cd=s.spec,q=s.state,now=this.sim.time
-   const recognition=silhouette(s)+sightNote(s),ht=s.plan.high
+   const recognition=silhouette(s)+wingNote(s.plan)+sightNote(s),ht=s.plan.high
    const leaf=ht?Math.floor(ht.page/2)+3:0
    const fieldNote=ht?`<p>英方识别资料估计，前烟囱口距设计水线约 ${ht.funnels[0].toFixed(1)} 米，下桅顶约 ${ht.lower.toFixed(1)} 米。全桅高度另据照片推演。</p>${outLink(this.db.sources.GN[2]+'#page='+leaf,'GN 识别册 · 印刷页 '+ht.page)}`:''
    const parts=s.hits?.map((n,i)=>n==null?'':(i?'中小口径':'大口径')+' '+n+' 发').filter(Boolean).join(' · ')
@@ -275,7 +282,7 @@ export class Archive{
     ${this.sim.visitors.filter(v=>v.related===s.id).map(v=>'<div class="actionsSmall">'+idButton('inspect',ic('BookOpen',16)+' 现场附录 · '+v.cn,v.id,'secondary')+'</div>').join('')}
     ${shipyard(s,this.db)}
     <section data-chapter="design"><h3>技术诸元<small>舰级代表值</small></h3>
-     ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',(s.plan.early?'推演 '+s.plan.early.guns+' × ':'')+cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',cd.stacks+' 座'],['推进轴',s.plan.shafts+' 轴'],['甲板鱼雷管',s.plan.banks.map(b=>b.mult===1?'单管':'双联').join(' · ')||'未列或水下式']])}
+     ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',(s.plan.early?'推演 '+s.plan.early.guns+' × ':s.plan.shelter?'推演 ':'')+cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',cd.stacks+' 座'],['推进轴',s.plan.shafts+' 轴'],['甲板鱼雷管',s.plan.banks.map(b=>b.mult===1?'单管':'双联').join(' · ')||'未列或水下式']])}
      ${sisterShips(s,this.sim,locked)}
      <small>尺度按舰级归纳，设计、常备与实载状态存在差异。原图不足的细部为艺术性复原。</small>
     </section>
@@ -433,7 +440,7 @@ export class Archive{
      ${refList(this.db,Object.keys(this.db.sources))}</section>`
    if(key==='data')body=`<section><h3>复原底稿</h3><p>资料使用统一舰艇代号，并按 GMT 时点关联。秒数从 1916 年 5 月 31 日零时起算，负值表示前一天，超过 86,400 秒进入次日。</p>
     ${rangeLink(this)}
-    ${[['battle.json','舰艇、编制、事件和资料索引'],['fleet.csv','舰艇名录与技术资料 · CSV'],['construction.csv','舰厂、下水与动力 · CSV'],['aftermath.csv','本役结局与此后舰历 · CSV'],['range-observations.csv','原始炮表与复原对照 · CSV'],['fire.csv','射击演示记录 · CSV'],['damage.csv','战损与推演恢复记录 · CSV'],['torpedoes.csv','鱼雷推演记录 · CSV'],['barrier.csv','阿卜迪尔号布雷推演 · CSV'],['photos.json','影像署名与出处'],['tracks.bin','压缩航迹数据 · 二进制'],['trajectory.csv','五分钟采样舰位 · CSV'],['witnesses.csv','商船与侦察机 · 10 秒航迹推演 · CSV'],['coast.json','海岸线坐标'],['intelligence.json','指挥记录选录']].map(([file,title])=>`<a class="download" href="./data/${file}" download>${ic('ArrowDownToLine',18)}<span>${title}<small>${file}</small></span></a>`).join('')}
+    ${[['battle.json','舰艇、编制、事件和资料索引'],['fleet.csv','舰艇名录与技术资料 · CSV'],['construction.csv','舰厂、下水与动力 · CSV'],['aftermath.csv','本役结局与此后舰历 · CSV'],['range-observations.csv','原始炮表与复原对照 · CSV'],['ammunition.csv','主力舰用弹表与演示核对 · CSV'],['fire.csv','射击演示记录 · CSV'],['damage.csv','战损与推演恢复记录 · CSV'],['torpedoes.csv','鱼雷推演记录 · CSV'],['barrier.csv','阿卜迪尔号布雷推演 · CSV'],['photos.json','影像署名与出处'],['tracks.bin','压缩航迹数据 · 二进制'],['trajectory.csv','五分钟采样舰位 · CSV'],['witnesses.csv','商船与侦察机 · 10 秒航迹推演 · CSV'],['coast.json','海岸线坐标'],['intelligence.json','指挥记录选录']].map(([file,title])=>`<a class="download" href="./data/${file}" download>${ic('ArrowDownToLine',18)}<span>${title}<small>${file}</small></span></a>`).join('')}
    </section><section><h3>使用边界</h3><p>复原轨迹不具备实测精度。请在导出图表旁注明推演性质，并核对相应战报与海图。历史照片与馆藏资料各有权利声明，不因列入索引而统一改变。</p></section>`
    this.frame('史料考证','Archive　/　Sources & methods',`<div class="subnav">${Object.entries(items).map(([k,label])=>idButton('historyTab',label,k,k===key?'active':'')).join('')}</div><div class="inside">${body}</div>`,'side','evidence')
    if(key==='sources')$('queryRefs').oninput=e=>{

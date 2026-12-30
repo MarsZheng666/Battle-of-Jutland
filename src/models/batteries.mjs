@@ -1,3 +1,4 @@
+import {deckGuns}from './wing-works.mjs'
 import {sixBattery,sixStations}from './six-inch.mjs'
 import {Yard,col,tint,IRON,oval}from './yard.mjs'
 import {deck,hullPoint}from './hull.mjs'
@@ -6,8 +7,10 @@ import {deck,hullPoint}from './hull.mjs'
 // In particular the German flush-deck cruisers carried a battery deck
 // BELOW their weather deck, independent of any forecastle break.
 const recessed=new Set(['QE','IronDuke','Erin','Canada','Revenge','Tiger','Agincourt','Edinburgh','Devonshire'])
+const enclosedBL=p=>['Canada','Agincourt'].includes(p.key)
 const fourInch=p=>['Caroline','Calliope','Cambrian','Arethusa'].includes(p.key)
 export function caseStations(p){
+ if(p.shelter)return p.shelter.stations
  if(p.battery)return sixStations(p)
  if(fourInch(p)){
    const stations=[]
@@ -21,7 +24,7 @@ export function caseStations(p){
    }
    return stations
  }
- if(!p.large||!p.german||!p.secondary.includes('× 150 mm'))return []
+ if(!enclosedBL(p)&&(!p.large||!p.german||!p.secondary.includes('× 150 mm')))return []
  const stations=[]
  for(const side of [-1,1])for(const [j,x]of p.second.entries()){
    const base=deck(p,x)-2.69,z=side*(hullPoint(p,x,base+1.33,1)[2]-.29)
@@ -30,10 +33,10 @@ export function caseStations(p){
    // The pivot is near the outer face of the revolving gun shield.
    // A shot is confined to its own side of the battery.
    const name=(side<0?'P':'S')+(j+1)+'-15'
-   const scale=.15*35
+   const bore=enclosedBL(p)?.152:.15,scale=bore*35
    stations.push({name,x:x+Math.sign(x||1)*spread*.97,z:z+side*1.05,rim:base+1.373,
      home,pitchY:0,pivot:0,k:.47,d:2.4,h:1.11,length:scale*1.016-1.042,
-     barrels:1,separation:0,bore:.15,secondary:true})
+     barrels:1,separation:0,bore,secondary:true,bl:enclosedBL(p)})
  }
  return stations
 }
@@ -137,6 +140,10 @@ function breech(y,x,z,base,p,s,inside,mobile){
 }
 export function secondary(y,p,mobile=false){
  if(y.level>2||p.early||p.key==='Lion'||p.key==='QueenMary')return
+ if(p.shelter){
+    deckGuns(y,p,mobile)
+    return mobile?p.shelter.stations.map(t=>trainable(t,y.level)):[]
+ }
  if(p.battery)return sixBattery(y,p,mobile)
  const casemates=mobile?caseStations(p).map(t=>trainable(t,y.level)):[]
  const below=p.large&&p.german||recessed.has(p.key)

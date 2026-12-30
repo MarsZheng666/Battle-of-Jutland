@@ -5,7 +5,7 @@ import {DEG,TAU,arc,clamp,mix}from '../sim/geo.mjs'
 export function emplacement(p,t){
  const big=p.large||p.med
  const bore=.001*p.calibre,k=p.large?Math.sqrt(bore/.343):p.med?(p.key==='Minotaur'?.74:.59):bore>.12?.386:.305
- const early=p.key==='Invincible'||p.key==='Indefatigable'
+ const early=p.shelter||p.key==='Invincible'||p.key==='Indefatigable'
  const w=big?(early?9.24:10)*k:7.1*k,d=big?(early?9.73:10.45)*k:6.8*k,h=(p.high?2.841:big?early?3.37:3.59:5.3)*k
  const foot=deck(p,t.x)-.02
  const pitchY=h*(big?.454:.59)
@@ -16,6 +16,10 @@ export function emplacement(p,t){
  return {...t,big,bore,k,w,d,h,foot,rim,length,pitchY,separation:t.barrels===2?(p.german?1.35:p.calibre===381?1.245:p.med?1.07:1.24):0,pivot:d*.31}
 }
 export function trainLimits(t,p,desired){
+ if(t.light&&t.bl){
+    const u=Math.sign(t.z)*arc(desired)/DEG
+    return {yaw:desired,fire:u>=31&&u<=147}
+ }
  if(t.light){
     const rel=Math.sign(t.z)*arc(desired)/DEG
     return {yaw:desired,fire:rel>=(t.bow?3:t.front?10:42)&&rel<=(t.bow?109:t.front?130:146)}
@@ -34,7 +38,7 @@ export function trainLimits(t,p,desired){
    const cross=dir*a<0
    const wing=p.key==='Indefatigable'||p.key==='Invincible'
    const span=p.key==='Indefatigable'?21:p.key==='Invincible'?9:
-        p.key==='VonDerTann'?16:p.layout==='AEFXY'?14:0
+        p.key==='VonDerTann'?16:p.shelter?.offset?14:0
    if(cross&&span&&Math.abs(ab-Math.PI/2)<span*DEG){
       // The two Invincible barbettes are offset by less than eight metres.
       // The muzzle alongside the neighbour loses part of the cross-deck arc.
@@ -44,6 +48,12 @@ export function trainLimits(t,p,desired){
    const lo=(wing?t.name==='P'?58:39:p.layout==='HEX'?41:p.large?48:31)*DEG
    const hi=(wing?t.name==='P'?143:128:p.layout==='HEX'?139:p.large?137:151)*DEG
    return {yaw:dir*clamp(dir*a,lo,hi),fire:dir*a>=lo&&dir*a<=hi}
+ }
+ if(p.shelter&&!p.shelter.offset&&t.name==='X'){
+    // The rear gunhouse of the flying deck screens the innermost
+    // barrel before the other one reaches the forward stop.
+    const stop=(p.key==='StVincent'?48.22:46.96)*DEG
+    return {yaw:(a>=0?1:-1)*clamp(ab,stop,151*DEG),fire:ab>=stop&&ab<=151*DEG}
  }
  if((p.large||p.med)&&(Math.abs(t.x)<p.length*.175||t.name==='Q'||t.name==='T'||p.key==='Agincourt'&&t.name==='E')){
    const [near,far]=({Konig:[39,141],IronDuke:[48,142],Tiger:[36,141]})[p.key]||[38,142]

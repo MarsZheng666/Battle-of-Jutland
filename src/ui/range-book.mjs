@@ -78,7 +78,7 @@ export function rangeBook(book,ship,index=null){
  const now=select.find(p=>p.i===index)||select.reduce((p,q)=>distance(p)<=distance(q)?p:q)
  const rows=now.rows,s=sim.byId[ship]
  const detail=r=>`${gmt(r.time)}　${r.yards===null?'无读数':km(r.metres)+' km'} ／ ${r.target?titleOf(sim.byId[r.target])+' '+km(r.model)+' km':'未比对'}${r.alternate?' ／ '+titleOf(sim.byId[r.alternate])+' '+km(r.alternateModel)+' km':''}`
- const links=['D381',...pages,...({revenge:['D85','GE129'],newzealand:['D160','D161'],princessroyal:['D151','D152','D389']}[ship]||[])].map(k=>outLink(db.sources[k][2],k)).join('')
+ const links=['D381',...pages,...({monarch:['D112','LHD','GE112'],revenge:['D85','GE129'],newzealand:['D160','D161'],princessroyal:['D151','D152','D389']}[ship]||[])].map(k=>outLink(db.sources[k][2],k)).join('')
  const row=(r,i)=>{
    const shift=r.offset?`<small>${r.offset>0?'+':'−'}${Math.abs(r.offset)/60} 分</small>`:''
    return `<tr data-row="${i}"><td>${idButton('locate','<time>'+gmt(r.time)+'</time> '+ic('Crosshair',13),ship+'|'+r.time)}${shift}</td>
@@ -97,7 +97,7 @@ export function rangeBook(book,ship,index=null){
   <div class="rangeProfile">${graph(rows)}
    <div><h3>${now.title}<small>${rows.length} 条记录</small></h3>
     <p>英方记录含测距、火炮表尺与估计值。识别目标有分歧，右栏比对舰按战史和队形推定。差值为复原距离减原表折算值，超过 2 千米的偏差标为赭色。</p>
-    <p>${ship==='revenge'?'11 月补报 D382 由战后笔记整理，无方位，疑为皇帝级。这里用回转前队列的首舰和第四舰对照。早期战报 D85 判断为战巡，故另列一组。原表时刻未作修正。':ship==='newzealand'?'以初次交火和两次殉爆为锚点，早段钟时试减六分钟，向北奔驶后沿用原刊。':ship==='princessroyal'?'前传令站的钟点按上下行补全时、分。战斗报告另有时刻订正，见第 389 页。':'原时按午后钟点录入。依报告次序保留同时和倒序读数。'} 记录中的命中判断出自本舰，需与损伤报告互证。</p>
+    <p>${ship==='monarch'?'转录的炮表未给距离。19 时 14 分的舰报记右舷 76 度，17,350 至 18,450 码，推测为国王级。对照同一方向与距离的吕措夫号，采用后者演示。':ship==='revenge'?'11 月补报 D382 由战后笔记整理，无方位，疑为皇帝级。这里用回转前队列的首舰和第四舰对照。早期战报 D85 判断为战巡，故另列一组。原表时刻未作修正。':ship==='newzealand'?'以初次交火和两次殉爆为锚点，早段钟时试减六分钟，向北奔驶后沿用原刊。':ship==='princessroyal'?'前传令站的钟点按上下行补全时、分。战斗报告另有时刻订正，见第 389 页。':'原时按午后钟点录入。依报告次序保留同时和倒序读数。'} 记录中的命中判断出自本舰，需与损伤报告互证。</p>
     <div class="logRefs">原卷 ${links}</div>
    </div>
   </div>

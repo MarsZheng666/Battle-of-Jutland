@@ -1,4 +1,4 @@
-# 舰 id | GMT | 状态 | 说明 | 依据 | 纵向位置(-1 艉至1 艏) | 强度 | 表现方案 | 演示持续秒数 | 失效炮位 | 复射 GMT（空表示未再使用） | 推演射击舰
+# 舰 id | GMT | 状态 | 说明 | 依据 | 纵向位置(-1 艉至1 艏) | 强度 | 表现方案 | 演示持续秒数 | 失效炮位 | 复射 GMT（空表示未再使用） | 推演射击舰 | 失电改为手动的炮塔
 galatea|31/14:36|hit|约 150 毫米炮弹击中，未爆炸|C D172 G2 U|0.34|0.16|dud|6|
 tiger|31/15:52|hit|舰艏甲板中弹|D155 JCT C|0.75|0.33|minor|43|
 seydlitz|31/15:55|hit|在炮战中受创|C G5|0.49|0.38|minor|195|
@@ -49,23 +49,31 @@ princessroyal|31/18:22|hit|同一轮另一弹打穿右舷后备煤舱|D151 D152 
 warspite|31/18:22|hit|回转中受到集中射击，受创加重|D203 C G12|-0.24|0.58|fire|475|
 onslow|31/18:25|disable|轮机舱受损，后由保卫者号拖带|C D237|0.07|0.5|machinery|1240|
 lutzow|31/18:26|flood|舰艏水线下破损，大量进水|C S LZ|0.77|0.78|waterline|165|
+marlborough|31/18:27:24|engine|A 塔右炮内管开裂，可能发生膛炸。约为该炮第五发，分钟和故障机制未定|D69 D71|.51|.16|jam|60|A右炮
 warspite|31/18:29|repair|操舵逐步恢复，降速脱离|C D|-0.46|0.3|minor|240|
 invincible|31/18:30|lost|中部爆炸断裂，两端在浅水中露出|C V W GB|0.01|1|split|84|
 konig|31/18:31|hit|遭英方战列线集中射击|C D G15|0.38|0.53|fire|380|
+markgraf|31/18:35|turret|左舷第六炮廓被重弹击毁。采用舰内记录的德方 19 时 35 分，比官方战史早一小时。发射舰推定|MBK JMG D111 GE127|-.094|.43|minor|124|P6-15||orion
 galatea|31/18:38|repair|临时修理后可达 24 节，修复钟点为推演|D172 D173 D174|-.35|0|fan|2|
+markgraf|31/18:42|engine|转向时轴承发热，左舷主机停用，难以复位。确切停车分钟未载|GE111 GE127 JMG|-.16|.12|jam|120|
 marlborough|31/18:54|flood|右舷中雷，柴油机室进水，初向右倾约七度。继续射击，入夜后减速|C D100 D101 G19 GE117|0.12|0.66|torpedo|210|
 v48|31/18:59|hit|与英驱逐舰遭遇，中弹失速。英舰可能是鲨鱼号，时刻为推演|GE112 C|-.29|.51|machinery|270|||shark
 shark|31/19:02|lost|重创后中雷沉没|C D|-0.38|0.61|torpedo|145|
 derfflinger|31/19:13|turret|左舷副炮大部停用后，第 4 塔右炮上方顶甲被击穿，装药起火。烟气沿传声管进入中央站|C F GE128 D85 U|-.64|.82|flash|505|Y P1-15 P2-15 P3-15 P4-15 P5-15 P6-15||revenge
 seydlitz|31/19:13:48|hit|后部中重弹，分钟和射击舰按所处队位推演|GE128 D74|-.54|.48|minor|153|||hercules
+markgraf|31/19:14|hit|重弹击中侧舷装甲下缘，未穿透。射击舰推演|MBK JMG D92 MNG|.09|.21|dud|6|||agincourt
 helgoland|31/19:15|hit|近舰艏装甲板被重弹打出约半米的缺口|GE126|.76|.46|minor|118|||valiant
+lutzow|31/19:15|turret|A 塔右炮身受创卡住，左炮尚可使用。英国两舰射击的命中分配无法确证|LHD GE112 D112|.51|.38|minor|95|A右炮||monarch
 grosserkurfurst|31/19:15:06|hit|两分钟内四枚 38 厘米弹命中。分配给第五战列舰分队的两舰，具体时刻与部位推演|GE126 D195 D209|.49|.46|minor|144|||barham
 grosserkurfurst|31/19:15:31|hit|第二枚重弹，命中位置及射击舰推演|GE126 D209|-.41|.33|minor|104|||valiant
+lutzow|31/19:15:32|hit|后部两塔之间的甲板被击穿，救护站受创。Y 塔电缆切断，改为手动回旋。修复时点未详|LHD GE112 D112|-.41|.49|fire|231|||orion|Y
 colossus|31/19:16|hit|前烟囱后方受击，左舷炮甲板及信号甲板起火。几分钟内扑灭|D79 D80 C U|.25|.55|fire|161|||seydlitz
 colossus|31/19:16|hit|同一分钟另一发掠过左舷信号甲板，似未爆炸。是否同轮不明|D79 D80 C U|.32|.19|dud|14|||seydlitz
 konig|31/19:16|hit|第 3 炮塔后方中弹，烟气影响舰内人员|GE126 U|-.11|.56|fire|247|||ironduke
+lutzow|31/19:16|hit|前部 B 塔炮座右舷附近受弹，副炮弹药舱进水|LHD GE112 D112|.385|.29|waterline|78|||monarch
 grosserkurfurst|31/19:16:13|hit|第三枚重弹，命中位置及射击舰推演|GE126 D201|.04|.41|minor|117|||barham
 grosserkurfurst|31/19:16:35|hit|第四枚重弹，命中位置及射击舰推演|GE126 D209|-.65|.49|minor|119|||valiant
+lutzow|31/19:17|turret|B 塔右侧装甲受创，装填机构损坏，装药燃烧。全塔一度停用，无确切复射时刻|LHD GE112 D112|.382|.59|flash|301|B||orion
 vondertann|31/19:19|hit|复仇号重弹击中后司令塔|HVT JCVT RUVT|-0.42|0.46|minor|97|
 derfflinger|31/19:23|turret|转离时第 3 塔座圈被击穿，装药燃烧。两座后塔的弹药库均灌水|GE129 F D219 U|-.35|.76|flash|534|X||malaya
 derfflinger|31/19:23|hit|前司令塔被 30.5 厘米弹击中，仍能指挥。来弹舰推演|GE129 U|.32|.38|minor|119|||agincourt
@@ -77,8 +85,6 @@ seydlitz|31/19:27|turret|后炮塔右炮被击坏，另有一门副炮受创。�
 v28|31/19:27:12|hit|舰艏大破口，航速限制到十七至十九节。区舰队指挥权转交|GE131 GE132|.69|.55|waterline|184
 s51|31/19:28:16|hit|一座锅炉和操舵机受损，随区舰队领艇减速撤离|GE132|.08|.61|machinery|322
 s35|31/19:29:42|lost|放雷后被大口径炮弹击断。艇上还有早先救起的 V29 艇员。确切时刻和命中归属有争议|GE132 G26 U DD|0.08|0.75|break|25|||ironduke
-markgraf|31/19:35|turret|一门左舷十五厘米炮被重炮弹击毁。炮位编号推演|GE127|.14|.43|minor|124|P4-15
-lutzow|31/19:38|turret|多处中弹，前后炮位陆续无法射击|C LZ|0.48|0.56|fire|525|A Y
 v48|31/19:50|lost|英国第 12 区舰队第一分队近前炮击，最后分钟推演|C D332 D339 H14|0.16|0.58|gunfire|104|
 schleswigholstein|31/20:25|hit|撤退掩护时遭重弹命中|C S G30|0.15|0.32|minor|210|
 calliope|31/20:28:22|hit|撤出前后受到五次打击。确切时刻、先后、口径与射击舰无定论，分配仅供演示|D297 GE145 G30|0.46|0.42|flash|33|||prinzregentluitpold

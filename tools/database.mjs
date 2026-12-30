@@ -41,6 +41,26 @@ const refset=(s)=>s.trim().split(' ').map(k=>{if(!sources[k]&&/^[GH]\d+$/.test(k
  const [name,_,__,desc]=sources[k[0]], n=+k.slice(1)
  sources[k]=[name,(k[0]==='G'?'格罗斯':'哈珀')+' · 航迹图 '+n,'https://www.jutland1916.com/wp-content/uploads/'+String(n).padStart(2,'0')+(k[0]==='H'?'1':'')+'.jpg',desc]
 }assert(sources[k],k);return k})
+// Compare independent witnesses without folding a discrepancy into a
+// derived firing allocation. Zero, a blank and a sunk ship are distinct.
+const integer=(n)=>{
+ if(n==null||n==='')return null
+ assert(/^\d+$/.test(n),n)
+ return +n
+}
+for(const [id,main,secondary,tubes,refs,kind,note]of table('expenditure')){
+ const s=ships.find(s=>s.id===id)
+ assert(s&&!s.ammo&&note,id)
+ s.ammo={main:integer(main),secondary:integer(secondary),tubes:integer(tubes),kind,note,refs:refset(refs)}
+}
+for(const [id,main,secondary,calibre,note]of table('figures')){
+ const s=ships.find(s=>s.id===id)
+ assert(s&&!s.figures&&['PD','BB','BC'].includes(classes[s.class].type),id)
+ const source=s.fleet==='GB'?'FJ51':'FJ52'
+ s.figures={main:integer(main),secondary:integer(secondary),calibre:integer(calibre),note,source}
+ assert(sources[source]&&(s.figures.secondary==null)===(s.figures.calibre==null),id)
+}
+for(const s of ships)assert.equal(!!s.figures,['PD','BB','BC'].includes(classes[s.class].type),s.id)
 const chron=table('chronology').map(([s,c,ship,title,detail,src,note,shot],id)=>{
  assert(byID[ship]&&shot,ship);return {id,time:time(s),chapter:+c,ship,title,detail,refs:refset(src),note:note.replace(/^~/,''),approx:note[0]==='~',shot}
 })
@@ -55,21 +75,21 @@ for(const q of chron){
 }
 for(let k=1;k<chron.length;k++)assert(chron[k-1].time<chron[k].time,chron[k].title)
 const chapters=json('chapters').map(([title,en,_,summary],i)=>({id:i,title,en,summary,time:chron.find(e=>e.chapter===i).time}))
-const damage=table('incidents').map(([ship,s,kind,desc,src,at,power,style,duration,disabled,recovery,shooter])=>{
+const damage=table('incidents').map(([ship,s,kind,desc,src,at,power,style,duration,disabled,recovery,shooter,manual])=>{
  assert(byID[ship]&&duration&&(!shooter||byID[shooter]),ship)
  if(recovery)assert(disabled&&time(recovery)>time(s),ship)
- return {ship,shooter:shooter||undefined,time:time(s),recover:recovery?time(recovery):undefined,kind,desc,refs:refset(src),at:+at,power:+power,style,duration:+duration,disabled:disabled?.split(' ').filter(Boolean)||[]}
+ return {ship,manual:manual||undefined,shooter:shooter||undefined,time:time(s),recover:recovery?time(recovery):undefined,kind,desc,refs:refset(src),at:+at,power:+power,style,duration:+duration,disabled:disabled?.split(' ').filter(Boolean)||[]}
 }).sort((a,b)=>a.time-b.time)
 const gunfire=table('fire').map(([a,b,from,to,km,src,note,count,mount,waves,station,aim])=>{
  assert(byID[from]&&byID[to],from+' '+to)
  let start=time(a),end=time(b);assert(end>start)
- const secondary=mount==='secondary'||undefined
- assert(!mount||secondary)
+ const secondary=mount==='secondary'||undefined,paired=mount==='paired'||undefined
+ assert(!mount||secondary||paired)
  const salvo=(waves||undefined)?.split(' ').map(Number)
  if(salvo)assert.equal(salvo.length,+count)
  assert(!aim||aim==='short')
  const stations=(station||undefined)?.split(' ')
- return {from,to,start,end,secondary,stations,aim:aim||undefined,salvo,count:count?+count:undefined,reportedKm:+km||null,refs:refset(src),note}
+ return {from,to,start,end,secondary,paired,stations,aim:aim||undefined,salvo,count:count?+count:undefined,reportedKm:+km||null,refs:refset(src),note}
 })
 const torpedoes=table('torpedoes').map(([from,to,s,speed,range,result,src,note,bias,slot,at,delay,launch])=>{
  assert(byID[from]&&byID[to]);return {from,to,time:time(s),speed:+speed,range:+range,result,refs:refset(src),note,

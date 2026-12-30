@@ -1,3 +1,4 @@
+import {wingDeck}from './wing-decks.mjs'
 import {baseline}from './optics.mjs'
 import {earlyWorks}from './early.mjs'
 import {highSeas}from './high-seas.mjs'
@@ -78,21 +79,23 @@ export const capitalPlans={
    [68.5,[51.9,0,1],11.13,-9.57,-34.2,[-50.8,0,1],-67.4],[[24.6,6.16,6.03,26.52],[-22.04,6.23,5.98,26.2]],
    [[32.35,48.9,3,32.17,-1],[-24.86,44.32,3,30.3,1]],38.88,-21.74,5.58,2.65,[47.41,40.8,34.2,27.6,21,14.4,7.8,1.2,-5.4,-12]
  ],
+ // NPA 6832–3, Collingwood upper & flying decks, Burt's plan views.
+ // Gun centres use the inboard ring on the plan rather than the hood.
  Colossus:[
-   [52.45,[3.87,-7],[-10.32,7],[-35.52,0,1],-50.26],[[16.85,5.52,5.36,26.3],[-21.81,5.59,5.31,26.2]],
-   [[9.8,45.8,3,30.05,1],[-27.2,33,1,19]],26.41,11.55,5.03,2.52,[35.27,30.3,25.3,20.3,15.3,-20.58,-25.51,-30.42]
+   [39.74,[5.36,-8.22],[-13.12,8.22],[-40.64,0,1],-53.15],[[23.35,5.74,5.48,24.14],[-3.34,5.1,5.3,21.8]],
+   [[18.32,51.11,3,29.98,1],[-25.71,18.76,0,14.91]],29.71,16.31,5.03,2.52,[]
  ],
  Neptune:[
-   [52.62,[3.47,-7.05],[-10.85,7.05],[-35.74,0,1],-50.39],[[17.45,6,5.7,25.95],[-21.15,6.07,5.66,25.45]],
-   [[11.13,46.03,3,30.25,1],[-27.31,38.57,3,25.2,1]],26.98,9.32,5.1,2.56,[35,30.15,25.3,20.45,15.6,-19.24,-24.1,-28.96]
+   [37.71,[4.83,-8.06],[-14.12,8.06],[-38.91,0,1],-52.29],[[19.23,5.35,5.12,22.15],[-5.38,5.43,5.23,21.83]],
+   [[25.34,48.03,3,30.25,-1],[-30.01,44.57,3,27.2,1]],27.68,15.2,5.1,2.56,[]
  ],
  StVincent:[
-   [51.37,[7.1,-7],[7.1,7],-27.4,-49.47],[[18.3,5.84,5.65,25.55],[-9.63,6.27,5.74,25.74]],
-   [[26.44,48.26,3,29.3,-1],[-16.52,44.66,3,28.8,1]],32.42,14.48,5.49,2.55,[34.58,29.46,24.34,19.22,-8.46,-13.58,-18.7,-23.84,-28.98,-34.12]
+   [37.09,[10.78,-8.5],[10.78,8.5],-19.18,-50.12],[[19.66,4.75,4.13,21.13],[-5.36,5.93,4.31,21.53]],
+   [[26.39,47.26,3,29.53,-1],[1.13,44.32,3,28.83,-1]],27.26,16.87,5.49,2.55,[]
  ],
  Bellerophon:[
-   [49.5,[6.7,-6.78],[6.7,6.78],-26.22,-48.27],[[18.26,5.72,5.51,25.42],[-9.52,5.76,5.5,25.17]],
-   [[25.77,47.41,3,29.49,-1],[-16.17,43.93,3,27.3,1]],31.71,13.83,5.44,2.5,[34.9,29.7,24.5,19.3,-6.37,-11.57,-16.77,-21.97]
+   [36.86,[11.09,-8.15],[11.09,8.15],-19.79,-45.81],[[19.41,4.88,3.96,21.6],[-5.31,5.52,4.03,21.49]],
+   [[25.45,47.41,3,29.49,-1],[1.24,43.93,3,27.3,-1]],27.06,16.69,5.44,2.5,[]
  ],
  // ONI No.15 plates (PDF leaves 48–50). In particular the after stack in
  // Moltke and Seydlitz is between, rather than abaft, the wing barbettes.
@@ -241,13 +244,14 @@ export function planFor(c,s){
       if(c.key==='Konig'&&name==='Q')home=-2.04
       if(c.key==='Agincourt'&&'CDE'.includes(name))home=({C:2.29,D:-.98,E:1.3})[name]
       if(z)home=Math.sign(z)*(aft?2.02:1.14)
+      if(name==='X'&&['StVincent','Bellerophon'].includes(c.key))home=2.365
       if(c.key==='VonDerTann'&&name==='Q')home=-Math.PI
       if(c.key==='Invincible'&&z)home=aft?Math.PI:0
    }else if(z)home=Math.sign(z)*(aft?2.01:1.26)
    else if(Math.abs(x)<.245*c.length)home=1.571
    if(cruiser(c.key)&&z&&Math.abs(x)>c.length*.25)home=Math.sign(z)*(aft?Math.PI-.081:.081)
    if(c.type==='AV')home=Math.sign(z)*(aft?2.79:.35)
-   return {x,z,lvl,name,home,aft,axis:highSeas[c.key]?.axes[i],barrels:twin?2:1,index:i,rangeFinder:large?baseline(c,name,i):0}
+   return {x,z,lvl,name,home,aft,axis:c.key==='Bellerophon'&&z?8.315:highSeas[c.key]?.axes[i],barrels:twin?2:1,index:i,rangeFinder:large?baseline(c,name,i,s.id):0}
  })
  // Individual recognition features, fittings and small visible differences.
  const mods={
@@ -257,8 +261,8 @@ export function planFor(c,s){
    friedrichdergrosse:['flagship','platform'],lutzow:['flagship','tallCowl'],derfflinger:['singleMast'],
    seydlitz:['deepCowl'],tiger:['poleTop'],konig:['flagship'],marlborough:['flagship']
  }
- const battery=sixInch(c.key),early=earlyWorks(c.key,s.id)
- return {...c,tors,high:highSeas[c.key],poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
-   battery,early,recess:battery?returns(battery):null,second:early?[...early.f,...early.a].map(v=>v[0]):battery?[...battery.ports.map(v=>v[0]),battery.deck[0]]:second,german,large,med,type,
+ const shelter=wingDeck(c.key,side,side+raise),battery=sixInch(c.key),early=earlyWorks(c.key,s.id)
+ return {...c,shelter,tors,high:highSeas[c.key],poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
+   battery,early,recess:battery?returns(battery):null,second:shelter?[...shelter.forward,...shelter.after].map(v=>v[0]):early?[...early.f,...early.a].map(v=>v[0]):battery?[...battery.ports.map(v=>v[0]),battery.deck[0]]:second,german,large,med,type,
    h:c.length*.5,w:c.beam*.5,top:side+raise,flag:s.flag,mod:mods[s.id]||[],id:s.id}
 }

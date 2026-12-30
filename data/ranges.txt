@@ -404,7 +404,7 @@
 6.30|-|射击反航向、似乎停航的轻巡|75
 @monarch D384 0 konig 国王级或皇帝级
 6.33|-|见五舰，开火|95
-@monarch D384 0 konig 国王级
+@monarch D384 0 konig+lutzow 国王级
 7.14|-|开火，有驱逐舰伴随|76
 7.16|-|见一舰猛烈燃烧|95
 @monarch D384 0 derfflinger 德弗林格级
