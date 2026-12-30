@@ -4,7 +4,7 @@ export function damageState(s,t,q={}){
  const i=lastWhere(s.damage,'time',t),d=s.damage[i],loss=s.loss
  q.adrift=false;q.blast=0;q.foregone=0;q.stern=0;q.water=0;q.deadMachinery=false
  q.disabled=[];q.damage=d;q.fires=[];q.sinking=false;q.lost=false;q.visible=true;q.charred=0
- q.trim=0;q.list=0;q.sink=0;q.split=0;q.fracture=0;q.gap=0;q.severity=0;q.cap=0
+ q.trim=0;q.list=0;q.sink=0;q.sections=null;q.split=0;q.fracture=0;q.gap=0;q.severity=0;q.cap=0
  for(let j=0;j<=i;j++){
     const a=s.damage[j],age=t-a.time,k=smooth(0,a.duration,age)
     if(!a.recover||t<a.recover)q.disabled.push(...a.disabled)
@@ -102,7 +102,25 @@ export function damageState(s,t,q={}){
        q.trim-=.487*smooth(.035,.92,u);q.list-=.64*smooth(.05,.9,u)
        q.sink+=v*22+smooth(.521,.97,u)*H*.51
        break
-    case 'magazine':case 'chain':
+    case 'magazine':
+       if(s.id==='pommern'){
+          // GE191: the forward part founders first. Hannover's observers
+          // see a separate stern capsize, rudder and screws uppermost.
+          // Exact inclinations, fracture station and timing are illustrative.
+          const overturn=smooth(11,34,age),lift=smooth(6,28,age)
+          q.fracture=.042;q.gap=5.2*smooth(2.13,15,age)+4.2*lift
+          q.split=.389*smooth(2.06,21,age)
+          const pitch=-.198*lift-.178*smooth(26,50,age)
+          q.sections={
+             roll:-3.08*overturn,pitch,
+             stern:-.49*H*.521*Math.sin(-pitch)-1.29*lift-50*smooth(32,58,age),
+             bow:-.49*H*.479*Math.sin(q.split)-67*smooth(4,30,age)
+          }
+          break
+       }
+       // Other overlapping main-magazine shocks, with neither half
+       // known to have remained afloat inverted.
+    case 'chain':
        q.fracture=loss.at*.64;q.gap=smooth(.03,.75,u)*15
        q.split=smooth(.141,.9,u)*.71;q.list=-.54*v
        q.sink+=H*(.1*v+.55*smooth(.3,.99,u))

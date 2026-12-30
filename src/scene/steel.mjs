@@ -9,7 +9,7 @@ const vertex=/*glsl*/`
  varying vec2 vUV;
  uniform vec3 centre;
  uniform vec2 fore;
- uniform vec4 fracture,damageMask;
+ uniform vec4 fracture,damageMask,sectionMotion;
  uniform mat4 hullInverse;
  varying vec4 vStation;
  uniform float uTime,uShowroom;
@@ -91,10 +91,27 @@ const vertex=/*glsl*/`
      float k=sign(x);
      bool aftOnly=fracture.w>.5;
      float angle=aftOnly?(x<0.?fracture.x:0.):k*fracture.x;
+     float plunge=0.;
+     if(sectionMotion.w<0.){
+       // Roll the stern rigidly about its own axis, independently of
+       // the pitch of the bow. Both sections keep their deck details.
+       plunge=x<0.?sectionMotion.z:sectionMotion.w;
+       if(x<0.){
+          angle=sectionMotion.y;
+          vec2 side=vec2(-fore.y,fore.x);
+          float b=dot(p.xz-centre.xz,side),nb=dot(n.xz,side);
+          float cr=cos(sectionMotion.x),sr=sin(sectionMotion.x);
+          p.xz+=side*(b*(cr-1.)+h*sr);
+          p.y+=h*(cr-1.)-b*sr;
+          h=h*cr-b*sr;
+          n.xz+=side*(nb*(cr-1.)+n.y*sr);
+          n.y=n.y*cr-nb*sr;
+       }
+     }
      float c=cos(angle),s=sin(angle);
      float fold=x*c-h*s+k*fracture.z;
      p.xz+=fore*(fold-x);
-     p.y+=x*s+h*(c-1.);
+     p.y+=x*s+h*(c-1.)+plunge;
      if(aftOnly&&x<0.){
        p.y-=fracture.x*27.;
        p.xz-=fore*(fracture.x*42.);
@@ -264,7 +281,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
 `
 export function hullMaterial(shared,maps){
  const U={...shared,uRoof:uniform(null),uRoofSpan:uniform(new T.Vector4(1,1,0,0)),gunGrade:uniform(new Float32Array(8)),gunKick:uniform(new Float32Array(16)),flags:uniform(maps.flags),flagState:uniform(new T.Vector2(0,1)),wood:uniform(maps.deck),steel:uniform(maps.hull),grain:uniform(maps.deckN),ironN:uniform(maps.ironN),
-    centre:uniform(new T.Vector3()),fore:uniform(new T.Vector2()),fracture:uniform(new T.Vector4()),
+    centre:uniform(new T.Vector3()),fore:uniform(new T.Vector2()),fracture:uniform(new T.Vector4()),sectionMotion:uniform(new T.Vector4()),
     damageMask:uniform(new T.Vector4(0,0,0,0)),hullInverse:uniform(new T.Matrix4()),
     scar:uniform(new T.Vector4(0,0,0,0)),scar2:uniform(new T.Vector4(0,0,0,0)),country:uniform(0),longHalf:uniform(0),beam:uniform(0)}
  return new T.ShaderMaterial({uniforms:U,vertexColors:true,vertexShader:vertex,fragmentShader:fragment,side:T.DoubleSide})

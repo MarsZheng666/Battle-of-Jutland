@@ -24,6 +24,7 @@ export function acousticEvents(sim){
    for(const [i,b]of bursts(d).entries()){
      const p=emission(s,d,b),when=d.time+b.delay,k=b.kind+j+'.'+i
      if(b.kind==='blast')push(when,p,b.kind,k,2.46*b.gain,i?.75:.67,3130*b.gain)
+     else if(b.kind==='underwater')push(when,p,b.kind,k,2.14*b.gain,.83,2150)
      else push(when,p,b.kind,k,Math.max(.28,d.power*1.6)*b.gain,.71+.28*seed(j),740)
    }
    if(d.style==='foregone'){
@@ -266,6 +267,12 @@ export class Sound{
        partial(1269,370,.52,.122,0,'triangle')
        sample('impact',.31,2.01,.38);break
      case 'splash':sample('column',1);break
+     case 'underwater':
+       filter.frequency.value=Math.min(p.cutoff,525)
+       sample('impact',.85,.66);partial(108,34,.84,.39)
+       sample('column',.73,.81,.094);partial(72,42,1.59,.26,.124)
+       partial(287,176,.44,.099,.29,'triangle')
+       break
      case 'blast':
        sample('heavy',1.19);sample('heavy',.72,.64,.227)
        sample('column',.46,.7,.5);partial(112,28,2.4,.29)

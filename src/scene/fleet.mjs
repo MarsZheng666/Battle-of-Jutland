@@ -57,6 +57,8 @@ export function rig(geometry,mat,s){
    U.flagState.value.set(display?8:q.speed*.514444,display||commandFlag(s.id,t)?1:0)
    U.centre.value.copy(root.position);U.fore.value.set(Math.sin(q.bearing),-Math.cos(q.bearing))
    U.fracture.value.set(display?0:q.split,display?0:q.fracture*s.plan.h,display?0:q.gap,display||s.loss?.style!=='double'?0:1)
+   const parts=display?null:q.sections
+   U.sectionMotion.value.set(parts?.roll||0,parts?.pitch||0,parts?.stern||0,parts?.bow||0)
    U.damageMask.value.set(display?0:q.blast,display?0:q.foregone,display?0:q.stern,0)
    if(!display&&(q.split||q.blast||q.foregone||q.stern)){
       root.updateMatrix()

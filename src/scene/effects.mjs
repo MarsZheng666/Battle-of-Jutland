@@ -190,6 +190,11 @@ export class Effects{
    const q=emission(s,h,stage,this.q),hd=Math.sin(q.bearing),cd=Math.cos(q.bearing)
    const x=q.x-base.x,z=q.z-base.z
    const y=s.plan.top-1
+   if(stage.kind==='underwater'){
+     if(e<9)this.splash(x,z,e,k*1.48,s.serial,q.bearing)
+     if(e<1)this.flash(x,.16,z,1.68*(1-smooth(.05,.56,e)))
+     return
+   }
    if(h.style==='break'){
      if(e>=28)return
      // S35: the ship broke in two. Spray at the hit and from water
@@ -246,7 +251,7 @@ export class Effects{
    }
    if(major&&e<14.6){
      for(let i=0;i<112;i++){
-       const id=i*21.31+s.serial*11.32,e2=e-.86*seed(id+3.11)
+       const id=i*21.31+s.serial*11.32+phase*277.831,e2=e-.86*seed(id+3.11)
        if(e2<=0)continue
        const r=.867*seed(id+.87)*k+.194,theta=TAU*seed(id+7.2)
        const height=(39+84*seed(id))*k*e2-4.905*e2*e2
@@ -283,8 +288,22 @@ export class Effects{
    if(!leavesFlame(h)&&h.style!=='machinery'&&(h.style!=='minor'||h.kind==='repair'))return
    const current=localPoint(s,base,extent,s.plan.top,0,temp)
    const q0=s.state
-   const aft=h.style==='double'
-   const opacity=(aft?1-smooth(4,15,e):1)*clamp(smooth(0,1,e)*(1-smooth(h.duration*.642,h.duration,e))*(1-smooth(.162,.57,q0.progress)))
+   const detached=h.ship==='pommern'&&h.kind==='lost'
+   if(detached&&e>2&&e<58){
+      // A short shower of splinters is followed by jets at the rupture,
+      // then water washing over the capsizing stern and the rudder.
+      const cs=Math.cos(q0.bearing),sn=Math.sin(q0.bearing)
+      for(let i=0;i<37;i++){
+        const w=s.serial*171+i*34.6
+        const u=e-(i<8?3+i*.78:i<25?12+(i-8)*1.03:33+(i-25)*1.046)
+        if(u<0||u>8.6)continue
+        const aft=i<8?roll(w)*6:i<25?-s.plan.h*(.12+.806*seed(w+4)):-s.plan.h*(.8+.31*seed(w+4))
+        const side=i<8?roll(w+3)*5:(i%2?1:-1)*(s.plan.w*.65+2*roll(w))
+        this.splash(q0.x-base.x+aft*sn+side*cs,q0.z-base.z-aft*cs+side*sn,u,.016,w,q0.bearing)
+      }
+   }
+   const aft=h.style==='double'||detached
+   const opacity=(aft?1-smooth(detached?7:4,15,e):1)*clamp(smooth(0,1,e)*(1-smooth(h.duration*.642,h.duration,e))*(1-smooth(.162,.57,q0.progress)))
    const small=h.style==='machinery'||h.style==='minor'
    if(!small&&opacity>.03){
      const burn=major?(1-.54*smooth(2,18,e)):.82-.13*smooth(2,46,e)

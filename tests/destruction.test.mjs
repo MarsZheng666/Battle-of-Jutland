@@ -122,3 +122,23 @@ test('SG1 信号 2015、2062，D225 近失与拖航',()=>{
     if(q.speed>3)assert.ok(Math.abs(arc(bearing(q,p)-q.bearing))<10*DEG,t.toString())
  }
 })
+
+test('GE191 汉诺威号目击的波美拉尼亚号断裂、首沉、翻艉与多段声源可逆',()=>{
+ const p=sim.byId.pommern,dir=new Director(sim)
+ assert.equal(p.lossAt,94200)
+ const phases=bursts(p.loss)
+ assert.deepEqual(phases.map(d=>d.kind),['underwater','blast','blast','blast'])
+ const j=db.damage.indexOf(p.loss)
+ for(const [i,b] of phases.entries()){
+    const k=events.find(q=>q.key===b.kind+j+'.'+i)
+    assert.ok(k&&k.time===94200+b.delay&&k.level>0)
+    if(i)assert.ok(b.delay>phases[i-1].delay)
+ }
+ assert.ok(state(p.id,94200).sections)
+ const q=state(p.id,94233).sections
+ assert.ok(q.roll< -3&&q.bow<q.stern-40&&q.pitch<-.19)
+ assert.equal(dir.cue(94233).name,'upturned')
+ assert.equal(state(p.id,94259).visible,false)
+ assert.equal(state(p.id,94100).sections,null)
+ assert.deepEqual(state(p.id,94233).sections,q)
+})

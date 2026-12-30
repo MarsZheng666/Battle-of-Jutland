@@ -95,6 +95,9 @@ export class Director{
      const len=loss.style==='double'?loss.duration+4:important?Math.min(105,loss.duration+15):Math.min(74,.71*loss.duration)
      if(age<len&&(ev.ship===loss.ship||ev.time<loss.time)){
        const ship=this.sim.byId[loss.ship]
+       if(ship.id==='pommern'&&age>=15&&age<44){
+          return {id:ship.id,name:'upturned',k:smooth(15,44,age),key:'astern'+ship.id,loss,in:loss.time+15,out:loss.time+44}
+       }
        const range=important?age>19?'wideLoss':'loss':age>29?'rise':'hit'
        return {id:loss.ship,name:range,k:smooth(-13,len,age),key:'loss'+loss.ship+range,loss,in:loss.time-13,out:loss.time}
      }
@@ -311,6 +314,10 @@ export class Director{
       const bob=1.-smooth(.06,.24,h)
       f.set(s.x+sn*r*L,Math.max(2.38,h*L)+bob*.31*Math.sin(t*.586),s.z-cos*r*L)
       o.set(s.x+cos*side,L*v+Math.min(0,-s.sink)*.034,s.z+sn*side)
+      if(aut&&cue.name==='upturned'){
+        const stern=L*(.19+.142*smooth(15,31,t-cue.loss.time))
+        o.x-=stern*Math.sin(b);o.z+=stern*Math.cos(b)
+      }
       if(aut&&(cue.name==='mineRun'||cue.name==='mineWake')){
         const r=cue.name==='mineWake'?.458:.387
         o.x=s.x-L*r*Math.sin(b);o.z=s.z+L*r*Math.cos(b)
