@@ -70,7 +70,7 @@ try{
  await open()
  report.env=await page.evaluate(()=>{
    const a=window.jutland,gl=a.sea?.renderer.getContext(),ext=gl?.getExtension('WEBGL_debug_renderer_info')
-   return {agent:navigator.userAgent,renderer:ext&&gl.getParameter(ext.UNMASKED_RENDERER_WEBGL),voices:speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith('zh')).map(v=>v.name),time:performance.now(),game:!!a.sea}
+   return {agent:navigator.userAgent,renderer:ext&&gl.getParameter(ext.UNMASKED_RENDERER_WEBGL),time:performance.now(),game:!!a.sea}
  })
  await check('Initial North Sea and working graphics',async()=>{
     const s=await state();assert.equal(s.ship,'lion');assert.equal(s.eventAt,56880);assert.equal(s.eventTitle,'第一轮重炮齐射');assert.ok(s.gl.triangles>50000)
@@ -83,10 +83,10 @@ try{
    await click('#play');assert.ok(!(await state()).running);assert.equal(report.audio.state,'running')
    assert.equal(report.audio.buffers.length,6);assert.ok(report.audio.shotCount>=1)
    await click('#sound')
-   for(const k of ['action','ambient','music','voice']){
+   assert.equal(await page.locator('[data-fader]').count(),3)
+   for(const k of ['action','ambient','music']){
       const v=page.locator('[data-fader='+k+']');await v.fill('28')
       assert.equal(await page.evaluate(k=>window.jutland.audio.levels[k],k),28)
-      if(k==='voice')await v.fill('0')
    }
    await snap('02-sound');await action('mute');await key('Escape')
  })

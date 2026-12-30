@@ -54,7 +54,8 @@ export class Sound{
  constructor(sim,notify,settings={}){
    this.sim=sim;this.notify=notify
    this.events=acousticEvents(sim)
-   this.levels={music:45,ambient:69,action:73,voice:0,...settings}
+   this.levels={music:45,ambient:69,action:73}
+   for(const key of Object.keys(this.levels))if(Number.isFinite(settings?.[key]))this.levels[key]=clamp(settings[key],0,100)
    this.enabled=false;this.touched=false;this.running=false
    this.sources=new Set();this.fired=new Set()
    this.buffers={};this.loops={};this.live={}
@@ -65,11 +66,6 @@ export class Sound{
       if(!r.ok)throw Error('Audio '+id+' '+r.status)
       return [id,await r.arrayBuffer()]
    }))
-   this.speech=window.speechSynthesis
-   this.speech?.getVoices()
- }
- hasSpeech(){
-   return this.speech?.getVoices().find(v=>/^zh[-_](CN|Hans)/i.test(v.lang))||this.speech?.getVoices().find(v=>/^zh$/i.test(v.lang))
  }
  async init(){
    try{
@@ -137,65 +133,27 @@ export class Sound{
     if(on)this.init()
     else this.stop()
     this.adjust()
-    if(on&&this.running)this.speak(true)
  }
  level(k,value){
+    if(!Object.hasOwn(this.levels,k))return
     this.levels[k]=value
     if(value>0&&!this.enabled)this.enable(true)
     this.adjust()
-    if(k==='voice'){
-      clearTimeout(this.timer)
-      this.timer=setTimeout(()=>this.speak(true),380)
-    }
  }
  play(on){
     if(on&&!this.touched&&!this.enabled)this.enable(true,false)
     this.running=on
-    if(on){if(this.enabled)this.init();this.speak(true)}
+    if(on){if(this.enabled)this.init()}
     else this.stop()
     this.adjust()
  }
  reset(){
     this.last=null;this.stop()
-    this.lastScript=null;this.script=null
  }
  stop(){
-    this.spokenAt=null
-    clearTimeout(this.timer)
-    if(this.utterance){this.speech.cancel();this.utterance=null}
     for(const node of this.sources)try{node.stop()}catch{}
     this.sources.clear();this.fired.clear()
  }
- setScript(s){
-    this.script=s
-    if(this.lastScript!==s&&this.running)this.speak()
- }
- speak(force=false){
-    if(!force&&this.script===this.lastScript)return
-    if(this.utterance){this.speech.cancel();this.utterance=null}
-    this.spokenAt=null
-    this.lastScript=this.script
-    const voice=this.hasSpeech()
-    if(!voice||!this.levels.voice||!this.enabled||!this.running||!this.script)return
-    const u=this.utterance=new SpeechSynthesisUtterance(this.script.replace(/(\d),(\d)/g,'$1$2'))
-    u.voice=voice;u.lang='zh-CN';u.rate=1.02;u.volume=this.levels.voice*.01
-    this.spokenAt=0
-    this.voiceUntil=performance.now()+1000*Math.min(48,5+u.text.length*.46)
-    u.onboundary=e=>{if(this.utterance===u)this.spokenAt=e.charIndex}
-    u.onend=()=>{if(this.utterance===u){this.utterance=null;this.spokenAt=this.script?.length??null}}
-    u.onerror=()=>{if(this.utterance===u){this.utterance=null;this.spokenAt=null}}
-    this.speech.speak(u)
- }
- // Wait at the end of an entry, never across a user seek. A missing
- // engine completion callback cannot block the tour indefinitely.
- speaking(){
-   if(!this.utterance||!this.enabled||!this.levels.voice)return false
-   if(performance.now()<this.voiceUntil)return true
-   this.speech.cancel()
-   this.utterance=null;this.spokenAt=null
-   return false
- }
-
  tick(ear,view,subject,speed){
     const sim=this.sim,t=sim.time
     if(!this.enabled||!this.running||!this.listening)return
@@ -213,7 +171,6 @@ export class Sound{
       fade(a.fire.gain,near*Math.min(.13,q.fires.length*.068))
       fade(a.flood.gain,near*(q.sinking&&!q.lost?1.13:q.adrift?.41:0))
       fade(a.flood.rate,.61)
-      fade(a.music.gain,this.utterance?.55:1)
     }
     let past=this.last
     const moved=this.ear&&Math.hypot(range(this.ear,ear),altitude-this.ear.y)>630

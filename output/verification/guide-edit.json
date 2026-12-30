@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-30T13:17:31.759Z",
+  "version": "159.0.8154.113",
+  "base": "http://127.0.0.1:1935/",
+  "errors": [],
+  "entries": [],
+  "run": [
+    {
+      "t": 59818,
+      "secs": 1,
+      "name": "south",
+      "row": [
+        {
+          "t": 59818.128506909205,
+          "ms": 5,
+          "key": "41:1:southampton",
+          "id": "southampton",
+          "name": "chart",
+          "labels": [
+            "southampton",
+            "lion",
+            "lutzow",
+            "barham",
+            "konig",
+            "friedrichdergrosse"
+          ]
+        }
+      ]
+    },
+    {
+      "t": 69780.01,
+      "secs": 2,
+      "name": "torpedo",
+      "row": [
+        {
+          "t": 69780.02365079365,
+          "ms": 4,
+          "key": "pre69780",
+          "id": "ironduke",
+          "name": "chart",
+          "labels": [
+            "ironduke",
+            "s35",
+            "marlborough",
+            "kinggeorgev",
+            "friedrichdergrosse",
+            "g41"
+          ]
+        }
+      ]
+    },
+    {
+      "t": 70199.23,
+      "secs": 7.3,
+      "name": "s35",
+      "row": [
+        {
+          "t": 70199.23148695652,
+          "ms": 2,
+          "key": "losss35hit",
+          "id": "s35",
+          "name": "hit"
+        },
+        {
+          "t": 70199.81844347827,
+          "ms": 752,
+          "key": "85:1:s35",
+          "id": "s35",
+          "name": "debris"
+        }
+      ]
+    },
+    {
+      "t": 59306,
+      "secs": 2,
+      "name": "stern",
+      "row": [
+        {
+          "t": 59306,
+          "ms": 0,
+          "key": "pre59305",
+          "id": "newzealand",
+          "name": "passing"
+        }
+      ]
+    }
+  ],
+  "mix": {
+    "channels": [
+      "music",
+      "ambient",
+      "action"
+    ],
+    "levels": {
+      "music": 20,
+      "ambient": 58,
+      "action": 53
+    },
+    "stored": {
+      "music": 20,
+      "ambient": 58,
+      "action": 53
+    }
+  },
+  "audio": {
+    "channels": [
+      "ambient",
+      "music",
+      "action"
+    ],
+    "state": "running",
+    "count": 4
+  },
+  "requestsForSpeech": 0
+}

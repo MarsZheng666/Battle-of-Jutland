@@ -121,7 +121,6 @@ export function information(app,subject,shot){
    $('subtitle').textContent=''
    $('narrative').hidden=commentary!=='panel'&&!command
    $('subtitle').hidden=commentary!=='subtitle'||!!command
-   app.audio.setScript(command?command.latest.content:e.detail)
  }
  if(commentary==='subtitle'&&!command){
    const limit=innerWidth<=512?clamp(Math.floor((innerWidth-105)/14)*2-1,24,46):innerWidth<761?52:Infinity
@@ -131,7 +130,7 @@ export function information(app,subject,shot){
    const now=app.director.tour.fromTime(t),a=app.director.tour.fromTime(e.time)
    const b=app.director.tour.fromTime(sim.db.chron[e.id+1]?.time??sim.db.end)
    const {parts}=app.pageId
-   const pos=app.audio.spokenAt!=null?app.audio.spokenAt:clamp((now-a)/Math.max(1,b-a))*e.detail.length
+   const pos=clamp((now-a)/Math.max(1,b-a))*e.detail.length
    const i=subtitlePage(parts,e.detail.length,pos)
    if(i!==app.pageId.i){
       app.pageId.i=i
@@ -206,8 +205,8 @@ export function settings(app){
 export function mixMenu(app){
  const a=app.audio
  return `<h3>声音控制 ${idButton('mute',ic(a.enabled?'Volume2':'VolumeX',17)+(a.enabled?' 全部静音':' 开启声音'))}</h3>
- <div class="mix">${[['music','Music','配乐'],['ambient','Waves','环境音'],['action','AudioLines','战斗音效'],['voice','Mic','中文朗读']].map(([id,key,label])=>`<label>${ic(key,16)}${label}<input aria-label="${label}音量" type="range" min="0" max="100" data-fader="${id}" value="${a.levels[id]}"><output>${a.levels[id]}</output></label>`).join('')}</div>
- <p>${a.hasSpeech()?'朗读使用设备的普通话合成语音。上调朗读音量即可启用。':'设备未提供普通话合成语音，可在观看设置切换中文字幕。'}</p>`
+ <div class="mix">${[['music','Music','配乐'],['ambient','Waves','环境音'],['action','AudioLines','战斗音效']].map(([id,key,label])=>`<label>${ic(key,16)}${label}<input aria-label="${label}音量" type="range" min="0" max="100" data-fader="${id}" value="${a.levels[id]}"><output>${a.levels[id]}</output></label>`).join('')}</div>
+ <p>播放时可单独调整这三路声音。文字解说与字幕在观看设置中切换。</p>`
 }
 
 export function dateMenu(app){

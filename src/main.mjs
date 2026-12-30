@@ -59,6 +59,7 @@ class Exhibition{
     this.qualityClock=performance.now();this.cost=[];this.ratio=1;this.fps=0;this.rate=1
     this.startTime=0;this.pointers=new Map()
     this.configure()
+    if(Object.keys(pref.levels||{}).some(k=>!Object.hasOwn(this.audio.levels,k)))this.save()
     if(!sea){
        if(!mapModes.has(this.director.mode))this.director.set('tactical',this.sim.event(this.t).ship)
        if(!mapOnly)this.notify((problem||'未能启动 WebGL 2')+'，已进入可交互海图模式。',8000)
@@ -538,32 +539,20 @@ class Exhibition{
     const {tour,losses}=this.director
     let t=this.t
     if(this.speed==='guide'){
-       const baseline=tour.fromTime(t)
-       let now=baseline+dt
-       if(this.director.mode!=='command'&&this.audio.speaking()){
-         const event=this.sim.event(t)
-         const next=this.db.chron[event.id+1]
-         if(next){
-           const end=tour.fromTime(next.time),left=end-baseline
-           // Ease into a hold in the last second of the guide. Keep playing
-           // sea ambience and finish the sentence before cutting to a new one.
-           if(left<1.25)now=baseline+Math.min(left*.45,dt*left/1.25)
-           if(now>=end-.00001)now=baseline
-         }
-       }
+       const now=tour.fromTime(t)+dt
        t=now>=tour.duration-.000001?this.db.end:tour.time(now)
-       this.rate=tour.current(t).speed*(dt>0?(now-baseline)/dt:1)
+       this.rate=tour.current(t).speed
     }else{
        const next=advance(t,dt,this.speed,losses,this.slow)
        t=next.t;this.rate=next.rate
     }
     if(t>=this.db.end-.00001||!isFinite(t)){
        this.t=this.db.end
-       // A deliberate end hold gives the guide time to read the results.
+       // A deliberate end hold gives visitors time to read the results.
        if(this.speed==='guide'&&isFinite(t)){
          this.conclusion=(this.conclusion??0)+dt
          this.rate=0
-         if(this.conclusion<22||(this.audio.utterance&&this.conclusion<46))return
+         if(this.conclusion<22)return
        }
        this.conclusion=null;this.play(false)
     }else this.t=t
