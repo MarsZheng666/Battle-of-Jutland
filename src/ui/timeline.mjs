@@ -103,7 +103,7 @@ export class Timeline{
    const r=this.rail.getBoundingClientRect(),x=clamp(e.clientX-r.left,0,r.width)
    const f=x/r.width*100
    let closest=Infinity,ev=null
-   for(const a of this.events){
+   for(const a of this.dispatches||this.events){
       const d=Math.abs(a.left-f)*.01*r.width
       if(d<closest&&d<(a.major?7.4:3.1)){closest=d;ev=a}
    }
@@ -129,6 +129,21 @@ export class Timeline{
       $('day').textContent=dateString(t)
       $('previous').disabled=t<=this.app.sim.db.start
       $('next').disabled=t>=this.app.sim.db.end
+    }
+    const last=this.app.command?.latest
+    if(this.latest!==last){
+       this.latest=last
+       for(const node of $('events').querySelectorAll('.dispatch'))node.remove()
+       this.dispatches=this.app.command?.history.map(({t:time})=>({time,left:timeToX(time),major:true}))
+       for(const {left}of this.dispatches||[]){
+          const marker=document.createElement('span')
+          marker.className='dispatch dot major past';marker.style.left=left+'%';$('events').append(marker)
+       }
+       for(const [id,tag]of [['previous','上一'],['next','下一']]){
+          const el=$(id)
+          el.title=tag+(last?'条情报':'事件')+(id==='previous'?'（[）':'（]）')
+          el.setAttribute('aria-label',el.title)
+       }
     }
     if(e.id!==this.marked){
        this.marked=e.id

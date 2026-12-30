@@ -91,6 +91,8 @@ export function controls(app){
  $('fps').hidden=!app.stats
  $('sea').hidden=app.mapping
  $('chart').hidden=!app.mapping&&!app.enhanced
+ const pages=$('chapters'),caption=mode==='command'?'情报记录':'战役章节'
+ pages.title=caption;pages.setAttribute('aria-label',caption);pages.querySelector('span').textContent=caption
  const bar=$('commandBar')
  bar.hidden=!(mode==='command')
  if(mode==='command'){
@@ -217,7 +219,19 @@ export function dateMenu(app){
  </form>
  <p>5 月 30 日 17:40 至 6 月 1 日 12:00。标尺按战况疏密分段，拖动可定位任意时刻。</p>`
 }
+function signalLog({command,sim}){
+ const {history,latest,name}=command
+ const lines=history.map(r=>`<button data-act="report" data-key="${r.t}" class="${r===latest?'active':''}"><small>${gmt(r.t,false)}</small>${esc(r.origin)}${ic('ChevronRight',14)}</button>`).join('')
+ return `<h3>情报记录<small>${name} · ${history.length} 条</small>${idButton('fullChronology',ic('BookOpen',16)+' 退出指挥官视角，查看全史')}</h3>
+ <div class="contents">
+ <div class="chapterList">${lines}</div>
+ <div class="eventsList"><small>${days(latest.t)}　${gmt(latest.t,false)} GMT</small><h2>${annotated(sim,latest.origin,false)}</h2>
+ <p>${annotated(sim,latest.content,false)}</p>
+ <p>仅展示截至当前时刻的已知情报。点选左侧记录可回到当时，也可在底部时间轴上另选日期。</p>
+ ${idButton('notes',ic('Radio',14)+' 记录与来源')}</div></div>`
+}
 export function chapterMenu(app){
+ if(app.command)return signalLog(app)
  const {db,now}=app.sim
  const i=app.browseChapter??now.chapter
  return `<h3>战役章节<small>${db.chapters.length} 章 · ${db.chron.length} 个时点</small>${idButton('begin',ic('CirclePlay',16)+' 从序章播放')}</h3>

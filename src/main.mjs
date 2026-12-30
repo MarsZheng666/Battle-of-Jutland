@@ -17,7 +17,7 @@ import {$,ic,esc,dir,idButton}from './ui/shared.mjs'
 import {clamp,days,gmt,lastWhere}from './sim/geo.mjs'
 import {advance}from './sim/time.mjs'
 import {opening,viewOptions}from '../data/storyboard.mjs'
-import {commanders}from '../data/commands.mjs'
+import {commanders,reports}from '../data/commands.mjs'
 
 const preferenceKey='jutland.1916.preferences.2'
 const setting=()=>{try{return JSON.parse(localStorage.getItem(preferenceKey)||'{}')||{}}catch{return {}}}
@@ -30,7 +30,7 @@ const viewAllowed=(key)=>viewOptions.some(([id])=>id===key)
 const describeBrowserError=e=>String(e?.message||e).slice(0,130)
 
 class Exhibition{
- constructor(db,sim,land,maps,sea){
+ constructor(db,sim,land,maps,sea,problem){
     this.maps=maps;this.sea=sea
     this.sim=sim
     const pref=setting()
@@ -61,8 +61,8 @@ class Exhibition{
     this.configure()
     if(!sea){
        if(!mapModes.has(this.director.mode))this.director.set('tactical',this.sim.event(this.t).ship)
-       if(!mapOnly)this.notify('未能启动 WebGL 2，已进入可交互海图模式。',8000)
-    }
+       if(!mapOnly)this.notify((problem||'未能启动 WebGL 2')+'，已进入可交互海图模式。',8000)
+    }else if(maps.degraded.length)this.notify(maps.degraded.join('、')+' 读取失败，已改用同一材质的低分辨率副本。',7200)
     this.resize()
     this.timeline.sync()
     this.bind()
@@ -196,7 +196,14 @@ class Exhibition{
         this.speed='guide';this.timeline.sync();this.seek(b.start);this.play(true);break
       case 'play':this.play(!this.running);break
       case 'previous':case 'next':{
-        const next=name==='next',index=lastWhere(b.chron,'time',this.t)
+        const next=name==='next'
+        if(d.mode==='command'){
+           const list=reports[this.commander]
+           const index=lastWhere(list,'t',this.t+(next?0:-.00001))
+           this.seek(list[index+Number(next)]?.t??(next?b.end:b.start))
+           break
+        }
+        const index=lastWhere(b.chron,'time',this.t)
         const i=clamp(index+(next?1:-1),0,b.chron.length-1)
         this.seek(b.chron[i].time);this.changeFocus(b.chron[i].ship);break
       }
@@ -211,6 +218,14 @@ class Exhibition{
          if(this.sea&&d.mode!=='director')this.mode('director',q.ship)
          break
       }
+      case 'report':
+        if(this.command?.history.some(r=>r.t===+key)){
+           this.seek(+key);this.draw();this.popup('chapters',true)
+        }
+        break
+      case 'fullChronology':
+        this.mode(this.sea?'director':'tactical',this.sim.now.ship)
+        this.draw();this.popup('chapters',true);break
       case 'chapter':this.chapter(+key);break
       case 'map':this.mode('tactical');break
       case 'film':this.mode('director');break
@@ -563,7 +578,9 @@ class Exhibition{
     }
     const id=aut?cue.id:d.focus
     sim.seek(t,id)
+    const report=this.command?.latest
     this.command=cmd?getCommand(sim,this.commander):null
+    if(cmd&&this.control==='chapters'&&report!==this.command.latest)this.popup('chapters',true)
     this.focus=sim.byId[id]
     const map=!this.sea||mapModes.has(mode)||aut&&cue.name==='chart'
     const cut=aut?cue.key:mode+':'+id
@@ -666,7 +683,8 @@ async function start(){
      if(!r.ok)throw Error('读取失败 '+file+' ('+r.status+')')
      return await r[format]()
    }
-   const textures=mapOnly?null:loadTextures(k=>update(.33+k*.45)).catch(()=>null)
+   let problem=''
+   const textures=mapOnly?null:loadTextures(k=>update(.33+k*.45)).catch(e=>{problem=describeBrowserError(e);return null})
    const [db,binary,photos,land]=await Promise.all([load('battle.json'),load('tracks.bin','arrayBuffer'),load('photos.json').catch(()=>({})),load('coast.json')])
    update(.33,'正在校准 250 艘舰艇的航迹')
    shell()
@@ -699,10 +717,11 @@ async function start(){
        await sea.submitted()
      }catch(e){
        console.warn('WebGL 2 · 载入场景',e)
+       problem='三维场景准备失败'
        sea=null
      }finally{canvas.style.visibility=''}
    }
-   const app=new Exhibition(db,sim,land,maps,sea)
+   const app=new Exhibition(db,sim,land,maps,sea,problem)
    update(1,'北海 · 1916')
    await tick()
    if(params.get('inspect')==='1')window.jutland=app

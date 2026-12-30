@@ -106,3 +106,5 @@ select,input[type="time"],#dateForm button{border:1px solid var(--wire);backgrou
 .motionKeys label i.fishKey{border-top:2px dashed #a2e1d0}
 .motionKeys label i:after{content:'';position:absolute;right:-1px;top:-3px;width:5px;height:5px;background:#ffe2a6;border-radius:50%}
 .motionKeys label i.fishKey:after{background:#a2e1d0}
+.command #events .dot:not(.dispatch){display:none}
+body:has(#popup:not([hidden])) #message.show{opacity:0}

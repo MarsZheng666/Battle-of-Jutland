@@ -1,3 +1,4 @@
+import {textures as names,backup}from '../../data/texture-table.mjs'
 import {bands,flows,phaseUniforms}from '../sim/spectrum.mjs'
 import * as T from 'three'
 import {DEG,TAU,clamp,mix} from '../sim/geo.mjs'
@@ -6,9 +7,16 @@ export const uniform=value=>({value})
 export async function loadTextures(progress=()=>{}){
  const manager=new T.LoadingManager(),loader=new T.TextureLoader(manager),textures={}
  manager.onProgress=(_,a,b)=>progress(a/b)
- const names={flags:'colours.png',sky:'dusk.webp',morning:'morning.webp',cloud:'cloud.webp',hull:'hull.webp',deck:'deck.webp',ironN:'iron-normal.webp',deckN:'deck-normal.webp',waves:'breakers.png',noise:'turbulence.webp'}
+ const degraded=[]
+ Object.defineProperty(textures,'degraded',{value:degraded})
  await Promise.all(Object.entries(names).map(async([key,file])=>{
-   const t=await loader.loadAsync('./textures/'+file)
+   let t
+   try{t=await loader.loadAsync('./textures/'+file)}
+   catch{
+      try{t=await loader.loadAsync('./textures/'+backup(key))}
+      catch{throw Error('主材质和备用材质均未载入（'+file+'）')}
+      degraded.push(file)
+   }
    t.wrapS=key==='flags'?T.ClampToEdgeWrapping:T.RepeatWrapping
    t.wrapT=['sky','morning','cloud','flags'].includes(key)?T.ClampToEdgeWrapping:T.RepeatWrapping
    if(key==='deck'||key==='hull'||key==='waves')t.anisotropy=4
