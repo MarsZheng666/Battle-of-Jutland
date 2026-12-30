@@ -4,117 +4,117 @@
     "ship": "petard",
     "target": "v29",
     "release": "16:24:56",
-    "distance": 1906,
+    "distance": 1904,
     "angle": -50,
-    "length": 2152,
+    "length": 2153,
     "arrival": "16:26:32",
     "side": 1,
     "contacts": [],
-    "nearest": "v29 16:26:30 36.0"
+    "nearest": "v29 16:26:30 35.5"
   },
   {
     "id": 1,
     "ship": "nestor",
     "target": "lutzow",
     "release": "16:25:50",
-    "distance": 5577,
-    "angle": -66,
+    "distance": 5863,
+    "angle": -86,
     "length": 9800,
     "arrival": "16:36:46",
     "side": 0,
     "contacts": [],
-    "nearest": null
+    "nearest": "lutzow 16:32:00 90.8"
   },
   {
     "id": 2,
     "ship": "nestor",
     "target": "lutzow",
     "release": "16:26:03",
-    "distance": 5592,
-    "angle": -75,
+    "distance": 5858,
+    "angle": -92,
     "length": 9800,
     "arrival": "16:36:59",
     "side": 0,
     "contacts": [],
-    "nearest": "derfflinger 16:32:27 31.7"
+    "nearest": "nicator 16:26:31 26.7"
   },
   {
     "id": 3,
     "ship": "nicator",
     "target": "derfflinger",
     "release": "16:26:35",
-    "distance": 5244,
-    "angle": -79,
+    "distance": 5572,
+    "angle": -99,
     "length": 9800,
     "arrival": "16:37:31",
     "side": 0,
     "contacts": [],
-    "nearest": "seydlitz 16:32:31 14.3"
+    "nearest": "seydlitz 16:31:47 116.6"
   },
   {
     "id": 4,
     "ship": "petard",
     "target": "vondertann",
     "release": "16:27:00",
-    "distance": 9556,
-    "angle": -45,
+    "distance": 10029,
+    "angle": -54,
     "length": 9800,
     "arrival": "16:37:56",
     "side": 0,
     "contacts": [],
-    "nearest": "narborough 16:32:16 83.2"
+    "nearest": null
   },
   {
     "id": 5,
     "ship": "petard",
     "target": "seydlitz",
     "release": "16:30:36",
-    "distance": 7654,
-    "angle": -50,
+    "distance": 7797,
+    "angle": -61,
     "length": 9800,
     "arrival": "16:41:32",
     "side": 0,
     "contacts": [],
-    "nearest": null
+    "nearest": "nicator 16:35:28 13.3"
   },
   {
     "id": 6,
     "ship": "nestor",
     "target": "moltke",
     "release": "16:34:12",
-    "distance": 3553,
-    "angle": -100,
+    "distance": 4124,
+    "angle": -110,
     "length": 3840,
     "arrival": "16:37:01",
     "side": 0,
     "contacts": [],
-    "nearest": null
+    "nearest": "nicator 16:34:37 150.8"
   },
   {
     "id": 7,
     "ship": "nicator",
     "target": "moltke",
     "release": "16:34:30",
-    "distance": 2967,
-    "angle": -96,
+    "distance": 3570,
+    "angle": -109,
     "length": 3840,
     "arrival": "16:37:19",
     "side": 0,
     "contacts": [],
-    "nearest": "moltke 16:36:36 156.4"
+    "nearest": null
   },
   {
     "id": 8,
     "ship": "petard",
     "target": "seydlitz",
-    "release": "16:48:28",
-    "distance": 11682,
-    "angle": 73,
-    "length": 7625,
+    "release": "16:49:19",
+    "distance": 11141,
+    "angle": 68,
+    "length": 6867,
     "arrival": "16:57:00",
     "side": 1,
     "contacts": [],
-    "nearest": "seydlitz 16:56:58 30.2"
+    "nearest": "seydlitz 16:56:58 30.6"
   },
   {
     "id": 9,
@@ -179,20 +179,20 @@
     "arrival": "19:31:29",
     "side": 0,
     "contacts": [],
-    "nearest": "s52 19:19:55 118.8"
+    "nearest": "s52 19:19:55 118.5"
   },
   {
     "id": 14,
     "ship": "v44",
     "target": "benbow",
     "release": "19:20:31",
-    "distance": 5899,
+    "distance": 5900,
     "angle": -90,
     "length": 10000,
     "arrival": "19:32:05",
     "side": 0,
     "contacts": [],
-    "nearest": "g87 19:20:38 111.1"
+    "nearest": "g87 19:20:39 111.0"
   },
   {
     "id": 15,
@@ -252,7 +252,7 @@
     "target": "canada",
     "release": "19:21:28",
     "distance": 6095,
-    "angle": -82,
+    "angle": -81,
     "length": 10000,
     "arrival": "19:33:02",
     "side": 0,
@@ -264,21 +264,21 @@
     "ship": "v44",
     "target": "benbow",
     "release": "19:20:45",
-    "distance": 6013,
-    "angle": -96,
+    "distance": 6012,
+    "angle": -97,
     "length": 10000,
     "arrival": "19:32:19",
     "side": 0,
     "contacts": [],
-    "nearest": "bellerophon 19:30:27 22.4"
+    "nearest": "bellerophon 19:30:27 22.5"
   },
   {
     "id": 21,
     "ship": "g87",
     "target": "royaloak",
     "release": "19:21:13",
-    "distance": 6691,
-    "angle": -80,
+    "distance": 6690,
+    "angle": -81,
     "length": 10000,
     "arrival": "19:32:47",
     "side": 0,
@@ -309,7 +309,7 @@
     "arrival": "19:34:44",
     "side": 0,
     "contacts": [],
-    "nearest": "s52 19:23:48 65.2"
+    "nearest": "s52 19:23:48 66.2"
   },
   {
     "id": 24,

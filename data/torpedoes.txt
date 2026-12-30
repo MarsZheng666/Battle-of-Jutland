@@ -1,8 +1,8 @@
 # 发射舰|攻击方向所取舰|命中时刻或未中者的发射时刻 GMT|航速节|最大航程 m|结果|来源|说明|散布角°|发射位|落点x|迟滞秒。分秒及运行参数属推演
 petard|v29|16:26:32|44|3840|hit|C DD G6|16 时 25 分向一群鱼雷艇发射一枚高速鱼雷，V29 中雷。命中时刻依航程推算
-nestor|lutzow|16:25:50|29|9800|miss|C DD G7|前导分队向德国战巡发射，落空|6
+nestor|lutzow|16:25:50|29|9800|miss|C DD G7|前导分队向德国战巡发射，落空|3
 nestor|lutzow|16:26:03|29|9800|miss|C DD G7|第二枚，目标和方位推演|-6
-nicator|derfflinger|16:26:35|29|9800|miss|C DD G7|另一枚卡在管内，未画出|-3
+nicator|derfflinger|16:26:35|29|9800|miss|C DD G7|另一枚卡在管内，未画出|-6
 petard|vondertann|16:27|29|9800|miss|DD G7|攻击德国战巡，具体目标推演|-5
 petard|seydlitz|16:30:36|29|9800|miss|DD G7|攻击德国战巡，具体目标推演|-6|1
 nestor|moltke|16:34:12|44|3840|miss|DD G7|折返前再射一枚，具体目标推演|4|1

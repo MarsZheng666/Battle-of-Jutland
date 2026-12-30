@@ -4,6 +4,7 @@
  * Compiled offline. See tracks.mjs; each of these constraints can be edited independently.
  */
 import {britishDeployment,germanDeployment,fifthAtNight,lagged}from './battle-lines.mjs'
+import {approach,joinBC2,evasiveHelm}from './approach.mjs'
 import {marks} from './tracks.mjs'
 import {mix,smooth,clamp,DEG} from '../src/sim/geo.mjs'
 export const minute=h=>Math.floor(Math.abs(h)/100)*60+Math.abs(h)%100-(h<0?1440:0)
@@ -31,7 +32,7 @@ export function curve(knots){
   return [channel(1),channel(2)]
  }
 }
-const routes=Object.fromEntries(Object.entries(marks).map(([k,v])=>[k,curve(v)]))
+const routes=Object.fromEntries(Object.entries(marks).map(([k,v])=>[k,curve(approach(k,v))]))
 const {grand,scheer,beatty,hipper,evan,hood,galatea,scouts,night,mauve}=routes
 // Separate movements. H.I, H.V–VIII, X, XII, XIV, XV, XVIII; G.2, G.5–15, G.24, G.35–36.
 const cromarty=curve([[-2145,-316.4,40.9],[-2220,-315.6,40.9],[-2300,-307,43],[100,-274,51],[400,-223,60],[700,-173,69],[1000,-126,72],[1200,-99,69]])
@@ -65,7 +66,7 @@ const launch=curve([[2558,-3.79,-45.59],[2601,-3.73,-45.69],[2603,-3.91,-45.76],
 const petard=curve([[1612,-6.14,-12.41],[1618,-4.38,-13.77],[1625,-4.31,-15.8],[1627,-4.08,-16.11],[1630,-3.12,-16.55],[1638,-3.25,-18.34],[1644,-3.65,-17.52],[1648,-2.9,-16.59],[1651,-2.21,-16.1],[1656,-2.82,-15.53],[1705,-5.25,-15.09],[1720,-8,-13.66],[1742,-12.61,-4.19]])
 // Brooks, pp. 44–45. Seydlitz's evasive helm and the intercept are fitted
 // to the reported starboard bow strike. Individual helm angles are unknown.
-const avoid=curve([[1651,1.74,-20.01],[1653,1.25,-19.65],[1655,1.12,-19.06],[1656,.88,-18.88],[1657,.54,-19],[1658,.22,-19.06],[1659,-.11,-18.91],[1701,-.36,-18.21],[1705,-1.25,-16.55],[1710,-2.72,-14.92]])
+const avoid=curve(evasiveHelm),joinSecond=curve(joinBC2)
 const screen=curve([[1540,-7.61,6.8],[1555,-6.81,-3.95],[1604,-5.15,-8.53],[1613,-3.32,-12.39],[1620,-3.49,-14.98],[1629,-2.81,-17.65],[1642,-.35,-21.67],[1650,2.28,-19.38],[1652,2.29,-18.55],[1656,1.13,-17.19],[1700,-.51,-16.83],[1708,-3.1,-15.44],[1720,-5.98,-11.61]])
 const contact=curve([[1325,2.42,-12.89],[1350,-.24,-9.4],[1410,-3.6,-5.42],[1420,-5.25,-4.55],[1428,-6.68,-4.33],[1431,-6.02,-4.91],[1436,-4.95,-5.75],[1450,-8.51,-.23],[1510,-13.23,6.32]])
 const ambush=curve([[1650,-6.67,-14.65],[1720,-8.85,-4.63],[1742,-4.55,2.29],[1756,1.36,3.56],[1804,3.12,1.12],[1816,.18,-1.79],[1824,-1.7,-3.34],[1835,-4.9,-6],[1900,-3.7,-3.19],[1910,-2.43,-3.57],[1916,-.75,-3.71],[1919,.47,-3.81],[1921,.94,-4.51],[1923,.82,-5.44],[1925,.24,-6.02],[1928,-.95,-6.66],[1945,-6.6,-8.62],[2005,-11.21,-15.2]])
@@ -113,9 +114,21 @@ const getBase=(s,t)=>{
    const slot=unit==='BC0'?0:unit==='BC1'?o+1:o+4
    // The gap left by a loss closes over several minutes.
    const back=slot-(slot>=3?smoothAt(1628,1644,t):0)
-   p=beatty(t-back*.938-(id==="newzealand"?1.19*smoothAt(1615,1643,t)*(1-smoothAt(1715,1800,t)):0))
+   // A, WM1, WM2. The discrepancy between the wreck spacing and
+   // common clock is unresolved. This branch depicts a possible early
+   // loss of way at the rear, without assigning a new shell impact.
+   const file=unit==='BC2'?.72*smoothAt(1541,1553,t)*(1-smoothAt(1603,1639,t)):0
+   const aft=id==='indefatigable'?smoothAt(1559,1603,t):0
+   const delay=file+1.93*aft+(id==='newzealand'?1.19*smoothAt(1615,1643,t)*(1-smoothAt(1715,1800,t)):0)
+   p=add(beatty(t-back*.938-delay),-.135*aft,.02*aft)
    if(t>minute(1930)&&t<minute(2320))p=insert(t,p,lagged(beatty,t,back,532),1930,2002,2220,2320)
-   return unit==='BC2'?add(p,-3.1*(1-smoothAt(1500,1536,t)),1.35*(1-smoothAt(1500,1536,t))):p
+   if(unit==='BC2'&&t<minute(1551)){
+       const step=smoothAt(1330,1355,t),j=o*.99
+       const wing=add(beatty(t-j),1.58+.86*step,2.55-.8*step)
+       const join=patch(t,wing,joinSecond(t-j),1452,1513)
+       return insert(t-j,p,join,800,1015,1540,1549)
+     }
+     return p
  }
  case 'BC3':{
    if(!o)return hood(t)
@@ -210,8 +223,8 @@ const getBase=(s,t)=>{
     if(id==='lutzow')return patch(t,hipper(t),crippled(t),1837,1845)
     const slot=o-smoothAt(1840,1855,t)
     const org=hipper(t-slot*1.047)
-    if(id==='seydlitz'&&t>minute(1650)&&t<minute(1714))return insert(t,org,avoid(t),1650,1653,1707,1714)
-    return t<=minute(1536)||t>=minute(2116)?org:insert(t,org,lagged(hipper,t,slot,500),1536,1546,2051,2116)
+    p=t<=minute(1536)||t>=minute(2116)?org:insert(t,org,lagged(hipper,t,slot,500),1536,1546,2051,2116)
+    return id==='seydlitz'&&t>minute(1650)&&t<minute(1708)?insert(t,p,avoid(t),1650,1653,1702,1708):p
  }
  case 'R2':{
    p=scouts(q)

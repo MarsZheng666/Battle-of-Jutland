@@ -1,0 +1,268 @@
+{
+  "unit": "m",
+  "method": "Absolute differences between fitted centre ranges and printed yard values for the selected comparison ships. Some of these observations contributed to the reconstruction. Not an independent verification of accuracy.",
+  "runs": "Princess Royal, New Zealand and Tiger before 18:16 GMT",
+  "baseline": "8ab8288",
+  "before": {
+    "all": {
+      "count": 270,
+      "mean": 2210,
+      "median": 1891.7,
+      "p90": 3677.5,
+      "max": 17288.8,
+      "over2km": 131
+    },
+    "runs": {
+      "count": 198,
+      "mean": 2125.3,
+      "median": 2289.6,
+      "p90": 3562.5,
+      "max": 6950.3,
+      "over2km": 108
+    },
+    "00:00": {
+      "count": 150,
+      "mean": 1943.4,
+      "median": 2195.1,
+      "p90": 3343.2,
+      "max": 4708,
+      "over2km": 78
+    },
+    "16:44": {
+      "count": 18,
+      "mean": 3236.8,
+      "median": 3196.1,
+      "p90": 4101,
+      "max": 4784.2,
+      "over2km": 17
+    },
+    "17:30": {
+      "count": 30,
+      "mean": 2367.6,
+      "median": 1604.3,
+      "p90": 5478.5,
+      "max": 6950.3,
+      "over2km": 13
+    },
+    "18:16": {
+      "count": 21,
+      "mean": 1797.6,
+      "median": 1381.6,
+      "p90": 3948.8,
+      "max": 7082.8,
+      "over2km": 4
+    },
+    "19:00": {
+      "count": 4,
+      "mean": 1590.7,
+      "median": 1676.3,
+      "p90": 2406.7,
+      "max": 2701.1,
+      "over2km": 1
+    },
+    "20:00": {
+      "count": 35,
+      "mean": 1108.9,
+      "median": 769.1,
+      "p90": 2265,
+      "max": 4764.6,
+      "over2km": 7
+    },
+    "newzealand": {
+      "count": 67,
+      "mean": 1935.3,
+      "median": 1875.1,
+      "p90": 3348.7,
+      "max": 5444.7,
+      "over2km": 33
+    },
+    "tiger": {
+      "count": 147,
+      "mean": 1979.9,
+      "median": 1869.2,
+      "p90": 3467.1,
+      "max": 7082.8,
+      "over2km": 69
+    },
+    "princessroyal": {
+      "count": 44,
+      "mean": 1886.8,
+      "median": 1612.5,
+      "p90": 3827.4,
+      "max": 4870.7,
+      "over2km": 18
+    },
+    "revenge": {
+      "count": 2,
+      "mean": 6064.1,
+      "median": 6064.1,
+      "p90": 7719.3,
+      "max": 8133.2,
+      "over2km": 2
+    },
+    "benbow": {
+      "count": 1,
+      "mean": 2961,
+      "median": 2961,
+      "p90": 2961,
+      "max": 2961,
+      "over2km": 1
+    },
+    "monarch": null,
+    "malaya": {
+      "count": 1,
+      "mean": 3268.5,
+      "median": 3268.5,
+      "p90": 3268.5,
+      "max": 3268.5,
+      "over2km": 1
+    },
+    "calliope": {
+      "count": 4,
+      "mean": 9510.9,
+      "median": 10051.5,
+      "p90": 17264,
+      "max": 17288.8,
+      "over2km": 3
+    },
+    "constance": {
+      "count": 4,
+      "mean": 9140.2,
+      "median": 7265.2,
+      "p90": 14154.2,
+      "max": 17094.6,
+      "over2km": 4
+    }
+  },
+  "current": {
+    "all": {
+      "count": 270,
+      "mean": 1338.5,
+      "median": 817.3,
+      "p90": 2495.5,
+      "max": 17288.8,
+      "over2km": 48
+    },
+    "runs": {
+      "count": 198,
+      "mean": 982.9,
+      "median": 746,
+      "p90": 2263.3,
+      "max": 3642.8,
+      "over2km": 27
+    },
+    "00:00": {
+      "count": 150,
+      "mean": 1048,
+      "median": 821,
+      "p90": 2275.1,
+      "max": 3642.8,
+      "over2km": 23
+    },
+    "16:44": {
+      "count": 18,
+      "mean": 499.6,
+      "median": 401.8,
+      "p90": 854.2,
+      "max": 1519.3,
+      "over2km": 0
+    },
+    "17:30": {
+      "count": 30,
+      "mean": 947.3,
+      "median": 698.7,
+      "p90": 2357.6,
+      "max": 3160.9,
+      "over2km": 4
+    },
+    "18:16": {
+      "count": 21,
+      "mean": 1600,
+      "median": 1442.1,
+      "p90": 3180.2,
+      "max": 5447,
+      "over2km": 4
+    },
+    "19:00": {
+      "count": 4,
+      "mean": 1590.6,
+      "median": 1676.2,
+      "p90": 2406.6,
+      "max": 2701,
+      "over2km": 1
+    },
+    "20:00": {
+      "count": 35,
+      "mean": 1108.9,
+      "median": 769.1,
+      "p90": 2264.9,
+      "max": 4764.6,
+      "over2km": 7
+    },
+    "newzealand": {
+      "count": 67,
+      "mean": 927.9,
+      "median": 843.9,
+      "p90": 1854.2,
+      "max": 3642.8,
+      "over2km": 4
+    },
+    "tiger": {
+      "count": 147,
+      "mean": 1204.1,
+      "median": 849.1,
+      "p90": 2468.6,
+      "max": 5447,
+      "over2km": 31
+    },
+    "princessroyal": {
+      "count": 44,
+      "mean": 777.7,
+      "median": 661.2,
+      "p90": 1843.1,
+      "max": 3180.2,
+      "over2km": 4
+    },
+    "revenge": {
+      "count": 2,
+      "mean": 6064.1,
+      "median": 6064.1,
+      "p90": 7719.3,
+      "max": 8133.2,
+      "over2km": 2
+    },
+    "benbow": {
+      "count": 1,
+      "mean": 2963.7,
+      "median": 2963.7,
+      "p90": 2963.7,
+      "max": 2963.7,
+      "over2km": 1
+    },
+    "monarch": null,
+    "malaya": {
+      "count": 1,
+      "mean": 1006.3,
+      "median": 1006.3,
+      "p90": 1006.3,
+      "max": 1006.3,
+      "over2km": 0
+    },
+    "calliope": {
+      "count": 4,
+      "mean": 8821.3,
+      "median": 8929,
+      "p90": 17264,
+      "max": 17288.8,
+      "over2km": 2
+    },
+    "constance": {
+      "count": 4,
+      "mean": 9153.1,
+      "median": 7265.2,
+      "p90": 14154.2,
+      "max": 17094.6,
+      "over2km": 4
+    }
+  }
+}

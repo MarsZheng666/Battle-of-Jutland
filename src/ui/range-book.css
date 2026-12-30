@@ -72,3 +72,4 @@
 .gunnery .rangeScroll:before{display:block;position:sticky;left:0;content:'左右滑动查看原目标和记录摘要　↔';font-size:12px;color:var(--frost);padding:4px 0 10px}
 .gunnery td button{min-height:32px}
 }
+.gunnery .rangeProfile>div:only-child{grid-column:1/-1}

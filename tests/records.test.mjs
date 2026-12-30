@@ -47,3 +47,36 @@ test('黄昏德国第二分舰队在战巡与英国追兵之间掩护',()=>{
  assert.ok(Math.abs(v.difference)<1200)
  assert.ok(Math.abs(v.azimuth-v.train)<25)
 })
+
+test('信号 293 与 306 两次转向分开，希佩尔向右回转',()=>{
+ const head=(id,t)=>sim.at(id,(Math.floor(t/100)*60+t%100)*60).bearing
+ const check=(id,time,b,tol)=>assert.ok(Math.abs(arc(head(id,time)-b*DEG)/DEG)<tol,id+' '+time)
+ check('lion',1426,358,10)
+ check('lion',1437,144,12)
+ check('barham',1437,358,10)
+ check('barham',1447,144,10)
+ check('lion',1525,32,12)
+ check('lion',1540,77,9)
+ check('lutzow',1525,315,15)
+ check('lutzow',1540,130,17)
+ check('lutzow',1809,198,20)
+ check('lutzow',1815,60,18)
+ for(const id of ['lion','barham','lutzow','newzealand','indefatigable']){
+   const end=id==='indefatigable'?57720:66600
+   for(let t=14*3600;t<=end;t+=4){
+     const p=sim.at(id,t)
+     if(p.speed>5)assert.ok(Math.abs(arc(Math.atan2(p.vx,-p.vz)-p.bearing)/DEG)<20,id+' '+t)
+   }
+ }
+})
+test('受档案约束的沉没海区与投影距离',()=>{
+ for(const [id,e,n]of [['indefatigable',-10.96,-5.53],['queenmary',-6.53,-16.90]]){
+   const ship=sim.byId[id],p=sim.at(id,ship.lossAt)
+   assert.ok(Math.hypot(p.x-e*1852,p.z+n*1852)<950,id)
+ }
+ const p=sim.at('derfflinger',57120),q=sim.at('princessroyal',57120)
+ assert.ok(Math.abs(range(p,q)-11900)<970)
+ const records=['tiger','princessroyal','newzealand'].flatMap(k=>data.ranges[k]).filter(r=>r.yards&&r.target&&r.time<65760)
+ const mean=records.reduce((a,r)=>a+Math.abs(compareObservation(sim,r).difference),0)/records.length
+ assert.ok(records.length>=190&&mean<1200,'mean printed vs reconstructed '+mean)
+})
