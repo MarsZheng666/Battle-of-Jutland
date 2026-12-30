@@ -2582,6 +2582,7 @@
 合理推演,1916.05.31,23:31:13,spitfire,rostock,102,1.30,3,,C DD G35,驱逐舰群火力分配推演,经验插值
 合理推演,1916.05.31,23:31:21,tipperary,westfalen,102,2.03,3,,C DD G35,近距离反击,经验插值
 合理推演,1916.05.31,23:31:25,spitfire,rostock,102,1.36,3,,C DD G35,驱逐舰群火力分配推演,经验插值
+合理推演,1916.05.31,23:31:29,nassau,spitfire,280,2.15,1,,C DD G35,照射、命中与近距离炮口气浪,NDE28A
 合理推演,1916.05.31,23:31:34,tipperary,westfalen,102,1.87,3,,C DD G35,近距离反击,经验插值
 合理推演,1916.05.31,23:31:39,spitfire,rostock,102,1.30,3,,C DD G35,驱逐舰群火力分配推演,经验插值
 合理推演,1916.05.31,23:31:46,westfalen,tipperary,280,1.55,4,,C DD H15,德国前卫与英第 4 区舰队,NDE28A
@@ -2627,14 +2628,9 @@
 合理推演,1916.06.01,00:05:39,thuringen,blackprince,305,1.81,1,,C S G35,装甲巡洋舰闯入战列线,NDE30
 合理推演,1916.06.01,00:06:11,ostfriesland,blackprince,305,2.19,1,,C S G35,集中射击,NDE30
 合理推演,1916.06.01,00:06:11,thuringen,blackprince,305,1.65,1,,C S G35,装甲巡洋舰闯入战列线,NDE30
-合理推演,1916.06.01,00:06:39,ostfriesland,blackprince,305,2.08,1,,C S G35,集中射击,NDE30
 合理推演,1916.06.01,00:06:49,thuringen,blackprince,305,1.48,1,,C S G35,装甲巡洋舰闯入战列线,NDE30
-合理推演,1916.06.01,00:07:11,ostfriesland,blackprince,305,1.97,1,,C S G35,集中射击,NDE30
 合理推演,1916.06.01,00:07:22,thuringen,blackprince,305,1.48,1,,C S G35,装甲巡洋舰闯入战列线,NDE30
 合理推演,1916.06.01,00:07:46,ostfriesland,blackprince,305,1.85,1,,C S G35,集中射击,NDE30
-合理推演,1916.06.01,00:08:00,thuringen,blackprince,305,1.30,1,,C S G35,装甲巡洋舰闯入战列线,NDE30
-合理推演,1916.06.01,00:08:20,ostfriesland,blackprince,305,1.65,1,,C S G35,集中射击,NDE30
-合理推演,1916.06.01,00:08:31,thuringen,blackprince,305,1.10,1,,C S G35,装甲巡洋舰闯入战列线,NDE30
 合理推演,1916.06.01,00:08:54,ostfriesland,blackprince,305,1.58,1,,C S G35,集中射击,NDE30
 合理推演,1916.06.01,00:08:58,thuringen,blackprince,305,1.11,1,遭近距离炮击，爆炸沉没,C S G35,装甲巡洋舰闯入战列线,NDE30
 合理推演,1916.06.01,00:20:01,westfalen,ardent,280,1.51,2,,C DD G35,夜间近战,NDE28A

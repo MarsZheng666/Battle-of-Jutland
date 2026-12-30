@@ -15,6 +15,7 @@ const vertex=/*glsl*/`
  uniform float uTime,uShowroom;
  uniform vec2 uWind,flagState;
  uniform float longHalf;
+ uniform float gunGrade[8];
  void main(){
    mat4 model=modelMatrix;
    #ifdef USE_INSTANCING
@@ -27,6 +28,14 @@ const vertex=/*glsl*/`
    vLocal=position;
    localN=normal;
    vUV=uv;
+   // The steel rim of a gun port stays fixed. The gathered canvas at
+   // the far end rides the gun as it elevates, with the tube sliding
+   // through the flexible sleeve on recoil. uv.y carries lever length.
+   if(abs(kind-7.)<.1){
+     float d=gunGrade[int(uv.x)]-.0524077793;
+     p+=mat3(model)*vec3(0.,uv.y*d,0.);
+     n=normalize(n-mat3(model)*vec3(normal.y*d*1.52,0.,0.));
+   }
    if(abs(kind-3.)<.1){
      vec2 relWind=uWind-fore*flagState.x;
      float motion=length(relWind);
@@ -240,7 +249,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
  }
 `
 export function hullMaterial(shared,maps){
- const U={...shared,uRoof:uniform(null),uRoofSpan:uniform(new T.Vector4(1,1,0,0)),flags:uniform(maps.flags),flagState:uniform(new T.Vector2(0,1)),wood:uniform(maps.deck),steel:uniform(maps.hull),grain:uniform(maps.deckN),ironN:uniform(maps.ironN),
+ const U={...shared,uRoof:uniform(null),uRoofSpan:uniform(new T.Vector4(1,1,0,0)),gunGrade:uniform(new Float32Array(8)),flags:uniform(maps.flags),flagState:uniform(new T.Vector2(0,1)),wood:uniform(maps.deck),steel:uniform(maps.hull),grain:uniform(maps.deckN),ironN:uniform(maps.ironN),
     centre:uniform(new T.Vector3()),fore:uniform(new T.Vector2()),fracture:uniform(new T.Vector4()),
     damageMask:uniform(new T.Vector4(0,0,0,0)),hullInverse:uniform(new T.Matrix4()),
     scar:uniform(new T.Vector4(0,0,0,0)),scar2:uniform(new T.Vector4(0,0,0,0)),country:uniform(0),longHalf:uniform(0),beam:uniform(0)}

@@ -5,6 +5,10 @@ import {deck}from './hull.mjs'
 export function watch(p){
  const v=deck(p,p.bridge)
  const x=p.bridge,k=p.large?1:p.med?.855:p.type==='torpedo'?.509:.712
+ if(p.early){
+    const [x,h]=p.early.nav
+    return [x+1.586,h+1.877,1.244]
+ }
  if(['Lion','QueenMary','Tiger'].includes(p.key)){
    const tiger=p.key==='Tiger'
    return [x+(tiger?3.38:3.59)-.476,v+(tiger?11.51:11.44)+.231+1.926,1.631]

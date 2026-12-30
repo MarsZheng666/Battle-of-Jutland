@@ -60,7 +60,7 @@ function breech(y,x,z,base,p,s,inside){
  }
 }
 export function secondary(y,p){
- if(y.level>2||p.key==='Lion'||p.key==='QueenMary')return
+ if(y.level>2||p.early||p.key==='Lion'||p.key==='QueenMary')return
  if(p.battery)return sixBattery(y,p)
  const below=p.large&&p.german||recessed.has(p.key)
  for(const s of [-1,1]){

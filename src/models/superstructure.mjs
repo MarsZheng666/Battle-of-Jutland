@@ -1,3 +1,4 @@
+import {earlyWorksDeck}from './early-works.mjs'
 import {seabridge}from './seabridge.mjs'
 import {poleGear,aerialHeight}from '../../data/high-seas.mjs'
 import {pole}from './poles.mjs'
@@ -376,8 +377,8 @@ function colours(y,p){
 export function superstructure(y,p){
  y.part('bridge')
  const tools={windows,ladder,finder,boat}
- const bridgePoint=p.high?seabridge(y,p,tools):p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
- if(!cats(p)&&!p.battery&&!p.high){
+ const bridgePoint=p.early?earlyWorksDeck(y,p,tools):p.high?seabridge(y,p,tools):p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
+ if(!cats(p)&&!p.battery&&!p.high&&!p.early){
    y.part('utility')
    utilityDeck(y,p)
  }

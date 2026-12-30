@@ -1,3 +1,5 @@
+import {baseline}from './optics.mjs'
+import {earlyWorks}from './early.mjs'
 import {highSeas}from './high-seas.mjs'
 import {sixInch,returns}from './dreadnoughts.mjs'
 import {cruiser,cruisers}from './german-cruisers.mjs'
@@ -35,8 +37,8 @@ export const capitalPlans={
  ],
  Invincible:[
    // RMG NPB4633 & NPB4642. P faces forward to port, Q aft to starboard.
-   [45.17,[.07,-7.94],[-7.88,7.94],-45.43],[[27.21,5.25,4.18,25.26],[11.18,5.63,4.21,25.26],[-16.79,5.03,4.16,23.8]],
-   [[33.84,47.3,3,29,-1],[-21.06,44.1,3,27.1,1]],33.27,18.67,5.76,2.71,[34.9,29.8,24.8,-19.13,-24.16,-29.2]
+   [45.17,[.07,-7.94],[-7.88,7.94],-45.43],[[27.21,5.25,4.18,25.93],[11.18,5.63,4.21,21.842],[-16.79,5.03,4.16,21.23]],
+   [[33.84,47.3,3,29,-1],[-22.714,44.1,3,27.1,1]],33.27,18.67,5.76,2.71,[34.9,29.8,24.8,-19.13,-24.16,-29.2]
  ],
  Indefatigable:[
    // NPB4384: No. 2 between the wing barbettes. Step and mast stations also
@@ -233,7 +235,7 @@ export function planFor(c,s){
    else if(Math.abs(x)<.245*c.length)home=1.571
    if(cruiser(c.key)&&z&&Math.abs(x)>c.length*.25)home=Math.sign(z)*(aft?Math.PI-.081:.081)
    if(c.type==='AV')home=Math.sign(z)*(aft?2.79:.35)
-   return {x,z,lvl,name,home,aft,axis:highSeas[c.key]?.axes[i],barrels:twin?2:1,rangeFinder:!(c.key==='Lion'&&['A','Q'].includes(name))}
+   return {x,z,lvl,name,home,aft,axis:highSeas[c.key]?.axes[i],barrels:twin?2:1,index:i,rangeFinder:large?baseline(c,name,i):0}
  })
  // Individual recognition features, fittings and small visible differences.
  const mods={
@@ -243,8 +245,8 @@ export function planFor(c,s){
    friedrichdergrosse:['flagship','platform'],lutzow:['flagship','tallCowl'],derfflinger:['singleMast'],
    seydlitz:['deepCowl'],tiger:['poleTop'],konig:['flagship'],marlborough:['flagship']
  }
- const battery=sixInch(c.key)
+ const battery=sixInch(c.key),early=earlyWorks(c.key,s.id)
  return {...c,tors,high:highSeas[c.key],poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
-   battery,recess:battery?returns(battery):null,second:battery?[...battery.ports.map(v=>v[0]),battery.deck[0]]:second,german,large,med,type,
+   battery,early,recess:battery?returns(battery):null,second:early?[...early.f,...early.a].map(v=>v[0]):battery?[...battery.ports.map(v=>v[0]),battery.deck[0]]:second,german,large,med,type,
    h:c.length*.5,w:c.beam*.5,top:side+raise,flag:s.flag,mod:mods[s.id]||[],id:s.id}
 }

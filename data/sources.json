@@ -865,9 +865,9 @@
   ],
   "IND16": [
     "The Dreadnought Project",
-    "不屈号的火控与 P、Q 炮塔顶火炮",
+    "不挠号 Indomitable 的火控与 P、Q 炮塔顶火炮",
     "https://dreadnoughtproject.org/tfs/index.php/H.M.S._Indomitable_%281907%29",
-    "原定炮塔顶火炮可能在其他同级舰更早拆除。不屈号记录的拆除日期为 1916 年 6 月 16 日。"
+    "原定炮塔顶火炮可能在其他同级舰更早拆除。不挠号记录的拆除日期为 1916 年 6 月 16 日。"
   ],
   "SP16": [
     "Alexpl · Wikimedia Commons",
@@ -1012,5 +1012,107 @@
     "复仇级 · 竣工布局与改装",
     "https://naval-encyclopedia.com/ww2/uk/revenge-class-battleships.php",
     "副炮分为十二门舷侧炮和两门有炮盾的甲板炮。无战后飞机平台。"
+  ],
+  "NPB4638": [
+    "英国皇家格林尼治博物馆 · Philip Watts",
+    "无敌号装甲与上层建筑纵剖面",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-58595",
+    "1905 年设计。校正末烟囱、三脚桅、后甲板室、装甲指挥位置和上层甲板间的纵距。"
+  ],
+  "IF4": [
+    "英国海军部 · ADM 53 航海日志，Old Weather 转录",
+    "不屈号 Inflexible 航海日志及舰艇基础数据",
+    "https://naval-history.net/OWShips-WW1-02-HMS_Inflexible.htm",
+    "基础卡列 16 门 4 英寸速射炮和 5 具水下管。不代表 1916 年 5 月 31 日的配置点验。"
+  ],
+  "INN4": [
+    "Tony DiGiulian · NavWeaps",
+    "英国 4 英寸 40 倍径 QF Mk III 与 P I* 座架",
+    "https://www.navweaps.com/Weapons/WNBR_4-40_mk3.php",
+    "无敌级初装及 1917 年改炮。此处只复原本役所用的早期炮型。"
+  ],
+  "INF4": [
+    "Martin Harrison · 舰史汇编",
+    "不屈号 Inflexible · 1915 年改装说",
+    "https://martinharrisonsmedalresearch.weebly.com/uploads/8/7/8/2/8782416/hms_inflexibl.pdf#page=3",
+    "整理资料称 1915 年把炮塔顶 4 英寸炮移入上部结构，减至 12 门。与部分舰级清单抵牾。"
+  ],
+  "INV4N": [
+    "Navypedia · 舰艇资料索引",
+    "无敌级武备改装对照",
+    "https://navypedia.org/ships/uk/brit_bb1_invincible.htm",
+    "列出各舰升高第一烟囱与改装时间，但将部分 16 门改为 12 门的过程列在 1917 年。该页有生还数错误，仅用作比对，不采其战斗叙述。"
+  ],
+  "NZ4N": [
+    "Navypedia · 舰艇资料索引",
+    "不倦级副炮调整年表",
+    "https://www.navypedia.org/ships/uk/brit_bb1_indefatigable.htm",
+    "该表列全级在 1915 年末撤走两门，不倦号在 1916 年又撤两门。该页面误称新西兰号缺席日德兰，故只保留武备变化作待核假设。"
+  ],
+  "NZ4M": [
+    "新西兰皇家海军国家博物馆",
+    "新西兰号舰史及武备",
+    "https://navymuseum.co.nz/explore/by-collections/ships/new-zealand-hms/",
+    "原列 16 门 4 英寸，随后部分拆除，数目与时点不详。文中另有战后载机等状态，不能整体移植至 1916 年。"
+  ],
+  "NZ4G": [
+    "Tony DiGiulian · NavWeaps",
+    "英国 4 英寸 50 倍径 BL Mk VII",
+    "https://www.navweaps.com/Weapons/WNBR_4-50_mk7.php",
+    "不倦级与同期英国主力舰副炮的座架、炮身及使用时间。"
+  ],
+  "HA11": [
+    "University of Dundee · archaeological survey",
+    "HMS Hampshire · § 11.3.5 Anchors",
+    "https://discovery.dundee.ac.uk/ws/portalfiles/portal/41490021/HMS_Hampshire_report.pdf#page=80",
+    "沉舰调查，两舷主锚和右舷备用锚。其余英舰结合舰艏照片、图纸类推，不能据此断定所有舰的锚位。"
+  ],
+  "RFQ": [
+    "Royal Museums Greenwich",
+    "HMS Queen Elizabeth (1913) · fore bridge, 21 knots",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-35445",
+    "同级参考舰，非参战舰。三处炮塔顶罩、炮衣、甲板室、锚及锚链的俯视比例。另见相邻的 35444 号。"
+  ],
+  "RFL": [
+    "Royal Museums Greenwich",
+    "HMS Lion · study of ‘B’ turret",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-116840",
+    "侧面写生，英舰 B 炮塔的正面倾斜与侧梯。炮塔高度和顶部细节仍属推演。"
+  ],
+  "RF9": [
+    "King’s College London · study",
+    "Progress in Gunnery · p. 63",
+    "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/2931913/274933.pdf#page=64",
+    "战争前期的配置。无畏号至猎户座级各有一座带 9 英尺测距仪的炮塔，狮号和皇家公主号各有两座。"
+  ],
+  "RFOR": [
+    "The Dreadnought Project",
+    "Orion class · rangefinders",
+    "https://dreadnoughtproject.org/tfs/index.php/Orion_Class_Battleship_%281910%29",
+    "B 炮塔早期照片的解读。停战时表格不可直接用于 1916 年。"
+  ],
+  "RFT": [
+    "The Dreadnought Project",
+    "H.M.S. Tiger · fire control",
+    "https://www.dreadnoughtproject.org/tfs/index.php/H.M.S._Tiger_%281913%29",
+    "虎号建成时每座主炮塔各一具 9 英尺测距仪，中央及两侧瞄准镜分置。"
+  ],
+  "RF15": [
+    "Queen Elizabeth Class Battleships",
+    "Gunnery and fire control · opening chapter",
+    "https://api.pageplace.de/preview/DT0400.9781783465606_A26651854/preview-9781783465606_A26651854.pdf#page=6",
+    "伊丽莎白女王级每座主炮塔设 15 英尺测距仪。配合 NBR38 和 RFQ 判断装甲罩尺度。"
+  ],
+  "RFE1": [
+    "Naval Encyclopedia",
+    "Invincible class battlecruisers · fire control",
+    "https://naval-encyclopedia.com/ww1/uk/invincible-class-battlecruisers.php",
+    "战前改装时 A 塔的备用 9 英尺测距仪。"
+  ],
+  "RFE2": [
+    "Naval Encyclopedia",
+    "Indefatigable class battlecruisers · fire control",
+    "https://naval-encyclopedia.com/ww1/uk/indefatigable-class-battlecruisers.php",
+    "A 塔后部增设一具 9 英尺测距仪。"
   ]
 }

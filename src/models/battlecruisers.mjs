@@ -8,7 +8,7 @@ const sides=[-1,1]
 const paint=0x68777d
 const brown=0x766152
 export const cats=p=>['Lion','QueenMary','Tiger'].includes(p.key)
-function casemate(y,p,x,v,z,s,heading,upper=false){
+export function casemate(y,p,x,v,z,s,heading,upper=false){
  const n=y.level?7:12,k=.102,az=s*heading,c=Math.cos(az),d=Math.sin(az)
  const q=(a,b=0,t=0)=>[x+c*a-d*t,v+1.24+b,z+d*a+c*t]
  y.part('secondary',{x,z,inside:!upper,calibre:k})
@@ -180,7 +180,7 @@ function navigation(y,p,tools){
 
 // Separate derricks, breast hooks and falls support the ship's boats. In
 // wartime many boats were landed, so the remaining loads are illustrative.
-function boatSkids(y,x,z,v,w,tools,kind=0){
+export function boatSkids(y,x,z,v,w,tools,kind=0){
  if(y.level>1)return
  y.part('skids')
  const s=Math.sign(z),d=.32*w

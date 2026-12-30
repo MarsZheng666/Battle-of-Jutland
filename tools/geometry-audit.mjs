@@ -42,10 +42,11 @@ export function auditModel(g){
  const issues=[]
  const verify=(kind,actual,written)=>{if(written!=null&&written!==actual)issues.push([kind,actual,written])}
  const barrelCount=g.guns.reduce((a,b)=>a+b.barrels,0)
- const secondary=count('secondary').length,tubes=count('tubeBank').reduce((a,b)=>a+b.mult,0)
+ const secondary=count('secondary').length+g.guns.reduce((n,v)=>n+v.shell.userData.parts.filter(a=>a.kind==='secondary').length,0),tubes=count('tubeBank').reduce((a,b)=>a+b.mult,0)
  const sec=q.secondary.match(/^(\d+) × (?:1\d\d|76) mm/)
  const tor=q.secondary.match(/(\d+) × [456]\d\d mm 鱼雷管/)
  verify('主炮',barrelCount,q.count);verify('烟囱',count('funnel').length,q.stacks)
+ if(q.early)verify('四英寸炮',secondary,q.early.guns)
  if(sec)verify('副炮',secondary,+sec[1]);if(tor&&q.type==='torpedo')verify('鱼雷管',tubes,+tor[1])
  if(q.shafts)verify('轴',count('shaft').length,q.shafts)
  return {id:q.id,key:q.key,issues,barrelCount,secondary,tubes,shafts:count('shaft').length,

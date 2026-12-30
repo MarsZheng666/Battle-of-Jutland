@@ -41,7 +41,13 @@ export function lightStations(p){
        angled(ahead?f[0]+2.91:p.bridge-2.67,ahead?f[3]-8.69:v+5.791,2.97,ahead?3.56:5.43,.91,ahead?f[0]:p.bridge-1.27)
        angled(a-.98,aft+7.36,3.15,3.24,1.81,a)
      }
-   }else if(['Lion','QueenMary','Tiger'].includes(p.key)){
+   }else if(p.early){
+       const inv=p.key==='Invincible',old=p.id==='indomitable'
+       post(p.masts[0][0]+(inv?-.61:1.45),v+5.147,s*(inv?6.89:7.02),1.04*s,.81,null,false)
+       post(a+.286,aft+5.716,s*(inv?4.45:4.12),s*2.491,.911,null,false)
+       if(inv&&!old)post(f[0]-1.629,v+3.011,s*3.791,1.571*s,.868,[f[0],1.481*s])
+       if(!inv)post(e[0]+.692,aft+4.029,s*3.821,1.924*s,.886,[e[0],1.671*s])
+     }else if(['Lion','QueenMary','Tiger'].includes(p.key)){
      const tiger=p.key==='Tiger'
      post((tiger?28.9:30.43)-1.39,v+5.982,s*6.56,s*1.04,.761,null,false)
      if(tiger){

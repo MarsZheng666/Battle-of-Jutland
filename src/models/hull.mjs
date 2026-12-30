@@ -1,3 +1,4 @@
+import {hawses,groundTackle}from './anchors.mjs'
 import {armourWidth}from '../../data/dreadnoughts.mjs'
 import {propulsion}from './propulsion.mjs'
 import {oval,chamfer,col,tint,WOOD,GLASS,IRON,NET,WATER} from './yard.mjs'
@@ -139,17 +140,7 @@ function sideDetail(y,p){
      y.tube(at(y.level?-.075:.071),at(.107),radius,col.black,y.level?4:8,radius,true,GLASS)
     }
    }
-   // Bow hawseholes, chased edge and stocks.
-   for(let i=0;i<(p.large?2:1);i++){
-     const x=p.h*(.869-i*.061),h=deck(p,x)-(p.large?2.2:1.1),u=p.large?.98:p.med?.76:.48
-     const a=hullPoint(p,x,h,s)
-     const end=(tx,ty,tz)=>[x+tx*u,h+ty*u,a[2]+s*u*(tz-.4*tx)]
-     y.tube(end(0,0,-.45),end(0,0,.18),u*.73,col.ring,10,u*.67)
-     y.tube(end(0,0,.11),end(0,0,.27),u*.5,col.black,10)
-     y.tube(end(.4,.4,.42),end(-.63,-1.18,.37),.18*u,col.shadow,7)
-     y.tube(end(-1.56,-.92,.4),end(.21,-1.61,.44),.204*u,col.shadow,7)
-     for(let d of [-1,1])y.tube(end(-.62+.8*d,-1.21-.31*d,.39),end(-.24+.98*d,-.6-.18*d,.45),.27*u,col.ring,6,.1*u)
-   }
+   hawses(y,p,s)
    if((p.key==='Lion'||p.key==='QueenMary')&&y.level<2){
       // RN 1916 stowage. RMG 116756 and 116801 date the removal of the
       // nets to the repairs after Jutland. The after bank steps down.
@@ -198,28 +189,10 @@ function sideDetail(y,p){
 }
 function deckGear(y,p){
  const h=p.h,b=p.w,d=p.draught,small=p.type==='torpedo',s=small?.53:p.large?1:.76
+ groundTackle(y,p)
  for(let a of [-1,1]){
-   // Capstans, mooring bitts and chain runs. Proportions vary with bow fullness.
    const at=(u,k=0)=>[u*h,deck(p,u*h)+.17,k*a]
    const lane=x=>p.key==='Invincible'&&(a>0?x<4&&x>-25:x>-4&&x<18)
-   let last=at(.755,.14*b)
-   for(let j=0;j<=7;j++){
-     const u=.755+.016*j
-     const q=at(u,(.14+j*.008)*b)
-     if(j)y.tube(last,q,.166*s,col.ring,7)
-     if(!y.level)for(let m=0;m<4;m++){
-       const t=at(u+.0037*m,(.14+(j+m/4)*.008)*b)
-       y.block(t[0],t[1],t[2],.27*s,.23*s,.18*s,m%2?col.plate:col.ring,.7)
-     }
-     last=q
-   }
-   for(let u of [.779,.851,-.828,-.872]){
-    const [x,v,z]=at(u,s*b*(u>0?.128:.18))
-    const r=(Math.abs(u)<.84?.533:.38)*s
-    y.drum(x,v-.18,z,r*1.18,.25*s,col.ring,9)
-    y.drum(x,v,z,r*.83,.65*s,col.gun,10,r)
-    y.drum(x,v+.6*s,z,r*1.23,.13*s,col.plate,10)
-   }
    for(let u of [.856,.793,.725,.6,.31,-.43,-.61,-.721,-.796]){
      const [x,v,z]=at(u,armourWidth(p.recess,u*h,width(p,u*h))*.79)
      if(lane(x)||p.tors.some(t=>Math.hypot(t.x-x,t.z-z)<(p.large?7:p.med?4.5:1.97))||p.banks.some(g=>Math.hypot(g.x-x,g.z-z)<4.3))continue

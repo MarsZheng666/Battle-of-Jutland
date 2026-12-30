@@ -1,3 +1,4 @@
+import {gunhouse}from './gunhouse.mjs'
 import {Yard,col,tint,oval,GLASS,IRON} from './yard.mjs'
 import {deck,hullPoint} from './hull.mjs'
 import {DEG,TAU,arc,clamp,mix}from '../sim/geo.mjs'
@@ -67,44 +68,30 @@ function turretShell(y,p,t){
  const paint=p.german?0x758188:0x657279,top=p.german?0x434d54:0x5b6366
  const a=ring(0,.973,0,0),b=ring(.13,1,0,0),c=ring(.87,.946,-.024,.15),e=ring(1,p.german?.78:.87,-.048,.1)
  if(l>=2){y.band(a,c,paint);y.close(c,top);return}
+ if(p.large)return gunhouse(y,p,t,paint)
  y.close(a,col.shadow,false);y.band(a,b,tint(paint,.76));y.band(b,c,paint);y.band(c,e,tint(paint,1.08));y.close(e,top)
  if(!big){
    y.block(-.44*d,.29*h,0,.23*k,w*.73,.61*h,col.shadow,.4)
    return
  }
- // Sighting hoods, periscopes and transverse rangefinder.
- for(let s of [-1,1]){
-   y.block(.032*d,h-.08*k,s*w*.266,1.39*k,.98*k,.52*k,paint,.5,.76,top)
-   y.block(.092*d,h+.1*k,s*w*.266,.146*k,.78*k,.171*k,col.black)
-   y.block(-.441*d,.37*h,s*w*.46,1.56*k,.55*k,.86*k,tint(paint,.82),.26,1,top)
-   if(!l){
-     for(let j=0;j<6;j++){
-       const q=-d*.53+j*k*.42
-       y.tube([q,h+.035,s*w*.22],[q,h+.091,s*w*.22],.078*k,col.bolt,6)
-     }
-     y.tube([-d*.535,.12*h,s*w*.294],[-d*.556,h*.85,s*w*.294],.062,col.plate,5)
-   }
- }
- if(t.rangeFinder){
-    y.block(-.44*d,.66*h,0,1.53*k,w*1.062,.298*h,paint,.34,1,top)
-    for(let s of [-1,1])y.block(-.38*d,.75*h,s*w*.5,.47*k,k*.76,.46*k,col.glass)
- }
  if(!l){
-   y.drum(-1.55*k,h-.025,0,1.09*k,.185*k,col.plate,16,1.06*k,col.ring)
-   y.drum(-1.55*k,h+.16,0,.84*k,.075*k,col.bolt,16)
-   for(let a of [.09,-.24])y.cable([a*d,h+.04,-w*.39],[a*d,h+.04,w*.39],.044,col.ring)
+   y.drum(-1.55*k,h-.025,0,.694*k,.139*k,col.plate,12,.646*k,col.ring)
+   for(let s of [-1,1])y.block(.03*d,h-.06*k,s*w*.26,1.191*k,.85*k,.364*k,paint,.55,.781,top)
  }
 }
 function barrelBank(y,p,t){
  const {bore,k,big,separation,length,pivot,d}=t,l=y.level
- const n=[12,8,6,4][l],r=bore*(big?1.66:1.34)
+ const n=[p.large?20:12,8,6,4][l],r=bore*(big?1.66:1.34)
  for(let s of (t.barrels===2?[-1,1]:[0])){
    const z=separation*s,tip=length
    const shaft=(a,b)=>[a,0,z]
    if(l>=2){y.tube(shaft(.24*k),shaft(tip),r*1.13,col.gun,n,r*.57);continue}
    const sleeve=(a,b,r0,r1,c)=>y.tube(shaft(a),shaft(b),r0*r,c,n,r1*r,false)
-   sleeve(.25*k,d*.241,1.57,1.21,col.shadow)
-   sleeve(d*.204,d*.303,1.45,1.132,col.plate)
+   if(p.large)sleeve(.264*k,d*.29,1.108,1.135,col.ring)
+   else {
+      sleeve(.25*k,d*.241,1.57,1.21,col.shadow)
+      sleeve(d*.204,d*.303,1.45,1.132,col.plate)
+   }
    sleeve(d*.28,length*.478,1.12,.964,col.gun)
    sleeve(length*.458,length*.49,1.031,1.034,col.ring)
    sleeve(length*.49,length*.675,.887,.777,col.gun)

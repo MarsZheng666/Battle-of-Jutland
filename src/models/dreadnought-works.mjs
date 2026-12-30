@@ -8,7 +8,7 @@ function bridge(y,p,{windows,ladder,finder}){
  const qe=p.key==='QE',r=p.key==='Revenge',id=p.key==='IronDuke',v=p.top,l=y.level
  const m=p.masts[0][0],x=p.bridge,d=r?4.98:qe?5.57:4.42,h=qe?12.32:id?12.68:11.49
  const admiral=p.id==='ironduke'||p.id==='barham',b=admiral?6.58:qe?5.76:5.24
- const roof=v+2.738,mid=v+7.15,a=qe?27.461:id?25.37:25.08
+ const roof=v+2.738,mid=v+7.15,a=qe?26.966:id?25.37:25.08
  const stations=qe?[[30.98,3.35],[28.27,5.74],[23,8.18],[16.42,8.28],[12.84,5.84]]
       :id?[[29.19,3.06],[25.38,6.44],[20.49,8.35],[14.1,8.35],[10.76,4.7]]
       :[[28.55,3.819],[23.86,7.49],[9.438,7.29],[7.03,5.28]]

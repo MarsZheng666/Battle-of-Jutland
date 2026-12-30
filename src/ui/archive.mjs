@@ -1,3 +1,4 @@
+import {sightSources,sightNote}from '../../data/optics.mjs'
 import {silhouette}from '../../data/model-notes.mjs'
 import {ranks}from '../../data/colours.mjs'
 import {sourceKeys}from '../../data/outfit.mjs'
@@ -36,7 +37,8 @@ const citeKeys=(s,sim,chosen)=>{
  if(['BC','BB','PD'].includes(s.spec.type))keys.add(s.fleet==='GB'?'T':'K')
  if(s.fleet==='DE'){
    for(const k of [s.plan.large?'GN':'GA','FDE','GPA','GPF','D149','D267'])keys.add(k)
- }else keys.add('FGB')
+ }else{keys.add('FGB');if(s.plan.large||s.plan.med)keys.add('HA11')}
+ for(const k of sightSources[s.spec.key]||[])keys.add(k)
  if(s.spec.key==='QE')for(const k of ['WMS','WHS'])keys.add(k)
  if(s.id==='malaya'){keys.add('MALF');keys.add('FMA')}
  if(ranks[s.id])keys.add(['FRA','FRV','FRR'][ranks[s.id]-3]||'FRD')
@@ -163,7 +165,7 @@ export class Archive{
  inspect(s){
    const [summary,refs,formation]=historyFor(s)
    const cd=s.spec,q=s.state,now=this.sim.time
-   const recognition=silhouette(s),ht=s.plan.high
+   const recognition=silhouette(s)+sightNote(s),ht=s.plan.high
    const leaf=ht?Math.floor(ht.page/2)+3:0
    const fieldNote=ht?`<p>英方识别资料估计，前烟囱口距设计水线约 ${ht.funnels[0].toFixed(1)} 米，下桅顶约 ${ht.lower.toFixed(1)} 米。全桅高度另据照片推演。</p>${outLink(this.db.sources.GN[2]+'#page='+leaf,'GN 识别册 · 印刷页 '+ht.page)}`:''
    const parts=s.hits?.map((n,i)=>n==null?'':(i?'中小口径':'大口径')+' '+n+' 发').filter(Boolean).join(' · ')
@@ -200,7 +202,7 @@ export class Archive{
      ${cells([['所属',nations[s.fleet]],['编队',s.formation.title+(s.flag?' · 指挥舰':'')],['编队指挥',esc(s.formation.command)],['舰长',esc(s.captain)],[s.commission?'服役':'建成',s.commission||s.completed?(s.commission||s.completed)+' 年':'未核实']])}
     </section>
     <section><h3>技术诸元<small>舰级代表值</small></h3>
-     ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',cd.stacks+' 座'],['推进轴',s.plan.shafts+' 轴'],['甲板鱼雷管',s.plan.banks.map(b=>b.mult===1?'单管':'双联').join(' · ')||'未列或水下式']])}
+     ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',(s.plan.early?'推演 '+s.plan.early.guns+' × ':'')+cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',cd.stacks+' 座'],['推进轴',s.plan.shafts+' 轴'],['甲板鱼雷管',s.plan.banks.map(b=>b.mult===1?'单管':'双联').join(' · ')||'未列或水下式']])}
      <small>尺度按舰级归纳，设计、常备与实载状态存在差异。原图不足的细部为艺术性复原。</small>
     </section>
     ${recognition?`<section class="hullNotes"><h3>舰型辨识<small>1916 年 · 据图推演</small></h3>

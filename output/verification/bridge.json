@@ -352,9 +352,9 @@
    "newzealand"
   ],
   "eye": [
-   41.34698,
-   17.592,
-   0.72
+   39.366,
+   21.520999999999997,
+   1.244
   ],
   "rays": 87,
   "blocked": 0,
@@ -368,9 +368,9 @@
    "indefatigable"
   ],
   "eye": [
-   41.34698,
-   17.592,
-   0.72
+   39.366,
+   21.520999999999997,
+   1.244
   ],
   "rays": 87,
   "blocked": 0,
@@ -384,17 +384,15 @@
    "invincible"
   ],
   "eye": [
-   37.21698000000001,
-   17.602,
-   0.72
+   36.677,
+   21.304,
+   1.244
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 40.58,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "inflexible@0",
@@ -402,17 +400,15 @@
    "inflexible"
   ],
   "eye": [
-   37.21698000000001,
-   17.602,
-   0.72
+   36.677,
+   21.304,
+   1.244
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 40.58,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "indomitable@0",
@@ -420,17 +416,15 @@
    "indomitable"
   ],
   "eye": [
-   37.21698000000001,
-   17.602,
-   0.72
+   36.677,
+   21.304,
+   1.244
   ],
   "rays": 87,
-  "blocked": 1,
+  "blocked": 0,
   "near": 0,
-  "closest": 40.58,
-  "angles": {
-   "rig": 1
-  }
+  "closest": 99,
+  "angles": {}
  },
  {
   "key": "barham@0",

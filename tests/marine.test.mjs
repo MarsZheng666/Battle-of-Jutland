@@ -88,3 +88,64 @@ test('GN 识别册页码、英尺换算及战前形态',()=>{
   assert.ok(deck(s,50)-deck(s,0)>2)
   assert.ok(deck(s,0)-deck(s,-58)>2)
 })
+
+import {silhouette}from '../data/model-notes.mjs'
+import {shipGeometry,disposePlan}from '../src/models/build.mjs'
+test('按单舰检查英军早期战巡 4 英寸炮及随翼炮塔旋转的安装状态',()=>{
+ for(const [id,n,roof] of [['invincible',12,0],['inflexible',12,0],['indomitable',16,4],['newzealand',14,0],['indefatigable',12,0]]){
+   const s=db.ships.find(s=>s.id===id),c=db.classes[s.class]
+   const g=shipGeometry(c,s,0)
+   const positions=m=>m.userData.parts.filter(h=>h.kind==='secondary'&&h.calibre===.102)
+   const wing=g.guns.flatMap(q=>positions(q.shell))
+   assert.equal(wing.length,roof,id)
+   assert.ok(wing.every(v=>v.roof))
+   assert.equal(positions(g.body).length+roof,n,id)
+   assert.ok(silhouette({...s,spec:c}).includes(String(n)),id)
+   disposePlan(g)
+ }
+ assert.ok(db.sources.IND16[1].includes(db.ships.find(s=>s.id==='indomitable').cn))
+ assert.ok(db.sources.IF4[1].includes(db.ships.find(s=>s.id==='inflexible').cn))
+})
+
+import {anchorOutfit}from '../src/models/anchors.mjs'
+import {sightSources}from '../data/optics.mjs'
+test('炮位仪器、主锚与备用锚按舰级配置',()=>{
+ for(const keys of Object.values(sightSources))for(const k of keys)assert.ok(db.sources[k]?.[2].startsWith('https://'),k)
+ const rf=id=>plan(id).tors.filter(t=>t.rangeFinder).map(t=>t.name).join('')
+ assert.equal(rf('lion'),'BX')
+ assert.equal(rf('princessroyal'),'BX')
+ assert.equal(rf('queenmary'),'ABQX')
+ assert.equal(rf('indomitable'),'A')
+ assert.equal(rf('newzealand'),'A')
+ assert.equal(plan('warspite').tors[0].rangeFinder,15*.3048)
+ for(const [id,side]of [['warspite',1],['helgoland',-1],['kaiser',-1],['lutzow',0],['derfflinger',0],['nassau',1],['invincible',-1]]){
+   const a=anchorOutfit(plan(id))
+   assert.equal(a.starboard-a.port,side,id)
+ }
+})
+test('炮衣按炮塔序号分别作动，炮口端在全仰角下与轴线同移',()=>{
+ for(const id of ['lion','tiger','invincible','lutzow','agincourt','kaiser','seydlitz','warspite']){
+   const s=db.ships.find(s=>s.id===id),c=db.classes[s.class]
+   const g=shipGeometry(c,s,0)
+   for(const [j,t]of g.guns.entries()){
+     const {surface,uv,position}=t.shell.attributes
+     let max=0
+     for(let k=0;k<surface.count;k++)if(surface.getX(k)===7){
+        assert.equal(uv.getX(k),j,id)
+        max=Math.max(max,uv.getY(k))
+     }
+     assert.ok(max>2.5&&max<t.length)
+     for(const angle of [-2,1.6,3,9,16,20]){
+       const grade=Math.tan(angle*Math.PI/180)
+       let samples=0,centre=0
+       for(let k=0;k<surface.count;k++)if(surface.getX(k)===7&&uv.getY(k)===max){
+          const y=position.getY(k)+max*(grade-Math.tan(Math.PI/60))
+          centre+=y-t.pitchY-(position.getX(k)-t.pivot)*grade
+          samples++
+       }
+       assert.ok(samples===48&&Math.abs(centre/samples)<.0001,id)
+     }
+   }
+   disposePlan(g)
+ }
+})

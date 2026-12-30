@@ -67,6 +67,7 @@ export function rig(geometry,mat,s){
      const a=display?{angle:g.home,tilt:3*DEG,kick:0}:gunPose(s,g,t)
      m.rotation.y=-a.angle;gun.rotation.z=a.tilt
      gun.position.x=g.pivot-a.kick
+     if(g.index<8)U.gunGrade.value[g.index]=Math.tan(a.tilt)
    }
    for(const {b,m}of launchers)m.rotation.y=-(display?b.home:bearingOfBank(s,b,t))
    root.updateMatrixWorld(true)
