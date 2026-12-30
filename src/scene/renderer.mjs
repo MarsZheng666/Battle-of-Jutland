@@ -1,3 +1,4 @@
+import {WaveField}from './spectrum.mjs'
 import * as T from 'three'
 import {common,makeSky,updateSky,loadTextures}from './atmosphere.mjs'
 import {Ocean}from './ocean.mjs'
@@ -15,6 +16,7 @@ export class NorthSea{
    this.camera=new T.PerspectiveCamera(39,1,.31,75000)
    this.scene=new T.Scene()
    this.U=common(maps)
+   this.seaField=new WaveField(renderer,this.U)
    this.sky=makeSky(this.U);this.scene.add(this.sky)
    this.ocean=new Ocean(this.U);this.scene.add(this.ocean.mesh)
    this.fleet=new Fleet(this.U,maps)
@@ -105,6 +107,7 @@ export class NorthSea{
     this.ocean.orient(camera,focus,base)
     this.effects?.update(sim,this,focus)
     r.info.reset()
+    this.seaField.update(r,sim.weather,this.quality)
     this.offscreen(sim,focus)
     r.setClearColor(0x263846,1);r.clear()
     r.render(this.scene,camera)

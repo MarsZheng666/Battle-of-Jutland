@@ -1,45 +1,40 @@
+import {surfaceVertex}from './wave-vertex.mjs'
 import * as T from 'three'
 import {baseGLSL,tone}from './atmosphere.mjs'
 import {sample}from '../sim/tracks.mjs'
 import {KNOT,smooth,clamp,mix}from '../sim/geo.mjs'
 import {torpedoAt}from '../sim/combat.mjs'
 const vertex=/*glsl*/`
- uniform vec4 uWave[7];
+${surfaceVertex}
  varying vec3 world;
  varying vec4 state;
  varying vec2 coords;
  attribute vec4 info;
  void main(){
-   float h=0.;
-   vec2 slope=vec2(0.);
+   vec2 slope;
+   float crest;
    float d=distance(position.xz,cameraPosition.xz);
-   for(int i=0;i<7;i++){
-     vec4 w=uWave[i];
-     float phase=dot(position.xz,w.xy)+w.w;
-     float amp=w.z*(1.-smoothstep(.55,2.55,d*length(w.xy)*.00345));
-     h+=amp*sin(phase);
-     slope+=.37*amp*cos(phase)*normalize(w.xy);
-   }
    state=info;
-   world=vec3(position.x+slope.x,h+position.y+.149+min(.92,d*.00062),position.z+slope.y);
+   world=position+displacement(position.xz,d,slope,crest);
+   world.y+=.128+min(.823,d*.00062);
    coords=uv;
    gl_Position=projectionMatrix*viewMatrix*vec4(world,1.);
  }`
 const fragment=baseGLSL+/*glsl*/`
  uniform sampler2D uWater;
+ uniform vec2 uWaterUV[12];
  varying vec3 world;
  varying vec4 state;
  varying vec2 coords;
  void main(){
     float d=length(world-cameraPosition);
-    vec2 p=world.xz+uBasePhase;
+    vec2 p=world.xz;
     float along=coords.y;
     float lateral=abs(coords.x);
     float L=state.x,W=state.y,intensity=state.z,ttl=state.w;
-    float speed=mod(uTime,128.);
-    float salt=texture2D(uNoise,p*.0271+vec2(.019,.024)*speed).r;
-    vec4 q=texture2D(uWater,p*.0334-vec2(.047,.018)*speed);
-    vec4 n2=texture2D(uWater,p*.1031+vec2(.014,.084)*speed);
+    float salt=texture2D(uNoise,p*.0271+uWaterUV[5]).r;
+    vec4 q=texture2D(uWater,p*.0334+uWaterUV[6]);
+    vec4 n2=texture2D(uWater,p*.1031+uWaterUV[7]);
     float n=clamp(.65*q.b+.41*n2.b,0.,1.);
     float foam=n*1.44+.74*n2.a+.56*q.a-.672;
     float a=0.;

@@ -1,3 +1,4 @@
+import {bands,flows,phaseUniforms}from '../sim/spectrum.mjs'
 import * as T from 'three'
 import {DEG,TAU,clamp,mix} from '../sim/geo.mjs'
 import {waves}from '../sim/weather.mjs'
@@ -19,11 +20,11 @@ export async function loadTextures(progress=()=>{}){
 export function common(textures){
  const U={
    uLight:1,uWarm:0,uTwilight:0,uTime:0,uHour:0,uDrift:0,uCover:0,uSwell:.75,uVis:15000,uWind:new T.Vector2(),
-   uOrigin:new T.Vector2(),uBasePhase:new T.Vector2(),uDirection:new T.Vector3(),uHor:0,
+   uOrigin:new T.Vector2(),uWaterUV:Array.from({length:flows.length+bands.length},()=>new T.Vector2()),uDirection:new T.Vector3(),uHor:0,
    uAmbient:new T.Vector3(),uDaylight:new T.Vector3(),uDome:new T.Vector3(),uMist:new T.Vector3(),
    uShock:Array.from({length:4},()=>new T.Vector4(0,0,0,0)),
    uDetail:2,uMode:0,uShadows:0,uMapSize:1024,uMap:new T.Matrix4(),uShade:null,
-   uWave: Array.from({length:7},()=>new T.Vector4()),uShowroom:0,
+   uWaveStep:.032,uWave: Array.from({length:7},()=>new T.Vector4()),uShowroom:0,
    uSky:textures.sky,uMorning:textures.morning,uCloud:textures.cloud,uNoise:textures.noise,uWater:textures.waves
  }
  return Object.fromEntries(Object.entries(U).map(([k,v])=>[k,uniform(v)]))
@@ -35,7 +36,7 @@ export function updateSky(U,w,base,level){
  U.uHour.value=t/3600
  U.uDetail.value=level
  U.uOrigin.value.set(base.x,base.z)
- U.uBasePhase.value.set(base.x%4096,base.z%4096)
+ phaseUniforms(U.uWaterUV.value,w,base)
  U.uWind.value.set(flowX*windSpeed,flowZ*windSpeed)
  U.uLight.value=l;U.uWarm.value=r;U.uTwilight.value=b;U.uSwell.value=w.swell
  U.uCover.value=w.cloud;U.uVis.value=w.visibility
@@ -52,7 +53,7 @@ export function updateSky(U,w,base,level){
 }
 export const baseGLSL=/*glsl*/`
  uniform float uTime, uHour,uDrift,uCover,uSwell,uLight,uWarm,uTwilight,uVis,uHor,uShowroom,uMode,uShadows,uDetail;
- uniform vec2 uOrigin,uBasePhase,uWind;
+ uniform vec2 uOrigin,uWind;
  uniform vec3 uDirection,uAmbient,uDaylight,uDome,uMist;
  uniform vec4 uShock[4];
  uniform sampler2D uNoise;
@@ -90,13 +91,13 @@ export const skyFunctions=/*glsl*/`
  vec3 skyDye(vec3 n,float lod){
     vec2 uv=skyCoord(n);
     float angle=uv.x;
-    float v=pow(uv.y,.815);
+    float v=pow(max(.0,uv.y),.815);
     float sunrise=smoothstep(-.22,.36,uDirection.x);
     float yaw=.003*sin(uDrift*6.)+sin(uDrift*.46)*.055;
     float tu=angle+yaw;
-    vec3 cloud=texture2D(uSky,vec2(tu+.58,.095+.905*v),lod).rgb;
-    vec3 morning=texture2D(uMorning,vec2(tu+.005,.075+.925*v),lod).rgb;
-    vec3 overhead=texture2D(uCloud,vec2(tu+.724,.235+.765*v),lod).rgb;
+    vec3 cloud=textureLod(uSky,vec2(tu+.58,.095+.905*v),lod).rgb;
+    vec3 morning=textureLod(uMorning,vec2(tu+.005,.075+.925*v),lod).rgb;
+    vec3 overhead=textureLod(uCloud,vec2(tu+.724,.235+.765*v),lod).rgb;
     vec3 tex=mix(cloud,morning,.224+.46*sunrise);
     float value=dot(tex,vec3(.32,.53,.15));
     float layer=dot(overhead,vec3(.3,.56,.14));
@@ -128,7 +129,7 @@ export function makeSky(U){
    void main(){
       vec3 d=normalize(dir);
       vec3 sky=skyDye(d,0.);
-      float m=texture2D(uNoise,vec2(atan(d.x,-d.z)/3.14159+uDrift,d.y*3.4)).r;
+      float m=textureLod(uNoise,vec2(atan(d.x,-d.z)/PI+uDrift,d.y*3.4),.3).r;
       sky+=uMist*(m-.51)*.23*(1.-smoothstep(0.,.19,d.y));
       gl_FragColor=vec4(shoulder(sky),1.);
       ${tone}
