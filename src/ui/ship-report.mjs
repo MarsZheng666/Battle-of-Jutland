@@ -2,6 +2,7 @@ import {expenditureAt,sideCalibre}from '../sim/expenditure.mjs'
 import {gunPose}from '../sim/fire-control.mjs'
 import {nativeName,titleOf}from '../sim/campaign.mjs'
 import {DEG,arc,range,bearing,days,gmt,compass}from '../sim/geo.mjs'
+import {sternGear}from '../../data/stern-gear.mjs'
 import {people}from '../../data/people.mjs'
 import {esc,flag,dir,ic,idButton,outLink}from './shared.mjs'
 
@@ -21,11 +22,15 @@ export function shipyard(s,db){
  const power=b.hp.map(number).join('–')
  const hp=b.unit==='ihp'?'指示马力':b.unit==='shp'?'轴马力':'马力'
  const system=b.transcription?'舰表功率':s.fleet==='DE'?'表列输出':'表列功率'
+ const gear=sternGear(s.plan)
+ const rudderName=gear.layout==='tandem'?'中线前后双舵':'左右并列双舵'
  const facts=shortInfo([
     ['承造厂',esc(b.yardCN)+`<small lang="en">${esc(b.yard)}</small>`],
     ['下水',b.launched],
     b.finished&&['完工',b.finished],
     ['主机',esc(b.machinery)],
+    ['推进轴系',s.plan.shafts+' 轴'+(gear.diameter?' · '+gear.blades+' 叶桨，直径 '+gear.diameter.toFixed(2)+' 米':'')],
+    gear.ref&&['操舵复原',rudderName+(gear.ref==='RBR'?'（按同期通例）':'')+'<small>舵轴站位与叶形为推演</small>'],
     power&&[system,power+' '+(b.transcription?'hp':hp)],
     b.reach&&['续航资料',b.reach[1]+' 节时 '+number(b.reach[0])+' 海里']
  ])
@@ -35,7 +40,7 @@ export function shipyard(s,db){
  return `<section><h3>建造与动力<small>${b.compare?'有异文':b.parallel?'两表日期一致':'据舰表'}</small></h3>${facts}
     <small>${power?extra:'尚未核实功率。'}${b.reach?'续航受载重、燃料、航速和海况影响。':''}</small>
     ${b.compare?`<p class="shipVariant">${b.alternate?'原表 '+b.alternate+'。':''}${esc(b.decision)}</p>`:''}
-    <div class="yardRefs">${outLink(db.sources[b.source][2],'建造资料')}${b.powerSource?outLink(db.sources[b.powerSource][2],'动力资料'):''}
+    <div class="yardRefs">${gear.ref&&db.sources[gear.ref]?outLink(db.sources[gear.ref][2],'桨舵考证'):''}${outLink(db.sources[b.source][2],'建造资料')}${b.powerSource?outLink(db.sources[b.powerSource][2],'动力资料'):''}
        ${b.compare?outLink(db.sources[b.compare][2],'日期校勘'):''}${b.parallel?outLink(b.parallel,'纪念项目资料卡'):''}</div></section>`
 }
 export function liveSummary(sim,s,t){

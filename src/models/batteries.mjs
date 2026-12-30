@@ -62,6 +62,19 @@ function gunShield(t,l){
  y.tube([0,0,-.49],[0,0,.49],.127,col.dark,8)
  return y.geo()
 }
+// This dark lip is attached to the revolving shield. A static black
+// rectangle painted on the embrasure crossed the bore at fine bearings.
+function portLip(t,l){
+  const y=new Yard(l)
+  y.part('shield',{name:t.name})
+  for(const s of [-1,1]){
+     y.block(.24,-.574,s*.331,.321,.19,1.126,col.ring,.132,.93,col.plate)
+     y.block(.394,-.445,s*.274,.026,.063,.925,col.dark)
+     y.block(.27,s*.491-.061,0,.282,.639,.122,col.ring,.076,.942,col.plate)
+     if(!l)for(const v of [-.39,0,.39])y.tube([.39,v,.352*s],[.43,v,.352*s],.027,col.bolt,6)
+  }
+  return y.geo()
+}
 function trainable(t,l){
  const y=new Yard(l),end=t.length+.066*t.k
  y.part('ordnance',{name:t.name,secondary:true})
@@ -81,7 +94,7 @@ function trainable(t,l){
    y.tube([end-.21,0,0],[end,0,0],.159,col.gun,9)
    y.tube([end,0,0],[end+.014,0,0],.083,col.black,9)
  }
- return {...t,shell:y.geo()}
+ return {...t,shell:y.geo(),shield:portLip(t,l)}
 }
 function breech(y,x,z,base,p,s,inside,mobile){
  const l=y.level,dh=inside?1.34:p.med?1.41:p.large?1.15:1.11,h=base+dh
@@ -111,8 +124,10 @@ function breech(y,x,z,base,p,s,inside,mobile){
       y.block(x,base,z+.45*s,4.89,1.82,.37,plate,.39,1,plate)
       y.block(x,roof-.53,z+.45*s,4.93,1.85,.46,plate,.3,1,col.bolt)
       y.block(x,roof-.1,z+.25*s,5.69,2.51,.14,col.plate,.46,1,0x77766c)
-      y.block(x+dir*spread,h-.55,z+s*1.336,.83,.157,1.16,col.dark,.18)
-      y.block(x+dir*spread,h-.42,z+s*1.415,.66,.114,.912,col.black,.32)
+      if(!mobile){
+        y.block(x+dir*spread,h-.55,z+s*1.336,.83,.157,1.16,col.dark,.18)
+        y.block(x+dir*spread,h-.42,z+s*1.415,.66,.114,.912,col.black,.32)
+      }
       if(!l)for(let j=-2;j<=2;j++){
          y.tube(wall(j*.383,roof-.24,1.358),wall(j*.383,roof-.24,1.401),.037,col.bolt,5)
       }

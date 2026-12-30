@@ -21,6 +21,22 @@ try{
        const [view,zoom,px,py]=mode.split('/')
        await page.evaluate(({view,zoom,px,py})=>{
          const d=jutland.archive.stand
+         if(['astern','shaft','waist','gun'].includes(view)){
+            d.view('side')
+            const p=d.s.plan
+            const shaft=view==='shaft'||view==='astern',gun=view==='gun'
+            d.el=shaft?(view==='astern'?-.775:-.106):gun?.191:.46
+            d.az=shaft?(view==='astern'?-2.354:Math.PI):gun?-.89:2.968
+            d.mag=+(zoom||5.6)
+            d.draw()
+            const target=d.flat.position.clone(),g=p.tors[0]
+            if(shaft)target.set(-p.h*.871,-p.draught*.559,0)
+            else if(gun)target.set(g.x,p.top+1.52,g.z)
+            else target.set(+(px||0),p.side+1.347,+py||-p.w*.591)
+            d.flat.updateMatrixWorld(true);target.project(d.flat)
+            d.px=-target.x/2;d.py=target.y/2;d.draw()
+            return
+         }
          d.view(view)
          if(zoom){
             d.mag=+zoom;d.px=+px||0;d.py=+py||0

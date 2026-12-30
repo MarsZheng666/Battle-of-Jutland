@@ -54,6 +54,10 @@ export function rig(geometry,mat,s){
    if(display){root.position.set(0,0,0);root.rotation.set(0,0,0)}
    else shipTransform(root,s,base)
    for(let i=0;i<props.length;i++)props[i].rotation.x=(display?.731:q.prop)*(i===2?-1:1)+i*1.27
+   // GE64 reports that the screws of Queen Mary's exposed stern
+   // were still revolving. Exact rpm and decay time are illustrative.
+   U.shaftTurn.value=display?0:s.id==='queenmary'&&t>=s.lossAt?
+      2*Math.PI*1.87*52*(1-Math.exp(-(t-s.lossAt)/52)):0
    U.flagState.value.set(display?8:q.speed*.514444,display||commandFlag(s.id,t)?1:0)
    U.centre.value.copy(root.position);U.fore.value.set(Math.sin(q.bearing),-Math.cos(q.bearing))
    U.fracture.value.set(display?0:q.split,display?0:q.fracture*s.plan.h,display?0:q.gap,display||s.loss?.style!=='double'?0:1)

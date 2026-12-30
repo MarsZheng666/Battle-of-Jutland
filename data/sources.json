@@ -3418,5 +3418,83 @@
     "英舰救援与战列巡洋舰再度跟进",
     "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=81",
     "美国海军情报局 1926 年增刊，1931 年重印。月桂号和爆破筒号参与救助，德方 V28 也救起两人。战史同时提到两艘战列巡洋舰加速赶队。"
+  ],
+  "RBR": [
+    "大英百科全书 · 1911 年第 11 版",
+    "Shipbuilding · 战列舰船尾与双平衡舵 · 图 70",
+    "https://en.wikisource.org/wiki/Page%3AEB1911_-_Volume_24.djvu/1025",
+    "当时英国无畏舰等大型舰的两片平衡舵设在内侧两桨之后。只作型制参照，不能单凭通例确定每艘舰舵轴间距。"
+  ],
+  "RIV": [
+    "Sea Your History · 英国海军博物馆群",
+    "无敌级 · 动力与操舵",
+    "https://seayourhistory.org.uk/content/view/837/1070/1/5/",
+    "该级以四轴和双舵提升航速与操纵性。"
+  ],
+  "RRO": [
+    "皇家橡树号 80 周年水下调查 · 邓迪大学",
+    "HMS Royal Oak 80 · 艉部双舵",
+    "https://discovery.dundee.ac.uk/ws/portalfiles/portal/56863842/Royal_Oak_80_Final_Report_v10_combined_FIN.pdf",
+    "二战沉船调查记录两片舵。以此校核复仇级舵数，不能据此套用后期改装结构。"
+  ],
+  "RIR": [
+    "纽卡斯尔大学 · MTSC 工程制图目录",
+    "HMS Iron Duke · Rudders as fitted · 约 1914",
+    "https://specialcollections.ncl.ac.uk/downloads/mtsc.pdf#page=468",
+    "目录登记 1∶8 的竣工舵图。此处只引用目录条目，舵轴间距和叶形没有从原图量取。"
+  ],
+  "CARIG": [
+    "WarHistory · Fisher’s Cruiser Revolution",
+    "战时装甲巡洋舰的火控系统改装顺序",
+    "https://warhistory.org/zh/article/fishers-cruiser-revolution/",
+    "日德兰海战幸存的大型装甲巡洋舰陆续补装三脚支撑，也有空置平台。支撑安装和指挥仪实际完工的日期有异。模型采用改装前杆桅，非逐舰的确证。"
+  ],
+  "RDF": [
+    "Imperial German Navy · SMS-Navy",
+    "德弗林格级 · 桨舵资料",
+    "https://www.sms-navy.com/bc/sms_bc_derfflinger.htm",
+    "4 轴，3 叶 3.90 米桨，前后双舵。采用德弗林格和吕措夫栏。仅据此站校对工程项目，具体站距、叶剖面仍是推演。"
+  ],
+  "RSY": [
+    "Imperial German Navy · SMS-Navy",
+    "塞德利茨号 · 桨舵资料",
+    "https://www.sms-navy.com/bc/sms_bc_seydlitz.htm",
+    "4 轴，3 叶 3.88 米桨，前后双舵。仅据此站校对工程项目，具体站距、叶剖面仍是推演。"
+  ],
+  "RMO": [
+    "Imperial German Navy · SMS-Navy",
+    "毛奇级 · 桨舵资料",
+    "https://www.sms-navy.com/bc/sms_bc_moltke.htm",
+    "4 轴，3 叶 3.74 米桨，前后双舵。仅据此站校对工程项目，具体站距、叶剖面仍是推演。"
+  ],
+  "RVT": [
+    "Imperial German Navy · SMS-Navy",
+    "冯·德·坦恩号 · 桨舵资料",
+    "https://www.sms-navy.com/bc/sms_bc_vondertann.htm",
+    "4 轴，3 叶 3.60 米桨，并列双舵。仅据此站校对工程项目，具体站距、叶剖面仍是推演。"
+  ],
+  "RNA": [
+    "Imperial German Navy · SMS-Navy",
+    "拿骚级 · 桨舵资料",
+    "https://www.sms-navy.com/bb/sms_bb_nassau.htm",
+    "3 轴，3 叶 5 米桨，并列双舵。仅据此站校对工程项目，具体站距、叶剖面仍是推演。"
+  ],
+  "RHE": [
+    "Imperial German Navy · SMS-Navy",
+    "黑尔戈兰级 · 桨舵资料",
+    "https://www.sms-navy.com/bb/sms_bb_helgoland.htm",
+    "3 轴，4 叶 5.10 米桨，并列双舵。仅据此站校对工程项目，具体站距、叶剖面仍是推演。"
+  ],
+  "RKA": [
+    "Imperial German Navy · SMS-Navy",
+    "皇帝级 · 桨舵资料",
+    "https://www.sms-navy.com/bb/sms_bb_kaiser.htm",
+    "3 轴，3 叶 3.75 米桨，并列双舵。摄政王路易特波尔德号只有两根外轴，桨径 4 米。仅据此站校对工程项目，具体站距、叶剖面仍是推演。"
+  ],
+  "RKO": [
+    "Imperial German Navy · SMS-Navy",
+    "国王级 · 桨舵资料",
+    "https://www.sms-navy.com/bb/sms_bb_konig.htm",
+    "3 轴，3 叶 3.80 米桨，并列双舵。仅据此站校对工程项目，具体站距、叶剖面仍是推演。"
   ]
 }

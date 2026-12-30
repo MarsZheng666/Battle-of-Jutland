@@ -164,7 +164,7 @@ function lightPlan(c,s){
  const L=c.length,w=c.beam,arm=c.type==='CA',cr=arm||['CL','AV'].includes(c.type),gb=s.fleet==='GB'
  const fp=stacks[c.key]
  const S=fp.map((u,i)=>[u*.01*L,w*(cr?(.204+Number(fp.length===2)*.112):(.194+(fp.length===2?.073:0))),w*(cr?.191:.202),L*((cr?.138:.149)+(gb?.008:0)-(i?0:-.003))])
- const M=[[L*(cr?.186:c.type==='TB'?.254:.201),L*(cr?.275:.256),arm?3:1,L*(cr?.178:.178),-1],[-L*(cr?.21:.239),L*(cr?.26:.178),1,L*.157,1]]
+ const M=[[L*(cr?.186:c.type==='TB'?.254:.201),L*(cr?.275:.256),1,L*.178,-1],[-L*(cr?.21:.239),L*(cr?.26:.178),1,L*.157,1]]
  const first=L*(c.type==='TB'?.34:.333),last=-L*.342
  let stations=[first,last]
  // Parkes pp.135–136. The two central 4-inch pieces sit on the
