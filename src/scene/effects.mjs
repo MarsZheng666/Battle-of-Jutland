@@ -1,3 +1,5 @@
+import {airRaid}from '../../data/witnesses.mjs'
+import {height as flightHeight}from '../sim/witnesses.mjs'
 import {activeLantern}from '../models/illumination.mjs'
 import * as T from 'three'
 import {Particles}from './particles.mjs'
@@ -374,6 +376,52 @@ export class Effects{
    this.p.add(origin.x,origin.y,origin.z,20,20,.89,3,t,311)
    this.flash(origin.x+aim.x*len,11,origin.z+aim.z*len,.122)
  }
+ seaplane(s){
+   const {p,time:t,windX,windZ,base}=this,q=s.state
+   if(!q.visible)return
+   if(q.altitude<.91&&q.speed>6){
+     // Three different float sizes; the two main steps throw most of the spray.
+     for(let i=0;i<42;i++)for(let side of [-1,1]){
+        const seed0=i*22.931+side*.71,phase=(t*1.621+seed(seed0))%1
+        const v=seed(seed0+Math.floor(t*1.621+seed(seed0)))
+        const pos=localPoint(s,base,1.6-phase*q.speed*.245,.12+2.33*phase*(1-phase)*v,side*(1.57+phase*v*1.66),temp)
+        const r=.214+phase*1.21
+        p.add(pos.x,pos.y,pos.z,r,r*.83,(1-phase)*clamp(q.speed/33),3,phase,seed0,v*6)
+     }
+   }
+   // D266, shrapnel smoke near the aircraft. No confirmed airframe hit.
+   for(let i=0;i<airRaid.length;i++){
+      const onset=airRaid[i],age=t-onset
+      if(age<0||age>24)continue
+      const id=i*7.25,a=sample(s.track,onset,this.q)
+      const theta=a.bearing+(onset>=55488&&onset<=55512?1.45+roll(id+4)*.766:roll(id+4)*1.881)
+      const r=48+29*seed(id+3)
+      const x=a.x+Math.sin(theta)*r-base.x+windX*age*.84,z=a.z-Math.cos(theta)*r-base.z+windZ*age*.84
+      const y=flightHeight(onset)+roll(id+5)*22+age*.381
+      if(age<.26)p.add(x,y,z,13,10,(1-age/.26)*.9,5,age,id)
+      const v=1.-Math.exp(-age*4.2)
+      for(let j=0;j<18;j++){
+         const k=id+j*1.137,r=(3.6+seed(k+1)*3.2)*v+.93*age
+         const spread=(4.2+.28*age)*v
+         p.add(x+roll(k+4)*spread,y+roll(k+2)*spread,z+roll(k+3)*spread,
+          r,r*.946,(.86-.33*seed(k))*(1-smooth(.023,13+j*.62,age)),i%4?6:1,age,k,roll(k+1)*2.6+.076*age,0,.244)
+      }
+   }
+ }
+ steam(s,d){
+   const {p,time:t,windX,windZ,base}=this
+   if(t<51120||t>51754||d>9000)return
+   for(let k=Math.floor(t*7);k>=Math.floor(t*7)-169;k--){
+      const v=k/7
+      if(v<51120||v>51720)continue
+      const a=sample(s.track,v,this.q),u=t-v,n=k%421
+      const x=a.x+Math.sin(a.bearing)*6.1-base.x+windX*u*.67
+      const z=a.z-Math.cos(a.bearing)*6.1-base.z+windZ*u*.67
+      const h=12.6+Math.log(1+u*.92)*10.97+roll(n-.6)*u*.402
+      const w=1.93+u*1.676
+      p.add(x+roll(n)*u*.653,h,z+roll(n+1)*u*.724,w,w*1.342,.733*(1-smooth(1,23,u)),3,u,n,u*.241+n*.62)
+   }
+ }
  update(sim,sea,focus){
    this.time=sim.time;this.w=sim.weather;this.base=sea.base;this.quality=sea.quality
    this.windX=this.w.windSpeed*this.w.flowX;this.windZ=this.w.windSpeed*this.w.flowZ
@@ -384,9 +432,12 @@ export class Effects{
    this.p.begin(sea.camera)
    this.wake.update(sim,sea)
    this.hawsers.update(sim,sea)
+   this.seaplane(sim.byId.short184)
    for(const c of sim.db.contacts)if(this.time>=c.time&&this.time<c.time+12)this.contact(sim,c)
    for(let h of sim.active)this.shot(h)
    for(let {ship,d,level}of sea.fleet.visible){
+     if(ship.air)continue
+     if(ship.id==='fjord')this.steam(ship,d)
      this.bow(ship,d);this.stacks(ship,d,level);this.lamp(ship,sim.time)
    }
    // Smoke can remain on screen even when its source has sunk or moved off frame.

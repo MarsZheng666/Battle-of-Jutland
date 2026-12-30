@@ -200,7 +200,7 @@ export class Ocean{
    if(u.axis.value.length()<.5)u.axis.value.set(0,-1)
    const half=Math.atan(Math.tan(camera.fov*.5*DEG)*camera.aspect)
    u.spread.value=Math.min(Math.PI,half*1.31+.21+Math.abs(d.y)**3*2.56)
-   u.uShip.value.set(focus.state.x-base.x,focus.state.z-base.z,focus.plan.h,focus.plan.w)
+   u.uShip.value.set(focus.air?1e5:focus.state.x-base.x,focus.state.z-base.z,focus.plan.h,focus.plan.w)
    u.uBow.value.set(Math.sin(focus.state.bearing),-Math.cos(focus.state.bearing))
  }
 }

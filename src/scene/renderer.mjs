@@ -66,7 +66,7 @@ export class NorthSea{
    if(this.quality===0)return
    // High precision local orthographic shadow around the current subject.
    const q=focus.state
-   this.look.set(q.x-base.x,6,q.z-base.z)
+   this.look.set(q.x-base.x,focus.air?q.heave+2.4:6,q.z-base.z)
    this.axis.copy(U.uDirection.value);this.axis.y=Math.max(.217,this.axis.y);this.axis.normalize()
    sun.position.copy(this.look).addScaledVector(this.axis,356)
    sun.lookAt(this.look);sun.updateMatrixWorld(true)

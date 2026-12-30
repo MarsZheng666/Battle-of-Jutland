@@ -104,6 +104,7 @@ export class WakeField{
    this.cursor=0;this.k=0
    const {base}=sea
    for(let {ship,d,level}of sea.fleet.visible){
+     if(ship.air)continue
      const q=ship.state
      if(q.speed<.73||q.lost||q.adrift)continue
      const L=ship.spec.length,w=ship.spec.beam*.5,h=L*.5,m=clamp(q.speed/19,.21,1.04)*(1-smooth(.05,.37,q.progress))

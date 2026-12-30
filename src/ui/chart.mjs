@@ -18,7 +18,7 @@ const sites=[
  [9.85,56.47,'日德兰半岛',1],[7.36,52.41,'德意志帝国',1],[9.59,59.4,'挪威',1],[1.85,56.97,'北　海',2],
  [7.5,57.7,'斯卡格拉克海峡',1]
 ].map(([lon,lat,name,kind])=>[...project(lon,lat),name,kind])
-const colour={GB:'#8bbbd3',DE:'#e8907b',focus:'#ffe0a2',land:'#344244'}
+const colour={DK:'#dacfb1',GB:'#8bbbd3',DE:'#e8907b',focus:'#ffe0a2',land:'#344244'}
 const dot=(g,x,y,r,fill,stroke)=>{g.beginPath();g.arc(x,y,r,0,TAU);if(fill){g.fillStyle=fill;g.fill()}if(stroke){g.strokeStyle=stroke;g.stroke()}}
 const line=(g,x,y,a,b,col)=>{g.strokeStyle=col;g.beginPath();g.moveTo(x,y);g.lineTo(a,b);g.stroke()}
 const mapFont=(n,mono=false)=>mono?n+'px "IBM Plex Mono",monospace':n+'px system-ui,"Microsoft Yahei",sans-serif'
@@ -55,7 +55,7 @@ export class Chart{
    this.taps=[];this.typography=[]
    this.points=new Map()
    this.groups=Object.values(sim.db.units)
-   this.priority=[...sim.ships].sort((a,b)=>(b.spec.length-a.spec.length)+(b.flag-a.flag)*95)
+   this.priority=[...sim.actors].sort((a,b)=>(b.spec.length-a.spec.length)+(b.flag-a.flag)*95)
    this.probe={}
  }
  resize(w,h){
@@ -216,7 +216,7 @@ export class Chart{
     const scale=sea?.04:this.z
     const p=this.screen(q.x,q.z)
     if(l.track&&(!sea||major||p.visible)&&(!this.command||s.fleet===this.command.fleet)){
-      const len=Math.min(time-db.start,scale<.003?14400:scale<.012?3900:scale<.12?1120:sea?167:390)
+      const len=Math.min(time-(s.from??db.start),scale<.003?14400:scale<.012?3900:scale<.12?1120:sea?167:390)
       const n=major?108:37
       g.lineWidth=major?2:1
       g.strokeStyle=c+(major?'cc':sea?'a0':scale<.012?'4b':'72')
@@ -302,11 +302,11 @@ export class Chart{
    if(!p?.visible||q.lost)return
    const main=s===focus,high=s.id===hover,sea=!!this.sea
    let parts=[],notes=[],more=[]
-   if(l.country)parts.push(s.fleet==='GB'?'英':'德')
+   if(l.country)parts.push(s.fleet==='DK'?'丹':s.fleet==='GB'?'英':'德')
    if(l.name)parts.push(titleOf(s))
    if(l.heading)notes.push(dir(q.bearing))
    if(l.speed)notes.push(q.speed.toFixed(1)+' kn')
-   if(l.unit)more.push(s.spec.cn+'级 · '+s.formation.title)
+   if(l.unit)more.push(s.visitor?s.sub:s.spec.cn+'级 · '+s.formation.title)
    if(main&&q.target&&!this.command){
      if(l.aim)more.push('目标  '+titleOf(q.target))
      if(l.distance)more.push((range(q,q.target.state)*.001).toFixed(1)+' km')
@@ -384,11 +384,11 @@ export class Chart{
    }
    for(const s of keep){
       const p=s.state
-      this.points.set(s.id,this.screen(p.x,p.z,sea?s.plan.top+Math.min(13,s.plan.h*.08):0))
+      this.points.set(s.id,this.screen(p.x,p.z,sea?(s.air?p.heave:0)+s.plan.top+Math.min(13,s.plan.h*.08):0))
       if(!coarse||s.flag||s===focus)this.trail(g,s,focus)
    }
    if(layers.sight)this.ring(g,q,sim.weather.visibility,'#94ccdfb3','能见度示意  '+(sim.weather.visibility/1000).toFixed(1)+' km')
-   if(layers.reach)this.ring(g,q,focus.gun.range,'#efc47eb3','主炮约 '+(focus.gun.range/1000).toFixed(1)+' km',[2,5])
+   if(layers.reach&&focus.gun.range)this.ring(g,q,focus.gun.range,'#efc47eb3','主炮约 '+(focus.gun.range/1000).toFixed(1)+' km',[2,5])
    if(!side){
       for(const s of keep)if(s===focus||!coarse)this.gunline(g,s,focus)
       if(layers.fish)for(const a of sim.torpedoes){

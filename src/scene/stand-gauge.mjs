@@ -52,7 +52,7 @@ export class StandGauge{
        parts.push(`<circle cx="${o.x}" cy="${o.y}" r="2.15"/>`)
        tag(o.x,y+4,o.label)
     }
-    if(w>470)tag(w-inset,h-14,top?'左舷在下 · 舰艏向左':'虚线为设计水线','caption')
+    if(w>470)tag(w-inset,h-14,s.air?(top?'机首向左 · 右翼在上':'虚线为浮筒水线示意'):top?'左舷在下 · 舰艏向左':s.visitor?'虚线为推演水线':'虚线为设计水线','caption')
     line(inset,h-15,inset+bar,h-15,'unit')
     for(let i=0;i<=4;i++){
        const x=inset+bar*i/4

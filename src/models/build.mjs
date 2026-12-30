@@ -1,3 +1,5 @@
+import {seaplane}from './short184.mjs'
+import {packet}from './fjord.mjs'
 import {Yard} from './yard.mjs'
 import {buildHull} from './hull.mjs'
 import {superstructure} from './superstructure.mjs'
@@ -5,8 +7,9 @@ import {armament,torpedoTubes} from './gunnery.mjs'
 import {secondary} from './batteries.mjs'
 import {planFor} from '../../data/plans.mjs'
 export function shipGeometry(c,s,level=0,dynamic=level<2){
- const p=planFor(c,s)
  const y=new Yard(level)
+ if(s.visitor)return (s.air?seaplane:packet)(y,s,level)
+ const p=planFor(c,s)
  buildHull(y,p)
  const guns=armament(y,p,dynamic)
  const bridge=superstructure(y,p)
@@ -20,7 +23,7 @@ export function geometryKey(c,s,level){
  return (indiv&&level<2?s.id:c.key)+'@'+level
 }
 export function disposePlan(data){
- data.body.dispose()
+ data.body.dispose();data.prop?.dispose()
  for(const b of data.banks)b.shell?.dispose()
  if(data.dynamic)for(const g of data.guns){g.shell.dispose();g.barrelsGeometry.dispose()}
 }

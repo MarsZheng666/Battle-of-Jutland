@@ -19,7 +19,7 @@ export async function loadTextures(progress=()=>{}){
 }
 export function common(textures){
  const U={
-   uLight:1,uWarm:0,uTwilight:0,uTime:0,uHour:0,uDrift:0,uCover:0,uSwell:.75,uVis:15000,uWind:new T.Vector2(),
+   uLight:1,uWarm:0,uTwilight:0,uTime:0,uHour:0,uDrift:0,uCover:0,uScud:0,uSwell:.75,uVis:15000,uWind:new T.Vector2(),
    uOrigin:new T.Vector2(),uWaterUV:Array.from({length:flows.length+bands.length},()=>new T.Vector2()),uDirection:new T.Vector3(),uHor:0,
    uAmbient:new T.Vector3(),uDaylight:new T.Vector3(),uDome:new T.Vector3(),uMist:new T.Vector3(),
    uShock:Array.from({length:4},()=>new T.Vector4(0,0,0,0)),
@@ -39,7 +39,7 @@ export function updateSky(U,w,base,level){
  phaseUniforms(U.uWaterUV.value,w,base)
  U.uWind.value.set(flowX*windSpeed,flowZ*windSpeed)
  U.uLight.value=l;U.uWarm.value=r;U.uTwilight.value=b;U.uSwell.value=w.swell
- U.uCover.value=w.cloud;U.uVis.value=w.visibility
+ U.uCover.value=w.cloud;U.uScud.value=w.scud||0;U.uVis.value=w.visibility
  U.uHor.value=sun.azimuth/TAU
  U.uDirection.value.set(sun.x,sun.y,sun.z)
  U.uMist.value.set(.012+.079*b+.242*l+.088*r,.021+.102*b+.291*l-.008*r,.041+.13*b+.322*l-.063*r)
@@ -52,7 +52,7 @@ export function updateSky(U,w,base,level){
  }
 }
 export const baseGLSL=/*glsl*/`
- uniform float uTime, uHour,uDrift,uCover,uSwell,uLight,uWarm,uTwilight,uVis,uHor,uShowroom,uMode,uShadows,uDetail;
+ uniform float uTime, uHour,uDrift,uCover,uScud,uSwell,uLight,uWarm,uTwilight,uVis,uHor,uShowroom,uMode,uShadows,uDetail;
  uniform vec2 uOrigin,uWind;
  uniform vec3 uDirection,uAmbient,uDaylight,uDome,uMist;
  uniform vec4 uShock[4];
@@ -130,6 +130,14 @@ export function makeSky(U){
       vec3 d=normalize(dir);
       vec3 sky=skyDye(d,0.);
       float m=textureLod(uNoise,vec2(atan(d.x,-d.z)/PI+uDrift,d.y*3.4),.3).r;
+      if(uScud>.01){
+         // Soft broken ceiling just above the reconnaissance aeroplane.
+         vec2 uv=d.xz/(.108+max(.0,d.y));
+         vec2 f=uv*.11+vec2(uDrift,uDrift*.54);
+         float scud=.57*texture2D(uNoise,f).g+.31*texture2D(uNoise,f*2.35).r+.12*texture2D(uNoise,f*6.8).g;
+         vec3 bank=mix(uMist*vec3(.56,.6,.611),uMist*1.389,smoothstep(.147,.76,scud));
+         sky=mix(sky,bank,uScud*.81*smoothstep(.0,.209,d.y));
+      }
       sky+=uMist*(m-.51)*.23*(1.-smoothstep(0.,.19,d.y));
       gl_FragColor=vec4(shoulder(sky),1.);
       ${tone}

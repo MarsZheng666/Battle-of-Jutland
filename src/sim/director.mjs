@@ -29,7 +29,9 @@ export class Tour{
         dwell(3.25,6.5)
         dwell(13,7)
         dwell(Math.min(death.duration-16,102),11.5)
-      }else if(event.shot==='impact'){
+      }else if(a===54480)dwell(17,8)
+      else if(a===55488)dwell(25,10)
+      else if(event.shot==='impact'){
         dwell(7,8)
         dwell(15,5)
       }else if(event.shot==='salvo')dwell(9,8.5)
@@ -104,7 +106,8 @@ export class Director{
    const phase=clamp((clock-a)/Math.max(.001,b-a))
    const num=Math.min(e.seq.length,Math.max(1,Math.ceil((b-a)/8.15)))
    const ix=Math.min(num-1,Math.floor(phase*num))
-   const name=gone?'escape':e.seq[ix]
+   const [name,subject]=(gone?'escape':e.seq[ix]).split('@')
+   if(subject)id=subject
    return {id,name,key:ev.id+':'+ix+':'+id,k:phase*num-ix}
  }
  set(mode,id=this.focus){
@@ -164,7 +167,7 @@ export class Director{
     const q=this.shot,m=this.manual,aut=this.mode==='director'
     q.id=aut?cue.id:this.focus
     const subject=this.sim.byId[q.id]
-    const s=subject.state,b=s.bearing,L=subject.spec.length,aspect=this.factor()
+    const s=subject.state,b=s.bearing,L=subject.air?subject.spec.beam:subject.spec.length,aspect=this.factor()
     const f=q.position,o=q.look
     q.fov=36;q.roll=0;q.near=.37
     if(this.mode==='free'){
@@ -173,7 +176,7 @@ export class Director{
       f.set(o.x+Math.sin(a)*r,Math.max(2.05,o.y+Math.sin(this.freeHeight)*this.freeDistance),o.z-Math.cos(a)*r)
       q.fov=36*this.manual.zoom;q.near=Math.min(1,.07+.001*this.freeDistance)
     }else if(this.mode==='bridge'){
-      const v=subject.watch??=watch(subject.plan)
+      const v=subject.watch??=subject.visitor?subject.plan.watch:watch(subject.plan)
       const qPitch=s.pitch+s.trim,qRoll=s.roll+s.list
       f.fromArray(v).applyEuler(bridgeAttitude.set(qRoll,Math.PI*.5-b,qPitch,'YZX'))
       f.x+=s.x;f.z+=s.z;f.y=Math.max(1.61,f.y+s.heave-s.sink)
@@ -197,10 +200,16 @@ export class Director{
         a=b+m.angle;r=m.dist*aspect;h=m.alt;v=.065;off=.051
         if(this.mode==='aerial'){q.fov=41;h*=Math.sqrt(aspect)}
       }
+      if(subject.air){v=aut?v:.123;off=aut?off:0}
+      else if(subject.visitor&&!aut)v=.121
       const side=L*off,cos=Math.cos(a),sn=Math.sin(a)
       const bob=1.-smooth(.06,.24,h)
       f.set(s.x+sn*r*L,Math.max(2.38,h*L)+bob*.31*Math.sin(t*.586),s.z-cos*r*L)
       o.set(s.x+cos*side,L*v+Math.min(0,-s.sink)*.034,s.z+sn*side)
+      if(subject.air){
+        f.y+=s.heave+1.782;o.y+=s.heave
+        q.roll=s.roll*.245
+      }
       q.near=clamp(r*L*.00181,.24,4)
     }
     return q

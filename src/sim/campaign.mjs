@@ -1,9 +1,10 @@
+import {witnessesFor,witnessState,witnessStatus}from './witnesses.mjs'
 import {damageState}from './damage.mjs'
 export {damageState}
 import {readTracks,sample}from './tracks.mjs'
 import {weather,seakeeping}from './weather.mjs'
 import {Combat,battery}from './combat.mjs'
-import {clamp,lastWhere} from './geo.mjs'
+import {clamp,lastWhere,smooth,mix} from './geo.mjs'
 import {planFor}from '../../data/plans.mjs'
 
 export class Campaign{
@@ -20,6 +21,8 @@ export class Campaign{
       return ship
    })
    this.combat=new Combat(data,this.byId)
+   this.visitors=witnessesFor(this)
+   this.actors=this.ships.concat(this.visitors)
  }
  event(t){return this.db.chron[Math.max(0,lastWhere(this.db.chron,'time',t))]}
  at(id,t,out={}){return sample(this.tracks[id],t,out)}
@@ -40,11 +43,21 @@ export class Campaign{
       q.window=q.sinking||q.adrift||q.lost?null:ship.windows.find(w=>w.start<=t&&w.end>=t)
       q.target=q.window?this.byId[q.window.to]:null
     }
+    for(const a of this.visitors)witnessState(a,this.time,this.weather)
+    if(s.air&&s.state.visible){
+      // D266. The observer describes 1–4 miles, briefly 7–10 at the sighting.
+      const high=smooth(90,245,s.state.altitude)
+      const breakInMist=smooth(54962,55101,t)*(1-smooth(55208,55398,t))
+      const rangeKm=5.3+Math.sin(t/67)*1.52+Math.sin(t/37)*.42
+      this.weather.visibility=mix(this.weather.visibility,mix(rangeKm,16,breakInMist)*1000,high)
+      this.weather.scud=high*(1-breakInMist*.66)
+    }
     this.active=this.combat.active(this.time)
     this.torpedoes=this.combat.torpedoes.filter(a=>this.time>=a.start&&this.time<=a.finish)
     return this
  }
  status(s){
+    if(s.visitor)return witnessStatus(s,this.time)
     const q=s.state
     if(q.lost)return '已沉没'
     if(q.adrift)return '已弃舰'
@@ -60,7 +73,7 @@ export class Campaign{
     return q.target?'正在交战':q.speed<.35?'停泊':'航行中'
  }
 }
-export const roles={BB:'战列舰',BC:'战列巡洋舰',CA:'装甲巡洋舰',CL:'轻巡洋舰',PD:'前无畏舰',DD:'驱逐舰',TB:'鱼雷艇',DL:'驱逐领舰',ML:'布雷舰',AV:'水上飞机母舰'}
-export const nations={GB:'英国皇家海军',DE:'德国公海舰队'}
-export const titleOf=s=>s.cn+(/\d$/.test(s.cn)?'':'号')
-export const nativeName=s=>(s.fleet==='GB'?'HMS ':'SMS ')+s.name
+export const roles={MS:'中立商船',FP:'水上飞机',BB:'战列舰',BC:'战列巡洋舰',CA:'装甲巡洋舰',CL:'轻巡洋舰',PD:'前无畏舰',DD:'驱逐舰',TB:'鱼雷艇',DL:'驱逐领舰',ML:'布雷舰',AV:'水上飞机母舰'}
+export const nations={DK:'丹麦',GB:'英国皇家海军',DE:'德国公海舰队'}
+export const titleOf=s=>s.visitor?s.cn:s.cn+(/\d$/.test(s.cn)?'':'号')
+export const nativeName=s=>s.visitor?s.name:(s.fleet==='GB'?'HMS ':'SMS ')+s.name

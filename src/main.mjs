@@ -264,7 +264,8 @@ class Exhibition{
       case 'follow':case 'findShip':{
         const target=this.sim.byId[key],resume=a.restore
         a.close(false)
-        if(target.state.lost)this.seek(target.lossAt-20)
+        if(target.visitor&&!target.state.visible)this.seek(target.at)
+        else if(target.state.lost)this.seek(target.lossAt-20)
         this.mode(name==='follow'&&this.sea?'follow':'tactical',key)
         if(resume)this.play(true)
         break
@@ -528,6 +529,11 @@ class Exhibition{
     if(cmd){
        const group=commanders[this.commander]
        d.focus=group.platforms.findLast(p=>p[0]<=t)[1]
+    }
+    const point=sim.byId[d.focus]
+    if(!aut&&!cmd&&point?.visitor&&(t<point.from||t>point.to)){
+       d.focus=point.related
+       this.chart.reset()
     }
     const id=aut?cue.id:d.focus
     sim.seek(t,id)

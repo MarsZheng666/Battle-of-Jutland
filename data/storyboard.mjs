@@ -1,6 +1,12 @@
 // Each cue describes starting camera height and standoff in ship lengths.
 // Port angles are negative, 0 is dead ahead. A film cut never changes a ship's position.
 export const shots={
+ launch:[48,1.48,.34,37,.17,.012,-16,-.154],
+ lowFly:[-67,1.38,.292,37,.147,.0,19,-.118],
+ bank:[-148,1.51,.481,35,.09,.017,12,-.11],
+ nearAA:[-79,1.79,.402,38,.124,.018,21,.094],
+ rope:[107,1.77,.65,34,.185,.041,-6,.095],
+ merchant:[-81,1.45,.22,36,.135,.042,19,-.138],
  opening:[-45,1.165,.133,36,.082,.105,9,.089],
  opening2:[-33,1.31,.102,34,.072,.06,-13,-.13],
  profile:[-76,1.7,.257,34,.092,.04,-10,-.16],
@@ -34,7 +40,9 @@ export const direction={
 }
 export const cues={
  [-22800]:['chart'],[-18000]:['chart','horizon'],[-5400]:['column','chart','light'],3600:['light','surface','chart'],9000:['chart','column','chase'],
- 50400:['chart','recon'],51600:['van','passage','chart'],52080:['opening2','rise'],54480:['passage','profile'],
+ 50400:['chart','recon'],51600:['merchant@fjord','van@b109','chart'],52080:['opening2','rise'],52560:['reverse@galatea','profile'],
+ 54360:['rope@short184','passage'],54480:['launch@short184','bank@short184'],55200:['lowFly@short184','recon@frankfurt'],
+ 55488:['nearAA@short184','bank@short184'],55800:['lowFly@short184','column@frankfurt'],56760:['bank@short184','lowFly@short184'],
  56700:['column','profile'],56880:['opening','salvo','column','passage'],57120:['reverse','profile','van'],
  57600:['gunnery','profile'],58500:['attack','recon'],58860:['reverse','column'],59400:['recon','chase'],60000:['rise','overhead','chase'],
  60900:['overhead','reverse'],61020:['passage','profile'],62400:['reverse','horizon'],

@@ -36,12 +36,12 @@ const vertex=/*glsl*/`
      p+=mat3(model)*vec3(0.,uv.y*d,0.);
      n=normalize(n-mat3(model)*vec3(normal.y*d*1.52,0.,0.));
    }
-   if(abs(kind-3.)<.1){
+   if(abs(kind-3.)<.1||abs(kind-8.)<.1){
      vec2 relWind=uWind-fore*flagState.x;
      float motion=length(relWind);
      float u=clamp((uv.x-.003)/.994,0.,1.);
-     float w=uv.y<.333?min(5.72,longHalf*.064):3.71;
-     if(uv.y>.222&&uv.y<.333)w=4.572;
+     float w=kind>7.9||uv.y<.333?min(5.72,longHalf*.064):3.71;
+     if(kind<4.&&uv.y>.222&&uv.y<.333)w=4.572;
      // Apparent wind deflects the loose end of the ensign. A slack flag
      // hangs down when steerageway and wind both fail.
      vec2 away=relWind/max(.05,motion);
@@ -155,7 +155,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
    bool deck=kind>.78&&kind<1.2;
    bool plate=kind>3.79&&kind<4.25;
    bool glazing=kind>1.79&&kind<2.27;
-   bool ensign=kind>2.76&&kind<3.24;
+   bool ensign=(kind>2.76&&kind<3.24)||abs(kind-8.)<.1;
    vec3 pos=vLocal;
    vec3 paint=vColor;
    float facing=abs(dot(N,V));
@@ -197,6 +197,10 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
    }
    if(ensign){
       paint=pow(texture2D(flags,vUV).rgb,vec3(2.18))*.865+.005;
+      if(kind>7.9){
+         float field=smoothstep(.041,.059,abs(vUV.x-.378))*smoothstep(.059,.078,abs(vUV.y-.5));
+         paint=mix(vec3(.83,.786,.717),vec3(.49,.012,.038),field);
+      }
       ao=1.;
       N=normalize(cross(dFdx(vWorld),dFdy(vWorld)));
       N=faceforward(N,-V,N);

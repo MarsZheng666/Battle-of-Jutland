@@ -65,6 +65,25 @@ export class Hawsers{
        this.span(A,B,.62,.073,t)
      }
    }
+   const air=sim.byId.short184,tender=sim.byId.engadine
+   if(air.state.visible&&(t<=54432||t>=57330)&&(sea.fleet.ships.has(air.id)||sea.fleet.ships.has(tender.id))){
+      // Rigged out to port or starboard while the wing is clear of the ship.
+      // The stern posts stay in place on the permanent 1915 hangar.
+      const side=t<=54432?1:-1
+      const hook=localPoint(tender,sea.base,-32,tender.plan.side+10.92,side*18.39,new T.Vector3())
+      localPoint(tender,sea.base,-28.98,tender.plan.side+1.25,side*4.23,A)
+      this.span(A,hook,-.05,.123,0)
+      localPoint(tender,sea.base,-30.14,15.64,0,A)
+      this.span(A,hook,.05,.054,t)
+      localPoint(air,sea.base,1.39,5.35,0,B)
+      this.span(hook,B,.022,.033,t)
+      for(let z of [-1.21,1.21]){
+         localPoint(air,sea.base,2.745,4.241,z,A)
+         this.span(B,A,0,.02,0)
+         localPoint(air,sea.base,-.266,2.762,z*.27,A)
+         this.span(B,A,0,.02,0)
+      }
+   }
    m.visible=m.count!==0
    if(m.visible)m.instanceMatrix.needsUpdate=true
  }

@@ -115,15 +115,15 @@ export function information(app,subject,shot){
  if(subject.id!==app.lastSubject){
    app.lastSubject=subject.id;app.position=null
    $('subject').innerHTML=`${profile(subject.plan)}<span class="spine"></span>
-    <span class="designation"><b>${flag(subject.fleet)}${esc(titleOf(subject))} <em>${esc(nativeName(subject))}</em></b>
-    <span>${esc(subject.spec.cn)}级${roles[subject.spec.type]}<i></i><span id="shipSpeed"></span></span></span>${ic('ChevronRight',17)}`
+    <span class="designation"><b>${flag(subject.fleet)}${esc(titleOf(subject))} <em>${subject.visitor?(subject.air?'Short 184':'DANMARK'):esc(nativeName(subject))}</em></b>
+    <span>${subject.visitor?'':esc(subject.spec.cn)+'级'}${roles[subject.spec.type]}<i></i><span id="shipSpeed"></span></span></span>${ic('ChevronRight',17)}`
    $('subject').setAttribute('aria-label','查看'+titleOf(subject)+'档案')
  }
  const d=app.mapping?0:Math.atan2(shot.look.x-shot.position.x,shot.position.z-shot.look.z)
  const heading=dir(d)
  $('dial').setAttribute('transform','rotate('+(-d*180/Math.PI).toFixed(2)+')')
  if(heading!==app.hdg||app.prevMap!==app.mapping){app.prevMap=app.mapping;$('azimuth').textContent=app.mapping?'真北 ↑':heading;app.hdg=heading}
- const val=q.adrift?'已弃舰':q.lost?'已沉没':q.sinking?'正在沉没':q.speed.toFixed(1)+' 节'+'　'+dir(q.bearing)
+ const val=subject.air?Math.round(q.speed*1.852)+' km/h　'+Math.round(q.altitude)+' m':q.adrift?'已弃舰':q.lost?'已沉没':q.sinking?'正在沉没':q.speed.toFixed(1)+' 节'+'　'+dir(q.bearing)
  if(val!==app.position){app.position=val;$('shipSpeed').textContent=val}
  const windNames='北 东北 东 东南 南 西南 西 西北'.split(' ')
  const met=ic(periods[w.period],15)+w.period+'<i></i>'+ic('Wind',15)+windNames[Math.round(compass(w.wind)/45)%8]+'风 '+w.windSpeed.toFixed(1)+' m/s'

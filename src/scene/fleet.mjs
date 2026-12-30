@@ -27,6 +27,8 @@ export function rig(geometry,mat,s){
     parent.add(m);return m
  }
  const body=mesh(geometry.body,'Hull')
+ const prop=geometry.prop&&mesh(geometry.prop,'Propeller')
+ if(prop)prop.position.set(...geometry.propPivot)
  const turrets=[]
  if(geometry.dynamic)for(const t of geometry.guns){
     const m=mesh(t.shell,'Turret_'+t.name)
@@ -47,6 +49,7 @@ export function rig(geometry,mat,s){
    const q=s.state
    if(display){root.position.set(0,0,0);root.rotation.set(0,0,0)}
    else shipTransform(root,s,base)
+   if(prop)prop.rotation.x=display?.731:q.prop
    U.flagState.value.set(display?8:q.speed*.514444,commandFlag(s.id,display?0:t)?1:0)
    U.centre.value.copy(root.position);U.fore.value.set(Math.sin(q.bearing),-Math.cos(q.bearing))
    U.fracture.value.set(display?0:q.split,display?0:q.fracture*s.plan.h,display?0:q.gap,display||s.loss?.style!=='double'?0:1)
@@ -145,10 +148,10 @@ export class Fleet{
    const qscale=[.6,.81,1,1.37][quality],pos=camera.position
    const zoom=clamp(42/camera.fov,.73,4)
    const fog=sim.weather.visibility
-   for(const ship of sim.ships){
+   for(const ship of sim.actors){
      const q=ship.state
      if(!q.visible)continue
-     this.bound.center.set(q.x-base.x,0,q.z-base.z)
+     this.bound.center.set(q.x-base.x,q.heave,q.z-base.z)
      this.bound.radius=ship.plan.h+50
      const d=this.bound.center.distanceTo(pos)
      const selected=ship===focus
@@ -157,7 +160,7 @@ export class Fleet{
      let level=fraction<2.7?0:fraction<6.35?1:fraction<23?2:3
      if(selected)level=Math.min(level,d>2300?1:0)
      if(q.sinking&&level>1&&d<2400)level=1
-     if(level<=1||q.sinking||q.blast||q.foregone||q.stern){
+     if(level<=1||ship.visitor||q.sinking||q.blast||q.foregone||q.stern){
        const obj=this.getActor(ship,level)
        obj.root.visible=true
        obj.place(base,sim.time)

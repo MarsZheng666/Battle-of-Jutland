@@ -73,7 +73,7 @@ export class Stand{
     // Stable, vessel-local shadow and height fields. A rotation or pan
     // reuses both. Only a change of ship needs new auxiliary passes.
     const {r,scene,u,shadow,relief,actor}=this
-    const p=this.s.plan,L=p.length
+    const p=this.s.plan,L=this.s.air?this.s.spec.beam:p.length
     const dir=u.uDirection.value.set(.476,.83,-.687).normalize()
     const w=L*.565,h=L*.325
     const sun=new T.OrthographicCamera(-w,w,w,-w,.04,L*2.4)
@@ -118,9 +118,9 @@ export class Stand{
     if(!s||!box||box.offsetWidth<1||box.offsetHeight<1)return
     const w=this.width=box.offsetWidth,h=this.height=box.offsetHeight
     this.r.setSize(w,h,false)
-    const a=w/h,L=s.spec.length,k=1.133*L
+    const a=w/h,L=s.air?s.spec.beam:s.spec.length,k=1.133*(s.air&&this.mode!=='three'?s.spec.length:L)
     const cam=this.flatMode?this.flat:this.camera
-    const span=Math.max(k/a,(this.mode==='top'?s.spec.beam:L*(s.plan.large?.34:.427))*1.32)
+    const span=Math.max(k/a,s.air&&this.mode==='three'?13:0,(this.mode==='top'?s.spec.beam:L*(s.plan.large?.34:.427))*1.32)
     if(this.flatMode){
        cam.left=-span*.5*a;cam.right=-cam.left;cam.top=span*.5;cam.bottom=-cam.top
     }else cam.aspect=a
@@ -132,7 +132,7 @@ export class Stand{
     // the skin at long focal lengths. Zoom changes only the projection.
     cam.near=Math.max(.23,radius-.68*L)
     cam.far=radius+.68*L
-    const y=this.mode==='top'?0:s.plan.large?L*.067:L*.083
+    const y=this.mode==='top'?0:s.air?2.381:s.plan.large?L*.067:L*.083
     const alpha=this.az,e=this.el
     cam.position.set(Math.sin(alpha)*radius*Math.cos(e),y+Math.sin(e)*radius,Math.cos(alpha)*radius*Math.cos(e))
     cam.up.set(0,1,0)

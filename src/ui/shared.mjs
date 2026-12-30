@@ -13,7 +13,7 @@ export const idButton=(action,label,id='',cls='')=>`<button class="${cls}" data-
 export const num=i=>['〇','一','二','三','四','五','六','七','八','九','十','十一','十二','十三','十四','十五'][i]
 export const chapterNo=i=>i===0?'序章':i===15?'终章':'第'+num(i)+'章'
 export const dir=r=>pad(compass(r),3)+'°'
-export const flag=fleet=>`<img class="ensign" src="./${fleet}.svg" alt="${fleet==='GB'?'英军':'德军'}军旗">`
+export const flag=fleet=>`<img class="ensign" src="./${fleet}.svg" alt="${fleet==='DK'?'丹麦国旗':fleet==='GB'?'英国军旗':'德国军旗'}">`
 export const outLink=(u,title,cls='sourceLink')=>`<a class="${cls}" href="${esc(u)}" target="_blank" rel="noreferrer noopener">${esc(title)}${ic('ArrowUpRight',14)}</a>`
 export function makeRose(){
  const lines=Array.from({length:120},(_,i)=>`<path transform="rotate(${i*3})" d="M0 -55v${i%15===0?9:i%5===0?6:3}" stroke-width="${i%15===0?1.5:.75}"/>`)
@@ -34,6 +34,8 @@ export function makeRose(){
 }
 // The engraving uses the same stations as the 3D hull. Bow at left.
 export function profile(p){
+ if(p.type==='merchant')return '<svg class="outline" viewBox="0 0 82 29" fill="currentColor" aria-hidden="true"><path d="M1 21Q27 23 81 22L78 26H2ZM26 22V18H43V22ZM27 18V15H32V18ZM35 19L34 8H37L38 19ZM66 22V19H74V22Z"/><path stroke="currentColor" stroke-width=".58" d="M15 24L17 7M55 23L57 3M10 14L16 21L20 15M49 14L55 21L59 15M78 23L79 15M17 7L57 3" fill="none"/></svg>'
+ if(p.type==='aircraft')return '<svg class="outline" viewBox="0 0 126 48" fill="currentColor" aria-hidden="true"><path d="M7 14Q25 11 43 15L99 21Q119 3 124 21L118 26L34 23H7ZM18 3L51 2L52 4L18 5ZM1 39Q16 37 70 41L72 45H23ZM100 36L118 37L119 40L101 39Z"/><path d="M4 0V40M22 4L28 40M47 4L49 40M105 22L108 37M116 23V37" stroke="currentColor" stroke-width="2" fill="none"/></svg>'
  const h=p.h,t=p.top,b=p.bridge,r=p.side,L=p.length,m=p.large?1:p.med?.89:p.type==='cruiser'?.74:.54
  const path=d=>`<path d="${d}"/>`
  const rect=(x,y,w,h)=>`<rect x="${x-w/2}" y="${y}" width="${w}" height="${h}"/>`
