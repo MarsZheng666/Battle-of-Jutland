@@ -16,6 +16,16 @@ const main=[
  [1920,1080,2,85140,'director','broke'],
  [1920,1080,2,69481,'bridge','ironduke']
 ]
+const vfx=[
+ [1920,1080,2,66601,'director','invincible'],
+ [1920,1080,3,66601,'follow','invincible'],
+ [1920,1080,3,59160,'director','queenmary'],
+ [1920,1080,2,69330,'follow','derfflinger'],
+ [1920,1080,3,86940,'director','blackprince'],
+ [1920,1080,2,84904,'follow','spitfire'],
+ [2560,1440,3,59160,'follow','queenmary'],
+ [3840,2160,3,66603,'follow','invincible']
+]
 const full=[
  [1920,1080,-1,56884.241,'director','lion',false],
  ...[0,1,2,3].map(q=>[1920,1080,q,56884.241,'follow','lion']),
@@ -38,7 +48,7 @@ try{
         dpr:devicePixelRatio,resources:performance.getEntriesByType('resource').reduce((a,v)=>a+v.transferSize,0)}
   })
   console.log(report.runtime.gpu,report.readyMs)
-  for(const [width,height,quality,t,mode,id,read=true]of (suite==='full'?full:main)){
+  for(const [width,height,quality,t,mode,id,read=true]of (suite==='full'?full:suite==='vfx'?vfx:main)){
      await page.setViewportSize({width,height})
      const item={width,height,quality,t,mode,id,read}
      const data=await page.evaluate(async({quality,t,mode,id,read,ms})=>{

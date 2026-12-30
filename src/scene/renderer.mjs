@@ -54,7 +54,7 @@ export class NorthSea{
    this.width=w;this.height=h
    const scale=[.76,.94,1,1.14][this.quality]*this.resolution
    const r=Math.min(window.devicePixelRatio||1,[1,1.25,1.55,2][this.quality])*scale
-   this.ratio=Math.max(.44,Math.min(r,(this.quality===3?4700:3392)/Math.max(w,h)))
+   this.ratio=Math.max(.44,Math.min(r,(this.quality===3?4096:3392)/Math.max(w,h),this.quality===3?Math.sqrt(8294400/(w*h)):Infinity))
    this.renderer.setPixelRatio(this.ratio)
    this.renderer.setSize(w,h,false)
    this.camera.aspect=w/h;this.camera.updateProjectionMatrix()
@@ -90,6 +90,7 @@ export class NorthSea{
    r.setClearColor(0x000000,0)
    r.setRenderTarget(this.planar);r.clear()
    r.render(this.fleet.scene,c)
+   if(this.effects?.plumes.n)r.render(this.effects.plumes.mesh,c)
    r.setRenderTarget(null)
    U.uMode.value=0
  }

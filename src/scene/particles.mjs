@@ -107,7 +107,7 @@ const fragment=baseGLSL+/*glsl*/`
    ${tone}
  }`
 export class Particles{
- constructor(U,max=7200){
+ constructor(U,max=7200,primary=true){
    const g=this.g=new T.InstancedBufferGeometry()
    const unit=new T.PlaneGeometry(2,2)
    g.setAttribute('position',unit.getAttribute('position'))
@@ -116,11 +116,12 @@ export class Particles{
      const a=new T.InstancedBufferAttribute(new Float32Array(max*4),4).setUsage(T.DynamicDrawUsage)
      g.setAttribute(name,a);return a
    })
-   this.objects=Array.from({length:max},()=>new Float32Array(13))
+   if(primary)this.objects=Array.from({length:max},()=>new Float32Array(13))
    this.count=0;this.active=[]
    this.mesh=new T.Mesh(g,new T.ShaderMaterial({uniforms:U,vertexShader:vertex,fragmentShader:fragment,
       transparent:true,depthTest:true,depthWrite:false}))
-   this.mesh.frustumCulled=false;this.mesh.renderOrder=9
+   this.mesh.frustumCulled=false;this.mesh.renderOrder=primary?9:7.8
+   if(primary)this.distant=new Particles(U,max,false)
  }
  begin(camera){
    this.count=0;this.active.length=0
@@ -138,14 +139,20 @@ export class Particles{
    q[8]=rot;q[9]=salt;q[10]=heat;q[11]=hue;q[12]=d
    this.active.push(q)
  }
- finish(){
+ finish(split=Infinity){
    this.active.sort((a,b)=>b[12]-a[12])
+   let far=0
+   while(far<this.count&&this.active[far][12]>split)far++
+   this.distant.upload(this.active,0,far)
+   this.upload(this.active,far,this.count-far)
+ }
+ upload(rows,start,count){
    const [a,b,c]=this.attrs
-   for(let i=0;i<this.count;i++){
-     const q=this.active[i]
+   for(let i=0;i<count;i++){
+     const q=rows[start+i]
      a.setXYZW(i,q[0],q[1],q[2],q[3]);b.setXYZW(i,q[4],q[5],q[6],q[7]);c.setXYZW(i,q[8],q[9],q[10],q[11])
    }
-   for(let t of this.attrs){t.clearUpdateRanges();t.addUpdateRange(0,this.count*4);t.needsUpdate=true}
-   this.g.instanceCount=this.count;this.mesh.visible=this.count>0
+   if(count)for(let t of this.attrs){t.clearUpdateRanges();t.addUpdateRange(0,count*4);t.needsUpdate=true}
+   this.g.instanceCount=count;this.mesh.visible=count>0
  }
 }

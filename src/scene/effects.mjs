@@ -2,6 +2,8 @@ import {airRaid}from '../../data/witnesses.mjs'
 import {height as flightHeight}from '../sim/witnesses.mjs'
 import {activeLantern}from '../models/illumination.mjs'
 import * as T from 'three'
+import {SprayField}from './spray.mjs'
+import {PlumeField}from './combustion.mjs'
 import {Particles}from './particles.mjs'
 import {Laying}from './laying.mjs'
 import {Hawsers}from './assistance.mjs'
@@ -43,11 +45,12 @@ function searchlight(U){
 }
 export class Effects{
  constructor(U){
-    this.scene=new T.Scene();this.p=new Particles(U)
+    this.scene=new T.Scene();this.p=new Particles(U);this.spray=new SprayField(U,this.scene)
+    this.plumes=new PlumeField(U,this.scene)
     this.wake=new WakeField(U)
     this.laying=new Laying(U);this.scene.add(this.laying.mesh)
     this.hawsers=new Hawsers()
-    this.scene.add(this.p.mesh,this.wake.mesh,this.hawsers.mesh)
+    this.scene.add(this.p.mesh,this.p.distant.mesh,this.wake.mesh,this.hawsers.mesh)
     this.lights=Array.from({length:8},()=>searchlight(U))
     for(let m of this.lights)this.scene.add(m)
     this.shells=new T.InstancedMesh(new T.SphereGeometry(1,7,4),new T.MeshBasicMaterial({color:0x222226}),300)
@@ -174,34 +177,11 @@ export class Effects{
        dummy.quaternion.setFromUnitVectors(axisZ,temp.set(a.vx,a.vy,a.vz).normalize())
        dummy.updateMatrix()
        this.shells.setMatrixAt(this.shells.count++,dummy.matrix)
-     }else if(!star.hit&&e>=0&&e<9)this.splash(star.x-base.x,star.z-base.z,e,k,v.id+star.id*2.19)
+     }else if(!star.hit&&e>=0&&e<9)this.splash(star.x-base.x,star.z-base.z,e,k,(v.from.serial+1)*109+v.time+star.id*2.19,star.azimuth)
    }
  }
- splash(x,z,e,k,id){
-    const {p,windX,windZ}=this
-    const d=Math.hypot(x-this.camera.x,z-this.camera.z)
-    if(d>13500)return
-    const m=.6+.4*k,life=clamp(e/(5.49*m))
-    const h=(13.6+32.9*k)*(.86+.28*seed(id))*Math.pow(Math.max(0,1-(life*1.47-.47)**2),1.446)*smooth(0,.5,e)
-    const v=(4.1+1.95*e)*m
-    if(life<1){
-      const n=d<2300?14:7
-      for(let i=0;i<n;i++){
-         const key=id+61.327*i,f=seed(key),off=(v*.78)*(1+life)
-         const a=roll(key+.44),height=h*(.32+.688*f),r=a*off*(1.56-f)
-         p.add(x+r+windX*e*.51,height*.5,z+off*roll(key+3.41)+windZ*e*.51,v*(1.127+.812*f),height*1.27,
-            .743*(1.-smooth(.42,1,life)),4,e,key%74,-a*(.1+.23*(1-f)))
-      }
-    }
-    for(let i=0;i<6;i++){
-       const t=id*3+i*43.23
-       p.add(x+roll(t)*v*.82+windX*e*.4,1.6+e*.71,z+roll(t+1.2)*v*.818+windZ*e*.4,
-          v*1.69,v*.72,.38*(1-smooth(2.1,8.38,e)),3,e,t%89,roll(t)*.77)
-    }
-    for(let i=0;i<24&&d<1600;i++){
-       const a=TAU*i/24,R=(.4+e*4.74)*m
-       p.add(x+Math.sin(a)*R,.21,z+Math.cos(a)*R,1.81+.34*R,1.72+.26*e,.632*(1-smooth(.226,6.8,e)),3,e,id+i,0)
-    }
+ splash(x,z,e,k,id,course){
+    this.spray.impact(x,z,e,k,id,course)
  }
  eruption(s,h,e,stage,phase){
    e-=stage.delay
@@ -212,6 +192,28 @@ export class Effects{
    const q=emission(s,h,stage,this.q),hd=Math.sin(q.bearing),cd=Math.cos(q.bearing)
    const x=q.x-base.x,z=q.z-base.z
    const y=s.plan.top-1
+   if(h.style==='break'){
+     if(e>=28)return
+     // S35: the ship broke in two. Spray at the hit and from water
+     // rushing into the fracture, no magazine column is attested.
+     if(e<8)this.splash(x,z,e,.39,s.serial)
+     for(let j=0;j<63;j++){
+        const id=s.serial+j*12.716,u=e-seed(id)*1.37
+        if(u<=0)continue
+        const r=(1-Math.exp(-u*1.2))*(.63+.57*seed(id+7))
+        const w=3.2+r*7+u*.9
+        const h=y+3+(8+6*seed(id+1))*r+u*1.27+roll(id+3)*u*.41
+        p.add(x+r*roll(id+5)*7+windX*u*.81,h,z+r*roll(id+8)*7+windZ*u*.81,w,w*1.32,
+           .61*(1-smooth(2,26,u)),6,u,id%161,roll(id+1)*2.89,.65*(1-smooth(0,1.1,u)))
+     }
+     for(let j=0;j<14;j++){
+        const u=e-.33-j*1.05
+        if(u<=0||u>7.74)continue
+        const d=roll(j*44+s.serial)*(2.51+j*2.16),v=roll(j*73+s.serial)*5.6
+        this.splash(x+d*hd+v*cd,z-d*cd+v*hd,u,.054,j*53+s.serial)
+     }
+     return
+   }
    if(h.style==='dud'){
      // D172. A cold strike with no shell detonation and no sustained flame.
      if(e>=2)return
@@ -233,8 +235,8 @@ export class Effects{
    const f=clamp(e/flashTime),flash=1-smooth(.065,.91,f)
    if(e<flashTime){
       this.flash(x,y+6+e*11,z,(major?6.93:2.16)*flash*k)
-      p.add(x,y+r*.2,z,r*4.16,r*3.26,flash*.681,5,e,s.serial+phase)
-      for(let i=0;i<(major?36:15);i++){
+      p.add(x,y+r*.2,z,r*4.16,r*3.26,flash*(major?.34:.681),5,e,s.serial+phase)
+      for(let i=0;i<(major?0:15);i++){
         const id=s.serial+i*43.17+phase
         const a=seed(id),u=seed(id+1.3)
         const w=r*clamp(.041+f*3.7),span=w*(.37+.696*u)
@@ -259,22 +261,7 @@ export class Effects{
        }
      }
    }
-   if(water||!major)return
-   // Several rolls rise into a large obscuring column. Short hot lobes at its foot
-   // subside, leaving a soot cloud which drifts from the wreck site.
-   const ttl=major?134:38
-   for(let i=0;i<120;i++){
-     const id=s.serial+i*33.173+phase*7.17
-     const age=e-seed(id)**2*4.82,b=seed(id+17.11),c=seed(id-7.41)
-     if(age<0)continue
-     const expand=clamp(1-Math.exp(-age*.364)),u=age/ttl
-     const span=(39+67*b+1.14*age)*expand*k
-     const h1=k*((10+204*c)*expand+Math.log(1+age)*8.44+age*.82)
-     const wx=(.17+.81*b)*k*(66+.76*age)*expand,wz=wx*.82
-     p.add(x+roll(id+1.1)*wx+windX*age*.778,y+h1,z+roll(id+2.1)*wz+windZ*age*.778,span*1.28,span*1.26,
-       .741*(1-smooth(.061,.99,u)),6,age,id%135,roll(id+5.8)*3.11+age*.024,
-       (1.-smooth(.0,6.15,age))*(1.-c)*.56,b*.37)
-   }
+   if(major)this.plumes.add(x,y,z,k,e,s.serial+phase,hd,cd)
  }
  burning(s,h,e){
    const {time,windX,windZ,base,p}=this
@@ -302,13 +289,15 @@ export class Effects{
    const opacity=(aft?1-smooth(4,15,e):1)*clamp(smooth(0,1,e)*(1-smooth(h.duration*.642,h.duration,e))*(1-smooth(.162,.57,q0.progress)))
    const small=h.style==='machinery'||h.style==='minor'
    if(!small&&opacity>.03){
+     const burn=major?(1-.54*smooth(2,18,e)):.82-.13*smooth(2,46,e)
      for(let i=0;i<(major?25:13);i++){
        const id=s.serial+.346+i*5.3,t=time*(.44+.36*seed(id))+seed(id+2),u=t-Math.floor(t)
-       const span=(8+14*seed(id+3.99))*k*(.87+.38*u),rise=(3+u*13)*k
+       const span=(6+13*seed(id+3.99))*k*(.81+.41*u)*burn
+       const rise=(2+u*16)*k*burn
        const x=current.x+roll(id-2.1)*9*k+windX*u,z=current.z+roll(id+5.1)*8*k+windZ*u
-       p.add(x,current.y+rise,z,span,span*(1.46+u*.46),opacity*(1-smooth(.26,.99,u)),2,2*u,id,roll(id*2)*.59,1.017-.78*u)
+       p.add(x,current.y+rise,z,span,span*(1.47+u*.57),opacity*(1-smooth(.19,.96,u)),2,2*u,id,roll(id*2)*.53,.53+.31*burn-.81*u)
      }
-     this.flash(current.x,current.y+3,current.z,.521*k*opacity*(.8+.13*Math.sin(time*13.92)))
+     this.flash(current.x,current.y+3,current.z,.44*k*opacity*burn*(.8+.13*Math.sin(time*13.92)))
    }
    let dt=major?.313:.493
    for(let m=Math.floor(time/dt);m*dt>time-47;m--){
@@ -431,7 +420,7 @@ export class Effects{
    for(let m of this.lights)m.visible=false
    this.brightness=[0,0,0,0]
    for(let u of this.shocks)u.w=0
-   this.p.begin(sea.camera)
+   this.p.begin(sea.camera);this.spray.begin(this);this.plumes.begin(sea.camera)
    this.wake.update(sim,sea)
    this.hawsers.update(sim,sea)
    this.laying.update(sim,sea,this.p)
@@ -459,6 +448,6 @@ export class Effects{
      }
    }
    this.shells.instanceMatrix.needsUpdate=true
-   this.p.finish()
+   this.plumes.finish();this.spray.finish();this.p.finish(this.plumes.split)
  }
 }

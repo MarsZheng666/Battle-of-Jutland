@@ -74,10 +74,12 @@ export function damageState(s,t,q={}){
     switch(loss.style){
     case 'break':
        // S35. Hull fracture at impact, no attributed magazine event.
-       q.fracture=loss.at;q.gap=4.6*smooth(0,.78,u)
-       q.split=.892*smooth(.004,.75,u)
-       q.list=-.234*v
-       q.sink+=H*(.08*v+1.16*smooth(.26,1,u))
+       q.fracture=loss.at;q.gap=3.1*smooth(.018,.64,u)
+       q.split=.614*smooth(.012,.789,u)
+       q.list=-.424*v;q.trim=.048*smooth(.226,.854,u)
+       // Heave below the undisturbed waterplane as both halves lose
+       // buoyancy near the opening. Keep the outboard ends supported.
+       q.sink+=H*(.407*Math.sin(q.split)+.024*smooth(.0,.41,u)+.34*smooth(.44,1,u))
        break
     case 'split':{
        q.fracture=0
