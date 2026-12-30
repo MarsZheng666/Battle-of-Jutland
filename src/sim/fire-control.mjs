@@ -12,8 +12,11 @@ const rise=1.14
 export function initialiseControl(s){
  s.mounts=s.plan.tors.map((gun,index)=>{
     const part=emplacement(s.plan,gun)
-    const fail=s.damage.find(d=>d.disabled.includes(part.name)||d.kind==='abandon'||d.kind==='lost')
-    return setupMount(s.plan,part,fail?.time??Infinity,index)
+    const damage=s.damage.filter(d=>d.disabled.includes(part.name)||d.kind==='abandon'||d.kind==='lost')
+    const fail=damage.find(d=>!d.recover)
+    const g=setupMount(s.plan,part,fail?.time??Infinity,index)
+    g.repairs=damage.filter(d=>d.recover)
+    return g
  })
  s.mountByName=Object.fromEntries(s.mounts.map(g=>[g.part.name,g]))
 }
@@ -64,7 +67,9 @@ function neutral(gun,time){
 function canMove(s,gun,key){
  const prev=gun.shots.at(-1)
  if(!prev)return true
- return key.time-prev.time>=Math.max(3.8,s.gun.cycle*.38,required(s.gun,prev,key,gun)+.24)
+ let work=key.time-prev.time
+ for(const d of gun.repairs)if(d.time>prev.time&&key.time>=d.recover)work-=d.recover-d.time
+ return work>=Math.max(3.8,s.gun.cycle*.38,required(s.gun,prev,key,gun)+.24)
 }
 export function buildPaths(s){
  for(const gun of s.mounts){
@@ -74,7 +79,14 @@ export function buildPaths(s){
     for(const shot of gun.shots){
        const dt=Math.max(15,required(s.gun,n,shot,gun)+6)
        if(!before)axis.push(neutral(gun,shot.time-dt))
-       else{
+       else if(gun.repairs.some(d=>d.time>before.time&&d.recover<=shot.time)){
+          // A temporary stoppage keeps the last firing solution until the
+          // crew releases the mount. No return through neutral during repair.
+          const d=gun.repairs.findLast(d=>d.time>before.time&&d.recover<=shot.time)
+          axis.push({...before,time:d.recover})
+          const travel=required(s.gun,before,shot,gun)+2
+          if(shot.time-travel>d.recover+8)axis.push({...before,time:shot.time-travel})
+       }else{
           const reset=Math.max(15,required(s.gun,before,n,gun)+6)
           if(before.time+reset+48<shot.time-dt){
              axis.push({...before,time:before.time+6},neutral(gun,before.time+reset+6),neutral(gun,shot.time-dt))
@@ -115,7 +127,7 @@ function prepare(s,t){
 // the rotating trunnion, separation of paired tubes and the ship's attitude.
 export function align(s,gun,star,window){
  const g=gun.part,t=star.start
- if(t>=gun.halt||t>=window.end+.01)return null
+ if(t>=gun.halt||t>=window.end+.01||gun.repairs.some(d=>t>=d.time&&t<d.recover))return null
  const q=prepare(s,t)
  const side=star.side*g.separation
  let yaw=arc(bearing(q,star)-q.bearing),tilt=.02,dt,pitch,azimuth,d

@@ -9,7 +9,7 @@ export const WOOD=1,GLASS=2,FLAG=3,IRON=4,NET=5,WATER=6
 export const col={
  shadow:0x212a30,black:0x121b22,dark:0x354047,bolt:0x7b8586,plate:0x546168,
  ring:0x454d52,edge:0x909797,white:0xc9c6b8,brass:0x947247,deck:0x887765,
- canvas:0xb8b3a6,copper:0x533330, boot:0x262e32,slate:0x3b494e,gun:0x535c5f,
+ canvas:0x989788,copper:0x533330, boot:0x262e32,slate:0x3b494e,gun:0x535c5f,
  hull:0x63737a,upper:0x859096,boat:0x837868,glass:0x182a33, cable:0x283033
 }
 const shades=new Map()

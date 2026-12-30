@@ -41,6 +41,15 @@ export function lightStations(p){
        angled(ahead?f[0]+2.91:p.bridge-2.67,ahead?f[3]-8.69:v+5.791,2.97,ahead?3.56:5.43,.91,ahead?f[0]:p.bridge-1.27)
        angled(a-.98,aft+7.36,3.15,3.24,1.81,a)
      }
+   }else if(['Lion','QueenMary','Tiger'].includes(p.key)){
+     const tiger=p.key==='Tiger'
+     post((tiger?28.9:30.43)-1.39,v+5.982,s*6.56,s*1.04,.761,null,false)
+     if(tiger){
+        post(a,v+9.13,s*2.22,1.37*s,1,[a,.05*s])
+        post(e[0]+3.69,v+6.94,3.744*s,1.959*s,.926,[e[0]+1.189,2.2*s])
+     }else for(const d of [-1,1]){
+        post(e[0]+d*3.76,v+(p.key==='QueenMary'?4.74:5.14),s*3.699,s*(d===1?1.21:1.96),.937,[e[0]+d*2.675,2*s])
+     }
    }else{
      // Navigation wings. Bridge-mounted stations on smaller craft are
      // incorporated into the same platform as the chart house.
@@ -52,10 +61,6 @@ export function lightStations(p){
        post(e[0]-3.23,e[3]-7.53,s*3.69,s*1.98,1,[e[0]-.86,s*1.29])
        post(e[0]+2.85,e[3]-7.53,s*3.88,s*1.16,1,[e[0]+.87,s*1.39])
        post(a-1.61,aft+6.23,3.71*s,s*2.31,.923,[a,1.41*s])
-     }else if(['Lion','QueenMary'].includes(p.key)){
-       for(const d of [-1,1]){
-         post(e[0]+4.28*d,v+5.67,s*3.66,s*(d===1?1.21:1.96),.937,[e[0]+d*3.47,2*s])
-       }
      }else if(p.key==='IronDuke'){
        post(e[0]+4.19,e[3]-6.85,s*2.81,s*1.67,1,[e[0]+2.13,s])
        post(a-2.27,aft+6.8,s*4.1,s*2.38,.914,[a,s])

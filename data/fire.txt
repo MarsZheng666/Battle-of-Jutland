@@ -1,4 +1,4 @@
-# 发射时段 GMT 起|止|发射舰|目标|记载距离 km（空为未采用）|证据|校勘。时段内的弹着、复射、方位跟踪及细分秒均为重建。
+# 发射时段 GMT 起|止|发射舰|目标|记载距离 km（空为未采用）|证据|校勘。时段内的弹着、复射、方位跟踪及细分秒均为重建。| 选定轮数（缺史料时仅按所注疏密演示）
 14:28|14:31|galatea|b109||C D G2|德方鱼雷艇，目标序号为推演
 14:29|14:32|phaeton|b110||C G2|随领舰还击
 14:34|14:40|elbing|galatea||C G2|击中英方轻巡洋舰
@@ -12,8 +12,8 @@
 15:49|16:02|princessroyal|lutzow||C D G5|早期火力分配混乱
 15:49|16:26|queenmary|seydlitz||C D G6|对射
 15:49|16:02|indefatigable|vondertann||C D A G5|队尾交战
-15:50|16:05|tiger|moltke||C D G5|对射
 15:50|16:01|newzealand|moltke||C D G5|开头合击
+15:51|16:05|tiger|moltke|16.92|C D155 G5 JCT|目标为左起第四舰，自报 18,500 码。按对阵顺序推定为毛奇号，停火时刻推演
 15:56|15:59|barham|frankfurt|17.37|D193 C G5|德国轻巡洋舰，具体目标不确定
 16:03|16:17|princessroyal|derfflinger||C D G6|调整目标
 16:06|16:13|barham|vondertann|17.37|D193 D199 C G6|分队报告约 19,000 码。舰长战报记作 16 时 11 分，目标舰名未确证
@@ -26,15 +26,17 @@
 16:17|16:20|nicator|v29||C D G6|轻舰混战，个舰对应推演
 16:18|16:26|derfflinger|queenmary||C M G6|转火与致命弹归属存在不同判断
 16:21|16:38|vondertann|barham||C D193 D199 G6|战巡还击，命中来源可能是队尾战巡，单舰指认存疑
+16:27|16:39|tiger|derfflinger||C H5 G7 D155|舰长记在玛丽女王号覆没后转火。自记 16 时 25 分，按统一时间顺延约两分钟
 16:29|16:40|lion|lutzow|12|C S G7|约数，舍尔记 16 时 20 分两军战巡约 12 千米
-16:32|16:43|tiger|moltke||C H5 G7|转向前
 16:32|16:39|seydlitz|nestor||D241 C G7|战巡遭近距离鱼雷威胁，开火舰归属推演
 16:37|16:46|southampton|stettin||C D H5|侦察警戒线
 16:48|16:54|konig|lion||C D G8|德方战列舰远程追击
+16:50|16:52|tiger|derfflinger|16.46|D156 G8|自报 18,000 码，只射两轮|2
 16:52|17:09|grosserkurfurst|barham||C G8 G9|向后续重舰射击，单舰对应推演
 16:53|17:25|derfflinger|barham||C D199 D200 BAR|战巡追击分队旗舰，命中归属推演
 16:55|17:36|konig|malaya||C D G9|追击英国后卫
 16:56|17:12|lutzow|lion||C S G9|追逐向北的战巡
+16:58|17:10|tiger|derfflinger||D156 C G9|重新捕捉到敌舰。按舰上报告辨认为德弗林格号
 16:59|17:29|valiant|seydlitz||D193 C G9|与巴勒姆号对战巡齐射，具体目标为推演
 17:00|17:15|malaya|grosserkurfurst|15.54|D218 C G9|17,000 码为舰上估计，只辨认为国王级
 17:01|17:06|kaiser|nomad||C S G8|瘫痪英驱逐舰，发射舰为推演
@@ -50,6 +52,7 @@
 17:38|17:53|frankfurt|chester||C D189 G10|追击切斯特号
 17:38|17:52|chester|frankfurt||C D G10|边退边战
 17:40|17:51|pillau|chester||C G10|第二侦察集群炮战
+17:44|17:56|tiger|seydlitz||D156 C G10|自报向左起第三舰开火，无法观测弹着后停止
 17:53|17:58|invincible|wiesbaden||C H9 G11|德国轻巡洋舰随后失速
 17:54|17:59|inflexible|pillau||C G11|胡德的战列巡洋舰加入
 18:02|18:08|regensburg|shark||C D G11|轻舰近战，个舰对应推演
@@ -59,6 +62,7 @@
 18:17|18:20|lutzow|defence||C D G12|多舰集中射击
 18:18|18:20|derfflinger|defence||C S G13|命中归属不作确定
 18:18|18:24|konig|warrior||C H10|重炮近距离接触
+18:19|18:29|tiger|moltke||D156 G13|只知向对面战列巡洋舰射了几轮。目标和四轮射击为推演|4
 18:19|18:26|markgraf|warspite||C D G13|处于操舵故障的英舰
 18:20|18:30|invincible|lutzow||C D V G14|德舰水下破口
 18:21|18:31|indomitable|derfflinger||C H10 G14|胡德分队压制
@@ -81,6 +85,7 @@
 19:13|19:18|ironduke|konig||C J G23|再次向德方先导射击
 19:15|19:22|benbow|s35||C DD G24|转火鱼雷艇，具体命中舰不详
 19:18|19:28|calliope|v48||C H12 G25|轻舰拦截，个舰对应推演
+19:19|19:23|tiger|moltke||D156 G24|向对面军舰开火，舰名按队列推演
 19:35|19:42|faulknor|v48|4.57|D332 C|第 12 驱逐舰区舰队报告，右舷约 5,000 码
 19:38|19:50|obedient|v48||D339 C|第一分队接敌，最后时刻重建
 19:40|19:45|southampton|v48||C D332|轻巡向瘫痪的德国鱼雷艇射击，时刻约数
@@ -89,7 +94,7 @@
 19:44|19:50|marvel|v48||C D332 D339|第一分队接敌
 19:45|19:50|onslaught|v48||C D332 D339|第一分队接敌
 20:19|20:32|lion|derfflinger||C G30 H14|最后的暮光交战
-20:20|20:33|tiger|seydlitz||C G30|暮色中火力零散
+20:21|20:29|tiger|seydlitz||C G30 D157|舰长疑为三烟囱战列舰，所指有疑，按当前相对位置推演为塞德利茨号
 20:21|20:31|derfflinger|lion||C G30|掩护撤退
 20:23|20:29|inflexible|schleswigholstein||C S G30|德国老式战列舰遭射击，发射舰不详
 22:01|22:07|castor|hamburg||C G33|最初夜间接触，误认频繁

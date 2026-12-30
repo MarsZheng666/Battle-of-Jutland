@@ -1,0 +1,81 @@
+﻿日期,GMT,舰艇,事件,说明,停用炮塔,推演恢复GMT,证据,视觉效果推演,视觉持续秒_推演
+1916.05.31,14:36:00,galatea,hit,中弹，主要能力仍在,,,C G2,minor,45
+1916.05.31,15:52:00,tiger,hit,舰艏甲板中弹,,,D155 JCT C,minor,43
+1916.05.31,15:55:00,seydlitz,hit,在炮战中受创,,,C G5,minor,195
+1916.05.31,15:55:00,tiger,turret,Q 炮塔顶部中弹，射击一度中断,Q,16:15:00,D155 JCT US25,flash,75
+1916.05.31,15:55:00,tiger,turret,X 炮塔也被击中，暂时无法开火,X,16:15:00,D155 JCT US25,minor,85
+1916.05.31,15:56:00,tiger,hit,左舷第六门六英寸炮下方中弹,,,D155 C,minor,56
+1916.05.31,15:58:00,princessroyal,hit,遭德舰主炮命中,,,C G5,minor,150
+1916.05.31,16:00:00,lion,turret,Q 炮塔中弹，炮塔停用,Q,,C D G5,flash,360
+1916.05.31,16:02:00,indefatigable,lost,舰艉爆炸，继而舰艏爆炸沉没,,,A N C H5,double,156
+1916.05.31,16:02:16,indefatigable,hit,前甲板和前炮塔再遭打击，秒数推演,A,,A N,forehit,12
+1916.05.31,16:18:00,v27,disable,遭炮击失去动力，准备弃艇,,,C H5 G6,fire,740
+1916.05.31,16:22:00,nomad,disable,机舱受损，滞留战区,,,C H5 G6,machinery,2300
+1916.05.31,16:23:00,barham,hit,重弹在主甲板阅览室爆炸,,,D193 D199 BAR,minor,115
+1916.05.31,16:26:00,queenmary,lost,舰体前部剧烈爆炸，迅速沉没,,,C D A M,forward,62
+1916.05.31,16:26:32,v29,lost,鱼雷命中后沉没，命中分秒据发射记录推算,,,C DD H5 G6,torpedo,285
+1916.05.31,16:28:00,lion,fire,中部炮位药包燃烧，弹药库隔离,Q,,C D,flash,215
+1916.05.31,16:32:00,v27,lost,重创弃艇，己方处置,,,C H5 G7,scuttle,195
+1916.05.31,16:38:00,nestor,disable,锅炉区域受创后停航,,,C D241 G7,machinery,2520
+1916.05.31,16:57:00,seydlitz,flood,右舷舰艏中雷，持续进水,,,C S DD G8,torpedo,150
+1916.05.31,16:58:00,barham,hit,B 炮塔附近中弹，备用无线电室和医疗物资库被毁,,,C D200 BAR G8,flash,118
+1916.05.31,17:05:00,nomad,lost,失速后遭公海舰队炮击沉没,,,C D G8,gunfire,155
+1916.05.31,17:19:00,warspite,hit,北返途中遭重炮打击，时刻推演,,,C D193 G9,minor,195
+1916.05.31,17:20:00,malaya,flood,舰艏右舷水线附近中弹，舷侧进水,,,D218 C G9,waterline,140
+1916.05.31,17:25:00,malaya,hit,弹片切断汽笛蒸汽管，妨碍观测通信,,,D218,steam,81
+1916.05.31,17:25:00,nestor,lost,失去机动后被德国炮火击沉,,,C D G9,gunfire,125
+1916.05.31,17:27:00,malaya,hit,X 炮塔顶遭命中,,,D218,minor,86
+1916.05.31,17:30:00,malaya,fire,右舷 6 英寸炮廓接连中弹起火，副炮人员伤亡,,,D218 C G9,fire,310
+1916.05.31,17:35:00,malaya,hit,右舷再次被击中,,,D218,minor,82
+1916.05.31,17:40:00,chester,hit,露天炮位遭德方轻巡洋舰打击,,,C D189 G10,flash,355
+1916.05.31,17:56:00,wiesbaden,disable,动力丧失，此后漂流,,,C H9 G11,machinery,3650
+1916.05.31,18:04:00,shark,disable,锅炉和操舵受创，逐渐失速,,,C D,fire,2800
+1916.05.31,18:19:00,warrior,disable,中弹后轮机舱进水，双轴仍在旋转，逐渐失速,,,C D A2 G12,machinery,2400
+1916.05.31,18:19:00,warspite,steer,操舵故障，转圈并承受集中射击,,,C D203 G12,helm,540
+1916.05.31,18:20:00,defence,lost,近距离重炮命中后爆炸沉没,,,C D GB G13,chain,54
+1916.05.31,18:22:00,warspite,hit,回转中受到集中射击，受创加重,,,D203 C G12,fire,475
+1916.05.31,18:25:00,onslow,disable,轮机舱受损，后由保卫者号拖带,,,C D237,machinery,1240
+1916.05.31,18:26:00,lutzow,flood,舰艏水线下破损，大量进水,,,C S LZ,waterline,165
+1916.05.31,18:29:00,warspite,repair,操舵逐步恢复，降速脱离,,,C D,minor,240
+1916.05.31,18:30:00,invincible,lost,中部爆炸断裂，两端在浅水中露出,,,C V W GB,split,84
+1916.05.31,18:31:00,konig,hit,遭英方战列线集中射击,,,C D G15,fire,380
+1916.05.31,18:54:00,marlborough,flood,中雷进水，继续射击，入夜后降速,,,C D G19,torpedo,210
+1916.05.31,19:02:00,shark,lost,重创后中雷沉没,,,C D,torpedo,145
+1916.05.31,19:13:00,derfflinger,turret,后部炮塔起火失效,X,,C F S,flash,680
+1916.05.31,19:15:00,derfflinger,turret,另一座后炮塔也被打坏,Y,,C F S,flash,650
+1916.05.31,19:20:00,s35,lost,鱼雷攻击时被大口径炮火击沉,,,C DD G25,gunfire,64
+1916.05.31,19:22:00,v48,disable,中弹后瘫痪,,,C D G25,fire,2600
+1916.05.31,19:38:00,lutzow,turret,多处中弹，前后炮位陆续无法射击,A Y,,C LZ,fire,525
+1916.05.31,19:50:00,v48,lost,英国第 12 区舰队第一分队近前炮击，最后分钟推演,,,C D332 D339 H14,gunfire,104
+1916.05.31,20:25:00,schleswigholstein,hit,撤退掩护时遭重弹命中,,,C S G30,minor,210
+1916.05.31,22:04:00,castor,hit,夜间遭近距离打击,,,C DD G33,flash,216
+1916.05.31,22:21:00,southampton,fire,舰桥、甲板与上层建筑受损,,,C D176 G34,fire,424
+1916.05.31,22:22:00,dublin,hit,舰桥附近中弹，航海军官阵亡，时刻据分队战报约校,,,D176 D181 C,flash,148
+1916.05.31,22:23:00,frauenlob,lost,近战中雷后倾覆,,,C GB G34 D178,capsize,896
+1916.05.31,23:31:00,tipperary,disable,集中炮击后燃烧，停航,,,C DD H15,fire,7620
+1916.05.31,23:32:00,rostock,disable,左舷中雷，失去动力,,,DD C S G35,torpedo,180
+1916.05.31,23:33:00,elbing,collision,波森号撞入右后舷，机舱进水，失去动力,,,C DD S H15,waterline,840
+1916.05.31,23:33:00,posen,collision,规避中舰艏撞上埃尔宾号,,,C S DD,contact,22
+1916.05.31,23:37:00,spitfire,collision,与拿骚号左舷擦撞，舰艏开裂，炮口气浪摧毁舰桥及首座烟囱,,,C DD,blast,360
+1916.05.31,23:37:00,nassau,collision,左舷舰艏撞上喷火号，损失外板,,,C DD,contact,98
+1916.05.31,23:40:00,broke,collision,中弹后舵机失灵，撞上雀鹰号，脱开后仅能航行十节,,,C DD,fire,390
+1916.05.31,23:40:00,sparrowhawk,collision,遭布罗克号撞击，舰桥前方受创,,,C DD,contact,1800
+1916.05.31,23:41:00,sparrowhawk,collision,竞逐号削去约五英尺舰艉，舵被卡住,,,C DD,cut,144
+1916.05.31,23:41:00,contest,collision,撞伤雀鹰号舰艉,,,C DD,contact,30
+1916.05.31,23:59:00,fortune,lost,近战中遭德舰集中炮击,,,C DD,gunfire,122
+1916.06.01,00:09:00,blackprince,lost,遭近距离炮击，爆炸沉没,,,C S GB G35,chain,78
+1916.06.01,00:25:00,ardent,lost,遭德舰炮火摧毁,,,C DD H15,gunfire,135
+1916.06.01,01:45:00,lutzow,abandon,舰艏深陷，弃舰撤员,,,LZ GB S,waterline,1200
+1916.06.01,02:00:00,tipperary,lost,燃烧数小时后沉没,,,C DD G35,flood,172
+1916.06.01,02:05:00,lutzow,lost,撤员后由 G38 发射鱼雷自沉,,,LZ S GB,scuttle,205
+1916.06.01,02:10:00,pommern,lost,鱼雷引爆弹药，舰体断裂,,,DD C A GB,magazine,58
+1916.06.01,02:15:00,v4,lost,舰艏爆炸后弃艇，原因有争议,,,A C,bow,270
+1916.06.01,02:37:00,turbulent,lost,黎明前与德舰接触后失踪,,,C DD H15,gunfire,80
+1916.06.01,03:40:00,elbing,lost,重创后被本舰人员凿沉,,,C G36,scuttle,222
+1916.06.01,04:00:00,wiesbaden,lost,长时间漂流后沉没,,,C D H18,flood,365
+1916.06.01,04:25:00,rostock,lost,无法拖回，己方弃毁,,,C GB G36,scuttle,222
+1916.06.01,05:20:00,ostfriesland,flood,返航途中触雷，带伤返港,,,C S G36,torpedo,120
+1916.06.01,06:05:00,sparrowhawk,structure,碰撞受创的前段从断口脱落,,,D A2,foregone,128
+1916.06.01,07:45:00,warrior,abandon,失去浮力，恩加丁号靠帮撤人,,,A2 D C,rescue,1800
+1916.06.01,08:15:00,warrior,lost,人员撤离后弃舰漂流，沉没时刻不详,,,A2 C D,adrift,17280
+1916.06.01,09:10:00,sparrowhawk,lost,拖缆断裂，神射手号救人后将其击沉,,,A2 D321 H18,gunfire,208

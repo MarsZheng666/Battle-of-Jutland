@@ -42,10 +42,11 @@ export function profile(p){
  details+=rect(0,r-1,L*.43,m*4)+rect(b,t-1,13.75*m,m*11.5)+rect(b,t+7*m,18.2*m,m*3.55)+rect(b-1,t+9*m,9*m,m*3.6)
  for(const [x,a,c,v]of p.stacksPlan)details+=rect(x,r,a,v-r)+rect(x,v-m,a*1.12,1.24*m)
  for(const [x,y,n,k,d]of p.masts){
+   if(!n)continue
    details+=wire(x,r,x,y,1*m)+wire(x-10*m,y-8*m,x+10*m,y-8*m,.76*m)+rect(x,k,5.2*m,m*2.64)+wire(x,y,Math.sign(x)*h*.972,t,.36)
    if(n>1)details+=wire(x,k,x-(d||1)*9*m,t,1.35*m)
  }
- if(p.masts[1])details+=wire(p.masts[0][0],p.masts[0][1]-4*m,p.masts[1][0],p.masts[1][1]-3*m)
+ if(p.masts[1]?.[2])details+=wire(p.masts[0][0],p.masts[0][1]-4*m,p.masts[1][0],p.masts[1][1]-3*m)
  for(const {x,lvl,aft}of p.tors){
     const y=(x>=p.step?t:r)+lvl*4*m
     details+=rect(x,r-1,8.45*m,y-r+4.9*m)+rect(x,y+2*m,11.1*m,2.33*m)+wire(x,y+3.66*m,x+(aft?-1:1)*16.5*m,y+4.77*m,1.68*m)

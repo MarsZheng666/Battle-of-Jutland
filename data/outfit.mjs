@@ -224,14 +224,26 @@ export const sourceKeys={
   "NPA6505"
  ],
  "QueenMary": [
-  "RQM"
+  "RQM",
+  "QAS",
+  "LUS"
  ],
  "Tiger": [
-  "NPC3383"
+  "NPC3383",
+  "RGT",
+  "D155",
+  "JCT",
+  "US25"
  ],
  "Lion": [
   "PRC",
-  "PRA"
+  "PRA",
+  "NPB5846",
+  "NPB5847",
+  "LNET",
+  "PNET",
+  "LUS",
+  "LAS"
  ],
  "Karlsruhe": [
   "RKS",

@@ -886,5 +886,77 @@
     "德国战列巡洋舰剖面与站位图",
     "https://ncisahistory.org/wp-content/uploads/2019/11/No.-15-German-Navy-Battleships-and-Battle-Cruisers-June-1917.pdf#page=48",
     "第 48 至 51 个扫描页。部分折页缺右半。英尺刻度校正舰艉至后烟囱的纵距。德弗林格号的后期三脚桅不作本役依据。"
+  ],
+  "NPB5846": [
+    "英国皇家格林尼治博物馆",
+    "狮号下甲板图",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-59803",
+    "对照弹药通道、炮座和锅炉舱间距，甲板平面与船体总长之间存在换算误差。"
+  ],
+  "NPB5847": [
+    "英国皇家格林尼治博物馆",
+    "狮号舱底布置图",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-59804",
+    "配合 NPB5846 推算弹药舱中心纵距。不能从这张下层图确定上层建筑细节。"
+  ],
+  "LNET": [
+    "英国皇家格林尼治博物馆",
+    "狮号 · 日德兰海战习作",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-116756",
+    "馆方依据舷侧防雷网在战后修理时拆除、桅楼尚未扩大判断该画的时期。本役保留网架。"
+  ],
+  "PNET": [
+    "英国皇家格林尼治博物馆",
+    "日德兰海战后的长公主号",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-116801",
+    "防雷网在六月至七月修理时拆除。与狮号资料及战前照片相互印证。"
+  ],
+  "RGT": [
+    "英国皇家格林尼治博物馆",
+    "虎号 · 日德兰海战习作",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-125942",
+    "战后不久，已拆旗杆及艉部走道，桅楼尚未扩大。可用作三烟囱和舰艉轮廓的旁证。"
+  ],
+  "LUS": [
+    "美国海军学会 · 1912 年 6 月",
+    "英舰前部炮廓及舰桥改造",
+    "https://www.usni.org/magazines/proceedings/1912/june/professional-notes",
+    "当年的专业简报记述狮级将 4 英寸副炮置于有掩护的炮廓，由此改变舰桥与司令塔布置。"
+  ],
+  "LAS": [
+    "Alexpl · 现代绘制",
+    "狮号 1916 年轮廓推演",
+    "https://commons.wikimedia.org/wiki/File:Lion1916.png",
+    "用于比较前后炮廓形状、吊杆与舷侧网具。按舱底图修正炮位。并非原始建造图。"
+  ],
+  "QAS": [
+    "Alexpl · 现代绘制",
+    "玛丽女王号 1916 年轮廓推演",
+    "https://commons.wikimedia.org/wiki/File:QueenMary1916.png",
+    "前半部多处艇位及与狮号的差别。艇的搭载、网具与四英寸炮口方向为推演。"
+  ],
+  "US25": [
+    "美国海军学会 · 1925 年 4 月",
+    "日德兰与炮塔装甲的设计",
+    "https://www.usni.org/magazines/proceedings/1925/april/lessons-jutland-affecting-design-turret-armor",
+    "虎号 X 炮塔一度失效，Q 炮塔顶部被击中。文章开火计时与舰长报告略有差别，展览依后者定时。"
+  ],
+  "JCT": [
+    "日德兰百年项目",
+    "虎号舰史与作战记录",
+    "https://www.jutland1916.com/ship/tiger/",
+    "记载与毛奇号交战时两座炮塔暂时失效。未给出逐座恢复时刻。"
+  ],
+  "D156": [
+    "英国海军部 · 1920 · 第 156 页",
+    "虎号舰长报告 · 由北返到大舰队会战",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=204",
+    "16 时 50 分仅射两轮，16 时 58 分再射，17 时 10 分敌影消失，17 时 44 分至 56 分自报再战。后列射击与未见敌时段。"
+  ],
+  "D157": [
+    "英国海军部 · 1920 · 第 157 页",
+    "虎号舰长报告 · 最后几轮交锋",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=205",
+    "20 时 21 分报告见到可能是三烟囱的战列舰并交火，20 时 29 分敌舰转向。目标舰名未确定。"
   ]
 }

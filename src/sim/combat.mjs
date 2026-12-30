@@ -27,14 +27,15 @@ function cluster(v){
  if(dist>from.gun.range+from.plan.h||(!h&&t+dt>to.lossAt))return null
  for(const [j,gun]of from.mounts.entries()){
     const delta=seed(id*113+j*7.3)
-    const hit=!!h&&!stars.length
+    const damage=v.hits?.[stars.length]||(!stars.length?h:null),hit=!!damage
     const start=t+j*.086
     let u=(seed(id*7.315+j*3.5)-.5)*(ao*1.73+Math.min(175,dist*.013))
     let w=(delta-.5)*(.017*dist+59)
+    const part=hit&&damage.kind==='turret'&&damage.disabled.length===1?to.mountByName[damage.disabled[0]]?.part:null
     if(hit){
-      u=ao*h.at;w=(h.style==='waterline'?.94:.21)*ac*-Math.sign(side)
+      u=part?part.x:ao*damage.at;w=part?part.z-ac*.104*Math.sign(side):(damage.style==='waterline'?.94:.21)*ac*-Math.sign(side)
     }else if(Math.abs(w)<ac+8&&Math.abs(u)<ao+17)w=Math.sign(w||1)*(ac+10+19*seed(id*1.7+j))
-    const y=hit?h.style==='waterline'?0:to.plan.side:0
+    const y=part?part.rim+.827*part.h:hit?damage.style==='waterline'?0:to.plan.side:0
     const proposal={x:b.x+u*longAxisX-w*longAxisZ,z:b.z+u*longAxisZ+w*longAxisX,y,time:hit?h.time:t+dt,start,hit,id:j,
       side:gun.part.barrels===1?0:(v.ordinal+j)%2?1:-1}
     const star=align(from,gun,proposal,window)
@@ -53,7 +54,10 @@ function firingTimes(f,special,from){
  const initial=opening&&f.from==='lion'?4:opening&&f.from==='lutzow'?.65:seed(from.serial+f.start)*5.7
  const first=f.start+initial
  const times=[...special].sort((a,b)=>a.time-b.time)
- if(von){
+ if(f.count&&!times.length){
+   const period=Math.min(Math.max(cycle,(f.end-first)/(f.count+.058)),cycle*3.62)
+   for(let i=0;i<f.count;i++)times.push({time:first+i*period})
+ }else if(von){
     const n=13-times.length
     const last=times[0]?.time||f.end
     for(let i=0;i<n;i++){
@@ -96,7 +100,11 @@ export class Combat{
        }[d.ship]
        const best=options.find(({f})=>f.from===prefer)||options[0]
        if(!bound.has(best.f))bound.set(best.f,[])
-       bound.get(best.f).push({time:best.start,hit:d})
+       const other=bound.get(best.f).find(v=>v.hit.time===d.time)
+       // Same reported minute can contain two strikes on one ship. Their
+       // assignment to one volley is an explicit reconstruction in the notes.
+       if(other)other.hits.push(d)
+       else bound.get(best.f).push({time:best.start,hit:d,hits:[d]})
      }
    }
    const pending=[]

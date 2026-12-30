@@ -28,6 +28,8 @@ const {salvos,torpedoes}=sim.combat
 writeCSV('torpedoes',['性质','发射日期','发射GMT','发射舰','目标示意','直航速度_节','方位_真北顺时针','发射距离_m','实际运行_m','最大航程_m','终止GMT','结果','命中舷侧','依据','说明'],
  torpedoes.toSorted((a,b)=>a.start-b.start).map(v=>['合理推演',dateString(v.start),gmt(v.start),v.from,v.to,v.speed,compass(v.heading),Math.round(v.launchRange),v.length.toFixed(0),v.range,gmt(v.finish),v.result==='hit'?'中':'未中',v.sign>0?'右':v.sign<0?'左':'',v.refs.join(' '),v.note]))
 writeCSV('fire',['性质','日期','发射GMT','发射舰','目标示意','主炮口径_mm','首发飞行_s','可见弹道数','战损演示关联','战史依据','时段说明','火炮资料'],
- salvos.map(f=>['合理推演',dateString(f.time),gmt(f.time),f.from.id,f.to.id,f.calibre,(f.stars[0].time-f.time).toFixed(2),f.stars.length,f.hit?.desc||'',f.window.refs.join(' '),f.window.note,f.from.gun.source??'经验插值']))
+ salvos.map(f=>['合理推演',dateString(f.time),gmt(f.time),f.from.id,f.to.id,f.calibre,(f.stars[0].time-f.time).toFixed(2),f.stars.length,f.hits?.map(a=>a.desc).join(' · ')||'',f.window.refs.join(' '),f.window.note,f.from.gun.source??'经验插值']))
+writeCSV('damage',['日期','GMT','舰艇','事件','说明','停用炮塔','推演恢复GMT','证据','视觉效果推演','视觉持续秒_推演'],
+ db.damage.map(v=>[dateString(v.time),gmt(v.time),v.ship,v.kind,v.desc,v.disabled.join(' '),v.recover?gmt(v.recover):'',v.refs.join(' '),v.style,v.duration]))
 writeCSV('fleet',['舰艇代号','原名','中文名','舰队','编制','编队指挥官','舰长','级','全长_m','型宽_m','吃水_m','排水量近似_t','速度_kn','主炮门数','主炮_mm','其他武备','舷带最大_mm','损失节点GMT','名录索引'],
  sim.ships.map(s=>[s.id,nativeName(s),s.cn,s.fleet,s.formation.title,s.formation.command,s.captain,s.spec.key,s.spec.length,s.spec.beam,s.spec.draught,s.spec.displacement,s.spec.speed,s.spec.count,s.spec.calibre,s.spec.secondary,s.spec.belt,s.loss?dateString(s.lossAt)+' '+gmt(s.lossAt):'',s.reference]))

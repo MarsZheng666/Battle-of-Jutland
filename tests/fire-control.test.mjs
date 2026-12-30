@@ -125,3 +125,23 @@ test('开火时炮管的方位和高度通过本级上层建筑遮蔽表',()=>{
     assert.ok(!obstructed(gun.mask,r.angle,r.tilt),q.from.id+' '+gun.part.name+' '+r.start)
  }
 })
+
+
+test('虎号同一分钟内的两座炮塔中弹，各按恢复窗口停用',()=>{
+ const s=sim.byId.tiger,t=15*3600+55*60
+ const hit=salvos.find(v=>v.to===s&&v.hit?.time===t)
+ assert.equal(hit.stars.filter(v=>v.hit).length,2)
+ assert.equal(hit.hits.length,2)
+ const disabled=time=>sim.seek(time,'tiger').byId.tiger.state.disabled.join('')
+ for(const [time,want]of [[t-1,''],[t,'QX'],[t+600,'QX'],[t+1200,''],[t+1199,'QX'],[t-1,'']])assert.equal(disabled(time),want)
+ for(const name of ['Q','X']){
+   const g=s.mountByName[name]
+   assert.ok(g.shots.some(k=>k.time<t))
+   assert.ok(g.shots.some(k=>k.time>t+1200))
+   assert.ok(!g.shots.some(k=>k.time>=t&&k.time<t+1200))
+   const a=gunPose(s,g.part,t)
+   assert.equal(a.angle,gunPose(s,g.part,t+1200).angle)
+   assert.equal(a.tilt,gunPose(s,g.part,t+1200).tilt)
+ }
+ assert.equal(s.salvos.filter(v=>v.window.start===16*3600+50*60).length,2)
+})

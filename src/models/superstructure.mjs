@@ -1,3 +1,4 @@
+import {cats,battlecruiser}from './battlecruisers.mjs'
 import {lightGear}from './illumination.mjs'
 import {ranks,atlasUV,clothStation}from '../../data/colours.mjs'
 import {Yard,oval,chamfer,col,tint,plus,scale,cross,norm,WOOD,GLASS,FLAG,IRON}from './yard.mjs'
@@ -352,9 +353,11 @@ function colours(y,p){
 }
 export function superstructure(y,p){
  y.part('bridge')
- const bridgePoint=bridge(y,p)
- y.part('utility')
- utilityDeck(y,p)
+ const bridgePoint=cats(p)?battlecruiser(y,p,{windows,ladder,finder,boat}):bridge(y,p)
+ if(!cats(p)){
+   y.part('utility')
+   utilityDeck(y,p)
+ }
  p.stacksPlan.forEach((s,i)=>{y.part('funnel',{i});funnel(y,p,s,i)})
  p.masts.forEach((s,i)=>{y.part('mast',{i});mast(y,p,s,i)})
  lightGear(y,p)

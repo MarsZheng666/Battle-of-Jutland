@@ -131,6 +131,33 @@ function sideDetail(y,p){
      y.tube(end(-1.56,-.92,.4),end(.21,-1.61,.44),.204*u,col.shadow,7)
      for(let d of [-1,1])y.tube(end(-.62+.8*d,-1.21-.31*d,.39),end(-.24+.98*d,-.6-.18*d,.45),.27*u,col.ring,6,.1*u)
    }
+   if((p.key==='Lion'||p.key==='QueenMary')&&y.level<2){
+      // RN 1916 stowage. RMG 116756 and 116801 date the removal of the
+      // nets to the repairs after Jutland. The after bank steps down.
+      y.part('nets',{side:s})
+      for(let j=0;j<16;j++){
+        const x=76.64-j*9.76
+        const side=(x,h,t=.235)=>{
+          const pt=hullPoint(p,x,h,s)
+          pt[2]+=s*t
+          return pt
+        }
+        const top=j<11?6.13:4.26,foot=side(x,2.17,.184)
+        const head=side(x-(j<11?7.78:8.75),top-.14,.254)
+        const a=side(x+.19,top,.263),b=side(x-9.64,top,.263)
+        y.tube(foot,head,.127,0x434d51,6,.106)
+        y.tube(a,b,.204,0x303838,7,.204,true,NET)
+        if(j===10)y.tube(b,side(x-9.57,4.26,.263),.18,col.dark,6)
+        if(!y.level){
+          y.tube(side(x,2.17,-.042),side(x,2.17,.33),.241,col.plate,7)
+          y.tube(side(x,top-.27),side(x-9.75,top-.27),.091,col.bolt,5)
+          y.cable(side(x,top,.31),foot,.031)
+          y.cable(side(x+.7,top+.48),head,.026)
+          for(let d=0;d<9;d+=1.75)y.tube(side(x-d,top,.26),side(x-d-.125,top,.26),.223,col.plate,7,.223,false)
+        }
+      }
+      y.part('plating')
+   }
    if(!y.level&&(p.large||p.med)){
     const path=t=>hullPoint(p,p.h*t,1.24,s)
     for(let j=0;j<22;j++){

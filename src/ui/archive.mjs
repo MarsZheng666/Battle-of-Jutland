@@ -163,8 +163,12 @@ export class Archive{
    const [summary,refs,formation]=historyFor(s)
    const cd=s.spec,q=s.state,now=this.sim.time
    const parts=s.hits?.map((n,i)=>n==null?'':(i?'中小口径':'大口径')+' '+n+' 发').filter(Boolean).join(' · ')
-   const damage=s.damage.map(a=>jumpAt(a.time,a.desc,s,a)).join('')
-   const wins=s.windows.map(a=>jumpAt(a.start,'至 '+gmt(a.end,false)+'　'+titleOf(this.sim.byId[a.to])+(a.reportedKm?' · 约 '+a.reportedKm+' km':''),s,a)).join('')
+   const damage=s.damage.map(a=>jumpAt(a.time,a.desc,s,a,a.recover?'两处命中合为一轮是推演。复射时点不详，推演至 '+gmt(a.recover,false)+' 恢复。':'')).join('')
+   const wins=s.windows.map(a=>{
+      const reconstructed=range(this.sim.at(s.id,a.start),this.sim.at(a.to,a.start))/1000
+      const remark=a.reportedKm?'记录约 '+a.reportedKm+' km，复原初距 '+reconstructed.toFixed(1)+' km。':''
+      return jumpAt(a.start,'至 '+gmt(a.end,false)+'　'+titleOf(this.sim.byId[a.to]),s,a,remark+a.note)
+   }).join('')
    const fish=this.sim.combat.torpedoes.filter(v=>v.from===s.id||v.to===s.id).sort((x,y)=>x.start-y.start).map(v=>jumpAt(v.start,titleOf(this.sim.byId[v.from])+' → '+titleOf(this.sim.byId[v.to]),s,v,v.speed+' 节 · 航程 '+(v.length/1000).toFixed(1)+' km · '+(v.result==='hit'?gmt(v.finish,false)+' 命中':'未中')+'。'+v.note)).join('')
    const related=this.db.chron.filter(e=>e.ship===s.id).map(e=>eventButton(e)).join('')
    const pre=s.loss&&q.lost,concealed=this.enemy(s)

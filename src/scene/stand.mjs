@@ -126,6 +126,10 @@ export class Stand{
     cam.clearViewOffset()
     if(this.px||this.py)cam.setViewOffset(w,h,-this.px*w,-this.py*h,w,h)
     const radius=this.flatMode?L*2:Math.max(.84*L,.506*span/Math.tan(cam.fov*DEG*.5))
+    // Tight depth range eliminates interior flue surfaces bleeding through
+    // the skin at long focal lengths. Zoom changes only the projection.
+    cam.near=Math.max(.23,radius-.68*L)
+    cam.far=radius+.68*L
     const y=this.mode==='top'?0:s.plan.large?L*.067:L*.083
     const alpha=this.az,e=this.el
     cam.position.set(Math.sin(alpha)*radius*Math.cos(e),y+Math.sin(e)*radius,Math.cos(alpha)*radius*Math.cos(e))

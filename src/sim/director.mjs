@@ -172,8 +172,9 @@ export class Director{
       q.fov=36*this.manual.zoom;q.near=Math.min(1,.07+.001*this.freeDistance)
     }else if(this.mode==='bridge'){
       const p=subject.plan,k=p.large?1:p.med?.855:p.type==='torpedo'?.509:.712
-      const offset=p.bridge+5.12*k
-      const h=Math.max(2.31,p.top+(p.large||p.med?11.31:p.type==='cruiser'?9.86:7.14)*k+s.heave-s.sink+offset*(s.pitch+s.trim))
+      const high=['Lion','Tiger','QueenMary'].includes(p.key)
+      const offset=p.bridge+(high?3.048:5.12)*k
+      const h=Math.max(2.31,p.top+(high?13.633:p.large||p.med?11.31:p.type==='cruiser'?9.86:7.14)*k+s.heave-s.sink+offset*(s.pitch+s.trim))
       f.set(s.x+Math.sin(b)*offset,h,s.z-Math.cos(b)*offset)
       o.set(f.x+Math.sin(b+m.bearing)*135,f.y+Math.tan(m.elevation+s.pitch)*135,f.z-Math.cos(b+m.bearing)*135)
       q.fov=54*m.zoom;q.roll=s.roll*.59;q.near=.076

@@ -7,7 +7,8 @@ export function damageState(s,t,q={}){
  q.trim=0;q.list=0;q.sink=0;q.split=0;q.fracture=0;q.gap=0;q.severity=0;q.cap=0
  for(let j=0;j<=i;j++){
     const a=s.damage[j],age=t-a.time,k=smooth(0,a.duration,age)
-    q.disabled.push(...a.disabled);q.severity=Math.max(q.severity,a.power)
+    if(!a.recover||t<a.recover)q.disabled.push(...a.disabled)
+    q.severity=Math.max(q.severity,a.power)
     if(age<a.duration&&emitsHeat(a))q.fires.push(a)
     if(a.kind==='disable'||a.kind==='lost'||a.kind==='abandon')q.deadMachinery=true
     if(a.style==='cut')q.stern=smooth(0,3,age)

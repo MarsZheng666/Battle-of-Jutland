@@ -41,13 +41,15 @@ const chron=table('chronology').map(([s,c,ship,title,detail,src,note,shot],id)=>
 })
 for(let k=1;k<chron.length;k++)assert(chron[k-1].time<chron[k].time,chron[k].title)
 const chapters=json('chapters').map(([title,en,_,summary],i)=>({id:i,title,en,summary,time:chron.find(e=>e.chapter===i).time}))
-const damage=table('incidents').map(([ship,s,kind,desc,src,at,power,style,duration,disabled])=>{
- assert(byID[ship]&&duration,ship);return {ship,time:time(s),kind,desc,refs:refset(src),at:+at,power:+power,style,duration:+duration,disabled:disabled?.split(' ').filter(Boolean)||[]}
+const damage=table('incidents').map(([ship,s,kind,desc,src,at,power,style,duration,disabled,recovery])=>{
+ assert(byID[ship]&&duration,ship)
+ if(recovery)assert(disabled&&time(recovery)>time(s),ship)
+ return {ship,time:time(s),recover:recovery?time(recovery):undefined,kind,desc,refs:refset(src),at:+at,power:+power,style,duration:+duration,disabled:disabled?.split(' ').filter(Boolean)||[]}
 }).sort((a,b)=>a.time-b.time)
-const gunfire=table('fire').map(([a,b,from,to,km,src,note])=>{
+const gunfire=table('fire').map(([a,b,from,to,km,src,note,count])=>{
  assert(byID[from]&&byID[to],from+' '+to)
  let start=time(a),end=time(b);assert(end>start)
- return {from,to,start,end,reportedKm:+km||null,refs:refset(src),note}
+ return {from,to,start,end,count:count?+count:undefined,reportedKm:+km||null,refs:refset(src),note}
 })
 const torpedoes=table('torpedoes').map(([from,to,s,speed,range,result,src,note,bias,slot,at,delay])=>{
  assert(byID[from]&&byID[to]);return {from,to,time:time(s),speed:+speed,range:+range,result,refs:refset(src),note,

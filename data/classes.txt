@@ -13,7 +13,7 @@ Agincourt|阿金库尔|BB|204.7|27.1|9.1|28300|22|14|305|20 × 152 mm · 3 × 53
 QE|伊丽莎白女王|BB|196.2|27.6|9.3|27940|24|8|381|12 × 152 mm · 4 × 533 mm 鱼雷管|330|2|ABXY|barham valiant warspite malaya
 Lion|狮|BC|213.4|27|9.9|26690|27.5|8|343|16 × 102 mm · 2 × 533 mm 鱼雷管|229|3|ABQX|lion princessroyal
 QueenMary|玛丽女王|BC|213.4|27.2|9.9|27200|28|8|343|102 mm 速射炮 · 2 × 533 mm 鱼雷管|229|3|ABQX|queenmary
-Tiger|虎|BC|214.6|27.6|9.9|28960|28|8|343|12 × 152 mm · 4 × 533 mm 鱼雷管|229|3|ABTY|tiger
+Tiger|虎|BC|214.6|27.6|9.9|28960|28|8|343|12 × 152 mm · 4 × 533 mm 鱼雷管|229|3|ABQX|tiger
 Invincible|无敌|BC|172.8|23.9|9.1|17530|25.5|8|305|102 mm 速射炮 · 457 mm 鱼雷管|152|3|APQX|invincible indomitable inflexible
 Indefatigable|不倦|BC|179.8|24.4|9.1|18800|25|8|305|102 mm 速射炮 · 2 × 457 mm 鱼雷管|152|3|APQX|indefatigable newzealand
 Konig|国王|BB|175.4|29.5|9.2|25796|21|10|305|14 × 150 mm · 5 × 500 mm 鱼雷管|350|2|ABQXY|konig grosserkurfurst kronprinz markgraf

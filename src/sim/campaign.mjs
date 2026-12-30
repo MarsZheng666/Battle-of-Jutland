@@ -49,7 +49,14 @@ export class Campaign{
     if(q.lost)return '已沉没'
     if(q.adrift)return '已弃舰'
     if(q.sinking)return '正在沉没'
-    if(q.damage)return q.damage.desc
+    if(q.damage){
+       const stop=s.damage.filter(d=>d.recover&&d.time<=this.time)
+       if(stop.length){
+          if(q.disabled.length)return q.disabled.join('、')+' 炮塔暂停射击'
+          return '曾遭炮击，复射时间为推演'
+       }
+       return q.damage.desc
+    }
     return q.target?'正在交战':q.speed<.35?'停泊':'航行中'
  }
 }

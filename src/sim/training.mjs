@@ -6,7 +6,6 @@ export function trainReference(t,c){
  if(c.key==='VonDerTann'&&t.name==='Q')return -Math.PI
  if(c.large&&t.z)return t.x>0?Math.sign(t.z)*Math.PI:0
  if(c.type==='torpedo'&&Math.abs(t.x)<.25*c.length)return 0
- if(c.key==='Tiger'&&t.name==='T')return 0
  return t.home
 }
 function envelope(plan,g){
