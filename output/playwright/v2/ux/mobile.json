@@ -1,0 +1,2013 @@
+{
+  "log": [
+    {
+      "token": "load",
+      "utc": "2026-12-30T12:52:52.935Z",
+      "details": {
+        "url": "http://127.0.0.1:1922/?inspect=1",
+        "view": [
+          390,
+          844,
+          2
+        ],
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "sea": true,
+        "mode": "director",
+        "t": 56884.245,
+        "current": "第一轮重炮齐射",
+        "chapter": "向南奔驶",
+        "focus": "lion",
+        "ms": 4296,
+        "version": "159.0.8154.113"
+      }
+    },
+    {
+      "token": "touch-start",
+      "utc": "2026-12-30T12:52:52.940Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": false,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-start",
+      "utc": "2026-12-30T12:52:53.203Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-playing",
+      "utc": "2026-12-30T12:52:54.230Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "",
+        "t": 56885.28190588254,
+        "run": true,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-playing",
+      "utc": "2026-12-30T12:52:54.471Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56885.45830588259,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": true,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-drag",
+      "utc": "2026-12-30T12:52:55.469Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "",
+        "pinned": "lion",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-drag",
+      "utc": "2026-12-30T12:52:55.737Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "pinned": "lion",
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-recover",
+      "utc": "2026-12-30T12:52:55.967Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-recover",
+      "utc": "2026-12-30T12:52:56.191Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-clean",
+      "utc": "2026-12-30T12:52:59.444Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": true,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "world"
+      }
+    },
+    {
+      "token": "touch-clean",
+      "utc": "2026-12-30T12:52:59.636Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-awake",
+      "utc": "2026-12-30T12:52:59.660Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": true,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "world"
+      }
+    },
+    {
+      "token": "touch-awake",
+      "utc": "2026-12-30T12:52:59.858Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-chapters",
+      "utc": "2026-12-30T12:53:00.358Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "chapters",
+        "clip": [
+          616,
+          616,
+          360,
+          360
+        ],
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-chapters",
+      "utc": "2026-12-30T12:53:00.640Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": "chapters"
+      }
+    },
+    {
+      "token": "touch-explosion",
+      "utc": "2026-12-30T12:53:01.259Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "queenmary",
+        "mode": "director",
+        "archive": "",
+        "t": 59160,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          374.15625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-explosion",
+      "utc": "2026-12-30T12:53:01.481Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 59160,
+        "id": 38,
+        "mode": "director",
+        "current": "玛丽女王号爆炸",
+        "subject": "queenmary",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-scrub",
+      "utc": "2026-12-30T12:53:02.084Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "dublin",
+        "mode": "director",
+        "archive": "",
+        "t": 82095.65217391304,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          374.46875,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-scrub",
+      "utc": "2026-12-30T12:53:02.324Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 82095.65217391304,
+        "id": 125,
+        "mode": "director",
+        "current": "队伍散了",
+        "subject": "dublin",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "夜间",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map",
+      "utc": "2026-12-30T12:53:02.802Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          627.203125,
+          228.015625,
+          665
+        ],
+        "scale": [
+          22,
+          649,
+          131.0615989515072
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-map",
+      "utc": "2026-12-30T12:53:03.074Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map-375",
+      "utc": "2026-12-30T12:53:03.331Z",
+      "details": {
+        "size": [
+          375,
+          667,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          450.203125,
+          228.015625,
+          488
+        ],
+        "scale": [
+          22,
+          472,
+          126.02076822260307
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-map-375",
+      "utc": "2026-12-30T12:53:03.557Z",
+      "details": {
+        "viewport": [
+          375,
+          667
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map-360",
+      "utc": "2026-12-30T12:53:03.813Z",
+      "details": {
+        "size": [
+          360,
+          640,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          423.203125,
+          228.015625,
+          461
+        ],
+        "scale": [
+          22,
+          495,
+          120.97993749369894
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-map-360",
+      "utc": "2026-12-30T12:53:04.034Z",
+      "details": {
+        "viewport": [
+          360,
+          640
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map-320",
+      "utc": "2026-12-30T12:53:04.278Z",
+      "details": {
+        "size": [
+          320,
+          568,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          351.203125,
+          228.015625,
+          389
+        ],
+        "scale": [
+          22,
+          423,
+          107.53772221662128
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-map-320",
+      "utc": "2026-12-30T12:53:04.494Z",
+      "details": {
+        "viewport": [
+          320,
+          568
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map-414",
+      "utc": "2026-12-30T12:53:04.745Z",
+      "details": {
+        "size": [
+          414,
+          896,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          679.203125,
+          228.015625,
+          717
+        ],
+        "scale": [
+          22,
+          701,
+          139.12692811775378
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-map-414",
+      "utc": "2026-12-30T12:53:04.968Z",
+      "details": {
+        "viewport": [
+          414,
+          896
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map-430",
+      "utc": "2026-12-30T12:53:05.210Z",
+      "details": {
+        "size": [
+          430,
+          932,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          715.203125,
+          228.015625,
+          753
+        ],
+        "scale": [
+          22,
+          737,
+          144.50381422858487
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-map-430",
+      "utc": "2026-12-30T12:53:05.452Z",
+      "details": {
+        "viewport": [
+          430,
+          932
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map-568",
+      "utc": "2026-12-30T12:53:05.707Z",
+      "details": {
+        "size": [
+          568,
+          320,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          102,
+          329.015625,
+          141
+        ],
+        "scale": [
+          22,
+          175,
+          95.43972846725138
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-map-568",
+      "utc": "2026-12-30T12:53:05.945Z",
+      "details": {
+        "viewport": [
+          568,
+          320
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map-667",
+      "utc": "2026-12-30T12:53:06.205Z",
+      "details": {
+        "size": [
+          667,
+          375,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          19,
+          276.765625,
+          109.578125,
+          295.234375
+        ],
+        "scale": [
+          22,
+          230,
+          112.07446987263499
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "nav-map"
+      }
+    },
+    {
+      "token": "touch-map-667",
+      "utc": "2026-12-30T12:53:06.423Z",
+      "details": {
+        "viewport": [
+          667,
+          375
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map-844",
+      "utc": "2026-12-30T12:53:06.670Z",
+      "details": {
+        "size": [
+          844,
+          390,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          19,
+          291.765625,
+          109.578125,
+          310.234375
+        ],
+        "scale": [
+          27.008,
+          245,
+          142.85714285714286
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "nav-archive"
+      }
+    },
+    {
+      "token": "touch-map-844",
+      "utc": "2026-12-30T12:53:06.883Z",
+      "details": {
+        "viewport": [
+          844,
+          390
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map-915",
+      "utc": "2026-12-30T12:53:07.122Z",
+      "details": {
+        "size": [
+          915,
+          412,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          19,
+          313.765625,
+          109.578125,
+          332.234375
+        ],
+        "scale": [
+          29.28,
+          267,
+          75.45787545787546
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "nav-archive"
+      }
+    },
+    {
+      "token": "touch-map-915",
+      "utc": "2026-12-30T12:53:07.335Z",
+      "details": {
+        "viewport": [
+          915,
+          412
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-map-768",
+      "utc": "2026-12-30T12:53:07.605Z",
+      "details": {
+        "size": [
+          768,
+          1024,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          24,
+          846.328125,
+          234.015625,
+          887.125
+        ],
+        "scale": [
+          24.576,
+          829,
+          129.04526665994555
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-map-768",
+      "utc": "2026-12-30T12:53:07.888Z",
+      "details": {
+        "viewport": [
+          768,
+          1024
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-layers",
+      "utc": "2026-12-30T12:53:08.382Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          627.203125,
+          228.015625,
+          665
+        ],
+        "scale": [
+          22,
+          649,
+          131.0615989515072
+        ],
+        "menu": "layers",
+        "clip": [
+          530,
+          530,
+          314,
+          314
+        ],
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-layers",
+      "utc": "2026-12-30T12:53:08.650Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": "layers"
+      }
+    },
+    {
+      "token": "touch-orders",
+      "utc": "2026-12-30T12:53:08.901Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          627.203125,
+          228.015625,
+          665
+        ],
+        "scale": [
+          22,
+          649,
+          131.0615989515072
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-orders",
+      "utc": "2026-12-30T12:53:09.133Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-subtitles-orders",
+      "utc": "2026-12-30T12:53:09.623Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "tactical",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "subtitle",
+        "clean": false,
+        "subject": [
+          18,
+          627.203125,
+          228.015625,
+          665
+        ],
+        "scale": [
+          22,
+          649,
+          131.0615989515072
+        ],
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-subtitles-orders",
+      "utc": "2026-12-30T12:53:09.849Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-subtitles-orders-film",
+      "utc": "2026-12-30T12:53:10.092Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "subtitle",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-subtitles-orders-film",
+      "utc": "2026-12-30T12:53:10.291Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-catalog",
+      "utc": "2026-12-30T12:53:11.714Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "archive",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "sheetTitle"
+      }
+    },
+    {
+      "token": "touch-catalog",
+      "utc": "2026-12-30T12:53:11.970Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "archive",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-search",
+      "utc": "2026-12-30T12:53:11.991Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "archive",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "sheetTitle"
+      }
+    },
+    {
+      "token": "touch-search",
+      "utc": "2026-12-30T12:53:12.214Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "archive",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-friedrich",
+      "utc": "2026-12-30T12:53:12.773Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "subject",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "sheetTitle"
+      }
+    },
+    {
+      "token": "touch-friedrich",
+      "utc": "2026-12-30T12:53:13.017Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-battery",
+      "utc": "2026-12-30T12:53:13.255Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "subject",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "sheetTitle"
+      }
+    },
+    {
+      "token": "touch-battery",
+      "utc": "2026-12-30T12:53:13.507Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-service",
+      "utc": "2026-12-30T12:53:13.754Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "subject",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "sheetTitle"
+      }
+    },
+    {
+      "token": "touch-service",
+      "utc": "2026-12-30T12:53:13.980Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-history",
+      "utc": "2026-12-30T12:53:14.486Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "history",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": "sheetTitle"
+      }
+    },
+    {
+      "token": "touch-history",
+      "utc": "2026-12-30T12:53:14.745Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "history",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-ranges",
+      "utc": "2026-12-30T12:53:15.029Z",
+      "details": {
+        "size": [
+          390,
+          844,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "ranges",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          626,
+          329.015625,
+          665
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [
+          [
+            "rangeScroll",
+            374,
+            835
+          ]
+        ],
+        "returnVisible": "sheetTitle"
+      }
+    },
+    {
+      "token": "touch-ranges",
+      "utc": "2026-12-30T12:53:15.280Z",
+      "details": {
+        "viewport": [
+          390,
+          844
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "ranges",
+        "popup": ""
+      }
+    },
+    {
+      "token": "touch-layers-320",
+      "utc": "2026-12-30T12:53:16.018Z",
+      "details": {
+        "size": [
+          320,
+          568,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": null,
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          351.203125,
+          228.015625,
+          389
+        ],
+        "scale": null,
+        "menu": "layers",
+        "clip": [
+          511,
+          511,
+          292,
+          292
+        ],
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-layers-320",
+      "utc": "2026-12-30T12:53:16.248Z",
+      "details": {
+        "viewport": [
+          320,
+          568
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": "layers"
+      }
+    },
+    {
+      "token": "touch-settings-320",
+      "utc": "2026-12-30T12:53:16.516Z",
+      "details": {
+        "size": [
+          320,
+          568,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": null,
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          351.203125,
+          228.015625,
+          389
+        ],
+        "scale": null,
+        "menu": "settings",
+        "clip": [
+          458,
+          458,
+          292,
+          292
+        ],
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-settings-320",
+      "utc": "2026-12-30T12:53:16.721Z",
+      "details": {
+        "viewport": [
+          320,
+          568
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": "settings"
+      }
+    },
+    {
+      "token": "touch-hour-320",
+      "utc": "2026-12-30T12:53:16.984Z",
+      "details": {
+        "size": [
+          320,
+          568,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": null,
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          18,
+          351.203125,
+          228.015625,
+          389
+        ],
+        "scale": null,
+        "menu": "calendar",
+        "clip": [
+          207,
+          207,
+          292,
+          292
+        ],
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-hour-320",
+      "utc": "2026-12-30T12:53:17.213Z",
+      "details": {
+        "viewport": [
+          320,
+          568
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": "calendar"
+      }
+    },
+    {
+      "token": "touch-layers-667",
+      "utc": "2026-12-30T12:53:17.731Z",
+      "details": {
+        "size": [
+          667,
+          375,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": null,
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          19,
+          276.765625,
+          109.578125,
+          295.234375
+        ],
+        "scale": null,
+        "menu": "layers",
+        "clip": [
+          294,
+          294,
+          602,
+          602
+        ],
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-layers-667",
+      "utc": "2026-12-30T12:53:17.981Z",
+      "details": {
+        "viewport": [
+          667,
+          375
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": "layers"
+      }
+    },
+    {
+      "token": "touch-settings-667",
+      "utc": "2026-12-30T12:53:18.244Z",
+      "details": {
+        "size": [
+          667,
+          375,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": null,
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          19,
+          276.765625,
+          109.578125,
+          295.234375
+        ],
+        "scale": null,
+        "menu": "settings",
+        "clip": [
+          318,
+          438,
+          317,
+          317
+        ],
+        "long": [],
+        "returnVisible": "nav-map"
+      }
+    },
+    {
+      "token": "touch-settings-667",
+      "utc": "2026-12-30T12:53:18.460Z",
+      "details": {
+        "viewport": [
+          667,
+          375
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": "settings"
+      }
+    },
+    {
+      "token": "touch-ship-667",
+      "utc": "2026-12-30T12:53:18.826Z",
+      "details": {
+        "size": [
+          667,
+          375,
+          2
+        ],
+        "ship": "lion",
+        "mode": "director",
+        "archive": "subject",
+        "t": 56884.245,
+        "run": false,
+        "sound": true,
+        "comments": "panel",
+        "clean": false,
+        "subject": [
+          19,
+          276.765625,
+          109.578125,
+          295.234375
+        ],
+        "scale": null,
+        "menu": "",
+        "clip": null,
+        "long": [],
+        "returnVisible": ""
+      }
+    },
+    {
+      "token": "touch-ship-667",
+      "utc": "2026-12-30T12:53:19.062Z",
+      "details": {
+        "viewport": [
+          667,
+          375
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    }
+  ],
+  "errors": []
+}

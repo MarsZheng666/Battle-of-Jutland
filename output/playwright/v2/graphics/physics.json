@@ -1,0 +1,9279 @@
+{
+ "task": "physics",
+ "version": "4fa76f4",
+ "base": "http://127.0.0.1:1922/",
+ "chrome": "159.0.8154.113",
+ "start": "2026-12-30T12:52:18.569Z",
+ "console": [],
+ "failures": [],
+ "frames": [
+  {
+   "name": "kick--0.5",
+   "t": 56883.5,
+   "ship": "lion",
+   "mode": "bridge",
+   "aim": null,
+   "mapping": false,
+   "cut": "bridge:lion",
+   "fov": 54,
+   "pos": {
+    "x": -23564.91598784321,
+    "y": 21.794697663729476,
+    "z": 7151.980141309794
+   },
+   "look": {
+    "x": -23433.4724793763,
+    "y": 19.09583497534722,
+    "z": 7182.763319864154
+   },
+   "event": 28,
+   "title": "第一轮重炮齐射",
+   "state": {
+    "serial": 24,
+    "x": -23597.466761538373,
+    "z": 7142.610226649949,
+    "vx": 11.884897974492516,
+    "vz": 2.7753438412651374,
+    "speed": 23.723929873046995,
+    "bearing": 1.8008435930524553,
+    "heave": -0.21508827601953304,
+    "pitch": 0.0020110871903045824,
+    "roll": 0.0031774546232461952,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 56883.5,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.017615061517422,
+    "windSpeed": 2.6306387168340075,
+    "flowX": 0.9537790375702659,
+    "flowZ": 0.30050881433252025,
+    "visibility": 15912.460809045693,
+    "cloud": 0.6704376959547715,
+    "swell": 0.8282492161809138
+   },
+   "stats": {
+    "calls": 59,
+    "triangles": 413437,
+    "geometries": 37,
+    "onscreen": 17
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 56883.5
+  },
+  {
+   "name": "kick-0.15",
+   "t": 56884.15,
+   "ship": "lion",
+   "mode": "bridge",
+   "aim": null,
+   "mapping": false,
+   "cut": "bridge:lion",
+   "fov": 54,
+   "pos": {
+    "x": -23557.197497587706,
+    "y": 21.77437155510427,
+    "z": 7153.802442555982
+   },
+   "look": {
+    "x": -23425.818103716898,
+    "y": 19.078287240355564,
+    "z": 7184.85811621056
+   },
+   "event": 28,
+   "title": "第一轮重炮齐射",
+   "state": {
+    "serial": 24,
+    "x": -23589.74194701577,
+    "z": 7144.4227957869925,
+    "vx": 11.883792913512131,
+    "vz": 2.801799340675612,
+    "speed": 23.733586114943467,
+    "bearing": 1.8029171947070577,
+    "heave": -0.2406206982051623,
+    "pitch": 0.0020316595221978647,
+    "roll": 0.00047843602371998507,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 56884.15,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.017703751953999,
+    "windSpeed": 2.6307433377572225,
+    "flowX": 0.9537523815611529,
+    "flowZ": 0.3005934042297485,
+    "visibility": 15912.161892122223,
+    "cloud": 0.6704391905393889,
+    "swell": 0.8282432378424444
+   },
+   "stats": {
+    "calls": 59,
+    "triangles": 413751,
+    "geometries": 37,
+    "onscreen": 17
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 56884.15
+  },
+  {
+   "name": "kick-0.6",
+   "t": 56884.6,
+   "ship": "lion",
+   "mode": "bridge",
+   "aim": null,
+   "mapping": false,
+   "cut": "bridge:lion",
+   "fov": 54,
+   "pos": {
+    "x": -23551.85922505364,
+    "y": 21.746131215528155,
+    "z": 7155.073187252034
+   },
+   "look": {
+    "x": -23420.524549150028,
+    "y": 19.082911413989798,
+    "z": 7186.317433206993
+   },
+   "event": 28,
+   "title": "第一轮重炮齐射",
+   "state": {
+    "serial": 24,
+    "x": -23584.394391290545,
+    "z": 7145.687731480573,
+    "vx": 11.883136191973012,
+    "vz": 2.8201406103583153,
+    "speed": 23.740550778330256,
+    "bearing": 1.8043527650833084,
+    "heave": -0.28010368512530426,
+    "pitch": 0.0022750044832119862,
+    "roll": -0.0013789908281880991,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 56884.6,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.017765232405988,
+    "windSpeed": 2.630815861265901,
+    "flowX": 0.953733899140289,
+    "flowZ": 0.3006520407891171,
+    "visibility": 15911.954682097425,
+    "cloud": 0.6704402265895129,
+    "swell": 0.8282390936419485
+   },
+   "stats": {
+    "calls": 59,
+    "triangles": 413855,
+    "geometries": 37,
+    "onscreen": 17
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 56884.6
+  },
+  {
+   "name": "kick-2.5",
+   "t": 56886.5,
+   "ship": "lion",
+   "mode": "bridge",
+   "aim": null,
+   "mapping": false,
+   "cut": "bridge:lion",
+   "fov": 54,
+   "pos": {
+    "x": -23529.343241075196,
+    "y": 21.836004873605166,
+    "z": 7160.6015431589585
+   },
+   "look": {
+    "x": -23398.200357236907,
+    "y": 19.334075594759558,
+    "z": 7192.64126879101
+   },
+   "event": 28,
+   "title": "第一轮重炮齐射",
+   "state": {
+    "serial": 24,
+    "x": -23561.818388646927,
+    "z": 7151.119729788612,
+    "vx": 11.881340442095837,
+    "vz": 2.8978153659471966,
+    "speed": 23.772477832715882,
+    "bearing": 1.8104140622275215,
+    "heave": -0.2374826488525668,
+    "pitch": 0.0034693118805553666,
+    "roll": -0.005806531722386896,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 56886.5,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.018025531899378,
+    "windSpeed": 2.6311229154913844,
+    "flowX": 0.9536556072567547,
+    "flowZ": 0.3009002870516251,
+    "visibility": 15911.07738431033,
+    "cloud": 0.6704446130784484,
+    "swell": 0.8282215476862066
+   },
+   "stats": {
+    "calls": 59,
+    "triangles": 413963,
+    "geometries": 37,
+    "onscreen": 17
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 56886.5
+  },
+  {
+   "name": "close-queenmary-59160.7",
+   "t": 59160.7,
+   "ship": "queenmary",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:queenmary",
+   "fov": 36,
+   "pos": {
+    "x": -11648.587681015733,
+    "y": 35.78129871271046,
+    "z": 31212.432702336795
+   },
+   "look": {
+    "x": -11935.139799420223,
+    "y": 13.871,
+    "z": 31243.87070272595
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 26,
+    "x": -11935.917422184317,
+    "z": 31233.01511898316,
+    "vx": 3.69000180654556,
+    "vz": 5.069198323249968,
+    "speed": 12.187902638205433,
+    "bearing": 2.511576006412484,
+    "heave": -0.1506357450113221,
+    "pitch": -0.0005937076832333497,
+    "roll": -0.005688408338790712,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 0.08115624999936973,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0.345,
+    "gap": 0,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.011290322580598219
+   },
+   "weather": {
+    "time": 59160.7,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.573443695602553,
+    "windSpeed": 3.2863047287728175,
+    "flowX": 0.6516377973348394,
+    "flowZ": 0.7585302769729095,
+    "visibility": 14039.129346363377,
+    "cloud": 0.6798043532681831,
+    "swell": 0.7907825869272676
+   },
+   "stats": {
+    "calls": 80,
+    "triangles": 503616,
+    "geometries": 61,
+    "onscreen": 10
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 59160.7
+  },
+  {
+   "name": "close-queenmary-59173",
+   "t": 59173,
+   "ship": "queenmary",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:queenmary",
+   "fov": 36,
+   "pos": {
+    "x": -11613.235060376623,
+    "y": 35.74221143241642,
+    "z": 31292.804443657653
+   },
+   "look": {
+    "x": -11901.483603969586,
+    "y": 13.813442524796024,
+    "z": 31296.443337322704
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 26,
+    "x": -11901.210029736758,
+    "z": 31285.563376261234,
+    "vx": 1.7377948009967805,
+    "vz": 3.138934842586517,
+    "speed": 6.974269893688086,
+    "bearing": 2.608226776123047,
+    "heave": 0.045454073491504356,
+    "pitch": 0.0011963288232655607,
+    "roll": -0.0065333515743731295,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": -0.049427102663669606,
+    "list": -0.059270787517650525,
+    "sink": 1.6928669177640048,
+    "split": 0.08797378223223486,
+    "fracture": 0.345,
+    "gap": 0.7915559557083405,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.20967741935483872
+   },
+   "weather": {
+    "time": 59173,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.574575030178733,
+    "windSpeed": 3.2876392725228945,
+    "flowX": 0.6507792289670774,
+    "flowZ": 0.75926701175872,
+    "visibility": 14035.316364220302,
+    "cloud": 0.6798234181788986,
+    "swell": 0.790706327284406
+   },
+   "stats": {
+    "calls": 79,
+    "triangles": 488430,
+    "geometries": 61,
+    "onscreen": 9
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 59173
+  },
+  {
+   "name": "close-queenmary-59183",
+   "t": 59183,
+   "ship": "queenmary",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:queenmary",
+   "fov": 36,
+   "pos": {
+    "x": -11601.692077438012,
+    "y": 35.749627050798814,
+    "z": 31338.57556616806
+   },
+   "look": {
+    "x": -11889.46089454472,
+    "y": 13.656800078286443,
+    "z": 31321.558741212266
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 26,
+    "x": -11888.40872425887,
+    "z": 31310.72632074177,
+    "vx": 0.9885358935296535,
+    "vz": 2.00696890771389,
+    "speed": 4.348796515262067,
+    "bearing": 2.6799151420593263,
+    "heave": 0.04100012892939379,
+    "pitch": 0.00106135473654353,
+    "roll": -0.008214039346041663,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": -0.15726466479621953,
+    "list": -0.204851442182697,
+    "sink": 6.299997697457579,
+    "split": 0.34714567420796033,
+    "fracture": 0.345,
+    "gap": 3.1061044771870514,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.3709677419354839
+   },
+   "weather": {
+    "time": 59183,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.575454522170714,
+    "windSpeed": 3.288676737978167,
+    "flowX": 0.6501112081056908,
+    "flowZ": 0.7598390731565199,
+    "visibility": 14032.352177205237,
+    "cloud": 0.6798382391139739,
+    "swell": 0.7906470435441048
+   },
+   "stats": {
+    "calls": 80,
+    "triangles": 501155,
+    "geometries": 61,
+    "onscreen": 9
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 59183
+  },
+  {
+   "name": "close-queenmary-59194",
+   "t": 59194,
+   "ship": "queenmary",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:queenmary",
+   "fov": 36,
+   "pos": {
+    "x": -11595.303916584964,
+    "y": 35.74450657588333,
+    "z": 31365.742723614057
+   },
+   "look": {
+    "x": -11882.250973652704,
+    "y": 13.395933286972255,
+    "z": 31338.141077454216
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 26,
+    "x": -11880.800640334448,
+    "z": 31327.35474680724,
+    "vx": 0.4453400614658992,
+    "vz": 1.0870713374349805,
+    "speed": 2.283543148911214,
+    "bearing": 2.716745948791504,
+    "heave": -0.014171870585360747,
+    "pitch": 0.0006262174472552217,
+    "roll": -0.006845494583084097,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": -0.3015113610504852,
+    "list": -0.4020604684444448,
+    "sink": 13.972550383169002,
+    "split": 0.5878141558106571,
+    "fracture": 0.345,
+    "gap": 6.20246273499801,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.5483870967741935
+   },
+   "weather": {
+    "time": 59194,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.576379843507502,
+    "windSpeed": 3.289768264598872,
+    "flowX": 0.6494078345801562,
+    "flowZ": 0.7604403095482989,
+    "visibility": 14029.233529717507,
+    "cloud": 0.6798538323514125,
+    "swell": 0.7905846705943502
+   },
+   "stats": {
+    "calls": 85,
+    "triangles": 508173,
+    "geometries": 61,
+    "onscreen": 8
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 59194
+  },
+  {
+   "name": "close-queenmary-59202",
+   "t": 59202,
+   "ship": "queenmary",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:queenmary",
+   "fov": 36,
+   "pos": {
+    "x": -11593.796402626791,
+    "y": 35.87667930291756,
+    "z": 31380.31192010876
+   },
+   "look": {
+    "x": -11879.901274315058,
+    "y": 12.248685387053147,
+    "z": 31345.034918722442
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 26,
+    "x": -11878.162572717985,
+    "z": 31334.291301439778,
+    "vx": 0.24093411537011467,
+    "vz": 0.6844570999675323,
+    "speed": 1.4105009932121606,
+    "bearing": 2.7435319900512694,
+    "heave": 0.06159180890147513,
+    "pitch": 0.003137194749431486,
+    "roll": -0.004481804562233816,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": -0.3972904051438359,
+    "list": -0.5313282119588777,
+    "sink": 47.71513567490747,
+    "split": 0.611,
+    "fracture": 0.345,
+    "gap": 8.05509648691414,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.6774193548387096
+   },
+   "weather": {
+    "time": 59202,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.577024870247678,
+    "windSpeed": 3.290529150390625,
+    "flowX": 0.6489171951840597,
+    "flowZ": 0.7608590367436355,
+    "visibility": 14027.059570312498,
+    "cloud": 0.6798647021484375,
+    "swell": 0.79054119140625
+   },
+   "stats": {
+    "calls": 86,
+    "triangles": 679444,
+    "geometries": 70,
+    "onscreen": 8
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 59202
+  },
+  {
+   "name": "close-queenmary-59208",
+   "t": 59208,
+   "ship": "queenmary",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:queenmary",
+   "fov": 36,
+   "pos": {
+    "x": -11593.521646017765,
+    "y": 35.86629011165344,
+    "z": 31389.594464499936
+   },
+   "look": {
+    "x": -11878.860134480508,
+    "y": 10.98970112598711,
+    "z": 31348.57725552166
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 26,
+    "x": -11876.905964018186,
+    "z": 31337.870733520365,
+    "vx": 0.19298641713460274,
+    "vz": 0.5297186777326792,
+    "speed": 1.095896762764604,
+    "bearing": 2.763621520996094,
+    "heave": 0.007711989753491199,
+    "pitch": -0.0005965024898949157,
+    "roll": 0.005798706701584196,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": -0.45169896073897764,
+    "list": -0.6020901384742363,
+    "sink": 84.74408452979088,
+    "split": 0.611,
+    "fracture": 0.345,
+    "gap": 8.861189747282527,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.7741935483870968
+   },
+   "weather": {
+    "time": 59208,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.577493098629511,
+    "windSpeed": 3.2910814814814806,
+    "flowX": 0.648560868267906,
+    "flowZ": 0.7611627947762423,
+    "visibility": 14025.481481481484,
+    "cloud": 0.6798725925925926,
+    "swell": 0.7905096296296297
+   },
+   "stats": {
+    "calls": 81,
+    "triangles": 671224,
+    "geometries": 70,
+    "onscreen": 8
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 59208
+  },
+  {
+   "name": "close-queenmary-59216",
+   "t": 59216,
+   "ship": "queenmary",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:queenmary",
+   "fov": 36,
+   "pos": {
+    "x": -11592.478913088504,
+    "y": 35.74279258021583,
+    "z": 31395.502726134117
+   },
+   "look": {
+    "x": -11877.497063403916,
+    "y": 9.647632727978873,
+    "z": 31352.315709319442
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 26,
+    "x": -11875.461489037838,
+    "z": 31341.624365504926,
+    "vx": 0.15573423393767968,
+    "vz": 0.4024288787927598,
+    "speed": 0.8387912064683825,
+    "bearing": 2.77123008455549,
+    "heave": -0.06293171804969594,
+    "pitch": -0.0027837944603007706,
+    "roll": -0.003695125525745521,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": -0.4864817679187241,
+    "list": -0.64,
+    "sink": 124.21668447120962,
+    "split": 0.611,
+    "fracture": 0.345,
+    "gap": 9,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.9032258064516129
+   },
+   "weather": {
+    "time": 59216,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.578096558488364,
+    "windSpeed": 3.2917933341906718,
+    "flowX": 0.6481014190118928,
+    "flowZ": 0.7615540366085463,
+    "visibility": 14023.44761659808,
+    "cloud": 0.6798827619170097,
+    "swell": 0.7904689523319617
+   },
+   "stats": {
+    "calls": 72,
+    "triangles": 648829,
+    "geometries": 70,
+    "onscreen": 7
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 59216
+  },
+  {
+   "name": "close-invincible-66600.8",
+   "t": 66600.8,
+   "ship": "invincible",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:invincible",
+   "fov": 36,
+   "pos": {
+    "x": 7425.969373858494,
+    "y": 29.023501186887426,
+    "z": -5122.425719967921
+   },
+   "look": {
+    "x": 7238.21785299428,
+    "y": 11.232000000000001,
+    "z": -4983.726330248543
+   },
+   "event": 66,
+   "title": "无敌号断裂",
+   "state": {
+    "serial": 30,
+    "x": 7233.252744993474,
+    "z": -4991.007342978949,
+    "vx": 4.353510451068425,
+    "vz": 1.9160625779626774,
+    "speed": 9.245907934595309,
+    "bearing": 1.9845951652526856,
+    "heave": -0.12176972639230707,
+    "pitch": 0.00038037937125855626,
+    "roll": 0.002469512212207414,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 0.10400000000069849,
+    "trim": 0,
+    "list": -0.052,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.00952380952384417
+   },
+   "weather": {
+    "time": 66600.8,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.36226960017278476,
+    "period": "午后",
+    "wind": 4.523508431163732,
+    "windSpeed": 2.7,
+    "flowX": 0.9822150380011413,
+    "flowZ": -0.18775947146393596,
+    "visibility": 10871.176679010432,
+    "cloud": 0.7578112632202681,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 142,
+    "triangles": 591743,
+    "geometries": 104,
+    "onscreen": 110
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66600.8
+  },
+  {
+   "name": "close-invincible-66613",
+   "t": 66613,
+   "ship": "invincible",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:invincible",
+   "fov": 36,
+   "pos": {
+    "x": 7467.279867932166,
+    "y": 28.942974280094948,
+    "z": -5104.188435776842
+   },
+   "look": {
+    "x": 7279.468111973659,
+    "y": 11.095526029541611,
+    "z": -4965.570620835415
+   },
+   "event": 66,
+   "title": "无敌号断裂",
+   "state": {
+    "serial": 30,
+    "x": 7274.506167407512,
+    "z": -4972.8537897859815,
+    "vx": 2.2654427294731136,
+    "vz": 0.9960381604433057,
+    "speed": 4.810503714261118,
+    "bearing": 1.9850295782089233,
+    "heave": 0.15057864744590832,
+    "pitch": -0.0010616942764183042,
+    "roll": -0.006278134994785241,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0,
+    "list": -0.05652062070393313,
+    "sink": 4.013940307599709,
+    "split": 0.07017782981283943,
+    "fracture": 0,
+    "gap": 0.6494859681393116,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.15476190476190477
+   },
+   "weather": {
+    "time": 66613,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.36475235165689346,
+    "period": "午后",
+    "wind": 4.52047532861334,
+    "windSpeed": 2.7,
+    "flowX": 0.9816410270987589,
+    "flowZ": -0.19073776216704902,
+    "visibility": 10801.663089023337,
+    "cloud": 0.7615765826779025,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 137,
+    "triangles": 575129,
+    "geometries": 104,
+    "onscreen": 109
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66613
+  },
+  {
+   "name": "close-invincible-66624",
+   "t": 66624,
+   "ship": "invincible",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:invincible",
+   "fov": 36,
+   "pos": {
+    "x": 7485.3091110700025,
+    "y": 28.933545814698178,
+    "z": -5096.261519196046
+   },
+   "look": {
+    "x": 7297.497355111495,
+    "y": 10.731668091006489,
+    "z": -4957.643704254619
+   },
+   "event": 66,
+   "title": "无敌号断裂",
+   "state": {
+    "serial": 30,
+    "x": 7292.535410545349,
+    "z": -4964.926873205185,
+    "vx": 1.119696002960205,
+    "vz": 0.49231787347793565,
+    "speed": 2.3776134744345736,
+    "bearing": 1.9850295782089233,
+    "heave": 0.09445662311478127,
+    "pitch": 0.0010622179894591785,
+    "roll": -0.003599904687892286,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0,
+    "list": -0.07490650538953372,
+    "sink": 14.715644382162141,
+    "split": 0.294667860720493,
+    "fracture": 0,
+    "gap": 2.6170679513466197,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.2857142857142857
+   },
+   "weather": {
+    "time": 66624,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.36697477268864853,
+    "period": "午后",
+    "wind": 4.517563171200352,
+    "windSpeed": 2.7,
+    "flowX": 0.9810814070164895,
+    "flowZ": -0.19359564252984943,
+    "visibility": 10734.92135740653,
+    "cloud": 0.7651917598071462,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 137,
+    "triangles": 576997,
+    "geometries": 104,
+    "onscreen": 108
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66624
+  },
+  {
+   "name": "close-invincible-66634",
+   "t": 66634,
+   "ship": "invincible",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:invincible",
+   "fov": 36,
+   "pos": {
+    "x": 7494.006877799893,
+    "y": 28.962731403334335,
+    "z": -5092.43726778168
+   },
+   "look": {
+    "x": 7306.195121841386,
+    "y": 10.314058390722261,
+    "z": -4953.819452840253
+   },
+   "event": 66,
+   "title": "无敌号断裂",
+   "state": {
+    "serial": 30,
+    "x": 7301.2331772752395,
+    "z": -4961.102621790819,
+    "vx": 0.6892082535114288,
+    "vz": 0.3030249318981171,
+    "speed": 1.4634865879002903,
+    "bearing": 1.9850295782089233,
+    "heave": -0.10183792253510966,
+    "pitch": 0.001920005484915333,
+    "roll": -0.003907384466372719,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0,
+    "list": -0.09962765678940415,
+    "sink": 26.998282625815904,
+    "split": 0.6193415153362724,
+    "fracture": 0,
+    "gap": 5.195004820127842,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.40476190476190477
+   },
+   "weather": {
+    "time": 66634,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.36898948665106845,
+    "period": "午后",
+    "wind": 4.514784027180317,
+    "windSpeed": 2.7,
+    "flowX": 0.980539588778751,
+    "flowZ": -0.1963214579143039,
+    "visibility": 10671.22806820374,
+    "cloud": 0.7686418129722974,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 133,
+    "triangles": 562521,
+    "geometries": 104,
+    "onscreen": 107
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66634
+  },
+  {
+   "name": "close-invincible-66646",
+   "t": 66646,
+   "ship": "invincible",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:invincible",
+   "fov": 36,
+   "pos": {
+    "x": 7499.958590597254,
+    "y": 28.922555921483344,
+    "z": -5089.820498628647
+   },
+   "look": {
+    "x": 7312.146834638747,
+    "y": 9.847787991908175,
+    "z": -4951.20268368722
+   },
+   "event": 66,
+   "title": "无敌号断裂",
+   "state": {
+    "serial": 30,
+    "x": 7307.184890072601,
+    "z": -4958.485852637787,
+    "vx": 0.32551314186477665,
+    "vz": 0.14311471876144405,
+    "speed": 0.6912017689890626,
+    "bearing": 1.9850295782089233,
+    "heave": -0.12475538028153008,
+    "pitch": -0.0025706065623682887,
+    "roll": -0.00451555710004405,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0,
+    "list": -0.13331927017405176,
+    "sink": 40.712117885053715,
+    "split": 1.0664829605119086,
+    "fracture": 0,
+    "gap": 8.545983929224104,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.5476190476190477
+   },
+   "weather": {
+    "time": 66646,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.3714048762587313,
+    "period": "午后",
+    "wind": 4.511301253978501,
+    "windSpeed": 2.7,
+    "flowX": 0.97984990022444,
+    "flowZ": -0.19973525735371547,
+    "visibility": 10591.408786017582,
+    "cloud": 0.7729653574240476,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 134,
+    "triangles": 557907,
+    "geometries": 104,
+    "onscreen": 105
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66646
+  },
+  {
+   "name": "close-invincible-66660",
+   "t": 66660,
+   "ship": "invincible",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:invincible",
+   "fov": 36,
+   "pos": {
+    "x": 7502.53732571527,
+    "y": 29.051752008462678,
+    "z": -5088.686771336926
+   },
+   "look": {
+    "x": 7314.7255697567625,
+    "y": 9.568495209509841,
+    "z": -4950.068956395498
+   },
+   "event": 66,
+   "title": "无敌号断裂",
+   "state": {
+    "serial": 30,
+    "x": 7309.763625190616,
+    "z": -4957.352125346065,
+    "vx": 0.07386908543705939,
+    "vz": 0.03247303029894821,
+    "speed": 0.1568519845128479,
+    "bearing": 1.9850295782089233,
+    "heave": 0.05743093171188566,
+    "pitch": -0.0013017631984099287,
+    "roll": -0.00008001214237880272,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0,
+    "list": -0.1690934946104663,
+    "sink": 48.92661148500471,
+    "split": 1.3770807152604982,
+    "fracture": 0,
+    "gap": 11.268811391590006,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.7142857142857143
+   },
+   "weather": {
+    "time": 66660,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.37422134569326815,
+    "period": "午后",
+    "wind": 4.507061007927088,
+    "windSpeed": 2.7,
+    "flowX": 0.9789941674421773,
+    "flowZ": -0.203888253987811,
+    "visibility": 10494.22950488041,
+    "cloud": 0.778229235152311,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 135,
+    "triangles": 559437,
+    "geometries": 104,
+    "onscreen": 104
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66660
+  },
+  {
+   "name": "close-invincible-66684",
+   "t": 66684,
+   "ship": "invincible",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:invincible",
+   "fov": 36,
+   "pos": {
+    "x": 7503.150265289946,
+    "y": 29.13868514895715,
+    "z": -5088.417342012671
+   },
+   "look": {
+    "x": 7315.338509331439,
+    "y": 9.566,
+    "z": -4949.799527071244
+   },
+   "event": 66,
+   "title": "无敌号断裂",
+   "state": {
+    "serial": 30,
+    "x": 7310.376564765293,
+    "z": -4957.08269602181,
+    "vx": 0.031769902081461625,
+    "vz": 0.013968464687917731,
+    "speed": 0.0674613376021213,
+    "bearing": 1.9850295782089233,
+    "heave": -0.15881369396307937,
+    "pitch": -0.0018656031030120958,
+    "roll": 0.005327269146427107,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0,
+    "list": -0.192,
+    "sink": 49,
+    "split": 1.38,
+    "fracture": 0,
+    "gap": 13,
+    "severity": 1,
+    "cap": 0,
+    "progress": 1
+   },
+   "weather": {
+    "time": 66684,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.3790523672971444,
+    "period": "午后",
+    "wind": 4.49944168758965,
+    "windSpeed": 2.7,
+    "flowX": 0.977412275406044,
+    "flowZ": -0.21134153374474107,
+    "visibility": 10319.607545643043,
+    "cloud": 0.7876879246110018,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 132,
+    "triangles": 553849,
+    "geometries": 104,
+    "onscreen": 104
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66684
+  },
+  {
+   "name": "close-indefatigable-57721",
+   "t": 57721,
+   "ship": "indefatigable",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:indefatigable",
+   "fov": 36,
+   "pos": {
+    "x": -20017.59515989151,
+    "y": 30.299501820967368,
+    "z": 10612.663529215728
+   },
+   "look": {
+    "x": -20244.83131248872,
+    "y": 11.686814728363608,
+    "z": 10526.897277975171
+   },
+   "event": 32,
+   "title": "不倦号脱离纵队",
+   "state": {
+    "serial": 29,
+    "x": -20241.27170853716,
+    "z": 10518.446570800737,
+    "vx": 0.30985196346706817,
+    "vz": 1.9166192668543922,
+    "speed": 3.773981793036777,
+    "bearing": 2.9817516009012857,
+    "heave": -0.011294721990382978,
+    "pitch": -0.00012027142030441662,
+    "roll": 0.006610460148902295,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 0.15625,
+    "trim": 0.0000600805457384729,
+    "list": 0.00008942220761075037,
+    "sink": 0.005449165776280101,
+    "split": 0,
+    "fracture": -0.63,
+    "gap": 0.019162497589100616,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.00641025641025641
+   },
+   "weather": {
+    "time": 57721,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.215158478916228,
+    "windSpeed": 2.863664683342241,
+    "flowX": 0.8762514296820261,
+    "flowZ": 0.48185416048863294,
+    "visibility": 15246.672333307883,
+    "cloud": 0.6737666383334606,
+    "swell": 0.8149334466661576
+   },
+   "stats": {
+    "calls": 62,
+    "triangles": 393759,
+    "geometries": 113,
+    "onscreen": 4
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57721
+  },
+  {
+   "name": "close-indefatigable-57736",
+   "t": 57736,
+   "ship": "indefatigable",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:indefatigable",
+   "fov": 36,
+   "pos": {
+    "x": -20002.308618947904,
+    "y": 30.097684053882865,
+    "z": 10609.475964636797
+   },
+   "look": {
+    "x": -20238.25723555143,
+    "y": 11.650032859373717,
+    "z": 10551.853319592305
+   },
+   "event": 32,
+   "title": "不倦号脱离纵队",
+   "state": {
+    "serial": 29,
+    "x": -20235.746989099996,
+    "z": 10543.033801760073,
+    "vx": 0.4058084960248736,
+    "vz": 1.371681000179715,
+    "speed": 2.7805737805171256,
+    "bearing": 2.8603786627451577,
+    "heave": 0.06351842514112185,
+    "pitch": -0.0025384730332579826,
+    "roll": -0.00465662904115712,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0.011987835949700007,
+    "list": 0.01784236048327443,
+    "sink": 1.0872688419495355,
+    "split": 0.35358796296296297,
+    "fracture": -0.63,
+    "gap": 3.725843045116672,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.10256410256410256
+   },
+   "weather": {
+    "time": 57736,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.2196746494753485,
+    "windSpeed": 2.8689920438957466,
+    "flowX": 0.8740663655982248,
+    "flowZ": 0.48580653405436036,
+    "visibility": 15231.45130315501,
+    "cloud": 0.673842743484225,
+    "swell": 0.8146290260631002
+   },
+   "stats": {
+    "calls": 58,
+    "triangles": 390161,
+    "geometries": 113,
+    "onscreen": 1
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57736
+  },
+  {
+   "name": "close-indefatigable-57753",
+   "t": 57753,
+   "ship": "indefatigable",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:indefatigable",
+   "fov": 36,
+   "pos": {
+    "x": -19988.965714070342,
+    "y": 30.30460265352483,
+    "z": 10597.709443663174
+   },
+   "look": {
+    "x": -20230.341495069188,
+    "y": 11.580185452453359,
+    "z": 10570.693684443037
+   },
+   "event": 32,
+   "title": "不倦号脱离纵队",
+   "state": {
+    "serial": 29,
+    "x": -20228.97822119944,
+    "z": 10561.625789626925,
+    "vx": 0.36950384624302385,
+    "vz": 0.8378015322387218,
+    "speed": 1.7799126042413889,
+    "bearing": 2.732310450077057,
+    "heave": 0.04180258142462308,
+    "pitch": -0.0033772805563697336,
+    "roll": 0.007213629147738884,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0.0346382016931043,
+    "list": 0.05155453275252733,
+    "sink": 3.141604339607134,
+    "split": 0.9077640603566529,
+    "fracture": -0.63,
+    "gap": 4,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.21153846153846154
+   },
+   "weather": {
+    "time": 57753,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.224811084610771,
+    "windSpeed": 2.8750510803222666,
+    "flowX": 0.8715595326137631,
+    "flowZ": 0.4902896910093856,
+    "visibility": 15214.13977050781,
+    "cloud": 0.673929301147461,
+    "swell": 0.8142827954101561
+   },
+   "stats": {
+    "calls": 55,
+    "triangles": 367793,
+    "geometries": 113,
+    "onscreen": 1
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57753
+  },
+  {
+   "name": "close-indefatigable-57766.4",
+   "t": 57766.4,
+   "ship": "indefatigable",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:indefatigable",
+   "fov": 36,
+   "pos": {
+    "x": -19982.57502169349,
+    "y": 30.15898003731474,
+    "z": 10591.082778265278
+   },
+   "look": {
+    "x": -20225.20754943119,
+    "y": 11.5543286243206,
+    "z": 10580.056655526278
+   },
+   "event": 32,
+   "title": "不倦号脱离纵队",
+   "state": {
+    "serial": 29,
+    "x": -20224.445726448826,
+    "z": 10570.918556282806,
+    "vx": 0.3042408017754475,
+    "vz": 0.57392550977228,
+    "speed": 1.2626806797446037,
+    "bearing": 2.6662627267837453,
+    "heave": -0.05344027610267424,
+    "pitch": -0.00015519189901303757,
+    "roll": -0.004156860474882769,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0.04298700159122075,
+    "list": 0.06402707519791542,
+    "sink": 3.9020992846882816,
+    "split": 0.94,
+    "fracture": -0.63,
+    "gap": 4,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.29743589743590676
+   },
+   "weather": {
+    "time": 57766.4,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.228872445295965,
+    "windSpeed": 2.8798419385116616,
+    "flowX": 0.8695611067873704,
+    "flowZ": 0.49382535532587163,
+    "visibility": 15200.451604252397,
+    "cloud": 0.6739977419787381,
+    "swell": 0.8140090320850479
+   },
+   "stats": {
+    "calls": 58,
+    "triangles": 380987,
+    "geometries": 113,
+    "onscreen": 1
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57766.4
+  },
+  {
+   "name": "close-indefatigable-57785",
+   "t": 57785,
+   "ship": "indefatigable",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:indefatigable",
+   "fov": 36,
+   "pos": {
+    "x": -19977.054036797483,
+    "y": 30.308769616930846,
+    "z": 10584.531681925775
+   },
+   "look": {
+    "x": -20219.904686228227,
+    "y": 11.44238267581724,
+    "z": 10588.49160239294
+   },
+   "event": 32,
+   "title": "不倦号脱离纵队",
+   "state": {
+    "serial": 29,
+    "x": -20219.707931913435,
+    "z": 10579.323913492262,
+    "vx": 0.20979830175638203,
+    "vz": 0.34554836004972467,
+    "speed": 0.7858013817722957,
+    "bearing": 2.6045457124710083,
+    "heave": -0.1001695507245182,
+    "pitch": -0.002074697679374209,
+    "roll": 0.008648694214733518,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0.017725048010973934,
+    "list": 0.11481495666594277,
+    "sink": 7.194627181845882,
+    "split": 0.94,
+    "fracture": -0.63,
+    "gap": 4,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.4166666666666667
+   },
+   "weather": {
+    "time": 57785,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.234526877688415,
+    "windSpeed": 2.886512014339325,
+    "flowX": 0.8667549185513543,
+    "flowZ": 0.49873430919381817,
+    "visibility": 15181.394244744786,
+    "cloud": 0.6740930287762761,
+    "swell": 0.8136278848948957
+   },
+   "stats": {
+    "calls": 54,
+    "triangles": 362787,
+    "geometries": 113,
+    "onscreen": 1
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57785
+  },
+  {
+   "name": "close-indefatigable-57814",
+   "t": 57814,
+   "ship": "indefatigable",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:indefatigable",
+   "fov": 36,
+   "pos": {
+    "x": -19972.52276467292,
+    "y": 30.21390411340091,
+    "z": 10587.99484711204
+   },
+   "look": {
+    "x": -20215.28928594116,
+    "y": 10.662205041885754,
+    "z": 10595.513826455106
+   },
+   "event": 32,
+   "title": "不倦号脱离纵队",
+   "state": {
+    "serial": 29,
+    "x": -20215.226924419403,
+    "z": 10586.344238510132,
+    "vx": 0.10825308561325077,
+    "vz": 0.15943841218948365,
+    "speed": 0.37460933591229845,
+    "bearing": 2.589888095855713,
+    "heave": -0.08645028541200493,
+    "pitch": 0.0030701389567956514,
+    "roll": 0.0005566344767836675,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": -0.07798370370370371,
+    "list": 0.2860851677097112,
+    "sink": 30.141028179830816,
+    "split": 0.94,
+    "fracture": -0.63,
+    "gap": 4,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.6025641025641025
+   },
+   "weather": {
+    "time": 57814,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.243378220784291,
+    "windSpeed": 2.8969532267420064,
+    "flowX": 0.8623065544218761,
+    "flowZ": 0.5063866173202763,
+    "visibility": 15151.562209308553,
+    "cloud": 0.6742421889534573,
+    "swell": 0.813031244186171
+   },
+   "stats": {
+    "calls": 54,
+    "triangles": 363823,
+    "geometries": 113,
+    "onscreen": 1
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57814
+  },
+  {
+   "name": "close-pommern-94218",
+   "t": 94218,
+   "ship": "pommern",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:pommern",
+   "fov": 36,
+   "pos": {
+    "x": 44091.30232723085,
+    "y": 21.544308181442187,
+    "z": 160431.4909329449
+   },
+   "look": {
+    "x": 43929.69251953678,
+    "y": 8.294,
+    "z": 160491.4340821474
+   },
+   "event": 164,
+   "title": "波美拉尼亚号爆炸",
+   "state": {
+    "serial": 169,
+    "x": 43927.66139264679,
+    "z": 160485.2515760765,
+    "vx": 1.2578112087249758,
+    "vz": 1.047793818473816,
+    "speed": 3.182187380810996,
+    "bearing": 2.265667676925659,
+    "heave": -0.3160191824983864,
+    "pitch": 0.003390215248859625,
+    "roll": 0.005982929191500376,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0.36281293371665,
+    "fracture": 0.042,
+    "gap": 7.585574755822689,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.3103448275862069
+   },
+   "weather": {
+    "time": 94218,
+    "light": 0.10533664788330761,
+    "blueHour": 0.616233305978632,
+    "warm": 0.1070171721808087,
+    "period": "拂晓",
+    "wind": 3.40873829110562,
+    "windSpeed": 5.7994613475580925,
+    "flowX": 0.2639794023532742,
+    "flowZ": -0.9645283174345936,
+    "visibility": 5950.453035347388,
+    "cloud": 0.8469368245501135,
+    "swell": 1.0509010807198185
+   },
+   "stats": {
+    "calls": 162,
+    "triangles": 352992,
+    "geometries": 179,
+    "onscreen": 3
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 94218
+  },
+  {
+   "name": "close-pommern-94229",
+   "t": 94229,
+   "ship": "pommern",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:pommern",
+   "fov": 36,
+   "pos": {
+    "x": 44100.67133038977,
+    "y": 21.545915305644595,
+    "z": 160439.29136117408
+   },
+   "look": {
+    "x": 43939.0615226957,
+    "y": 8.294,
+    "z": 160499.23451037658
+   },
+   "event": 164,
+   "title": "波美拉尼亚号爆炸",
+   "state": {
+    "serial": 169,
+    "x": 43937.03039580571,
+    "z": 160493.05200430567,
+    "vx": 0.6641965718799168,
+    "vz": 0.5533880038791235,
+    "speed": 1.6804930460429424,
+    "bearing": 2.265667676925659,
+    "heave": -0.06969896225785394,
+    "pitch": -0.001468947941370907,
+    "roll": 0.009793850367525954,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0.389,
+    "fracture": 0.042,
+    "gap": 9.4,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.5
+   },
+   "weather": {
+    "time": 94229,
+    "light": 0.10616964158024281,
+    "blueHour": 0.6190692227567218,
+    "warm": 0.1089071270570154,
+    "period": "拂晓",
+    "wind": 3.4090599582497814,
+    "windSpeed": 5.802557616079196,
+    "flowX": 0.2642896457603142,
+    "flowZ": -0.9644433540358333,
+    "visibility": 5954.691974394138,
+    "cloud": 0.8467525228524287,
+    "swell": 1.0511959634361139
+   },
+   "stats": {
+    "calls": 162,
+    "triangles": 348626,
+    "geometries": 179,
+    "onscreen": 2
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 94229
+  },
+  {
+   "name": "close-pommern-94239",
+   "t": 94239,
+   "ship": "pommern",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:pommern",
+   "fov": 36,
+   "pos": {
+    "x": 44105.89654890626,
+    "y": 21.535874088207205,
+    "z": 160443.6473353881
+   },
+   "look": {
+    "x": 43944.28674121219,
+    "y": 8.294,
+    "z": 160503.5904845906
+   },
+   "event": 164,
+   "title": "波美拉尼亚号爆炸",
+   "state": {
+    "serial": 169,
+    "x": 43942.2556143222,
+    "z": 160497.40797851968,
+    "vx": 0.3584570325165987,
+    "vz": 0.29890781553089624,
+    "speed": 0.9072514425678568,
+    "bearing": 2.265667676925659,
+    "heave": 0.24882261461927857,
+    "pitch": -0.0022599006126514517,
+    "roll": 0.00594151736365145,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0.389,
+    "fracture": 0.042,
+    "gap": 9.4,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.6724137931034483
+   },
+   "weather": {
+    "time": 94239,
+    "light": 0.10692998566396608,
+    "blueHour": 0.6216468144883551,
+    "warm": 0.11063858418305998,
+    "period": "拂晓",
+    "wind": 3.409353501872416,
+    "windSpeed": 5.8053831762734225,
+    "flowX": 0.26457274056558167,
+    "flowZ": -0.9643657319448973,
+    "visibility": 5958.560300850519,
+    "cloud": 0.8465843347456297,
+    "swell": 1.0514650644069927
+   },
+   "stats": {
+    "calls": 162,
+    "triangles": 346232,
+    "geometries": 179,
+    "onscreen": 2
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 94239
+  },
+  {
+   "name": "close-friedrichdergrosse-66780",
+   "t": 66780,
+   "ship": "friedrichdergrosse",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:friedrichdergrosse",
+   "fov": 41,
+   "pos": {
+    "x": -7498.218164747334,
+    "y": 1048.8816,
+    "z": 4562.56756989841
+   },
+   "look": {
+    "x": -7747.1610183544935,
+    "y": 11.206000000000001,
+    "z": 5279.423643777794
+   },
+   "event": 67,
+   "title": "首次战斗回转",
+   "state": {
+    "serial": 158,
+    "x": -7755.432866096497,
+    "z": 5276.443235635757,
+    "vx": 5.272220802307128,
+    "vz": -5.625816082954409,
+    "speed": 14.987295522817112,
+    "bearing": 0.7758277058601379,
+    "heave": 0.04730296714484168,
+    "pitch": 0.0008509651738742896,
+    "roll": -0.007921620591623928,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 66780,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.39003425760387167,
+    "period": "午后",
+    "wind": 4.467693342606222,
+    "windSpeed": 2.7,
+    "flowX": 0.9702111050183592,
+    "flowZ": -0.24226104040694313,
+    "visibility": 9591.989076012738,
+    "cloud": 0.8271005917159767,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 125,
+    "triangles": 445196,
+    "geometries": 215,
+    "onscreen": 6
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66780
+  },
+  {
+   "name": "close-friedrichdergrosse-66820",
+   "t": 66820,
+   "ship": "friedrichdergrosse",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:friedrichdergrosse",
+   "fov": 41,
+   "pos": {
+    "x": -6916.682978630398,
+    "y": 1048.8816,
+    "z": 4647.485286867177
+   },
+   "look": {
+    "x": -7502.8978385428045,
+    "y": 11.206000000000001,
+    "z": 5129.364227097726
+   },
+   "event": 67,
+   "title": "首次战斗回转",
+   "state": {
+    "serial": 158,
+    "x": -7508.4020382210065,
+    "z": 5122.507837110095,
+    "vx": 6.991418594784207,
+    "vz": -1.6356660803159078,
+    "speed": 13.957201084538854,
+    "bearing": 1.3243601719538372,
+    "heave": -0.024464767908470846,
+    "pitch": -0.0013373188855638548,
+    "roll": -0.0014887780661596208,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 66820,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.3982935115967037,
+    "period": "午后",
+    "wind": 4.455643083980355,
+    "windSpeed": 2.7,
+    "flowX": 0.9672214267672412,
+    "flowZ": -0.25393446320328833,
+    "visibility": 9315.81749149143,
+    "cloud": 0.8420598858775474,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 131,
+    "triangles": 447432,
+    "geometries": 218,
+    "onscreen": 5
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66820
+  },
+  {
+   "name": "close-friedrichdergrosse-66860",
+   "t": 66860,
+   "ship": "friedrichdergrosse",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:friedrichdergrosse",
+   "fov": 41,
+   "pos": {
+    "x": -6474.46824379487,
+    "y": 1048.8816,
+    "z": 5132.906278798805
+   },
+   "look": {
+    "x": -7232.444602736225,
+    "y": 11.206000000000001,
+    "z": 5169.334486356226
+   },
+   "event": 67,
+   "title": "首次战斗回转",
+   "state": {
+    "serial": 158,
+    "x": -7232.764893054962,
+    "z": 5160.547922074795,
+    "vx": 6.231484150886538,
+    "vz": 3.4673418074846256,
+    "speed": 13.861922104976866,
+    "bearing": 1.9643601775169373,
+    "heave": 0.07825558800678459,
+    "pitch": 0.0018314273762847326,
+    "roll": 0.004731362624685986,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 66860,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.4066625869057575,
+    "period": "午后",
+    "wind": 4.4454366522305,
+    "windSpeed": 2.7,
+    "flowX": 0.9645793291025373,
+    "flowZ": -0.26379294506885326,
+    "visibility": 9081.903306229415,
+    "cloud": 0.8547302375792402,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 111,
+    "triangles": 424164,
+    "geometries": 219,
+    "onscreen": 7
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66860
+  },
+  {
+   "name": "close-friedrichdergrosse-66900",
+   "t": 66900,
+   "ship": "friedrichdergrosse",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:friedrichdergrosse",
+   "fov": 41,
+   "pos": {
+    "x": -6431.088143407419,
+    "y": 1048.8816,
+    "z": 5805.019313302429
+   },
+   "look": {
+    "x": -7060.812505799473,
+    "y": 11.206000000000001,
+    "z": 5381.578169305105
+   },
+   "event": 67,
+   "title": "首次战斗回转",
+   "state": {
+    "serial": 158,
+    "x": -7055.822112843394,
+    "z": 5374.339227676392,
+    "vx": 2.251450262218714,
+    "vz": 6.769188308715818,
+    "speed": 13.866975524022719,
+    "bearing": 2.6043602228164673,
+    "heave": -0.021156182468665623,
+    "pitch": 0.0012768939561313068,
+    "roll": 0.002670611644633198,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 66900,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.41503209064830315,
+    "period": "午后",
+    "wind": 4.437858654537944,
+    "windSpeed": 2.7,
+    "flowX": 0.9625526300487138,
+    "flowZ": -0.2710948807821791,
+    "visibility": 8908.22839225209,
+    "cloud": 0.8641376287530118,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 112,
+    "triangles": 412323,
+    "geometries": 219,
+    "onscreen": 6
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66900
+  },
+  {
+   "name": "close-friedrichdergrosse-66940",
+   "t": 66940,
+   "ship": "friedrichdergrosse",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:friedrichdergrosse",
+   "fov": 41,
+   "pos": {
+    "x": -6818.290473508292,
+    "y": 1048.8816,
+    "z": 6374.502502781991
+   },
+   "look": {
+    "x": -7070.512629123416,
+    "y": 11.206000000000001,
+    "z": 5658.793651895892
+   },
+   "event": 67,
+   "title": "首次战斗回转",
+   "state": {
+    "serial": 158,
+    "x": -7062.186793307464,
+    "z": 5655.967567019992,
+    "vx": -2.340597076217334,
+    "vz": 6.885667991638186,
+    "speed": 14.136817836127863,
+    "bearing": 3.2443601714205057,
+    "heave": -0.11670565030603772,
+    "pitch": 0.001146647989214896,
+    "roll": -0.003050911678081425,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 66940,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0.42329215231128137,
+    "period": "午后",
+    "wind": 4.4336936980839665,
+    "windSpeed": 2.7,
+    "flowX": 0.9614151863178637,
+    "flowZ": -0.2751015076610584,
+    "visibility": 8812.77462158462,
+    "cloud": 0.8693080413308332,
+    "swell": 0.65
+   },
+   "stats": {
+    "calls": 111,
+    "triangles": 429045,
+    "geometries": 220,
+    "onscreen": 9
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 66940
+  },
+  {
+   "name": "close-lion-57601",
+   "t": 57601,
+   "ship": "lion",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:lion",
+   "fov": 36,
+   "pos": {
+    "x": -18671.181590376553,
+    "y": 35.93765313473069,
+    "z": 14437.631908458477
+   },
+   "look": {
+    "x": -18942.832588065758,
+    "y": 13.871,
+    "z": 14341.16326129771
+   },
+   "event": 31,
+   "title": "狮号的 Q 炮塔",
+   "state": {
+    "serial": 24,
+    "x": -18938.80590671133,
+    "z": 14331.052166756073,
+    "vx": 2.3462705928201677,
+    "vz": 13.361461736572267,
+    "speed": 26.370000187896135,
+    "bearing": 2.9620788431167604,
+    "heave": -0.0029608727259159417,
+    "pitch": -0.002919707973268888,
+    "roll": 0.00893144800035471,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0.1203125,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0.77,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 57601,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.179690714675668,
+    "windSpeed": 2.821826235112112,
+    "flowX": 0.8927870486554845,
+    "flowZ": 0.45047895150942346,
+    "visibility": 15366.210756822536,
+    "cloud": 0.6731689462158874,
+    "swell": 0.8173242151364507
+   },
+   "stats": {
+    "calls": 58,
+    "triangles": 456503,
+    "geometries": 220,
+    "onscreen": 10
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57601
+  },
+  {
+   "name": "close-lion-57608",
+   "t": 57608,
+   "ship": "lion",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:lion",
+   "fov": 36,
+   "pos": {
+    "x": -18655.204666749436,
+    "y": 35.74708810636237,
+    "z": 14532.104206420341
+   },
+   "look": {
+    "x": -18926.589579572432,
+    "y": 13.871,
+    "z": 14434.88952891419
+   },
+   "event": 31,
+   "title": "狮号的 Q 炮塔",
+   "state": {
+    "serial": 24,
+    "x": -18922.535131943238,
+    "z": 14424.78953634082,
+    "vx": 2.3026748846893312,
+    "vz": 13.417084537231448,
+    "speed": 26.462033436063336,
+    "bearing": 2.9648264694213866,
+    "heave": 0.05687359281280389,
+    "pitch": -0.00006844643055340651,
+    "roll": -0.004528225783884484,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0.77,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0.77,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 57608,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.181722333212944,
+    "windSpeed": 2.8242227709190684,
+    "flowX": 0.8918700054195449,
+    "flowZ": 0.4522918233098417,
+    "visibility": 15359.363511659805,
+    "cloud": 0.673203182441701,
+    "swell": 0.817187270233196
+   },
+   "stats": {
+    "calls": 58,
+    "triangles": 447955,
+    "geometries": 220,
+    "onscreen": 10
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57608
+  },
+  {
+   "name": "close-lion-57645",
+   "t": 57645,
+   "ship": "lion",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:lion",
+   "fov": 36,
+   "pos": {
+    "x": -18575.652790949174,
+    "y": 35.960318631785256,
+    "z": 15033.122933970995
+   },
+   "look": {
+    "x": -18845.597268273217,
+    "y": 13.871,
+    "z": 14931.977278637622
+   },
+   "event": 31,
+   "title": "狮号的 Q 炮塔",
+   "state": {
+    "serial": 24,
+    "x": -18841.396569494842,
+    "z": 14921.937232555389,
+    "vx": 2.087459233117104,
+    "vz": 13.356320812988285,
+    "speed": 26.27778624157968,
+    "bearing": 2.979349637031555,
+    "heave": 0.032917951412478885,
+    "pitch": 0.0020918584735002774,
+    "roll": 0.0073071444265797435,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0.77,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0.77,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 57645,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.192543875436635,
+    "windSpeed": 2.8369880676269528,
+    "flowX": 0.8869233848295849,
+    "flowZ": 0.4619165611259592,
+    "visibility": 15322.891235351562,
+    "cloud": 0.6733855438232422,
+    "swell": 0.8164578247070312
+   },
+   "stats": {
+    "calls": 58,
+    "triangles": 442815,
+    "geometries": 220,
+    "onscreen": 10
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57645
+  },
+  {
+   "name": "close-lion-57706",
+   "t": 57706,
+   "ship": "lion",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:lion",
+   "fov": 36,
+   "pos": {
+    "x": -18460.292028534186,
+    "y": 35.80998414327502,
+    "z": 15820.09890803914
+   },
+   "look": {
+    "x": -18728.019928754355,
+    "y": 13.871,
+    "z": 15713.224047223941
+   },
+   "event": 31,
+   "title": "狮号的 Q 炮塔",
+   "state": {
+    "serial": 24,
+    "x": -18723.606243242048,
+    "z": 15703.275792313734,
+    "vx": 1.7805934450244072,
+    "vz": 12.161843072429688,
+    "speed": 23.892762023588563,
+    "bearing": 3.000659969874791,
+    "heave": -0.026757081414915042,
+    "pitch": -0.002285397357963321,
+    "roll": 0.0031589028619649373,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0.77,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0.77,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 57706,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.210658338614158,
+    "windSpeed": 2.858356232384366,
+    "flowX": 0.878410961106534,
+    "flowZ": 0.477906040355105,
+    "visibility": 15261.839336044668,
+    "cloud": 0.6736908033197767,
+    "swell": 0.8152367867208934
+   },
+   "stats": {
+    "calls": 57,
+    "triangles": 431921,
+    "geometries": 220,
+    "onscreen": 10
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57706
+  },
+  {
+   "name": "close-lion-57980",
+   "t": 57980,
+   "ship": "lion",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:lion",
+   "fov": 36,
+   "pos": {
+    "x": -18076.44443713732,
+    "y": 35.85605953262915,
+    "z": 19417.38966492283
+   },
+   "look": {
+    "x": -18342.14876413519,
+    "y": 13.871,
+    "z": 19305.578775269
+   },
+   "event": 33,
+   "title": "三百八十一毫米舰炮",
+   "state": {
+    "serial": 24,
+    "x": -18337.551741022606,
+    "z": 19295.713899493687,
+    "vx": 1.5245995244612789,
+    "vz": 13.505812582334945,
+    "speed": 26.419941547651888,
+    "bearing": 3.019166118220279,
+    "heave": -0.061469069872771856,
+    "pitch": 0.001433156570606289,
+    "roll": -0.00638444041531634,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0.77,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0.77,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 57980,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.294528610512044,
+    "windSpeed": 2.9572911978094982,
+    "flowX": 0.8352881676147693,
+    "flowZ": 0.5498124016814836,
+    "visibility": 14979.168006258576,
+    "cloud": 0.6751041599687072,
+    "swell": 0.8095833601251715
+   },
+   "stats": {
+    "calls": 58,
+    "triangles": 440531,
+    "geometries": 220,
+    "onscreen": 10
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 57980
+  },
+  {
+   "name": "close-nestor-59149",
+   "t": 59149,
+   "ship": "nestor",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:nestor",
+   "fov": 41,
+   "pos": {
+    "x": -4594.038295938384,
+    "y": 506.7972,
+    "z": 27830.384727973626
+   },
+   "look": {
+    "x": -4820.921337621239,
+    "y": 5.4145,
+    "z": 27542.34972521434
+   },
+   "event": 37,
+   "title": "火力汇向一艘舰",
+   "state": {
+    "serial": 142,
+    "x": -4817.553797182143,
+    "z": 27539.75979774797,
+    "vx": 2.0022833815217016,
+    "vz": 9.38254163134098,
+    "speed": 18.648878365700874,
+    "bearing": 2.9159881234169007,
+    "heave": 0.10771093927619628,
+    "pitch": 0.004552644133970277,
+    "roll": -0.0024991787847832366,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 59149,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.572317286743844,
+    "windSpeed": 3.284975995492608,
+    "flowX": 0.6524917989797703,
+    "flowZ": 0.7577957853301528,
+    "visibility": 14042.925727163976,
+    "cloud": 0.6797853713641802,
+    "swell": 0.7908585145432796
+   },
+   "stats": {
+    "calls": 54,
+    "triangles": 209104,
+    "geometries": 229,
+    "onscreen": 2
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 59149
+  },
+  {
+   "name": "close-nestor-59157",
+   "t": 59157,
+   "ship": "nestor",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:nestor",
+   "fov": 41,
+   "pos": {
+    "x": -4571.083527617654,
+    "y": 506.7972,
+    "z": 27900.007754906248
+   },
+   "look": {
+    "x": -4803.8676437943695,
+    "y": 5.4145,
+    "z": 27616.720563749237
+   },
+   "event": 37,
+   "title": "火力汇向一艘舰",
+   "state": {
+    "serial": 142,
+    "x": -4800.554317800104,
+    "z": 27614.061630928398,
+    "vx": 2.2552898445725442,
+    "vz": 9.184905974984169,
+    "speed": 18.384374180572543,
+    "bearing": 2.895331251621246,
+    "heave": -0.05525497184217382,
+    "pitch": -0.005430341660677662,
+    "roll": -0.011152930870098866,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 59157,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.573092755508754,
+    "windSpeed": 3.2858907531738284,
+    "flowX": 0.6519039558884122,
+    "flowZ": 0.7583015444379888,
+    "visibility": 14040.312133789062,
+    "cloud": 0.6797984393310548,
+    "swell": 0.7908062426757813
+   },
+   "stats": {
+    "calls": 54,
+    "triangles": 207528,
+    "geometries": 229,
+    "onscreen": 2
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 59157
+  },
+  {
+   "name": "close-nestor-59169",
+   "t": 59169,
+   "ship": "nestor",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:nestor",
+   "fov": 41,
+   "pos": {
+    "x": -4527.122682055048,
+    "y": 506.7972,
+    "z": 27995.995826928494
+   },
+   "look": {
+    "x": -4773.928484663607,
+    "y": 5.4145,
+    "z": 27724.837251153083
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 142,
+    "x": -4770.753794607937,
+    "z": 27722.014239296852,
+    "vx": 2.718292448580265,
+    "vz": 8.800679236233234,
+    "speed": 17.904598392425367,
+    "bearing": 2.844762921333313,
+    "heave": 0.06496188298877227,
+    "pitch": 0.011272569611622773,
+    "roll": -0.007027460930527257,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 59169,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.574213092064507,
+    "windSpeed": 3.2872123234501593,
+    "flowX": 0.6510539940057286,
+    "flowZ": 0.7590314202252688,
+    "visibility": 14036.536218713829,
+    "cloud": 0.6798173189064309,
+    "swell": 0.7907307243742766
+   },
+   "stats": {
+    "calls": 56,
+    "triangles": 210984,
+    "geometries": 229,
+    "onscreen": 2
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 59169
+  },
+  {
+   "name": "close-dublin-80402",
+   "t": 80402,
+   "ship": "dublin",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:dublin",
+   "fov": 36,
+   "pos": {
+    "x": -19152.739780754007,
+    "y": 23.271208627068077,
+    "z": 89133.42150926909
+   },
+   "look": {
+    "x": -19329.415264009524,
+    "y": 9.0415,
+    "z": 89069.44159726473
+   },
+   "event": 121,
+   "title": "八百码",
+   "state": {
+    "serial": 52,
+    "x": -19326.74966225296,
+    "z": 89062.86734277577,
+    "vx": 1.8133585580503992,
+    "vz": 9.791071852727194,
+    "speed": 19.355982924874574,
+    "bearing": 2.9682922787136503,
+    "heave": -0.05987607923920289,
+    "pitch": -0.0007426791046243643,
+    "roll": -0.0027878093086982835,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 80402,
+    "light": 0,
+    "blueHour": 0,
+    "warm": 0,
+    "period": "夜间",
+    "wind": 3.614362885240676,
+    "windSpeed": 4.791226104698217,
+    "flowX": 0.455354395145842,
+    "flowZ": -0.8903102688509015,
+    "visibility": 5635.09558120713,
+    "cloud": 0.809623975915638,
+    "swell": 0.9291226104698218
+   },
+   "stats": {
+    "calls": 146,
+    "triangles": 489426,
+    "geometries": 256,
+    "onscreen": 45
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 80402
+  },
+  {
+   "name": "close-dublin-80415",
+   "t": 80415,
+   "ship": "dublin",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:dublin",
+   "fov": 36,
+   "pos": {
+    "x": -19125.9451125677,
+    "y": 23.29851933817584,
+    "z": 89255.47658249408
+   },
+   "look": {
+    "x": -19304.373497103614,
+    "y": 9.0415,
+    "z": 89196.56166829097
+   },
+   "event": 121,
+   "title": "八百码",
+   "state": {
+    "serial": 52,
+    "x": -19301.896484375,
+    "z": 89189.9140625,
+    "vx": 1.9979979991912842,
+    "vz": 9.76485824584961,
+    "speed": 19.37462604825455,
+    "bearing": 2.939767360687256,
+    "heave": -0.13915708764060125,
+    "pitch": -0.001855979969881474,
+    "roll": -0.013294845213265467,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 80415,
+    "light": 0,
+    "blueHour": 0,
+    "warm": 0,
+    "period": "夜间",
+    "wind": 3.614203612221871,
+    "windSpeed": 4.792138671875,
+    "flowX": 0.4552125869665571,
+    "flowZ": -0.8903827832270875,
+    "visibility": 5631.445312499999,
+    "cloud": 0.8096630859375,
+    "swell": 0.9292138671875001
+   },
+   "stats": {
+    "calls": 181,
+    "triangles": 570031,
+    "geometries": 264,
+    "onscreen": 45
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 80415
+  },
+  {
+   "name": "close-dublin-80424",
+   "t": 80424,
+   "ship": "dublin",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:dublin",
+   "fov": 36,
+   "pos": {
+    "x": -19106.897999296867,
+    "y": 23.260720289231912,
+    "z": 89341.52944894801
+   },
+   "look": {
+    "x": -19285.95464200492,
+    "y": 9.0415,
+    "z": 89284.55248671083
+   },
+   "event": 121,
+   "title": "八百码",
+   "state": {
+    "serial": 52,
+    "x": -19283.54984703827,
+    "z": 89277.87841629029,
+    "vx": 2.08110399945577,
+    "vz": 9.780314140319824,
+    "speed": 19.43703933210761,
+    "bearing": 2.928925323486328,
+    "heave": 0.15000394074482806,
+    "pitch": 0.002914183681153707,
+    "roll": -0.004453398076999679,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 80424,
+    "light": 0,
+    "blueHour": 0,
+    "warm": 0,
+    "period": "夜间",
+    "wind": 3.6140982417861895,
+    "windSpeed": 4.7927424,
+    "flowX": 0.4551187644178425,
+    "flowZ": -0.8904307442326868,
+    "visibility": 5629.030399999999,
+    "cloud": 0.80968896,
+    "swell": 0.92927424
+   },
+   "stats": {
+    "calls": 181,
+    "triangles": 581605,
+    "geometries": 264,
+    "onscreen": 44
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 80424
+  },
+  {
+   "name": "close-s35-70186",
+   "t": 70186,
+   "ship": "s35",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:s35",
+   "fov": 36,
+   "pos": {
+    "x": -2644.2583716408003,
+    "y": 13.299623846058713,
+    "z": 6033.447777967363
+   },
+   "look": {
+    "x": -2699.0447632983833,
+    "y": 5.087815729252141,
+    "z": 5940.923950155854
+   },
+   "event": 84,
+   "title": "S35 断裂",
+   "state": {
+    "serial": 249,
+    "x": -2695.4760194015503,
+    "z": 5938.988899986267,
+    "vx": -1.8650694942474366,
+    "vz": 3.232691789627075,
+    "speed": 7.254676722655562,
+    "bearing": -2.6261534214019777,
+    "heave": 0.2317661019561848,
+    "pitch": -0.003087228301582693,
+    "roll": -0.013508393354676245,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 0.75,
+    "trim": 0,
+    "list": -0.015181254695717511,
+    "sink": 2.534831492584052,
+    "split": 0.05834359140481588,
+    "fracture": 0.08,
+    "gap": 0.41093554434472274,
+    "severity": 0.75,
+    "cap": 0,
+    "progress": 0.16
+   },
+   "weather": {
+    "time": 70186,
+    "light": 0.8025887960201212,
+    "blueHour": 1,
+    "warm": 0.9572718875051311,
+    "period": "黄昏",
+    "wind": 4.145668131206932,
+    "windSpeed": 3.0633797435416183,
+    "flowX": 0.8436659804623096,
+    "flowZ": -0.5368684321233368,
+    "visibility": 12252.928718004443,
+    "cloud": 0.746523384618424,
+    "swell": 0.7224610256359598
+   },
+   "stats": {
+    "calls": 55,
+    "triangles": 229248,
+    "geometries": 273,
+    "onscreen": 1
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 70186
+  },
+  {
+   "name": "close-s35-70197",
+   "t": 70197,
+   "ship": "s35",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:s35",
+   "fov": 36,
+   "pos": {
+    "x": -2654.0090168907823,
+    "y": 13.313712823350317,
+    "z": 6054.7051636996575
+   },
+   "look": {
+    "x": -2711.9480653299966,
+    "y": 4.376738147293882,
+    "z": 5964.122195710579
+   },
+   "event": 84,
+   "title": "S35 断裂",
+   "state": {
+    "serial": 249,
+    "x": -2708.4480507135986,
+    "z": 5962.065438591957,
+    "vx": -0.5652294599413874,
+    "vz": 1.076966636657715,
+    "speed": 2.3642627276082258,
+    "bearing": -2.6605851888656615,
+    "heave": -0.05213747974039882,
+    "pitch": 0.0010831340530693635,
+    "roll": -0.0017959600228566863,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 0.75,
+    "trim": 0.03079525764665845,
+    "list": -0.2830283621337341,
+    "sink": 23.448878020768145,
+    "split": 0.5226873038122124,
+    "fracture": 0.08,
+    "gap": 3.063187782700206,
+    "severity": 0.75,
+    "cap": 0,
+    "progress": 0.6
+   },
+   "weather": {
+    "time": 70197,
+    "light": 0.8012066439396854,
+    "blueHour": 1,
+    "warm": 0.9581546328678515,
+    "period": "黄昏",
+    "wind": 4.144833864814443,
+    "windSpeed": 3.0675079204611864,
+    "flowX": 0.8432177956282377,
+    "flowZ": -0.5375720873853622,
+    "visibility": 12248.148723676522,
+    "cloud": 0.7462626576550829,
+    "swell": 0.7228955705748618
+   },
+   "stats": {
+    "calls": 55,
+    "triangles": 213648,
+    "geometries": 273,
+    "onscreen": 1
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 70197
+  },
+  {
+   "name": "close-g40-99121",
+   "t": 99121,
+   "ship": "g40",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:g40",
+   "fov": 36,
+   "pos": {
+    "x": 44995.72755274305,
+    "y": 13.356062440827602,
+    "z": 167369.5812466349
+   },
+   "look": {
+    "x": 44892.41641108715,
+    "y": 5.1675,
+    "z": 167340.25578143724
+   },
+   "event": 185,
+   "title": "轮机舱漏汽",
+   "state": {
+    "serial": 190,
+    "x": 44893.6700310647,
+    "z": 167336.39995374376,
+    "vx": 3.4419129636317125,
+    "vz": 13.837264308317208,
+    "speed": 27.717112805428492,
+    "bearing": 2.897430838478936,
+    "heave": 0.04873400331184819,
+    "pitch": -0.006163725954252391,
+    "roll": 0.011107286732053188,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0.45,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 99121,
+    "light": 0.7251908548646241,
+    "blueHour": 1,
+    "warm": 0.9919340719725986,
+    "period": "日出",
+    "wind": 3.511621716097656,
+    "windSpeed": 6.533723684908958,
+    "flowX": 0.36164252758305515,
+    "flowZ": -0.9323168357609656,
+    "visibility": 7240.220715776613,
+    "cloud": 0.8026629880703898,
+    "swell": 1.139348047718441
+   },
+   "stats": {
+    "calls": 58,
+    "triangles": 215272,
+    "geometries": 283,
+    "onscreen": 4
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 99121
+  },
+  {
+   "name": "close-g40-99125",
+   "t": 99125,
+   "ship": "g40",
+   "mode": "follow",
+   "aim": null,
+   "mapping": false,
+   "cut": "follow:g40",
+   "fov": 36,
+   "pos": {
+    "x": 45010.34419635454,
+    "y": 13.277861749779573,
+    "z": 167423.07963983717
+   },
+   "look": {
+    "x": 44906.59074477232,
+    "y": 5.1675,
+    "z": 167395.3596798069
+   },
+   "event": 185,
+   "title": "轮机舱漏汽",
+   "state": {
+    "serial": 190,
+    "x": 44907.78442418919,
+    "z": 167391.48487662483,
+    "vx": 3.6146097760141638,
+    "vz": 13.702976455217525,
+    "speed": 27.5475732214816,
+    "bearing": 2.881923860973782,
+    "heave": 0.029011287708245882,
+    "pitch": -0.006942354689560736,
+    "roll": -0.009433185123104676,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0.45,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 99125,
+    "light": 0.7257505901916758,
+    "blueHour": 1,
+    "warm": 0.9917847235264159,
+    "period": "日出",
+    "wind": 3.5117328724546844,
+    "windSpeed": 6.534052739065354,
+    "flowX": 0.36174615829172124,
+    "flowZ": -0.9322766311354055,
+    "visibility": 7241.494473801369,
+    "cloud": 0.8026417587699772,
+    "swell": 1.1394329649200914
+   },
+   "stats": {
+    "calls": 58,
+    "triangles": 210110,
+    "geometries": 283,
+    "onscreen": 4
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 99125
+  },
+  {
+   "name": "close-spitfire-85018",
+   "t": 85018,
+   "ship": "spitfire",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:spitfire",
+   "fov": 41,
+   "pos": {
+    "x": -6348.983205406579,
+    "y": 495.84599999999995,
+    "z": 117808.688679154
+   },
+   "look": {
+    "x": -5998.82522505715,
+    "y": 5.2975,
+    "z": 117886.67653326564
+   },
+   "event": 129,
+   "title": "穿越战列线",
+   "state": {
+    "serial": 81,
+    "x": -5999.775774960165,
+    "z": 117890.72288311852,
+    "vx": -7.164220717218188,
+    "vz": -6.0572623411814375,
+    "speed": 18.236585627159776,
+    "bearing": -0.9100645383199056,
+    "heave": -0.12507175268849047,
+    "pitch": -0.0029062225069362664,
+    "roll": -0.00785549070715898,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 85018,
+    "light": 0,
+    "blueHour": 0,
+    "warm": 0,
+    "period": "夜间",
+    "wind": 3.5245334861961632,
+    "windSpeed": 5.341773194652878,
+    "flowX": 0.3736499087660754,
+    "flowZ": -0.9275698063645148,
+    "visibility": 5302.58590886878,
+    "cloud": 0.8401477662210731,
+    "swell": 0.9704432986632194
+   },
+   "stats": {
+    "calls": 95,
+    "triangles": 242828,
+    "geometries": 318,
+    "onscreen": 3
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 85018
+  },
+  {
+   "name": "close-spitfire-85020",
+   "t": 85020,
+   "ship": "spitfire",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:spitfire",
+   "fov": 41,
+   "pos": {
+    "x": -6360.9046012426425,
+    "y": 495.84599999999995,
+    "z": 117789.36864001465
+   },
+   "look": {
+    "x": -6012.3717656680665,
+    "y": 5.2975,
+    "z": 117874.324976551
+   },
+   "event": 130,
+   "title": "左舷对左舷",
+   "state": {
+    "serial": 81,
+    "x": -6013.40283203125,
+    "z": 117878.3515625,
+    "vx": -6.44674825668335,
+    "vz": -6.273015022277832,
+    "speed": 17.485016873414445,
+    "bearing": -0.8901179432868958,
+    "heave": 0.13956352990679574,
+    "pitch": 0.0010221889480256873,
+    "roll": -0.0008303382561007755,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0.64,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 85020,
+    "light": 0,
+    "blueHour": 0,
+    "warm": 0,
+    "period": "夜间",
+    "wind": 3.524523764336099,
+    "windSpeed": 5.3417899052993985,
+    "flowX": 0.3736408910445607,
+    "flowZ": -0.9275734388928063,
+    "visibility": 5302.610278561622,
+    "cloud": 0.8401491587749498,
+    "swell": 0.9704474763248495
+   },
+   "stats": {
+    "calls": 95,
+    "triangles": 242786,
+    "geometries": 318,
+    "onscreen": 3
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 85020
+  },
+  {
+   "name": "close-spitfire-85021.3",
+   "t": 85021.3,
+   "ship": "spitfire",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:spitfire",
+   "fov": 41,
+   "pos": {
+    "x": -6366.883980451314,
+    "y": 495.84599999999995,
+    "z": 117773.33496372626
+   },
+   "look": {
+    "x": -6020.368289182073,
+    "y": 5.297499848417525,
+    "z": 117866.17672316419
+   },
+   "event": 130,
+   "title": "左舷对左舷",
+   "state": {
+    "serial": 81,
+    "x": -6021.490442762869,
+    "z": 117870.1788805313,
+    "vx": -6.037297348975332,
+    "vz": -6.244470005035188,
+    "speed": 16.883759817313113,
+    "bearing": -0.8674286365508526,
+    "heave": -0.029469208241881373,
+    "pitch": -0.004004421487944285,
+    "roll": 0.013532351658101889,
+    "adrift": false,
+    "blast": 0.8007254093898115,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": -2.724521613474548e-7,
+    "list": 0,
+    "sink": 0.000004458308094776533,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0.64,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 85021.3,
+    "light": 0,
+    "blueHour": 0,
+    "warm": 0,
+    "period": "夜间",
+    "wind": 3.5245174215735786,
+    "windSpeed": 5.341800807705085,
+    "flowX": 0.3736350076590016,
+    "flowZ": -0.9275758087895877,
+    "visibility": 5302.626177903248,
+    "cloud": 0.8401500673087571,
+    "swell": 0.9704502019262712
+   },
+   "stats": {
+    "calls": 95,
+    "triangles": 242814,
+    "geometries": 318,
+    "onscreen": 3
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 85021.3
+  },
+  {
+   "name": "close-spitfire-85025",
+   "t": 85025,
+   "ship": "spitfire",
+   "mode": "aerial",
+   "aim": null,
+   "mapping": false,
+   "cut": "aerial:spitfire",
+   "fov": 41,
+   "pos": {
+    "x": -6380.646193100539,
+    "y": 495.84599999999995,
+    "z": 117728.58866890149
+   },
+   "look": {
+    "x": -6041.095786942935,
+    "y": 5.297497769916183,
+    "z": 117844.33942816265
+   },
+   "event": 130,
+   "title": "左舷对左舷",
+   "state": {
+    "serial": 81,
+    "x": -6042.482421875,
+    "z": 117848.2578125,
+    "vx": -5.246071815490723,
+    "vz": -5.508834362030029,
+    "speed": 14.787090362185785,
+    "bearing": -0.80066978931427,
+    "heave": -0.06767486874891576,
+    "pitch": 0.0029178960090447707,
+    "roll": 0.006837381462692157,
+    "adrift": false,
+    "blast": 1,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": -0.000004008320586985765,
+    "list": 0,
+    "sink": 0.00006559070051431252,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0.64,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 85025,
+    "light": 0,
+    "blueHour": 0,
+    "warm": 0,
+    "period": "夜间",
+    "wind": 3.5244992675883933,
+    "windSpeed": 5.341832012107059,
+    "flowX": 0.37361816839994255,
+    "flowZ": -0.9275825916011319,
+    "visibility": 5302.671684322794,
+    "cloud": 0.8401526676755882,
+    "swell": 0.9704580030267647
+   },
+   "stats": {
+    "calls": 94,
+    "triangles": 240149,
+    "geometries": 318,
+    "onscreen": 3
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": true,
+   "enhanced": false,
+   "speed": "guide",
+   "endT": 85025
+  }
+ ],
+ "readyMs": 4294,
+ "device": {
+  "gl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "vendor": "Google Inc. (NVIDIA)",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "devicePixelRatio": 1,
+  "cores": 32,
+  "width": 1920,
+  "height": 1080
+ },
+ "samples": [
+  {
+   "t": 56883.5,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 11,
+   "round": null,
+   "idx": -1,
+   "instances": 11,
+   "grade": [
+    0.1725434958934784,
+    0.1756250262260437,
+    0.17456676065921783,
+    0.1770801544189453,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.8568583054329114,
+     0.1708611731744059
+    ],
+    [
+     "B",
+     0.8500246972338658,
+     0.17385205869799936
+    ],
+    [
+     "Q",
+     -5.438989649829045,
+     0.1728252631980461
+    ],
+    [
+     "X",
+     -5.449040372491048,
+     0.1752632924964364
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 34032,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 23.723929873046995,
+   "bearing": 1.8008435930524553,
+   "roll": 0.0031774546232461952,
+   "pitch": 0.0020110871903045824,
+   "heave": -0.21508827601953304,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23597.466761538373,
+    7142.610226649949
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56884,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 16,
+   "round": [
+    -23521.196655273438,
+    13.194605827331543,
+    7147.2242431640625
+   ],
+   "idx": 15,
+   "instances": 16,
+   "grade": [
+    0.17269426584243774,
+    0.1758348047733307,
+    0.17461217939853668,
+    0.17713534832000732,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.8577359604921516,
+     0.17100757826787352
+    ],
+    [
+     "B",
+     0.8512100769463928,
+     0.1740555570877905
+    ],
+    [
+     "Q",
+     -5.4396885981784155,
+     0.1728693468338352
+    ],
+    [
+     "X",
+     -5.449878575204512,
+     0.17531681445963876
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 34032,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 23.73131538848898,
+   "bearing": 1.8024386712482998,
+   "roll": 0.0011171832575270111,
+   "pitch": 0.0019956054597043667,
+   "heave": -0.23019488178999659,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23591.52453372486,
+    7144.0029840935795
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56884.15,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 17,
+   "round": [
+    -23428.39404296875,
+    33.138580322265625,
+    7080.0948486328125
+   ],
+   "idx": 15,
+   "instances": 17,
+   "grade": [
+    0.17269426584243774,
+    0.17583942413330078,
+    0.1746153086423874,
+    0.17714132368564606,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0.9309020042419434,
+    0,
+    0,
+    0.3798105716705322,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.8577359604921516,
+     0.17100757826787352
+    ],
+    [
+     "B",
+     0.8512361694117333,
+     0.17406003647496604
+    ],
+    [
+     "Q",
+     -5.43973679580156,
+     0.17287238672435998
+    ],
+    [
+     "X",
+     -5.4499691604977585,
+     0.1753225986245597
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 34032,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 23.733586114943467,
+   "bearing": 1.8029171947070577,
+   "roll": 0.00047843602371998507,
+   "pitch": 0.0020316595221978647,
+   "heave": -0.2406206982051623,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23589.74194701577,
+    7144.4227957869925
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56884.3,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 19,
+   "round": [
+    -23336.02734375,
+    52.80912780761719,
+    7013.280822753906
+   ],
+   "idx": 15,
+   "instances": 19,
+   "grade": [
+    0.17269423604011536,
+    0.17583942413330078,
+    0.17461536824703217,
+    0.17714259028434753,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0.9298213720321655,
+    0,
+    0,
+    0.9309020042419434,
+    0.8919422030448914,
+    0,
+    0,
+    0.18678724765777588,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.8577371919264989,
+     0.17100753959660073
+    ],
+    [
+     "B",
+     0.8512361694117333,
+     0.17406003647496604
+    ],
+    [
+     "Q",
+     -5.439737597439002,
+     0.17287243728473844
+    ],
+    [
+     "X",
+     -5.449988406160061,
+     0.17532382752254946
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 34032,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 23.73588225645585,
+   "bearing": 1.8033957181658156,
+   "roll": -0.00015541906310921144,
+   "pitch": 0.002090367162982804,
+   "heave": -0.25289326726643657,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23587.959395358404,
+    7144.843524013627
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56884.6,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 19,
+   "round": [
+    -23152.591064453125,
+    91.33195495605469,
+    6880.5909423828125
+   ],
+   "idx": 15,
+   "instances": 19,
+   "grade": [
+    0.17269283533096313,
+    0.1758371740579605,
+    0.17461441457271576,
+    0.1771421730518341,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0.8606610894203186,
+    0,
+    0,
+    0.8904474973678589,
+    0.9126560091972351,
+    0,
+    0,
+    0.926424503326416,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.8577802921286448,
+     0.17100618610205315
+    ],
+    [
+     "B",
+     0.851265794034716,
+     0.1740578546751207
+    ],
+    [
+     "Q",
+     -5.439723235166512,
+     0.17287151756405358
+    ],
+    [
+     "X",
+     -5.449984515416627,
+     0.17532342365053588
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 34032,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 23.740550778330256,
+   "bearing": 1.8043527650833084,
+   "roll": -0.0013789908281880991,
+   "pitch": 0.0022750044832119862,
+   "heave": -0.28010368512530426,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23584.394391290545,
+    7145.687731480573
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56885.5,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 19,
+   "round": [
+    -22612.45654296875,
+    200.39076232910156,
+    6489.881195068359
+   ],
+   "idx": 15,
+   "instances": 19,
+   "grade": [
+    0.1726767122745514,
+    0.17579813301563263,
+    0.17458362877368927,
+    0.17710238695144653,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0.30920860171318054,
+    0,
+    0,
+    0.3665834665298462,
+    0.4254017770290375,
+    0,
+    0,
+    0.48480144143104553,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.858279023039193,
+     0.1709905242365739
+    ],
+    [
+     "B",
+     0.8517800303908311,
+     0.17401998209855166
+    ],
+    [
+     "Q",
+     -5.439256575090479,
+     0.17284163392794866
+    ],
+    [
+     "X",
+     -5.449612942687274,
+     0.17528485317449638
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 34032,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 23.75516613516088,
+   "bearing": 1.8072239058358328,
+   "roll": -0.004306108585253467,
+   "pitch": 0.003130409749205692,
+   "heave": -0.32714329491027566,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23573.700066709825,
+    7148.242387443634
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56886.5,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 23,
+   "round": [
+    -22029.632080078125,
+    310.2193603515625,
+    6068.291259765625
+   ],
+   "idx": 15,
+   "instances": 23,
+   "grade": [
+    0.17263776063919067,
+    0.17569783329963684,
+    0.17449845373630524,
+    0.176982119679451,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.0009759074309840798,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.8594830921785114,
+     0.1709527123254033
+    ],
+    [
+     "B",
+     0.853101134841624,
+     0.17392268514769746
+    ],
+    [
+     "Q",
+     -5.4379659860958105,
+     0.1727589881353077
+    ],
+    [
+     "X",
+     -5.448489548485406,
+     0.17516824114750107
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 34032,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 23.772477832715882,
+   "bearing": 1.8104140622275215,
+   "roll": -0.005806531722386896,
+   "pitch": 0.0034693118805553666,
+   "heave": -0.2374826488525668,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23561.818388646927,
+    7151.119729788612
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56890.1382163083,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 23,
+   "round": [
+    -20050.203125,
+    611.347412109375,
+    4636.4586181640625
+   ],
+   "idx": 15,
+   "instances": 23,
+   "grade": [
+    0.1723340004682541,
+    0.1748865395784378,
+    0.17378279566764832,
+    0.1759299486875534,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.8688766782817835,
+     0.17065772142188118
+    ],
+    [
+     "B",
+     0.863788546887774,
+     0.17313557660076254
+    ],
+    [
+     "Q",
+     -5.427119182104234,
+     0.17206438844694183
+    ],
+    [
+     "X",
+     -5.438659351629169,
+     0.17414783425981842
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 34032,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 23.844976492537207,
+   "bearing": 1.8220205412378023,
+   "roll": 0.004689140527200401,
+   "pitch": 0.0017778648132717788,
+   "heave": -0.264747726875022,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23518.59149274601,
+    7161.934674239722
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56896.27643261661,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 23,
+   "round": [
+    -17123.1083984375,
+    785.4315795898438,
+    2519.125732421875
+   ],
+   "idx": 15,
+   "instances": 23,
+   "grade": [
+    0.1717354655265808,
+    0.17326615750789642,
+    0.17233237624168396,
+    0.1737649291753769,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.8873884754954846,
+     0.17007638733649014
+    ],
+    [
+     "B",
+     0.8851431511992472,
+     0.1715628486571414
+    ],
+    [
+     "Q",
+     -5.405128065269829,
+     0.17065613741632882
+    ],
+    [
+     "X",
+     -5.418421142844321,
+     0.17204704137230725
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 29952,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 24.001043415994786,
+   "bearing": 1.841602411227305,
+   "roll": -0.0019449174588652596,
+   "pitch": -0.00011853404328930161,
+   "heave": 0.08182815587352439,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23445.618402480795,
+    7181.424790697015
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56902.41464892491,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 23,
+   "round": [
+    -14549.0078125,
+    570.0985717773438,
+    657.13330078125
+   ],
+   "idx": 15,
+   "instances": 23,
+   "grade": [
+    0.1711370348930359,
+    0.17164665460586548,
+    0.17088264226913452,
+    0.17160148918628693,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.9059002727091858,
+     0.1694950532510991
+    ],
+    [
+     "B",
+     0.9064977555107204,
+     0.16999012071352024
+    ],
+    [
+     "Q",
+     -5.383136948435425,
+     0.1692478863857158
+    ],
+    [
+     "X",
+     -5.398182934059473,
+     0.16994624848479606
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 29952,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 24.221566485884196,
+   "bearing": 1.8597992813119193,
+   "roll": 0.010692630577457339,
+   "pitch": 0.0026527055837716504,
+   "heave": -0.07480427212913117,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23372.48600286317,
+    7202.489496800866
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56908.54286523321,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 12,
+   "round": [
+    -12140.8974609375,
+    1.1985079050064087,
+    -1084.7890625
+   ],
+   "idx": 4,
+   "instances": 12,
+   "grade": [
+    0.1705397218465805,
+    0.1700306534767151,
+    0.16943597793579102,
+    0.16944313049316406,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.9243819116549347,
+     0.16891466623902107
+    ],
+    [
+     "B",
+     0.9278175702298378,
+     0.16841995496038725
+    ],
+    [
+     "Q",
+     -5.361181658159965,
+     0.16784192959004038
+    ],
+    [
+     "X",
+     -5.377977696104866,
+     0.1678488780783159
+    ]
+   ],
+   "sprayCount": 108,
+   "nearSpray": 18,
+   "wakeIndices": 29952,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 24.46686157591256,
+   "bearing": 1.8758342132795807,
+   "roll": -0.004590834346803314,
+   "pitch": 0.0006000826641342015,
+   "heave": 0.1592855586607673,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23299.11068485983,
+    7225.016915616502
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 56908.57286523321,
+   "ship": "lion",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 11,
+   "round": null,
+   "idx": -1,
+   "instances": 11,
+   "grade": [
+    0.17053678631782532,
+    0.17002275586128235,
+    0.16942889988422394,
+    0.16943256556987762,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0.9244723864587695,
+     0.16891182501908272
+    ],
+    [
+     "B",
+     0.9279219390068801,
+     0.16841226838892462
+    ],
+    [
+     "Q",
+     -5.361074178483155,
+     0.1678350468852293
+    ],
+    [
+     "X",
+     -5.377878783614164,
+     0.16783861063522534
+    ]
+   ],
+   "sprayCount": 106,
+   "nearSpray": 18,
+   "wakeIndices": 29952,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 24.46798475431989,
+   "bearing": 1.8759127105020694,
+   "roll": -0.004600855834330192,
+   "pitch": 0.0005727353874733747,
+   "heave": 0.15766998821991918,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -23298.750644142434,
+    7225.130770515658
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 59160.7,
+   "ship": "queenmary",
+   "disabled": [
+    "Q右炮"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 15,
+   "round": null,
+   "idx": -1,
+   "instances": 15,
+   "grade": [
+    0.1741980016231537,
+    0.17419518530368805,
+    0.1739126592874527,
+    0.17476263642311096,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.6157012611067085,
+     0.17246739905461259
+    ],
+    [
+     "B",
+     1.616555894172058,
+     0.17246466728021712
+    ],
+    [
+     "Q",
+     -4.67764344620732,
+     0.17219044423908958
+    ],
+    [
+     "X",
+     -4.665643489336539,
+     0.1730153439246426
+    ]
+   ],
+   "sprayCount": 57,
+   "nearSpray": 19,
+   "wakeIndices": 44040,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 12.187902638205433,
+   "bearing": 2.511576006412484,
+   "roll": -0.005688408338790712,
+   "pitch": -0.0005937076832333497,
+   "heave": -0.1506357450113221,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -11935.917422184317,
+    31233.01511898316
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 59173,
+   "ship": "queenmary",
+   "disabled": [
+    "Q右炮"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 17,
+   "round": null,
+   "idx": -1,
+   "instances": 17,
+   "grade": [
+    0.1741980016231537,
+    0.17419518530368805,
+    0.1739126592874527,
+    0.17476263642311096,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.6157012611067085,
+     0.17246739905461259
+    ],
+    [
+     "B",
+     1.616555894172058,
+     0.17246466728021712
+    ],
+    [
+     "Q",
+     -4.67764344620732,
+     0.17219044423908958
+    ],
+    [
+     "X",
+     -4.665643489336539,
+     0.1730153439246426
+    ]
+   ],
+   "sprayCount": 10,
+   "nearSpray": 0,
+   "wakeIndices": 40824,
+   "plumes": 2,
+   "lamps": 0,
+   "speed": 6.974269893688086,
+   "bearing": 2.608226776123047,
+   "roll": -0.0065333515743731295,
+   "pitch": 0.0011963288232655607,
+   "heave": 0.045454073491504356,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -11901.210029736758,
+    31285.563376261234
+   ],
+   "state": [
+    1.6928669177640048,
+    0.08797378223223486,
+    -0.059270787517650525,
+    -0.049427102663669606
+   ]
+  },
+  {
+   "t": 59183,
+   "ship": "queenmary",
+   "disabled": [
+    "Q右炮"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 13,
+   "round": null,
+   "idx": -1,
+   "instances": 13,
+   "grade": [
+    0.1741980016231537,
+    0.17419518530368805,
+    0.1739126592874527,
+    0.17476263642311096,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.6157012611067085,
+     0.17246739905461259
+    ],
+    [
+     "B",
+     1.616555894172058,
+     0.17246466728021712
+    ],
+    [
+     "Q",
+     -4.67764344620732,
+     0.17219044423908958
+    ],
+    [
+     "X",
+     -4.665643489336539,
+     0.1730153439246426
+    ]
+   ],
+   "sprayCount": 6,
+   "nearSpray": 0,
+   "wakeIndices": 20496,
+   "plumes": 2,
+   "lamps": 0,
+   "speed": 4.348796515262067,
+   "bearing": 2.6799151420593263,
+   "roll": -0.008214039346041663,
+   "pitch": 0.00106135473654353,
+   "heave": 0.04100012892939379,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -11888.40872425887,
+    31310.72632074177
+   ],
+   "state": [
+    6.299997697457579,
+    0.34714567420796033,
+    -0.204851442182697,
+    -0.15726466479621953
+   ]
+  },
+  {
+   "t": 59194,
+   "ship": "queenmary",
+   "disabled": [
+    "Q右炮"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 11,
+   "round": null,
+   "idx": -1,
+   "instances": 11,
+   "grade": [
+    0.1741980016231537,
+    0.17419518530368805,
+    0.1739126592874527,
+    0.17476263642311096,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.6157012611067085,
+     0.17246739905461259
+    ],
+    [
+     "B",
+     1.616555894172058,
+     0.17246466728021712
+    ],
+    [
+     "Q",
+     -4.67764344620732,
+     0.17219044423908958
+    ],
+    [
+     "X",
+     -4.665643489336539,
+     0.1730153439246426
+    ]
+   ],
+   "sprayCount": 21,
+   "nearSpray": 0,
+   "wakeIndices": 31800,
+   "plumes": 2,
+   "lamps": 0,
+   "speed": 2.283543148911214,
+   "bearing": 2.716745948791504,
+   "roll": -0.006845494583084097,
+   "pitch": 0.0006262174472552217,
+   "heave": -0.014171870585360747,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -11880.800640334448,
+    31327.35474680724
+   ],
+   "state": [
+    13.972550383169002,
+    0.5878141558106571,
+    -0.4020604684444448,
+    -0.3015113610504852
+   ]
+  },
+  {
+   "t": 59202,
+   "ship": "queenmary",
+   "disabled": [
+    "Q右炮"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 8,
+   "round": null,
+   "idx": -1,
+   "instances": 8,
+   "grade": [
+    0.1741980016231537,
+    0.17419518530368805,
+    0.1739126592874527,
+    0.17476263642311096,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.6157012611067085,
+     0.17246739905461259
+    ],
+    [
+     "B",
+     1.616555894172058,
+     0.17246466728021712
+    ],
+    [
+     "Q",
+     -4.67764344620732,
+     0.17219044423908958
+    ],
+    [
+     "X",
+     -4.665643489336539,
+     0.1730153439246426
+    ]
+   ],
+   "sprayCount": 7,
+   "nearSpray": 0,
+   "wakeIndices": 36348,
+   "plumes": 2,
+   "lamps": 0,
+   "speed": 1.4105009932121606,
+   "bearing": 2.7435319900512694,
+   "roll": -0.004481804562233816,
+   "pitch": 0.003137194749431486,
+   "heave": 0.06159180890147513,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -11878.162572717985,
+    31334.291301439778
+   ],
+   "state": [
+    47.71513567490747,
+    0.611,
+    -0.5313282119588777,
+    -0.3972904051438359
+   ]
+  },
+  {
+   "t": 59208,
+   "ship": "queenmary",
+   "disabled": [
+    "Q右炮"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 16,
+   "round": null,
+   "idx": -1,
+   "instances": 16,
+   "grade": [
+    0.1741980016231537,
+    0.17419518530368805,
+    0.1739126592874527,
+    0.17476263642311096,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.6157012611067085,
+     0.17246739905461259
+    ],
+    [
+     "B",
+     1.616555894172058,
+     0.17246466728021712
+    ],
+    [
+     "Q",
+     -4.67764344620732,
+     0.17219044423908958
+    ],
+    [
+     "X",
+     -4.665643489336539,
+     0.1730153439246426
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 36348,
+   "plumes": 2,
+   "lamps": 0,
+   "speed": 1.095896762764604,
+   "bearing": 2.763621520996094,
+   "roll": 0.005798706701584196,
+   "pitch": -0.0005965024898949157,
+   "heave": 0.007711989753491199,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -11876.905964018186,
+    31337.870733520365
+   ],
+   "state": [
+    84.74408452979088,
+    0.611,
+    -0.6020901384742363,
+    -0.45169896073897764
+   ]
+  },
+  {
+   "t": 59216,
+   "ship": "queenmary",
+   "disabled": [
+    "Q右炮"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 9,
+   "round": null,
+   "idx": -1,
+   "instances": 9,
+   "grade": [
+    0.1741980016231537,
+    0.17419518530368805,
+    0.1739126592874527,
+    0.17476263642311096,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.6157012611067085,
+     0.17246739905461259
+    ],
+    [
+     "B",
+     1.616555894172058,
+     0.17246466728021712
+    ],
+    [
+     "Q",
+     -4.67764344620732,
+     0.17219044423908958
+    ],
+    [
+     "X",
+     -4.665643489336539,
+     0.1730153439246426
+    ]
+   ],
+   "sprayCount": 16,
+   "nearSpray": 0,
+   "wakeIndices": 32268,
+   "plumes": 2,
+   "lamps": 0,
+   "speed": 0.8387912064683825,
+   "bearing": 2.77123008455549,
+   "roll": -0.003695125525745521,
+   "pitch": -0.0027837944603007706,
+   "heave": -0.06293171804969594,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -11875.461489037838,
+    31341.624365504926
+   ],
+   "state": [
+    124.21668447120962,
+    0.611,
+    -0.64,
+    -0.4864817679187241
+   ]
+  },
+  {
+   "t": 66600.8,
+   "ship": "invincible",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 5,
+   "round": null,
+   "idx": -1,
+   "instances": 5,
+   "grade": [
+    0.062298692762851715,
+    0.06476962566375732,
+    0.06158646568655968,
+    0.0619865246117115,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     -1.6062563955801643,
+     0.06221828243426871
+    ],
+    [
+     "P",
+     4.67860966129107,
+     0.0646792796371783
+    ],
+    [
+     "Q",
+     -1.6208654440378036,
+     0.061508776975448896
+    ],
+    [
+     "X",
+     -1.6199332237529884,
+     0.06190731805913488
+    ]
+   ],
+   "sprayCount": 57,
+   "nearSpray": 57,
+   "wakeIndices": 63564,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 9.245907934595309,
+   "bearing": 1.9845951652526856,
+   "roll": 0.002469512212207414,
+   "pitch": 0.00038037937125855626,
+   "heave": -0.12176972639230707,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    7233.252744993474,
+    -4991.007342978949
+   ],
+   "state": [
+    0,
+    0,
+    -0.052,
+    0
+   ]
+  },
+  {
+   "t": 66613,
+   "ship": "invincible",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 26,
+   "round": null,
+   "idx": -1,
+   "instances": 26,
+   "grade": [
+    0.062298692762851715,
+    0.06476962566375732,
+    0.06158646568655968,
+    0.0619865246117115,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     -1.6062563955801643,
+     0.06221828243426871
+    ],
+    [
+     "P",
+     4.67860966129107,
+     0.0646792796371783
+    ],
+    [
+     "Q",
+     -1.6208654440378036,
+     0.061508776975448896
+    ],
+    [
+     "X",
+     -1.6199332237529884,
+     0.06190731805913488
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 63168,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 4.810503714261118,
+   "bearing": 1.9850295782089233,
+   "roll": -0.006278134994785241,
+   "pitch": -0.0010616942764183042,
+   "heave": 0.15057864744590832,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    7274.506167407512,
+    -4972.8537897859815
+   ],
+   "state": [
+    4.013940307599709,
+    0.07017782981283943,
+    -0.05652062070393313,
+    0
+   ]
+  },
+  {
+   "t": 66624,
+   "ship": "invincible",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 22,
+   "round": null,
+   "idx": -1,
+   "instances": 22,
+   "grade": [
+    0.062298692762851715,
+    0.06476962566375732,
+    0.06158646568655968,
+    0.0619865246117115,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     -1.6062563955801643,
+     0.06221828243426871
+    ],
+    [
+     "P",
+     4.67860966129107,
+     0.0646792796371783
+    ],
+    [
+     "Q",
+     -1.6208654440378036,
+     0.061508776975448896
+    ],
+    [
+     "X",
+     -1.6199332237529884,
+     0.06190731805913488
+    ]
+   ],
+   "sprayCount": 21,
+   "nearSpray": 0,
+   "wakeIndices": 62772,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 2.3776134744345736,
+   "bearing": 1.9850295782089233,
+   "roll": -0.003599904687892286,
+   "pitch": 0.0010622179894591785,
+   "heave": 0.09445662311478127,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    7292.535410545349,
+    -4964.926873205185
+   ],
+   "state": [
+    14.715644382162141,
+    0.294667860720493,
+    -0.07490650538953372,
+    0
+   ]
+  },
+  {
+   "t": 66634,
+   "ship": "invincible",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 0,
+   "round": null,
+   "idx": -1,
+   "instances": 0,
+   "grade": [
+    0.062298692762851715,
+    0.06476962566375732,
+    0.06158646568655968,
+    0.0619865246117115,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     -1.6062563955801643,
+     0.06221828243426871
+    ],
+    [
+     "P",
+     4.67860966129107,
+     0.0646792796371783
+    ],
+    [
+     "Q",
+     -1.6208654440378036,
+     0.061508776975448896
+    ],
+    [
+     "X",
+     -1.6199332237529884,
+     0.06190731805913488
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 42048,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 1.4634865879002903,
+   "bearing": 1.9850295782089233,
+   "roll": -0.003907384466372719,
+   "pitch": 0.001920005484915333,
+   "heave": -0.10183792253510966,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    7301.2331772752395,
+    -4961.102621790819
+   ],
+   "state": [
+    26.998282625815904,
+    0.6193415153362724,
+    -0.09962765678940415,
+    0
+   ]
+  },
+  {
+   "t": 66646,
+   "ship": "invincible",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 16,
+   "round": null,
+   "idx": -1,
+   "instances": 16,
+   "grade": [
+    0.062298692762851715,
+    0.06476962566375732,
+    0.06158646568655968,
+    0.0619865246117115,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     -1.6062563955801643,
+     0.06221828243426871
+    ],
+    [
+     "P",
+     4.67860966129107,
+     0.0646792796371783
+    ],
+    [
+     "Q",
+     -1.6208654440378036,
+     0.061508776975448896
+    ],
+    [
+     "X",
+     -1.6199332237529884,
+     0.06190731805913488
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 41256,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 0.6912017689890626,
+   "bearing": 1.9850295782089233,
+   "roll": -0.00451555710004405,
+   "pitch": -0.0025706065623682887,
+   "heave": -0.12475538028153008,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    7307.184890072601,
+    -4958.485852637787
+   ],
+   "state": [
+    40.712117885053715,
+    1.0664829605119086,
+    -0.13331927017405176,
+    0
+   ]
+  },
+  {
+   "t": 66660,
+   "ship": "invincible",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 20,
+   "round": null,
+   "idx": -1,
+   "instances": 20,
+   "grade": [
+    0.062298692762851715,
+    0.06476962566375732,
+    0.06158646568655968,
+    0.0619865246117115,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     -1.6062563955801643,
+     0.06221828243426871
+    ],
+    [
+     "P",
+     4.67860966129107,
+     0.0646792796371783
+    ],
+    [
+     "Q",
+     -1.6208654440378036,
+     0.061508776975448896
+    ],
+    [
+     "X",
+     -1.6199332237529884,
+     0.06190731805913488
+    ]
+   ],
+   "sprayCount": 13,
+   "nearSpray": 0,
+   "wakeIndices": 40860,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 0.1568519845128479,
+   "bearing": 1.9850295782089233,
+   "roll": -0.00008001214237880272,
+   "pitch": -0.0013017631984099287,
+   "heave": 0.05743093171188566,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    7309.763625190616,
+    -4957.352125346065
+   ],
+   "state": [
+    48.92661148500471,
+    1.3770807152604982,
+    -0.1690934946104663,
+    0
+   ]
+  },
+  {
+   "t": 66684,
+   "ship": "invincible",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 20,
+   "round": null,
+   "idx": -1,
+   "instances": 20,
+   "grade": [
+    0.062298692762851715,
+    0.06476962566375732,
+    0.06158646568655968,
+    0.0619865246117115,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     -1.6062563955801643,
+     0.06221828243426871
+    ],
+    [
+     "P",
+     4.67860966129107,
+     0.0646792796371783
+    ],
+    [
+     "Q",
+     -1.6208654440378036,
+     0.061508776975448896
+    ],
+    [
+     "X",
+     -1.6199332237529884,
+     0.06190731805913488
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 40860,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 0.0674613376021213,
+   "bearing": 1.9850295782089233,
+   "roll": 0.005327269146427107,
+   "pitch": -0.0018656031030120958,
+   "heave": -0.15881369396307937,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    7310.376564765293,
+    -4957.08269602181
+   ],
+   "state": [
+    49,
+    1.38,
+    -0.192,
+    0
+   ]
+  },
+  {
+   "t": 57721,
+   "ship": "indefatigable",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 33,
+   "round": null,
+   "idx": -1,
+   "instances": 33,
+   "grade": [
+    0.14113086462020874,
+    0.14048965275287628,
+    0.027932528406381607,
+    0.13839313387870789,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.7988825654704799,
+     0.14020489764550714
+    ],
+    [
+     "P",
+     1.8131610697985732,
+     0.1395761422710274
+    ],
+    [
+     "Q",
+     -2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -4.498330039031069,
+     0.13751962516396624
+    ]
+   ],
+   "sprayCount": 78,
+   "nearSpray": 19,
+   "wakeIndices": 21516,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 3.773981793036777,
+   "bearing": 2.9817516009012857,
+   "roll": 0.006610460148902295,
+   "pitch": -0.00012027142030441662,
+   "heave": -0.011294721990382978,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -20241.27170853716,
+    10518.446570800737
+   ],
+   "state": [
+    0.005449165776280101,
+    0,
+    0.00008942220761075037,
+    0.0000600805457384729
+   ]
+  },
+  {
+   "t": 57736,
+   "ship": "indefatigable",
+   "disabled": [
+    "A"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 12,
+   "round": null,
+   "idx": -1,
+   "instances": 12,
+   "grade": [
+    0.14113086462020874,
+    0.14048965275287628,
+    0.027932528406381607,
+    0.13839313387870789,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.7988825654704799,
+     0.14020489764550714
+    ],
+    [
+     "P",
+     1.8131610697985732,
+     0.1395761422710274
+    ],
+    [
+     "Q",
+     -2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -4.498330039031069,
+     0.13751962516396624
+    ]
+   ],
+   "sprayCount": 78,
+   "nearSpray": 0,
+   "wakeIndices": 20328,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 2.7805737805171256,
+   "bearing": 2.8603786627451577,
+   "roll": -0.00465662904115712,
+   "pitch": -0.0025384730332579826,
+   "heave": 0.06351842514112185,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -20235.746989099996,
+    10543.033801760073
+   ],
+   "state": [
+    1.0872688419495355,
+    0.35358796296296297,
+    0.01784236048327443,
+    0.011987835949700007
+   ]
+  },
+  {
+   "t": 57753,
+   "ship": "indefatigable",
+   "disabled": [
+    "A"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 29,
+   "round": null,
+   "idx": -1,
+   "instances": 29,
+   "grade": [
+    0.14113086462020874,
+    0.14048965275287628,
+    0.027932528406381607,
+    0.13839313387870789,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.7988825654704799,
+     0.14020489764550714
+    ],
+    [
+     "P",
+     1.8131610697985732,
+     0.1395761422710274
+    ],
+    [
+     "Q",
+     -2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -4.498330039031069,
+     0.13751962516396624
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 20328,
+   "plumes": 1,
+   "lamps": 0,
+   "speed": 1.7799126042413889,
+   "bearing": 2.732310450077057,
+   "roll": 0.007213629147738884,
+   "pitch": -0.0033772805563697336,
+   "heave": 0.04180258142462308,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -20228.97822119944,
+    10561.625789626925
+   ],
+   "state": [
+    3.141604339607134,
+    0.9077640603566529,
+    0.05155453275252733,
+    0.0346382016931043
+   ]
+  },
+  {
+   "t": 57766.4,
+   "ship": "indefatigable",
+   "disabled": [
+    "A"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 14,
+   "round": null,
+   "idx": -1,
+   "instances": 14,
+   "grade": [
+    0.14113086462020874,
+    0.14048965275287628,
+    0.027932528406381607,
+    0.13839313387870789,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.7988825654704799,
+     0.14020489764550714
+    ],
+    [
+     "P",
+     1.8131610697985732,
+     0.1395761422710274
+    ],
+    [
+     "Q",
+     -2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -4.498330039031069,
+     0.13751962516396624
+    ]
+   ],
+   "sprayCount": 52,
+   "nearSpray": 0,
+   "wakeIndices": 20328,
+   "plumes": 2,
+   "lamps": 0,
+   "speed": 1.2626806797446037,
+   "bearing": 2.6662627267837453,
+   "roll": -0.004156860474882769,
+   "pitch": -0.00015519189901303757,
+   "heave": -0.05344027610267424,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -20224.445726448826,
+    10570.918556282806
+   ],
+   "state": [
+    3.9020992846882816,
+    0.94,
+    0.06402707519791542,
+    0.04298700159122075
+   ]
+  },
+  {
+   "t": 57785,
+   "ship": "indefatigable",
+   "disabled": [
+    "A"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 28,
+   "round": null,
+   "idx": -1,
+   "instances": 28,
+   "grade": [
+    0.14113086462020874,
+    0.14048965275287628,
+    0.027932528406381607,
+    0.13839313387870789,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.7988825654704799,
+     0.14020489764550714
+    ],
+    [
+     "P",
+     1.8131610697985732,
+     0.1395761422710274
+    ],
+    [
+     "Q",
+     -2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -4.498330039031069,
+     0.13751962516396624
+    ]
+   ],
+   "sprayCount": 9,
+   "nearSpray": 0,
+   "wakeIndices": 0,
+   "plumes": 2,
+   "lamps": 0,
+   "speed": 0.7858013817722957,
+   "bearing": 2.6045457124710083,
+   "roll": 0.008648694214733518,
+   "pitch": -0.002074697679374209,
+   "heave": -0.1001695507245182,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -20219.707931913435,
+    10579.323913492262
+   ],
+   "state": [
+    7.194627181845882,
+    0.94,
+    0.11481495666594277,
+    0.017725048010973934
+   ]
+  },
+  {
+   "t": 57814,
+   "ship": "indefatigable",
+   "disabled": [
+    "A"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 18,
+   "round": null,
+   "idx": -1,
+   "instances": 18,
+   "grade": [
+    0.14113086462020874,
+    0.14048965275287628,
+    0.027932528406381607,
+    0.13839313387870789,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     1.7988825654704799,
+     0.14020489764550714
+    ],
+    [
+     "P",
+     1.8131610697985732,
+     0.1395761422710274
+    ],
+    [
+     "Q",
+     -2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -4.498330039031069,
+     0.13751962516396624
+    ]
+   ],
+   "sprayCount": 16,
+   "nearSpray": 0,
+   "wakeIndices": 0,
+   "plumes": 2,
+   "lamps": 0,
+   "speed": 0.37460933591229845,
+   "bearing": 2.589888095855713,
+   "roll": 0.0005566344767836675,
+   "pitch": 0.0030701389567956514,
+   "heave": -0.08645028541200493,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -20215.226924419403,
+    10586.344238510132
+   ],
+   "state": [
+    30.141028179830816,
+    0.94,
+    0.2860851677097112,
+    -0.07798370370370371
+   ]
+  },
+  {
+   "t": 94218,
+   "ship": "pommern",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 0,
+   "round": null,
+   "idx": -1,
+   "instances": 0,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "Y",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 41,
+   "nearSpray": 25,
+   "wakeIndices": 32580,
+   "plumes": 3,
+   "lamps": 0,
+   "speed": 3.182187380810996,
+   "bearing": 2.265667676925659,
+   "roll": 0.005982929191500376,
+   "pitch": 0.003390215248859625,
+   "heave": -0.3160191824983864,
+   "level": 0,
+   "shadow": 0,
+   "spectrum": 1,
+   "origin": [
+    43927.66139264679,
+    160485.2515760765
+   ],
+   "state": [
+    0,
+    0.36281293371665,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 94229,
+   "ship": "pommern",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 0,
+   "round": null,
+   "idx": -1,
+   "instances": 0,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "Y",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 46,
+   "nearSpray": 25,
+   "wakeIndices": 11856,
+   "plumes": 3,
+   "lamps": 0,
+   "speed": 1.6804930460429424,
+   "bearing": 2.265667676925659,
+   "roll": 0.009793850367525954,
+   "pitch": -0.001468947941370907,
+   "heave": -0.06969896225785394,
+   "level": 0,
+   "shadow": 0,
+   "spectrum": 1,
+   "origin": [
+    43937.03039580571,
+    160493.05200430567
+   ],
+   "state": [
+    0,
+    0.389,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 94239,
+   "ship": "pommern",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 0,
+   "round": null,
+   "idx": -1,
+   "instances": 0,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "Y",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 45,
+   "nearSpray": 25,
+   "wakeIndices": 11856,
+   "plumes": 3,
+   "lamps": 0,
+   "speed": 0.9072514425678568,
+   "bearing": 2.265667676925659,
+   "roll": 0.00594151736365145,
+   "pitch": -0.0022599006126514517,
+   "heave": 0.24882261461927857,
+   "level": 0,
+   "shadow": 0,
+   "spectrum": 1,
+   "origin": [
+    43942.2556143222,
+    160497.40797851968
+   ],
+   "state": [
+    0,
+    0.389,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 66780,
+   "ship": "friedrichdergrosse",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 19,
+   "round": null,
+   "idx": -1,
+   "instances": 19,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "E",
+     -1.1399999999999997,
+     0.027925268031909273
+    ],
+    [
+     "F",
+     2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ],
+    [
+     "Y",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 6,
+   "nearSpray": 0,
+   "wakeIndices": 24480,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 14.987295522817112,
+   "bearing": 0.7758277058601379,
+   "roll": -0.007921620591623928,
+   "pitch": 0.0008509651738742896,
+   "heave": 0.04730296714484168,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -7755.432866096497,
+    5276.443235635757
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 66820,
+   "ship": "friedrichdergrosse",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 24,
+   "round": null,
+   "idx": -1,
+   "instances": 24,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "E",
+     -1.1399999999999997,
+     0.027925268031909273
+    ],
+    [
+     "F",
+     2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ],
+    [
+     "Y",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 6,
+   "nearSpray": 0,
+   "wakeIndices": 20400,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 13.957201084538854,
+   "bearing": 1.3243601719538372,
+   "roll": -0.0014887780661596208,
+   "pitch": -0.0013373188855638548,
+   "heave": -0.024464767908470846,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -7508.4020382210065,
+    5122.507837110095
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 66860,
+   "ship": "friedrichdergrosse",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 28,
+   "round": null,
+   "idx": -1,
+   "instances": 28,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "E",
+     -1.1399999999999997,
+     0.027925268031909273
+    ],
+    [
+     "F",
+     2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ],
+    [
+     "Y",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 45,
+   "nearSpray": 0,
+   "wakeIndices": 24876,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 13.861922104976866,
+   "bearing": 1.9643601775169373,
+   "roll": 0.004731362624685986,
+   "pitch": 0.0018314273762847326,
+   "heave": 0.07825558800678459,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -7232.764893054962,
+    5160.547922074795
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 66900,
+   "ship": "friedrichdergrosse",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 41,
+   "round": null,
+   "idx": -1,
+   "instances": 41,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "E",
+     -1.1399999999999997,
+     0.027925268031909273
+    ],
+    [
+     "F",
+     2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ],
+    [
+     "Y",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 19,
+   "nearSpray": 0,
+   "wakeIndices": 24480,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 13.866975524022719,
+   "bearing": 2.6043602228164673,
+   "roll": 0.002670611644633198,
+   "pitch": 0.0012768939561313068,
+   "heave": -0.021156182468665623,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -7055.822112843394,
+    5374.339227676392
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 66940,
+   "ship": "friedrichdergrosse",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 2,
+   "round": null,
+   "idx": -1,
+   "instances": 2,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "E",
+     -1.1399999999999997,
+     0.027925268031909273
+    ],
+    [
+     "F",
+     2.02,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ],
+    [
+     "Y",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 11,
+   "nearSpray": 0,
+   "wakeIndices": 36720,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 14.136817836127863,
+   "bearing": 3.2443601714205057,
+   "roll": -0.003050911678081425,
+   "pitch": 0.001146647989214896,
+   "heave": -0.11670565030603772,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -7062.186793307464,
+    5655.967567019992
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 57601,
+   "ship": "lion",
+   "disabled": [
+    "Q"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 21,
+   "round": null,
+   "idx": -1,
+   "instances": 21,
+   "grade": [
+    0.15280063450336456,
+    0.15293245017528534,
+    0.14770084619522095,
+    0.149398073554039,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     2.039382397935572,
+     0.15162782587258075
+    ],
+    [
+     "B",
+     2.032693905918705,
+     0.15175662339908128
+    ],
+    [
+     "Q",
+     -4.240389550828031,
+     0.14664063585297799
+    ],
+    [
+     "X",
+     -4.245695668242972,
+     0.1483012210816014
+    ]
+   ],
+   "sprayCount": 95,
+   "nearSpray": 19,
+   "wakeIndices": 23892,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 26.370000187896135,
+   "bearing": 2.9620788431167604,
+   "roll": 0.00893144800035471,
+   "pitch": -0.002919707973268888,
+   "heave": -0.0029608727259159417,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -18938.80590671133,
+    14331.052166756073
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 57608,
+   "ship": "lion",
+   "disabled": [
+    "Q"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 17,
+   "round": null,
+   "idx": -1,
+   "instances": 17,
+   "grade": [
+    0.15365882217884064,
+    0.15387538075447083,
+    0.14770084619522095,
+    0.150123730301857,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     2.0386881156371355,
+     0.1524663199010446
+    ],
+    [
+     "B",
+     2.0386984976078057,
+     0.1526778734436135
+    ],
+    [
+     "Q",
+     -4.240389550828031,
+     0.14664063585297799
+    ],
+    [
+     "X",
+     -4.241617536318032,
+     0.14901094777916107
+    ]
+   ],
+   "sprayCount": 56,
+   "nearSpray": 0,
+   "wakeIndices": 23892,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 26.462033436063336,
+   "bearing": 2.9648264694213866,
+   "roll": -0.004528225783884484,
+   "pitch": -0.00006844643055340651,
+   "heave": 0.05687359281280389,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -18922.535131943238,
+    14424.78953634082
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 57645,
+   "ship": "lion",
+   "disabled": [
+    "Q"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 24,
+   "round": null,
+   "idx": -1,
+   "instances": 24,
+   "grade": [
+    0.15467692911624908,
+    0.1549232304096222,
+    0.14770084619522095,
+    0.1507205069065094,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     2.051572162414484,
+     0.15346079142629548
+    ],
+    [
+     "B",
+     2.052273222367285,
+     0.15370133419718665
+    ],
+    [
+     "Q",
+     -4.240389550828031,
+     0.14664063585297799
+    ],
+    [
+     "X",
+     -4.238389425010267,
+     0.14959453020642918
+    ]
+   ],
+   "sprayCount": 26,
+   "nearSpray": 0,
+   "wakeIndices": 23892,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 26.27778624157968,
+   "bearing": 2.979349637031555,
+   "roll": 0.0073071444265797435,
+   "pitch": 0.0020918584735002774,
+   "heave": 0.032917951412478885,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -18841.396569494842,
+    14921.937232555389
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 57706,
+   "ship": "lion",
+   "disabled": [
+    "Q"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 24,
+   "round": null,
+   "idx": -1,
+   "instances": 24,
+   "grade": [
+    0.16227085888385773,
+    0.16291651129722595,
+    0.14770084619522095,
+    0.16326181590557098,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     2.0680139293693296,
+     0.16086865103717757
+    ],
+    [
+     "B",
+     2.0696698537600686,
+     0.1614976710216406
+    ],
+    [
+     "Q",
+     -4.240389550828031,
+     0.14664063585297799
+    ],
+    [
+     "X",
+     -4.2264994488462335,
+     0.1618340348005366
+    ]
+   ],
+   "sprayCount": 1,
+   "nearSpray": 0,
+   "wakeIndices": 23892,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 23.892762023588563,
+   "bearing": 3.000659969874791,
+   "roll": 0.0031589028619649373,
+   "pitch": -0.002285397357963321,
+   "heave": -0.026757081414915042,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -18723.606243242048,
+    15703.275792313734
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 57980,
+   "ship": "lion",
+   "disabled": [
+    "Q"
+   ],
+   "visible": true,
+   "aim": null,
+   "active": 29,
+   "round": null,
+   "idx": -1,
+   "instances": 29,
+   "grade": [
+    0.1954604685306549,
+    0.19752167165279388,
+    0.14770084619522095,
+    0.1993865817785263,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     2.084737401917981,
+     0.19302683994635303
+    ],
+    [
+     "B",
+     2.0879113629281734,
+     0.19501141602747343
+    ],
+    [
+     "Q",
+     -4.240389550828031,
+     0.14664063585297799
+    ],
+    [
+     "X",
+     -4.207680728100395,
+     0.19680565896956015
+    ]
+   ],
+   "sprayCount": 15,
+   "nearSpray": 0,
+   "wakeIndices": 23892,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 26.419941547651888,
+   "bearing": 3.019166118220279,
+   "roll": -0.00638444041531634,
+   "pitch": 0.001433156570606289,
+   "heave": -0.061469069872771856,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -18337.551741022606,
+    19295.713899493687
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 59149,
+   "ship": "nestor",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 20,
+   "round": null,
+   "idx": -1,
+   "instances": 20,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 10,
+   "nearSpray": 0,
+   "wakeIndices": 25272,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 18.648878365700874,
+   "bearing": 2.9159881234169007,
+   "roll": -0.0024991787847832366,
+   "pitch": 0.004552644133970277,
+   "heave": 0.10771093927619628,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -4817.553797182143,
+    27539.75979774797
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 59157,
+   "ship": "nestor",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 20,
+   "round": null,
+   "idx": -1,
+   "instances": 20,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 1,
+   "nearSpray": 0,
+   "wakeIndices": 26136,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 18.384374180572543,
+   "bearing": 2.895331251621246,
+   "roll": -0.011152930870098866,
+   "pitch": -0.005430341660677662,
+   "heave": -0.05525497184217382,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -4800.554317800104,
+    27614.061630928398
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 59169,
+   "ship": "nestor",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 20,
+   "round": null,
+   "idx": -1,
+   "instances": 20,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 16,
+   "nearSpray": 0,
+   "wakeIndices": 27000,
+   "plumes": 2,
+   "lamps": 0,
+   "speed": 17.904598392425367,
+   "bearing": 2.844762921333313,
+   "roll": -0.007027460930527257,
+   "pitch": 0.011272569611622773,
+   "heave": 0.06496188298877227,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -4770.753794607937,
+    27722.014239296852
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 80402,
+   "ship": "dublin",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 0,
+   "round": null,
+   "idx": -1,
+   "instances": 0,
+   "grade": [
+    -0.010908841155469418,
+    -0.006486678961664438,
+    0.027932528406381607,
+    -0.006287300027906895,
+    0.027932528406381607,
+    -0.0060309055261313915,
+    0.027932528406381607,
+    -0.006672422867268324
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     -1.5406344716161615,
+     -0.010908408469785986
+    ],
+    [
+     "P",
+     -1.5680931875724642,
+     -0.00648658777460483
+    ],
+    [
+     "Q",
+     1.26,
+     0.027925268031909273
+    ],
+    [
+     "R",
+     -1.5951620808624325,
+     -0.006287217001448766
+    ],
+    [
+     "S",
+     2.01,
+     0.027925268031909273
+    ],
+    [
+     "T",
+     -1.447318889331413,
+     -0.006030832267001209
+    ],
+    [
+     "U",
+     2.01,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -1.5285105743438299,
+     -0.006672323938077807
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 56172,
+   "plumes": 0,
+   "lamps": 2,
+   "speed": 19.355982924874574,
+   "bearing": 2.9682922787136503,
+   "roll": -0.0027878093086982835,
+   "pitch": -0.0007426791046243643,
+   "heave": -0.05987607923920289,
+   "level": 0,
+   "shadow": 0,
+   "spectrum": 1,
+   "origin": [
+    -19326.74966225296,
+    89062.86734277577
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 80415,
+   "ship": "dublin",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 1,
+   "round": null,
+   "idx": -1,
+   "instances": 1,
+   "grade": [
+    -0.011431105434894562,
+    -0.006661617662757635,
+    0.027932528406381607,
+    -0.005418953951448202,
+    0.027932528406381607,
+    -0.002953093498945236,
+    0.027932528406381607,
+    -0.00250678276643157
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     -1.5602098230273072,
+     -0.011430607592634631
+    ],
+    [
+     "P",
+     -1.627307384907752,
+     -0.006661519291349052
+    ],
+    [
+     "Q",
+     1.26,
+     0.027925268031909273
+    ],
+    [
+     "R",
+     -1.5376019971625585,
+     -0.005418901128802292
+    ],
+    [
+     "S",
+     2.01,
+     0.027925268031909273
+    ],
+    [
+     "T",
+     -1.5165083349633508,
+     -0.0029530848871226812
+    ],
+    [
+     "U",
+     2.01,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -1.5048085152089752,
+     -0.0025067774518911998
+    ]
+   ],
+   "sprayCount": 43,
+   "nearSpray": 3,
+   "wakeIndices": 56172,
+   "plumes": 0,
+   "lamps": 6,
+   "speed": 19.37462604825455,
+   "bearing": 2.939767360687256,
+   "roll": -0.013294845213265467,
+   "pitch": -0.001855979969881474,
+   "heave": -0.13915708764060125,
+   "level": 0,
+   "shadow": 0,
+   "spectrum": 1,
+   "origin": [
+    -19301.896484375,
+    89189.9140625
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 80424,
+   "ship": "dublin",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 6,
+   "round": null,
+   "idx": -1,
+   "instances": 6,
+   "grade": [
+    -0.013407674618065357,
+    -0.009710218757390976,
+    0.027932528406381607,
+    -0.008794114924967289,
+    0.027932528406381607,
+    -0.0069256993010640144,
+    0.027932528406381607,
+    -0.006174833048135042
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     -1.5794376201682891,
+     -0.013406871331259822
+    ],
+    [
+     "P",
+     -1.6423398333611152,
+     -0.009709913873215601
+    ],
+    [
+     "Q",
+     1.26,
+     0.027925268031909273
+    ],
+    [
+     "R",
+     -1.5600278597261543,
+     -0.008793887874803077
+    ],
+    [
+     "S",
+     2.01,
+     0.027925268031909273
+    ],
+    [
+     "T",
+     -1.536372496720158,
+     -0.006925588783389533
+    ],
+    [
+     "U",
+     2.01,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -1.483969630406593,
+     -0.006174754428202412
+    ]
+   ],
+   "sprayCount": 129,
+   "nearSpray": 0,
+   "wakeIndices": 55776,
+   "plumes": 0,
+   "lamps": 6,
+   "speed": 19.43703933210761,
+   "bearing": 2.928925323486328,
+   "roll": -0.004453398076999679,
+   "pitch": 0.002914183681153707,
+   "heave": 0.15000394074482806,
+   "level": 0,
+   "shadow": 0,
+   "spectrum": 1,
+   "origin": [
+    -19283.54984703827,
+    89277.87841629029
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 70186,
+   "ship": "s35",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 2,
+   "round": null,
+   "idx": -1,
+   "instances": 2,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 68,
+   "nearSpray": 37,
+   "wakeIndices": 47976,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 7.254676722655562,
+   "bearing": -2.6261534214019777,
+   "roll": -0.013508393354676245,
+   "pitch": -0.003087228301582693,
+   "heave": 0.2317661019561848,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -2695.4760194015503,
+    5938.988899986267
+   ],
+   "state": [
+    2.534831492584052,
+    0.05834359140481588,
+    -0.015181254695717511,
+    0
+   ]
+  },
+  {
+   "t": 70197,
+   "ship": "s35",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 1,
+   "round": null,
+   "idx": -1,
+   "instances": 1,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 26,
+   "nearSpray": 26,
+   "wakeIndices": 27648,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 2.3642627276082258,
+   "bearing": -2.6605851888656615,
+   "roll": -0.0017959600228566863,
+   "pitch": 0.0010831340530693635,
+   "heave": -0.05213747974039882,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    -2708.4480507135986,
+    5962.065438591957
+   ],
+   "state": [
+    23.448878020768145,
+    0.5226873038122124,
+    -0.2830283621337341,
+    0.03079525764665845
+   ]
+  },
+  {
+   "t": 99121,
+   "ship": "g40",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 0,
+   "round": null,
+   "idx": -1,
+   "instances": 0,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 19,
+   "nearSpray": 19,
+   "wakeIndices": 24972,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 27.717112805428492,
+   "bearing": 2.897430838478936,
+   "roll": 0.011107286732053188,
+   "pitch": -0.006163725954252391,
+   "heave": 0.04873400331184819,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    44893.6700310647,
+    167336.39995374376
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 99125,
+   "ship": "g40",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 7,
+   "round": null,
+   "idx": -1,
+   "instances": 7,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 24972,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 27.5475732214816,
+   "bearing": 2.881923860973782,
+   "roll": -0.009433185123104676,
+   "pitch": -0.006942354689560736,
+   "heave": 0.029011287708245882,
+   "level": 0,
+   "shadow": 1,
+   "spectrum": 1,
+   "origin": [
+    44907.78442418919,
+    167391.48487662483
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 85018,
+   "ship": "spitfire",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 0,
+   "round": null,
+   "idx": -1,
+   "instances": 0,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 44736,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 18.236585627159776,
+   "bearing": -0.9100645383199056,
+   "roll": -0.00785549070715898,
+   "pitch": -0.0029062225069362664,
+   "heave": -0.12507175268849047,
+   "level": 0,
+   "shadow": 0,
+   "spectrum": 1,
+   "origin": [
+    -5999.775774960165,
+    117890.72288311852
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 85020,
+   "ship": "spitfire",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 0,
+   "round": null,
+   "idx": -1,
+   "instances": 0,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 44736,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 17.485016873414445,
+   "bearing": -0.8901179432868958,
+   "roll": -0.0008303382561007755,
+   "pitch": 0.0010221889480256873,
+   "heave": 0.13956352990679574,
+   "level": 0,
+   "shadow": 0,
+   "spectrum": 1,
+   "origin": [
+    -6013.40283203125,
+    117878.3515625
+   ],
+   "state": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 85021.3,
+   "ship": "spitfire",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 0,
+   "round": null,
+   "idx": -1,
+   "instances": 0,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 44736,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 16.883759817313113,
+   "bearing": -0.8674286365508526,
+   "roll": 0.013532351658101889,
+   "pitch": -0.004004421487944285,
+   "heave": -0.029469208241881373,
+   "level": 0,
+   "shadow": 0,
+   "spectrum": 1,
+   "origin": [
+    -6021.490442762869,
+    117870.1788805313
+   ],
+   "state": [
+    0.000004458308094776533,
+    0,
+    0,
+    -2.724521613474548e-7
+   ]
+  },
+  {
+   "t": 85025,
+   "ship": "spitfire",
+   "disabled": [],
+   "visible": true,
+   "aim": null,
+   "active": 0,
+   "round": null,
+   "idx": -1,
+   "instances": 0,
+   "grade": [
+    0.027932528406381607,
+    0.027932528406381607,
+    0.027932528406381607,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "kick": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "guns": [
+    [
+     "A",
+     0,
+     0.027925268031909273
+    ],
+    [
+     "P",
+     -1.571,
+     0.027925268031909273
+    ],
+    [
+     "X",
+     -3.141592653589793,
+     0.027925268031909273
+    ]
+   ],
+   "sprayCount": 0,
+   "nearSpray": 0,
+   "wakeIndices": 44736,
+   "plumes": 0,
+   "lamps": 0,
+   "speed": 14.787090362185785,
+   "bearing": -0.80066978931427,
+   "roll": 0.006837381462692157,
+   "pitch": 0.0029178960090447707,
+   "heave": -0.06767486874891576,
+   "level": 0,
+   "shadow": 0,
+   "spectrum": 1,
+   "origin": [
+    -6042.482421875,
+    117848.2578125
+   ],
+   "state": [
+    0.00006559070051431252,
+    0,
+    0,
+    -0.000004008320586985765
+   ]
+  }
+ ],
+ "facts": {
+  "shipCount": 250,
+  "chapters": 16,
+  "records": [
+   [
+    "chron",
+    221,
+    0,
+    0
+   ],
+   [
+    "damage",
+    161,
+    0,
+    0
+   ],
+   [
+    "gunfire",
+    309,
+    0,
+    0
+   ],
+   [
+    "torpedoes",
+    94,
+    0,
+    0
+   ],
+   [
+    "searchlights",
+    24,
+    0,
+    0
+   ]
+  ],
+  "sources": 618,
+  "ordnance": 4213,
+  "torps": [
+   {
+    "from": "nestor",
+    "to": "lutzow",
+    "time": 59806.88538020407,
+    "speed": 29,
+    "range": 9800,
+    "result": "miss",
+    "refs": [
+     "C",
+     "DD",
+     "G7"
+    ],
+    "note": "前导分队向德国战巡发射，落空",
+    "bias": 3,
+    "slot": 0,
+    "at": null,
+    "delay": 0,
+    "start": 59150,
+    "origin": {
+     "x": -4814.870237433507,
+     "z": 27534.04041967815,
+     "vx": 2.031381517648697,
+     "vz": 9.360465681552887,
+     "speed": 18.618826945212117,
+     "bearing": 2.913406014442444,
+     "bank": 0
+    },
+    "heading": 1.4136166745543706,
+    "finish": 59806.88538020407,
+    "speedMS": 14.91888888888889,
+    "length": 9800,
+    "end": {
+     "x": 4864.322116219527,
+     "z": 26000.014546041966
+    },
+    "id": 0,
+    "mount": 0,
+    "launchRange": 5863.036209785439,
+    "relative": -85.93159933429833
+   },
+   {
+    "from": "nestor",
+    "to": "lutzow",
+    "time": 59819.88538020407,
+    "speed": 29,
+    "range": 9800,
+    "result": "miss",
+    "refs": [
+     "C",
+     "DD",
+     "G7"
+    ],
+    "note": "第二枚，目标和方位推演",
+    "bias": -6,
+    "slot": 0,
+    "at": null,
+    "delay": 0,
+    "start": 59163,
+    "origin": {
+     "x": -4786.268371705916,
+     "z": 27653.638288324062,
+     "vx": 2.4829526215195656,
+     "vz": 8.996211817085742,
+     "speed": 18.14106666665048,
+     "bearing": 2.873310923576355,
+     "bank": 0
+    },
+    "heading": 1.2687911706157944,
+    "finish": 59819.88538020407,
+    "speedMS": 14.91888888888889,
+    "length": 9800,
+    "end": {
+     "x": 4570.203275505078,
+     "z": 24738.773228850918
+    },
+    "id": 1,
+    "mount": 0,
+    "launchRange": 5857.513228714397,
+    "relative": -91.93220999001359
+   }
+  ],
+  "sample": {
+   "time": 56884,
+   "from": "lion",
+   "to": "lutzow",
+   "calibre": 343,
+   "count": 4,
+   "muzzle": {
+    "x": -23521.196676814416,
+    "y": 13.19460557541347,
+    "z": 7147.224243618264
+   },
+   "start": 56884,
+   "x": -12136.996305227976,
+   "y": 0,
+   "z": -1087.610925894602,
+   "end": 56908.552865233214,
+   "dt": 24.552865233214106,
+   "angle": -0.8577359604921516,
+   "tilt": 0.17100757826787352
+  }
+ },
+ "alignment": {
+  "n": 329,
+  "outside": [],
+  "other": []
+ },
+ "end": "2026-12-30T12:52:38.745Z"
+}

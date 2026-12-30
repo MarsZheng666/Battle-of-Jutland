@@ -1,0 +1,1742 @@
+{
+ "env": {
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "sea": true,
+  "t": 56884.245,
+  "view": [
+   1920,
+   1080,
+   1
+  ],
+  "ready_ms": 3999,
+  "chrome": "159.0.8154.113"
+ },
+ "errors": [],
+ "steps": [
+  "orbit",
+  "sound",
+  "rate",
+  "playback",
+  [
+   "previous",
+   56760
+  ],
+  [
+   "next",
+   56880
+  ],
+  [
+   "back",
+   56865
+  ],
+  [
+   "forward",
+   56880
+  ],
+  "transport",
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   -1,
+   -1
+  ],
+  "options",
+  [
+   "fullscreen",
+   true
+  ],
+  "clean",
+  [
+   "layer",
+   "shell",
+   false
+  ],
+  [
+   "layer",
+   "fish",
+   false
+  ],
+  [
+   "layer",
+   "name",
+   false
+  ],
+  [
+   "layer",
+   "dense",
+   true
+  ],
+  [
+   "layer",
+   "country",
+   true
+  ],
+  [
+   "layer",
+   "unit",
+   true
+  ],
+  [
+   "layer",
+   "track",
+   false
+  ],
+  [
+   "layer",
+   "heading",
+   true
+  ],
+  [
+   "layer",
+   "speed",
+   true
+  ],
+  [
+   "layer",
+   "aim",
+   false
+  ],
+  [
+   "layer",
+   "distance",
+   false
+  ],
+  [
+   "layer",
+   "reach",
+   true
+  ],
+  [
+   "layer",
+   "sight",
+   true
+  ],
+  [
+   "layer",
+   "wind",
+   false
+  ],
+  [
+   "layer",
+   "grid",
+   false
+  ],
+  [
+   "layer",
+   "rose",
+   false
+  ],
+  [
+   "layer",
+   "orders",
+   true
+  ],
+  [
+   "layer",
+   "event",
+   true
+  ],
+  [
+   "layer",
+   "mine",
+   false
+  ],
+  [
+   "layer",
+   "shoal",
+   false
+  ],
+  "layers",
+  "modes",
+  "tabs",
+  [
+   "scrub",
+   0.55,
+   [
+    66750.81013066127,
+    "inflexible"
+   ]
+  ],
+  [
+   "scrub",
+   0.81,
+   [
+    84443.47753143382,
+    "ironduke"
+   ]
+  ],
+  [
+   "scrub",
+   0.23,
+   [
+    56880,
+    "lion"
+   ]
+  ],
+  "drag-time",
+  "calendar",
+  "chapters",
+  "begin"
+ ],
+ "frames": {
+  "opening": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "director",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 54.672200546642785,
+   "toLutzow": 53.844456789547806,
+   "visible": [
+    1,
+    0,
+    5,
+    35
+   ],
+   "stats": {
+    "calls": 91,
+    "triangles": 496853,
+    "geometries": 34,
+    "onscreen": 41
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "drag": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "director",
+   "handle": "lion",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -15.455329616180842,
+   "toLutzow": 52.76989785312747,
+   "visible": [
+    1,
+    0,
+    4,
+    16
+   ],
+   "stats": {
+    "calls": 54,
+    "triangles": 462573,
+    "geometries": 45,
+    "onscreen": 21
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "day": {
+   "time": 56889.307499999726,
+   "ship": "lion",
+   "view": "director",
+   "shipXYZ": [
+    -23528.461997411436,
+    7159.417239837262,
+    1.8193704262963142
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 52.53631757132901,
+   "toLutzow": 53.7536384903817,
+   "visible": [
+    1,
+    0,
+    6,
+    34
+   ],
+   "stats": {
+    "calls": 71,
+    "triangles": 504739,
+    "geometries": 45,
+    "onscreen": 41
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "clean": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "director",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 54.67220054664203,
+   "toLutzow": 53.76302417812499,
+   "visible": [
+    1,
+    0,
+    5,
+    35
+   ],
+   "stats": {
+    "calls": 70,
+    "triangles": 496747,
+    "geometries": 48,
+    "onscreen": 41
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "salvo-tracks": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "director",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 54.672200546642785,
+   "toLutzow": 53.844456789547806,
+   "visible": [
+    1,
+    0,
+    5,
+    35
+   ],
+   "stats": {
+    "calls": 70,
+    "triangles": 496811,
+    "geometries": 48,
+    "onscreen": 41
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "mode-follow": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "follow",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -136.84674813516213,
+   "toLutzow": 53.870097750502815,
+   "visible": [
+    1,
+    1,
+    1,
+    0
+   ],
+   "stats": {
+    "calls": 34,
+    "triangles": 419503,
+    "geometries": 49,
+    "onscreen": 3
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "mode-bridge": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "bridge",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 103.3169104055176,
+   "toLutzow": 53.590096937073326,
+   "visible": [
+    1,
+    0,
+    0,
+    16
+   ],
+   "stats": {
+    "calls": 38,
+    "triangles": 413765,
+    "geometries": 52,
+    "onscreen": 17
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "mode-sea": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "sea",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -120.78752386679109,
+   "toLutzow": 53.536963900731166,
+   "visible": [
+    1,
+    1,
+    6,
+    0
+   ],
+   "stats": {
+    "calls": 60,
+    "triangles": 493273,
+    "geometries": 65,
+    "onscreen": 8
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "mode-aerial": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "aerial",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -101.98414494866091,
+   "toLutzow": 52.00403593123798,
+   "visible": [
+    1,
+    0,
+    4,
+    0
+   ],
+   "stats": {
+    "calls": 38,
+    "triangles": 428119,
+    "geometries": 66,
+    "onscreen": 5
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "mode-free": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "free",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -101.98414494866091,
+   "toLutzow": 52.00403593123798,
+   "visible": [
+    1,
+    0,
+    4,
+    0
+   ],
+   "stats": {
+    "calls": 38,
+    "triangles": 428119,
+    "geometries": 66,
+    "onscreen": 5
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "mode-strategy": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "strategy",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": true,
+   "direction": -101.98414494866091,
+   "toLutzow": 52.00403593123798,
+   "visible": [
+    1,
+    0,
+    4,
+    0
+   ],
+   "stats": {
+    "calls": 38,
+    "triangles": 428119,
+    "geometries": 66,
+    "onscreen": 5
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "mode-tactical": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "tactical",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": true,
+   "direction": -101.98414494866091,
+   "toLutzow": 52.00403593123798,
+   "visible": [
+    1,
+    0,
+    4,
+    0
+   ],
+   "stats": {
+    "calls": 38,
+    "triangles": 428119,
+    "geometries": 66,
+    "onscreen": 5
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "mode-command": {
+   "time": 56884.245,
+   "ship": "ironduke",
+   "view": "command",
+   "shipXYZ": [
+    -82936.33841160138,
+    -62488.13533468956,
+    2.2404142786081023
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": true,
+   "direction": -101.98414494866091,
+   "toLutzow": 52.00403593123798,
+   "visible": [
+    1,
+    0,
+    4,
+    0
+   ],
+   "stats": {
+    "calls": 38,
+    "triangles": 428119,
+    "geometries": 66,
+    "onscreen": 5
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "mode-director": {
+   "time": 56884.245,
+   "ship": "lion",
+   "view": "director",
+   "shipXYZ": [
+    -23588.61299365625,
+    7144.689150555157,
+    1.803220259564272
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 54.672200546642785,
+   "toLutzow": 53.844456789547806,
+   "visible": [
+    1,
+    0,
+    5,
+    35
+   ],
+   "stats": {
+    "calls": 70,
+    "triangles": 496811,
+    "geometries": 66,
+    "onscreen": 41
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "scrubbed": {
+   "time": 56880,
+   "ship": "lion",
+   "view": "director",
+   "shipXYZ": [
+    -23639.078316179726,
+    7133.1448584298005,
+    1.7896780456815446
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 51.120623041582554,
+   "toLutzow": 53.749926272141906,
+   "visible": [
+    1,
+    0,
+    5,
+    37
+   ],
+   "stats": {
+    "calls": 71,
+    "triangles": 501335,
+    "geometries": 295,
+    "onscreen": 43
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "restored": {
+   "time": 56884,
+   "ship": "lion",
+   "view": "director",
+   "shipXYZ": [
+    -23591.52453372486,
+    7144.0029840935795,
+    1.8024386712482998
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 54.40651575520784,
+   "toLutzow": 53.83810022878885,
+   "visible": [
+    1,
+    0,
+    5,
+    36
+   ],
+   "stats": {
+    "calls": 91,
+    "triangles": 496869,
+    "geometries": 295,
+    "onscreen": 42
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "queenmary-trigger": {
+   "time": 59160,
+   "ship": "queenmary",
+   "view": "director",
+   "shipXYZ": [
+    -11938.525390625,
+    31229.455078125,
+    2.5062897205352783
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 45.998501775204176,
+   "toLutzow": 52.17422349969333,
+   "visible": [
+    1,
+    0,
+    0,
+    52
+   ],
+   "stats": {
+    "calls": 100,
+    "triangles": 516473,
+    "geometries": 313,
+    "onscreen": 53
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "lion-hit": {
+   "time": 57600.82,
+   "ship": "lion",
+   "view": "director",
+   "shipXYZ": [
+    -18939.228337389217,
+    14328.647257506034,
+    2.9620081898689268
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 49.50901462196827,
+   "toLutzow": 52.01428751963766,
+   "visible": [
+    1,
+    0,
+    4,
+    45
+   ],
+   "stats": {
+    "calls": 99,
+    "triangles": 536751,
+    "geometries": 313,
+    "onscreen": 50
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "indefatigable-hit": {
+   "time": 57720.62,
+   "ship": "indefatigable",
+   "view": "director",
+   "shipXYZ": [
+    -20241.388682509267,
+    10517.715485629858,
+    2.98482638200122
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    0.0000345659860280708
+   ],
+   "map": false,
+   "direction": 65.46116722444033,
+   "toLutzow": 76.57966039333326,
+   "visible": [
+    1,
+    0,
+    0,
+    36
+   ],
+   "stats": {
+    "calls": 92,
+    "triangles": 449265,
+    "geometries": 315,
+    "onscreen": 37
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "indefatigable-blast": {
+   "time": 57736.66,
+   "ship": "indefatigable",
+   "view": "director",
+   "shipXYZ": [
+    -20235.478702397733,
+    10543.93164721997,
+    2.85503825346626
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    0.01910381866228996
+   ],
+   "map": false,
+   "direction": 66.32232933198118,
+   "toLutzow": 77.2679170649092,
+   "visible": [
+    1,
+    0,
+    0,
+    36
+   ],
+   "stats": {
+    "calls": 92,
+    "triangles": 464747,
+    "geometries": 315,
+    "onscreen": 37
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "indefatigable-loss": {
+   "time": 57845,
+   "ship": "indefatigable",
+   "view": "follow",
+   "shipXYZ": [
+    -20212.74956120428,
+    10589.956025470365,
+    2.589888095855713
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    0.374
+   ],
+   "map": false,
+   "direction": -91.77400123697477,
+   "toLutzow": 82.35359532186216,
+   "visible": [
+    1,
+    0,
+    0,
+    0
+   ],
+   "stats": {
+    "calls": 52,
+    "triangles": 362305,
+    "geometries": 315,
+    "onscreen": 1
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "queenmary-blast": {
+   "time": 59161.24,
+   "ship": "queenmary",
+   "view": "director",
+   "shipXYZ": [
+    -11933.94020934203,
+    31235.74440038917,
+    2.5156539983749235
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 46.03942134047146,
+   "toLutzow": 52.200057807887546,
+   "visible": [
+    1,
+    0,
+    0,
+    52
+   ],
+   "stats": {
+    "calls": 105,
+    "triangles": 530965,
+    "geometries": 315,
+    "onscreen": 53
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "queenmary-list": {
+   "time": 59194,
+   "ship": "queenmary",
+   "view": "follow",
+   "shipXYZ": [
+    -11880.800640334448,
+    31327.35474680724,
+    2.716745948791504
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    -0.4020604684444448
+   ],
+   "map": false,
+   "direction": -84.50558166566194,
+   "toLutzow": 52.65403089780626,
+   "visible": [
+    1,
+    1,
+    1,
+    5
+   ],
+   "stats": {
+    "calls": 85,
+    "triangles": 508173,
+    "geometries": 324,
+    "onscreen": 8
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "queenmary-back": {
+   "time": 59161.24,
+   "ship": "queenmary",
+   "view": "director",
+   "shipXYZ": [
+    -11933.94020934203,
+    31235.74440038917,
+    2.5156539983749235
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 46.03942134047146,
+   "toLutzow": 52.200057807887546,
+   "visible": [
+    1,
+    0,
+    0,
+    52
+   ],
+   "stats": {
+    "calls": 105,
+    "triangles": 530965,
+    "geometries": 324,
+    "onscreen": 53
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "warspite-turn": {
+   "time": 60900,
+   "ship": "warspite",
+   "view": "aerial",
+   "shipXYZ": [
+    -12447.500065293163,
+    35412.41884756088,
+    3.109156505265508
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -27.159509756820352,
+   "toLutzow": 79.61021064169967,
+   "visible": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "stats": {
+    "calls": 105,
+    "triangles": 442020,
+    "geometries": 350,
+    "onscreen": 3
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "deployment": {
+   "time": 65700,
+   "ship": "ironduke",
+   "view": "aerial",
+   "shipXYZ": [
+    -13970.165948028565,
+    -7113.262176483155,
+    2.0098841190338135
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -90.14317802317142,
+   "toLutzow": 137.07624669904493,
+   "visible": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "stats": {
+    "calls": 105,
+    "triangles": 428635,
+    "geometries": 351,
+    "onscreen": 3
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "invincible-blast": {
+   "time": 66601.71,
+   "ship": "invincible",
+   "view": "director",
+   "shipXYZ": [
+    7237.150126766446,
+    -4989.291908266173,
+    1.9846381343603137
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    -0.052
+   ],
+   "map": false,
+   "direction": -128.20770236777642,
+   "toLutzow": -151.92892000901998,
+   "visible": [
+    1,
+    0,
+    0,
+    108
+   ],
+   "stats": {
+    "calls": 140,
+    "triangles": 589291,
+    "geometries": 352,
+    "onscreen": 109
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "invincible-split": {
+   "time": 66638,
+   "ship": "invincible",
+   "view": "follow",
+   "shipXYZ": [
+    7303.71212802877,
+    -4960.012702251854,
+    1.9850295782089233
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    -0.11068072982594826
+   ],
+   "map": false,
+   "direction": -126.42984150067494,
+   "toLutzow": -153.97411751378667,
+   "visible": [
+    1,
+    0,
+    0,
+    106
+   ],
+   "stats": {
+    "calls": 133,
+    "triangles": 562517,
+    "geometries": 352,
+    "onscreen": 107
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "invincible-lost": {
+   "time": 66683,
+   "ship": "invincible",
+   "view": "follow",
+   "shipXYZ": [
+    7310.3441666330145,
+    -4957.09694069253,
+    1.9850295782089233
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    -0.192
+   ],
+   "map": false,
+   "direction": -126.42984150067494,
+   "toLutzow": -156.15777292458225,
+   "visible": [
+    1,
+    0,
+    0,
+    103
+   ],
+   "stats": {
+    "calls": 132,
+    "triangles": 553869,
+    "geometries": 352,
+    "onscreen": 104
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "torpedo": {
+   "time": 69600,
+   "ship": "g41",
+   "view": "follow",
+   "shipXYZ": [
+    -195.73265075683594,
+    7559.10107421875,
+    2.026313543319702
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -124.06444453826168,
+   "toLutzow": -140.4670155063232,
+   "visible": [
+    1,
+    0,
+    8,
+    54
+   ],
+   "stats": {
+    "calls": 102,
+    "triangles": 363654,
+    "geometries": 365,
+    "onscreen": 63
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "evening": {
+   "time": 73142,
+   "ship": "lion",
+   "view": "director",
+   "shipXYZ": [
+    -15165.490441939743,
+    43783.56820214391,
+    -1.7007810433705648
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -35.323362867242764,
+   "toLutzow": 25.469486908112124,
+   "visible": [
+    1,
+    0,
+    6,
+    91
+   ],
+   "stats": {
+    "calls": 114,
+    "triangles": 534392,
+    "geometries": 365,
+    "onscreen": 98
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "night": {
+   "time": 87369,
+   "ship": "blackprince",
+   "view": "director",
+   "shipXYZ": [
+    6260.925586749294,
+    126233.14949291195,
+    2.164222478866577
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    -0.006147697478324897
+   ],
+   "map": false,
+   "direction": -118.14022483848296,
+   "toLutzow": -16.223492034238337,
+   "visible": [
+    1,
+    0,
+    7,
+    6
+   ],
+   "stats": {
+    "calls": 68,
+    "triangles": 281576,
+    "geometries": 381,
+    "onscreen": 14
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "pommern": {
+   "time": 94201,
+   "ship": "pommern",
+   "view": "director",
+   "shipXYZ": [
+    43891.177353557374,
+    160454.83922705616,
+    2.265667676925659
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -112.16845095506434,
+   "toLutzow": -34.125395886637556,
+   "visible": [
+    1,
+    1,
+    0,
+    2
+   ],
+   "stats": {
+    "calls": 165,
+    "triangles": 345566,
+    "geometries": 447,
+    "onscreen": 4
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "dawn": {
+   "time": 98040,
+   "ship": "indomitable",
+   "view": "director",
+   "shipXYZ": [
+    6929.6745389792595,
+    209483.31045469182,
+    -0.07415512310066805
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -32.92934072922681,
+   "toLutzow": -6.627914790805414,
+   "visible": [
+    1,
+    1,
+    4,
+    11
+   ],
+   "stats": {
+    "calls": 84,
+    "triangles": 452731,
+    "geometries": 465,
+    "onscreen": 17
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "salvo": {
+   "time": 56884.90299999986,
+   "ship": "lion",
+   "view": "director",
+   "shipXYZ": [
+    -23580.793861468672,
+    7146.544106645508,
+    1.8053193824695486
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 55.32529485917729,
+   "toLutzow": 53.860264656845054,
+   "visible": [
+    1,
+    0,
+    5,
+    35
+   ],
+   "stats": {
+    "calls": 70,
+    "triangles": 496745,
+    "geometries": 125,
+    "onscreen": 41
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "listing": {
+   "time": 59160.16695999999,
+   "ship": "queenmary",
+   "view": "director",
+   "shipXYZ": [
+    -11937.898887775793,
+    31230.30615096688,
+    2.5075505752352742
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": 46.003717774607516,
+   "toLutzow": 52.177653657183015,
+   "visible": [
+    1,
+    0,
+    0,
+    52
+   ],
+   "stats": {
+    "calls": 84,
+    "triangles": 519729,
+    "geometries": 134,
+    "onscreen": 53
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "turn": {
+   "time": 60902.87609999985,
+   "ship": "warspite",
+   "view": "aerial",
+   "shipXYZ": [
+    -12446.653315278765,
+    35439.707368470954,
+    3.113982816759941
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -26.882982477573908,
+   "toLutzow": 79.39975658869507,
+   "visible": [
+    1,
+    0,
+    2,
+    0
+   ],
+   "stats": {
+    "calls": 84,
+    "triangles": 439192,
+    "geometries": 159,
+    "onscreen": 3
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "night-watch": {
+   "time": 87361.136120001,
+   "ship": "blackprince",
+   "view": "director",
+   "shipXYZ": [
+    6255.502494557125,
+    126229.4914142046,
+    2.164222478866577
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    0
+   ],
+   "map": false,
+   "direction": -117.92130231051236,
+   "toLutzow": -16.218642729660118,
+   "visible": [
+    1,
+    0,
+    6,
+    7
+   ],
+   "stats": {
+    "calls": 45,
+    "triangles": 280340,
+    "geometries": 172,
+    "onscreen": 14
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "sinking": {
+   "time": 66638.86329999968,
+   "ship": "invincible",
+   "view": "follow",
+   "shipXYZ": [
+    7304.177458331688,
+    -4959.808111536206,
+    1.9850295782089233
+   ],
+   "state": [
+    false,
+    true,
+    0,
+    0,
+    -0.11311031441013789
+   ],
+   "map": false,
+   "direction": -126.42984150067494,
+   "toLutzow": -154.01720868643122,
+   "visible": [
+    1,
+    0,
+    0,
+    106
+   ],
+   "stats": {
+    "calls": 112,
+    "triangles": 562509,
+    "geometries": 181,
+    "onscreen": 107
+   },
+   "level": 2,
+   "ratio": 1
+  },
+  "prologue": {
+   "time": -22679.501557985343,
+   "ship": "ironduke",
+   "view": "director",
+   "shipXYZ": [
+    -538503.25,
+    -207320.28125,
+    2.8839588165283203
+   ],
+   "state": [
+    false,
+    false,
+    0,
+    0,
+    0
+   ],
+   "map": true,
+   "direction": -126.42984150067494,
+   "toLutzow": 160.1924297021958,
+   "visible": [
+    1,
+    0,
+    0,
+    106
+   ],
+   "stats": {
+    "calls": 112,
+    "triangles": 562509,
+    "geometries": 181,
+    "onscreen": 107
+   },
+   "level": 2,
+   "ratio": 1
+  }
+ },
+ "fps": [
+  {
+   "name": "day",
+   "t0": 56884.3423,
+   "t1": 56889.22419999973,
+   "ms": 4853.499999994039,
+   "count": 560,
+   "fps": 115.38065313705322,
+   "median": 7,
+   "p95": 14,
+   "max": 41.69999999999982,
+   "quality": -1,
+   "level": 2,
+   "ratio": 1,
+   "audio": "running",
+   "loaded": [
+    "impact",
+    "column",
+    "heavy",
+    "turbine",
+    "spray",
+    "north-sea"
+   ],
+   "maxAudioSources": 12,
+   "audioLevels": {
+    "music": 46,
+    "ambient": 70,
+    "action": 74,
+    "voice": 1
+   }
+  },
+  {
+   "name": "salvo",
+   "t0": 56882.10420000001,
+   "t1": 56884.840299999865,
+   "ms": 2704.900000002981,
+   "count": 255,
+   "fps": 94.27335576166179,
+   "median": 7,
+   "p95": 14,
+   "max": 48.79999999999927,
+   "quality": -1,
+   "level": 2,
+   "ratio": 1,
+   "audio": "running",
+   "loaded": [
+    "impact",
+    "column",
+    "heavy",
+    "turbine",
+    "spray",
+    "north-sea"
+   ],
+   "maxAudioSources": 9,
+   "audioLevels": {
+    "music": 46,
+    "ambient": 70,
+    "action": 74,
+    "voice": 1
+   }
+  },
+  {
+   "name": "listing",
+   "t0": 59159.02528,
+   "t1": 59160.111359999995,
+   "ms": 2703.2999999970198,
+   "count": 227,
+   "fps": 83.97144231134179,
+   "median": 13.799999999999272,
+   "p95": 20.80000000000291,
+   "max": 48.70000000000073,
+   "quality": -1,
+   "level": 2,
+   "ratio": 1,
+   "audio": "running",
+   "loaded": [
+    "impact",
+    "column",
+    "heavy",
+    "turbine",
+    "spray",
+    "north-sea"
+   ],
+   "maxAudioSources": 0,
+   "audioLevels": {
+    "music": 46,
+    "ambient": 70,
+    "action": 74,
+    "voice": 1
+   }
+  },
+  {
+   "name": "turn",
+   "t0": 60900.07040000001,
+   "t1": 60902.79279999986,
+   "ms": 2711.9000000000015,
+   "count": 316,
+   "fps": 116.52347062944793,
+   "median": 7,
+   "p95": 13.900000000001455,
+   "max": 14.099999999998545,
+   "quality": -1,
+   "level": 2,
+   "ratio": 1,
+   "audio": "running",
+   "loaded": [
+    "impact",
+    "column",
+    "heavy",
+    "turbine",
+    "spray",
+    "north-sea"
+   ],
+   "maxAudioSources": 0,
+   "audioLevels": {
+    "music": 46,
+    "ambient": 70,
+    "action": 74,
+    "voice": 1
+   }
+  },
+  {
+   "name": "night-watch",
+   "t0": 87360.02220000002,
+   "t1": 87361.10832000097,
+   "ms": 2705.7999999940366,
+   "count": 289,
+   "fps": 106.80759849236341,
+   "median": 7,
+   "p95": 14,
+   "max": 21.099999999998545,
+   "quality": -1,
+   "level": 2,
+   "ratio": 1,
+   "audio": "running",
+   "loaded": [
+    "impact",
+    "column",
+    "heavy",
+    "turbine",
+    "spray",
+    "north-sea"
+   ],
+   "maxAudioSources": 0,
+   "audioLevels": {
+    "music": 46,
+    "ambient": 70,
+    "action": 74,
+    "voice": 1
+   }
+  },
+  {
+   "name": "sinking",
+   "t0": 66636.03689999999,
+   "t1": 66638.75909999968,
+   "ms": 2705.0999999970227,
+   "count": 265,
+   "fps": 97.96310672444334,
+   "median": 7.099999999998545,
+   "p95": 14,
+   "max": 20.900000000001455,
+   "quality": -1,
+   "level": 2,
+   "ratio": 1,
+   "audio": "running",
+   "loaded": [
+    "impact",
+    "column",
+    "heavy",
+    "turbine",
+    "spray",
+    "north-sea"
+   ],
+   "maxAudioSources": 0,
+   "audioLevels": {
+    "music": 46,
+    "ambient": 70,
+    "action": 74,
+    "voice": 1
+   }
+  }
+ ],
+ "warnings": []
+}

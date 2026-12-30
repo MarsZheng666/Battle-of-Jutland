@@ -1,0 +1,21 @@
+{
+ "task": "cold-session-2",
+ "version": "4fa76f4",
+ "base": "http://127.0.0.1:1922/",
+ "chrome": "159.0.8154.113",
+ "start": "2026-12-30T12:51:59.067Z",
+ "console": [],
+ "failures": [],
+ "frames": [],
+ "readyMs": 5561,
+ "device": {
+  "gl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "vendor": "Google Inc. (NVIDIA)",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "devicePixelRatio": 1,
+  "cores": 32,
+  "width": 1920,
+  "height": 1080
+ },
+ "end": "2026-12-30T12:52:16.416Z"
+}

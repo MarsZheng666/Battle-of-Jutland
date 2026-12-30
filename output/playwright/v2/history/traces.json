@@ -1,0 +1,1346 @@
+{
+  "errors": [],
+  "seen": [
+    [
+      "56-queen-59160",
+      59160,
+      "queenmary",
+      "tactical",
+      0.66082062730009
+    ],
+    [
+      "56-queen-59195",
+      59195,
+      "queenmary",
+      "tactical",
+      0.66082062730009
+    ],
+    [
+      "56-queen-59218",
+      59218,
+      "queenmary",
+      "tactical",
+      0.66082062730009
+    ],
+    [
+      "57-tiger",
+      59218,
+      "tiger",
+      "aerial",
+      0.66082062730009
+    ],
+    [
+      "58-tiger",
+      59220,
+      "tiger",
+      "tactical",
+      0.42618879863217085
+    ],
+    [
+      "59-nz",
+      59326,
+      "newzealand",
+      "tactical",
+      0.42618879863217085
+    ],
+    [
+      "60-running",
+      69753.96900000033,
+      "calliope",
+      "tactical",
+      0.030669922075028003
+    ],
+    [
+      "61-torps",
+      70080,
+      "calliope",
+      "tactical",
+      0.030669922075028003
+    ],
+    [
+      "62-traces-off",
+      70080,
+      "calliope",
+      "tactical",
+      0.030669922075028003
+    ],
+    [
+      "63-traces-on",
+      70080,
+      "calliope",
+      "tactical",
+      0.030669922075028003
+    ],
+    [
+      "64-G41",
+      69903,
+      "g41",
+      "follow",
+      0.030669922075028003
+    ],
+    [
+      "65-formation",
+      66958.98300000033,
+      "friedrichdergrosse",
+      "aerial",
+      0.030669922075028003
+    ],
+    [
+      "66-legend",
+      69720,
+      "calliope",
+      "tactical",
+      0.01978021978021978
+    ],
+    [
+      "67-command",
+      65700,
+      "ironduke",
+      "command",
+      0.012217194570135747
+    ],
+    [
+      "68-signal",
+      65700,
+      "ironduke",
+      "command",
+      0.012217194570135747
+    ],
+    [
+      "69-Tiger-clock",
+      56700,
+      "derfflinger",
+      "director",
+      0.012217194570135747
+    ],
+    [
+      "70-ajax",
+      69001,
+      "ajax",
+      "follow",
+      0.012217194570135747
+    ]
+  ],
+  "check": {
+    "positions": [
+      {
+        "nearest": {
+          "t": 59218.25,
+          "ship": "queenmary",
+          "target": "tiger",
+          "metres": 262.34,
+          "trueBearing": 232,
+          "heading": 159,
+          "targetHeading": 143,
+          "relative": 73,
+          "across": 250.8,
+          "acrossCourse": 262.31
+        },
+        "series": [
+          {
+            "t": 59100,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 720.56,
+            "trueBearing": 301,
+            "heading": 141,
+            "targetHeading": 142,
+            "relative": 160,
+            "across": 241.15,
+            "acrossCourse": 251.33
+          },
+          {
+            "t": 59115,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 729.9,
+            "trueBearing": 301,
+            "heading": 141,
+            "targetHeading": 142,
+            "relative": 160,
+            "across": 249.68,
+            "acrossCourse": 259.84
+          },
+          {
+            "t": 59130,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 739.24,
+            "trueBearing": 301,
+            "heading": 142,
+            "targetHeading": 143,
+            "relative": 160,
+            "across": 256.27,
+            "acrossCourse": 266.18
+          },
+          {
+            "t": 59145,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 726.72,
+            "trueBearing": 301,
+            "heading": 142,
+            "targetHeading": 143,
+            "relative": 159,
+            "across": 263.08,
+            "acrossCourse": 273.13
+          },
+          {
+            "t": 59160,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 672.41,
+            "trueBearing": 298,
+            "heading": 144,
+            "targetHeading": 143,
+            "relative": 155,
+            "across": 286.04,
+            "acrossCourse": 279.68
+          },
+          {
+            "t": 59175,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 574.5,
+            "trueBearing": 294,
+            "heading": 150,
+            "targetHeading": 143,
+            "relative": 144,
+            "across": 339.3,
+            "acrossCourse": 278.33
+          },
+          {
+            "t": 59190,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 440.78,
+            "trueBearing": 285,
+            "heading": 155,
+            "targetHeading": 143,
+            "relative": 130,
+            "across": 336.42,
+            "acrossCourse": 271.13
+          },
+          {
+            "t": 59205,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 313.22,
+            "trueBearing": 265,
+            "heading": 158,
+            "targetHeading": 143,
+            "relative": 107,
+            "across": 299.29,
+            "acrossCourse": 265.27
+          },
+          {
+            "t": 59220,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 263.37,
+            "trueBearing": 227,
+            "heading": 159,
+            "targetHeading": 142,
+            "relative": 68,
+            "across": 244.05,
+            "acrossCourse": 262.04
+          },
+          {
+            "t": 59235,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 344.71,
+            "trueBearing": 191,
+            "heading": 159,
+            "targetHeading": 142,
+            "relative": 32,
+            "across": 184.74,
+            "acrossCourse": 260.81
+          },
+          {
+            "t": 59250,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 500.64,
+            "trueBearing": 173,
+            "heading": 159,
+            "targetHeading": 142,
+            "relative": 14,
+            "across": 123.49,
+            "acrossCourse": 261.42
+          },
+          {
+            "t": 59265,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 680.87,
+            "trueBearing": 164,
+            "heading": 159,
+            "targetHeading": 142,
+            "relative": 5,
+            "across": 61.1,
+            "acrossCourse": 263.65
+          },
+          {
+            "t": 59280,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 866.54,
+            "trueBearing": 159,
+            "heading": 159,
+            "targetHeading": 141,
+            "relative": 360,
+            "across": -1.61,
+            "acrossCourse": 267.23
+          },
+          {
+            "t": 59295,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 1049.69,
+            "trueBearing": 156,
+            "heading": 159,
+            "targetHeading": 141,
+            "relative": 357,
+            "across": -61.41,
+            "acrossCourse": 269.03
+          },
+          {
+            "t": 59310,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 1226.97,
+            "trueBearing": 154,
+            "heading": 159,
+            "targetHeading": 141,
+            "relative": 354,
+            "across": -118.99,
+            "acrossCourse": 264.18
+          },
+          {
+            "t": 59325,
+            "ship": "queenmary",
+            "target": "tiger",
+            "metres": 1399.76,
+            "trueBearing": 152,
+            "heading": 159,
+            "targetHeading": 142,
+            "relative": 353,
+            "across": -174.58,
+            "acrossCourse": 258.19
+          }
+        ]
+      },
+      {
+        "nearest": {
+          "t": 59326.25,
+          "ship": "queenmary",
+          "target": "newzealand",
+          "metres": 6.84,
+          "trueBearing": 44,
+          "heading": 159,
+          "targetHeading": 142,
+          "relative": 244,
+          "across": -6.17,
+          "acrossCourse": -6.77
+        },
+        "series": [
+          {
+            "t": 59100,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 2107.82,
+            "trueBearing": 317,
+            "heading": 141,
+            "targetHeading": 135,
+            "relative": 176,
+            "across": 154.66,
+            "acrossCourse": -47.89
+          },
+          {
+            "t": 59115,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 2103.21,
+            "trueBearing": 317,
+            "heading": 141,
+            "targetHeading": 136,
+            "relative": 176,
+            "across": 152.45,
+            "acrossCourse": -65.29
+          },
+          {
+            "t": 59130,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 2095.05,
+            "trueBearing": 318,
+            "heading": 142,
+            "targetHeading": 136,
+            "relative": 176,
+            "across": 140.55,
+            "acrossCourse": -82.89
+          },
+          {
+            "t": 59145,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 2062.68,
+            "trueBearing": 318,
+            "heading": 142,
+            "targetHeading": 136,
+            "relative": 176,
+            "across": 126.74,
+            "acrossCourse": -91.49
+          },
+          {
+            "t": 59160,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 1987.07,
+            "trueBearing": 319,
+            "heading": 144,
+            "targetHeading": 136,
+            "relative": 175,
+            "across": 165.15,
+            "acrossCourse": -83.13
+          },
+          {
+            "t": 59175,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 1869.39,
+            "trueBearing": 319,
+            "heading": 150,
+            "targetHeading": 137,
+            "relative": 169,
+            "across": 358.87,
+            "acrossCourse": -77.32
+          },
+          {
+            "t": 59190,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 1711.7,
+            "trueBearing": 320,
+            "heading": 155,
+            "targetHeading": 138,
+            "relative": 165,
+            "across": 442.02,
+            "acrossCourse": -69.82
+          },
+          {
+            "t": 59205,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 1534.64,
+            "trueBearing": 320,
+            "heading": 158,
+            "targetHeading": 138,
+            "relative": 163,
+            "across": 458.56,
+            "acrossCourse": -59.4
+          },
+          {
+            "t": 59220,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 1350.55,
+            "trueBearing": 321,
+            "heading": 159,
+            "targetHeading": 139,
+            "relative": 162,
+            "across": 418.05,
+            "acrossCourse": -48.14
+          },
+          {
+            "t": 59235,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 1163.06,
+            "trueBearing": 321,
+            "heading": 159,
+            "targetHeading": 139,
+            "relative": 162,
+            "across": 355.39,
+            "acrossCourse": -37.27
+          },
+          {
+            "t": 59250,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 973.14,
+            "trueBearing": 321,
+            "heading": 159,
+            "targetHeading": 140,
+            "relative": 162,
+            "across": 293.96,
+            "acrossCourse": -27.18
+          },
+          {
+            "t": 59265,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 781.92,
+            "trueBearing": 322,
+            "heading": 159,
+            "targetHeading": 140,
+            "relative": 163,
+            "across": 233.57,
+            "acrossCourse": -20.35
+          },
+          {
+            "t": 59280,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 590.54,
+            "trueBearing": 322,
+            "heading": 159,
+            "targetHeading": 141,
+            "relative": 163,
+            "across": 173.94,
+            "acrossCourse": -14.75
+          },
+          {
+            "t": 59295,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 399.43,
+            "trueBearing": 323,
+            "heading": 159,
+            "targetHeading": 141,
+            "relative": 163,
+            "across": 114.09,
+            "acrossCourse": -10.61
+          },
+          {
+            "t": 59310,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 208.29,
+            "trueBearing": 324,
+            "heading": 159,
+            "targetHeading": 142,
+            "relative": 165,
+            "across": 55.65,
+            "acrossCourse": -7.92
+          },
+          {
+            "t": 59325,
+            "ship": "queenmary",
+            "target": "newzealand",
+            "metres": 18.24,
+            "trueBearing": 344,
+            "heading": 159,
+            "targetHeading": 142,
+            "relative": 185,
+            "across": -1.47,
+            "acrossCourse": -6.79
+          }
+        ]
+      }
+    ],
+    "torps": [
+      {
+        "from": "g41",
+        "to": "royaloak",
+        "start": 69909,
+        "finish": 70603.23,
+        "best": {
+          "d": 4486.78,
+          "t": 70242.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 6482.84,
+          "t": 70435.5
+        }
+      },
+      {
+        "from": "g41",
+        "to": "royaloak",
+        "start": 69903,
+        "finish": 70597.23,
+        "best": {
+          "d": 4811.07,
+          "t": 70198,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 7076.91,
+          "t": 70380.5
+        }
+      },
+      {
+        "from": "v44",
+        "to": "royaloak",
+        "start": 70002,
+        "finish": 70696.23,
+        "best": {
+          "d": 4970.99,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 6778.36,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "v44",
+        "to": "royaloak",
+        "start": 69996,
+        "finish": 70690.23,
+        "best": {
+          "d": 5288.58,
+          "t": 70377,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 7095.17,
+          "t": 70490.5
+        }
+      },
+      {
+        "from": "g86",
+        "to": "canada",
+        "start": 69994,
+        "finish": 70688.23,
+        "best": {
+          "d": 5373.45,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 7255.64,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "v44",
+        "to": "royaloak",
+        "start": 69990,
+        "finish": 70684.23,
+        "best": {
+          "d": 5401.81,
+          "t": 70250,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 7299.09,
+          "t": 70457.5
+        }
+      },
+      {
+        "from": "g87",
+        "to": "benbow",
+        "start": 70038,
+        "finish": 70732.23,
+        "best": {
+          "d": 5932.72,
+          "t": 70371,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 7848.65,
+          "t": 70490.5
+        }
+      },
+      {
+        "from": "g86",
+        "to": "canada",
+        "start": 69988,
+        "finish": 70682.23,
+        "best": {
+          "d": 5947.34,
+          "t": 70388.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 7825.32,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "g87",
+        "to": "benbow",
+        "start": 70032,
+        "finish": 70726.23,
+        "best": {
+          "d": 6136.81,
+          "t": 70234.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 8261.84,
+          "t": 70428.5
+        }
+      },
+      {
+        "from": "g86",
+        "to": "canada",
+        "start": 69982,
+        "finish": 70676.23,
+        "best": {
+          "d": 6216.69,
+          "t": 70236.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 8288.34,
+          "t": 70437.5
+        }
+      },
+      {
+        "from": "g87",
+        "to": "benbow",
+        "start": 70026,
+        "finish": 70720.23,
+        "best": {
+          "d": 6256.84,
+          "t": 70207,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 8552.87,
+          "t": 70392
+        }
+      },
+      {
+        "from": "s52",
+        "to": "barham",
+        "start": 70116,
+        "finish": 70810.23,
+        "best": {
+          "d": 10498.64,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 12467.29,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "v28",
+        "to": "barham",
+        "start": 70038,
+        "finish": 70732.23,
+        "best": {
+          "d": 10531.23,
+          "t": 70416,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 12550.35,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s36",
+        "to": "barham",
+        "start": 70050,
+        "finish": 70744.23,
+        "best": {
+          "d": 10543.72,
+          "t": 70484.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 12522.37,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s51",
+        "to": "barham",
+        "start": 70080,
+        "finish": 70774.23,
+        "best": {
+          "d": 10704.64,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 12683.17,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "v26",
+        "to": "valiant",
+        "start": 70033,
+        "finish": 70727.23,
+        "best": {
+          "d": 10738.75,
+          "t": 70403.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 12780.41,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s52",
+        "to": "barham",
+        "start": 70110,
+        "finish": 70804.23,
+        "best": {
+          "d": 10758.42,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 12732.49,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "v26",
+        "to": "valiant",
+        "start": 70027,
+        "finish": 70721.23,
+        "best": {
+          "d": 10945.72,
+          "t": 70371,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 13073.51,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s52",
+        "to": "barham",
+        "start": 70104,
+        "finish": 70798.23,
+        "best": {
+          "d": 11047.05,
+          "t": 70455,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 13031.74,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "v30",
+        "to": "valiant",
+        "start": 70078,
+        "finish": 70772.23,
+        "best": {
+          "d": 11133,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 13100.16,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "v30",
+        "to": "valiant",
+        "start": 70072,
+        "finish": 70766.23,
+        "best": {
+          "d": 11330.77,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 13304.2,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s34",
+        "to": "valiant",
+        "start": 70102,
+        "finish": 70796.23,
+        "best": {
+          "d": 11566.73,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 13528.57,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "v30",
+        "to": "valiant",
+        "start": 70066,
+        "finish": 70760.23,
+        "best": {
+          "d": 11569.09,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 13546.19,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s34",
+        "to": "valiant",
+        "start": 70096,
+        "finish": 70790.23,
+        "best": {
+          "d": 11677.65,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 13645.57,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s34",
+        "to": "valiant",
+        "start": 70090,
+        "finish": 70784.23,
+        "best": {
+          "d": 11872.58,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 13846.07,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s33",
+        "to": "malaya",
+        "start": 70133,
+        "finish": 70827.23,
+        "best": {
+          "d": 12170.21,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 14128.91,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s33",
+        "to": "malaya",
+        "start": 70127,
+        "finish": 70821.23,
+        "best": {
+          "d": 12274.92,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 14239.92,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s33",
+        "to": "malaya",
+        "start": 70121,
+        "finish": 70815.23,
+        "best": {
+          "d": 12517.96,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 14489.85,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s35",
+        "to": "malaya",
+        "start": 70159,
+        "finish": 70853.23,
+        "best": {
+          "d": 12591.14,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 14541.45,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s35",
+        "to": "malaya",
+        "start": 70153,
+        "finish": 70847.23,
+        "best": {
+          "d": 12711.18,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 14670.26,
+          "t": 70499.5
+        }
+      },
+      {
+        "from": "s35",
+        "to": "malaya",
+        "start": 70147,
+        "finish": 70841.23,
+        "best": {
+          "d": 12863.89,
+          "t": 70499.5,
+          "id": "royalist"
+        },
+        "lead": {
+          "d": 14829.9,
+          "t": 70499.5
+        }
+      }
+    ],
+    "testShots": [
+      {
+        "t": 66840,
+        "ship": "superb",
+        "target": "wiesbaden",
+        "metres": 10650.53,
+        "trueBearing": 155,
+        "heading": 108,
+        "targetHeading": 273,
+        "relative": 47,
+        "across": 7746.48,
+        "acrossCourse": -9430.47
+      },
+      {
+        "t": 66410,
+        "ship": "superb",
+        "target": "wiesbaden",
+        "metres": 13562.76,
+        "trueBearing": 143,
+        "heading": 94,
+        "targetHeading": 273,
+        "relative": 49,
+        "across": 10247.86,
+        "acrossCourse": -10467.51
+      },
+      {
+        "t": 69600,
+        "ship": "superb",
+        "target": "derfflinger",
+        "metres": 6297.65,
+        "trueBearing": 247,
+        "heading": 166,
+        "targetHeading": 176,
+        "relative": 81,
+        "across": 6220.06,
+        "acrossCourse": 5970.49
+      },
+      {
+        "t": 65820,
+        "ship": "kaiserin",
+        "target": "warspite",
+        "metres": 7408.92,
+        "trueBearing": 350,
+        "heading": 62,
+        "targetHeading": 105,
+        "relative": 288,
+        "across": -7032.76,
+        "acrossCourse": -6723.08
+      },
+      {
+        "t": 65820,
+        "ship": "friedrichdergrosse",
+        "target": "warspite",
+        "metres": 7686.04,
+        "trueBearing": 354,
+        "heading": 59,
+        "targetHeading": 105,
+        "relative": 295,
+        "across": -6988.92,
+        "acrossCourse": -7140.1
+      },
+      {
+        "t": 65700,
+        "ship": "prinzregentluitpold",
+        "target": "kinggeorgev",
+        "metres": 21019.39,
+        "trueBearing": 2,
+        "heading": 62,
+        "targetHeading": 115,
+        "relative": 301,
+        "across": -18110,
+        "acrossCourse": -19364.19
+      },
+      {
+        "t": 69000,
+        "ship": "ajax",
+        "target": "derfflinger",
+        "metres": 9168.62,
+        "trueBearing": 266,
+        "heading": 168,
+        "targetHeading": 103,
+        "relative": 99,
+        "across": 9060.07,
+        "acrossCourse": 2574.21
+      },
+      {
+        "t": 69000,
+        "ship": "ajax",
+        "target": "lutzow",
+        "metres": 15471.87,
+        "trueBearing": 235,
+        "heading": 168,
+        "targetHeading": 252,
+        "relative": 68,
+        "across": 14326.79,
+        "acrossCourse": -4335.8
+      },
+      {
+        "t": 69900,
+        "ship": "calliope",
+        "target": "g41",
+        "metres": 7966.2,
+        "trueBearing": 321,
+        "heading": 195,
+        "targetHeading": 206,
+        "relative": 126,
+        "across": 6437.44,
+        "acrossCourse": 7204.14
+      },
+      {
+        "t": 70080,
+        "ship": "calliope",
+        "target": "v44",
+        "metres": 8940.82,
+        "trueBearing": 326,
+        "heading": 159,
+        "targetHeading": 243,
+        "relative": 168,
+        "across": 1914.23,
+        "acrossCourse": 8884.57
+      }
+    ],
+    "salvos": [
+      [
+        "derfflinger",
+        "princessroyal",
+        56881.13,
+        [
+          [
+            56904.98,
+            -214.62
+          ],
+          [
+            56905.38,
+            -75.07
+          ],
+          [
+            56905.78,
+            61.86
+          ],
+          [
+            56905.72,
+            -4.62
+          ]
+        ]
+      ],
+      [
+        "derfflinger",
+        "princessroyal",
+        56910.61,
+        [
+          [
+            56934.02,
+            -139.45
+          ],
+          [
+            56934.04,
+            -172.71
+          ],
+          [
+            56934.4,
+            -59.45
+          ],
+          [
+            56934.71,
+            36.38
+          ]
+        ]
+      ],
+      [
+        "derfflinger",
+        "princessroyal",
+        56946.39,
+        [
+          [
+            56969.22,
+            -53.21
+          ],
+          [
+            56969.64,
+            95.82
+          ],
+          [
+            56969.54,
+            -7.1
+          ],
+          [
+            56969.54,
+            -54.63
+          ]
+        ]
+      ],
+      [
+        "derfflinger",
+        "princessroyal",
+        56985.78,
+        [
+          [
+            57007.65,
+            -65.11
+          ],
+          [
+            57008.04,
+            67.37
+          ],
+          [
+            57007.92,
+            -56.73
+          ],
+          [
+            57008.31,
+            77.33
+          ]
+        ]
+      ],
+      [
+        "derfflinger",
+        "princessroyal",
+        57016.67,
+        [
+          [
+            57037.8,
+            -71.58
+          ],
+          [
+            57037.75,
+            -138.53
+          ],
+          [
+            57037.97,
+            -109.37
+          ],
+          [
+            57038.31,
+            0.44
+          ]
+        ]
+      ],
+      [
+        "derfflinger",
+        "princessroyal",
+        57056.09,
+        [
+          [
+            57076.33,
+            -93.64
+          ],
+          [
+            57076.43,
+            -92.73
+          ],
+          [
+            57076.68,
+            -50.94
+          ],
+          [
+            57076.95,
+            28.74
+          ]
+        ]
+      ],
+      [
+        "derfflinger",
+        "princessroyal",
+        57085.15,
+        [
+          [
+            57105.15,
+            47.72
+          ],
+          [
+            57105.31,
+            79.14
+          ],
+          [
+            57105.38,
+            38.54
+          ],
+          [
+            57105.25,
+            -75.81
+          ]
+        ]
+      ],
+      [
+        "derfflinger",
+        "princessroyal",
+        57123.01,
+        [
+          [
+            57142.41,
+            37.93
+          ],
+          [
+            57142.18,
+            -122.19
+          ],
+          [
+            57142.5,
+            -41.17
+          ],
+          [
+            57142.5,
+            -90.56
+          ]
+        ]
+      ],
+      [
+        "ajax",
+        "derfflinger",
+        69003.24,
+        [
+          [
+            69017.19,
+            -96.66
+          ],
+          [
+            69017.35,
+            -56.52
+          ],
+          [
+            69017.22,
+            -165.21
+          ],
+          [
+            69017.69,
+            48.64
+          ],
+          [
+            69017.79,
+            56.8
+          ]
+        ]
+      ]
+    ]
+  }
+}

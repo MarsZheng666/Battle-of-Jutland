@@ -1,0 +1,177 @@
+[
+ [
+  "rail",
+  null,
+  null,
+  "战役时间轴，按战况疏密分段",
+  "DIV"
+ ],
+ [
+  "chapters",
+  "chapters",
+  null,
+  "战役章节",
+  "BUTTON"
+ ],
+ [
+  "dismiss",
+  "close",
+  null,
+  "关闭面板",
+  "BUTTON"
+ ],
+ [
+  "",
+  null,
+  null,
+  "搜索舰艇",
+  "INPUT"
+ ],
+ [
+  "filterFleet",
+  null,
+  null,
+  "所属国家",
+  "SELECT"
+ ],
+ [
+  "filterType",
+  null,
+  null,
+  "所有舰种",
+  "SELECT"
+ ],
+ [
+  "filterUnit",
+  null,
+  null,
+  "全部编队",
+  "SELECT"
+ ],
+ [
+  "filterOutcome",
+  null,
+  null,
+  "筛选记录",
+  "SELECT"
+ ],
+ [
+  "",
+  "resetFilter",
+  "",
+  "重置",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "kinggeorgev",
+  "乔治五世号\nHMS King George V\n乔治五世级战列舰\n第2战",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "ajax",
+  "阿贾克斯号\nHMS Ajax\n乔治五世级战列舰\n第2战列舰分队 · 第1",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "centurion",
+  "百夫长号\nHMS Centurion\n乔治五世级战列舰\n第2战列舰分队 ",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "erin",
+  "爱尔兰号\nHMS Erin\n爱尔兰级战列舰\n第2战列舰分队 · 第1支队",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "orion",
+  "猎户座号\nHMS Orion\n猎户座级战列舰\n第2战列舰分队 · 第2支",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "monarch",
+  "君主号\nHMS Monarch\n猎户座级战列舰\n第2战列舰分队 · 第2",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "conqueror",
+  "征服者号\nHMS Conqueror\n猎户座级战列舰\n第2战列舰分队 ·",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "thunderer",
+  "雷神号\nHMS Thunderer\n猎户座级战列舰\n第2战列舰分队 · ",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "ironduke",
+  "铁公爵号\nHMS Iron Duke\n铁公爵级战列舰\n大舰队旗舰与第4战",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "royaloak",
+  "皇家橡树号\nHMS Royal Oak\n复仇级战列舰\n大舰队旗舰与第4战",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "superb",
+  "卓越号\nHMS Superb\n柏勒洛丰级战列舰\n大舰队旗舰与第4战列舰分",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "canada",
+  "加拿大号\nHMS Canada\n加拿大级战列舰\n大舰队旗舰与第4战列舰分",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "benbow",
+  "本鲍号\nHMS Benbow\n铁公爵级战列舰\n第4战列舰分队 · 第4支",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "bellerophon",
+  "柏勒洛丰号\nHMS Bellerophon\n柏勒洛丰级战列舰\n第4战列舰",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "temeraire",
+  "无畏勇士号\nHMS Temeraire\n柏勒洛丰级战列舰\n第4战列舰分队",
+  "BUTTON"
+ ],
+ [
+  "",
+  "inspect",
+  "vanguard",
+  "前卫号\nHMS Vanguard\n圣文森特级战列舰\n第4战列舰分队 · ",
+  "BUTTON"
+ ]
+]

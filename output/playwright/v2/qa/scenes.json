@@ -1,0 +1,5997 @@
+{
+  "checks": [
+    {
+      "name": "before-collision",
+      "t": 84779,
+      "mode": "director",
+      "ship": "rostock",
+      "period": "夜间",
+      "chapter": 13,
+      "event": 128,
+      "title": "四座烟囱",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -7087.656179713174,
+        32.6019653552573,
+        117718.83183475728
+      ],
+      "look": [
+        -6893.724759330655,
+        19.623138024503273,
+        117786.25405064742
+      ],
+      "xyz": [
+        -6895.794886738062,
+        -0.014226670837265178,
+        117791.70435380936
+      ],
+      "fov": 34,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 225,
+        "triangles": 528887,
+        "geometries": 100,
+        "onscreen": 62
+      },
+      "damage": "左舷中雷，进水并损伤主电台，动力时断时续",
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0.0008880728503041426,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 9,
+      "fish": 0,
+      "labels": [],
+      "audio": 0,
+      "detail": "英舰转向发射鱼雷，德国巡洋舰德罗斯托克号左舷中雷。英喷火号报告目标有四座高烟囱。它可能打中了目标，但还有别的驱逐舰也报告命中。"
+    },
+    {
+      "name": "after-collision",
+      "t": 84781.20829999993,
+      "mode": "director",
+      "ship": "elbing",
+      "period": "夜间",
+      "chapter": 13,
+      "event": 129,
+      "title": "穿越战列线",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -7457.6184168835125,
+        90.12276705836425,
+        115865.48116341725
+      ],
+      "look": [
+        -7210.986781164413,
+        13.529999824973116,
+        115638.3121415976
+      ],
+      "xyz": [
+        -7207.384937139246,
+        -0.00438371318681563,
+        115642.35150585679
+      ],
+      "fov": 28,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 161,
+        "triangles": 720161,
+        "geometries": 147,
+        "onscreen": 7
+      },
+      "damage": "波森号撞入右后舷，机舱进水，失去动力",
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 3.0375509904156356e-7,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 8,
+      "fish": 0,
+      "labels": [],
+      "audio": 2,
+      "detail": "德国轻巡洋舰试图穿过自己人的战列线。德波森号撞上了德埃尔宾号右后舷。海水涌进机舱，巡洋舰失去动力，只能在黑暗中漂流。"
+    },
+    {
+      "name": "before-turret",
+      "t": 57599.4,
+      "mode": "director",
+      "ship": "barham",
+      "period": "午后",
+      "chapter": 4,
+      "event": 30,
+      "title": "追赶中的重炮",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "frankfurt",
+      "cam": [
+        -26557.06816386572,
+        27.85634895545578,
+        1300.5129005404767
+      ],
+      "look": [
+        -26358.853534973714,
+        10.202399999999999,
+        1296.1364095793951
+      ],
+      "xyz": [
+        -26359.525311876812,
+        0.040915350736127724,
+        1310.0504020988865
+      ],
+      "fov": 38,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 146,
+        "triangles": 519096,
+        "geometries": 179,
+        "onscreen": 47
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 18,
+      "fish": 0,
+      "labels": [],
+      "audio": 2,
+      "detail": "英巴勒姆号先向德国轻巡洋舰开火。第 5 分队已在缩短距离，但还不能让全部 381 毫米主炮同时打击德希佩尔的主力。"
+    },
+    {
+      "name": "after-turret",
+      "t": 57601.46249999995,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 31,
+      "title": "狮号的 Q 炮塔",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -19163.10025080634,
+        39.521758393086245,
+        14501.4345199725
+      ],
+      "look": [
+        -18949.91053200885,
+        15.151399999999999,
+        14320.502412402193
+      ],
+      "xyz": [
+        -18937.7214293523,
+        -0.029837414604210036,
+        14337.23284863285
+      ],
+      "fov": 34,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 78,
+        "triangles": 534169,
+        "geometries": 179,
+        "onscreen": 50
+      },
+      "damage": "Q 炮塔中弹，炮塔停用",
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 18,
+      "fish": 0,
+      "labels": [],
+      "audio": 8,
+      "detail": "德吕措夫号一发重弹击穿英狮号中部炮塔。炮塔失去战斗力，传火威胁弹药库。封闭通道和灌水等措施帮助旗舰躲过了更大的灾难。"
+    },
+    {
+      "name": "before-indefatigable",
+      "t": 57719.5,
+      "mode": "director",
+      "ship": "indefatigable",
+      "period": "午后",
+      "chapter": 4,
+      "event": 31,
+      "title": "狮号的 Q 炮塔",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "vondertann",
+      "cam": [
+        -20643.886299640697,
+        66.34094469298512,
+        10692.287368450045
+      ],
+      "look": [
+        -20244.4003314169,
+        49.08540000000001,
+        10509.444168480784
+      ],
+      "xyz": [
+        -20241.723594079398,
+        -0.01961707902106386,
+        10515.534502132237
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 88,
+        "triangles": 437215,
+        "geometries": 188,
+        "onscreen": 37
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 21,
+      "fish": 0,
+      "labels": [],
+      "audio": 8,
+      "detail": "德吕措夫号一发重弹击穿英狮号中部炮塔。炮塔失去战斗力，传火威胁弹药库。封闭通道和灌水等措施帮助旗舰躲过了更大的灾难。"
+    },
+    {
+      "name": "after-indefatigable",
+      "t": 57721.07039999996,
+      "mode": "director",
+      "ship": "indefatigable",
+      "period": "午后",
+      "chapter": 5,
+      "event": 32,
+      "title": "不倦号脱离纵队",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "vondertann",
+      "cam": [
+        -20643.6593094185,
+        66.33789167958027,
+        10694.801226128202
+      ],
+      "look": [
+        -20243.91846199011,
+        49.085187943649565,
+        10512.487499293087
+      ],
+      "xyz": [
+        -20241.249868746458,
+        -0.006001797759715859,
+        10518.581405828301
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 71,
+        "triangles": 451243,
+        "geometries": 190,
+        "onscreen": 37
+      },
+      "damage": "舰艉爆炸，继而舰艏爆炸沉没",
+      "loss": 0.006861538461285259,
+      "visible": true,
+      "section": null,
+      "split": 0.000010770177575192354,
+      "heel": 0.0001023499730623977,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 21,
+      "fish": 0,
+      "labels": [],
+      "audio": 9,
+      "detail": "德冯·德·坦恩号的射击击中英军队尾。英不倦号舰艉受创，偏离航线。片刻之后，舰艏附近发生了第二次猛烈爆炸。后来的海底调查找到了分离的舰艉。"
+    },
+    {
+      "name": "before-indefatigable-2",
+      "t": 57765.3,
+      "mode": "director",
+      "ship": "indefatigable",
+      "period": "午后",
+      "chapter": 5,
+      "event": 32,
+      "title": "不倦号脱离纵队",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "vondertann",
+      "cam": [
+        -20828.528378234452,
+        68.67074567719162,
+        10800.656399562144
+      ],
+      "look": [
+        -20226.963098635475,
+        66.50388742232836,
+        10564.566979029898
+      ],
+      "xyz": [
+        -20224.783689634765,
+        0.03722854286939534,
+        10570.278492896434
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 437905,
+        "geometries": 190,
+        "onscreen": 34
+      },
+      "damage": "前甲板和前炮塔再遭打击，秒数推演",
+      "loss": 0.29038461538463406,
+      "visible": true,
+      "section": null,
+      "split": 0.94,
+      "heel": 0.06395598980849876,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 17,
+      "fish": 0,
+      "labels": [],
+      "audio": 9,
+      "detail": "德冯·德·坦恩号的射击击中英军队尾。英不倦号舰艉受创，偏离航线。片刻之后，舰艏附近发生了第二次猛烈爆炸。后来的海底调查找到了分离的舰艉。"
+    },
+    {
+      "name": "after-indefatigable-2",
+      "t": 57767.35560000001,
+      "mode": "director",
+      "ship": "indefatigable",
+      "period": "午后",
+      "chapter": 5,
+      "event": 32,
+      "title": "不倦号脱离纵队",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "vondertann",
+      "cam": [
+        -20829.086133452383,
+        68.51010085345453,
+        10799.822688066259
+      ],
+      "look": [
+        -20226.3165420766,
+        66.07734915604375,
+        10565.741409781578
+      ],
+      "xyz": [
+        -20224.157511844198,
+        -0.14424405430391135,
+        10571.460658219577
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 71,
+        "triangles": 443225,
+        "geometries": 190,
+        "onscreen": 34
+      },
+      "damage": "前甲板和前炮塔再遭打击，秒数推演",
+      "loss": 0.3035615384616017,
+      "visible": true,
+      "section": null,
+      "split": 0.94,
+      "heel": 0.0643082805364025,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 18,
+      "fish": 0,
+      "labels": [],
+      "audio": 13,
+      "detail": "德冯·德·坦恩号的射击击中英军队尾。英不倦号舰艉受创，偏离航线。片刻之后，舰艏附近发生了第二次猛烈爆炸。后来的海底调查找到了分离的舰艉。"
+    },
+    {
+      "name": "before-queen",
+      "t": 59159.5,
+      "mode": "director",
+      "ship": "queenmary",
+      "period": "午后",
+      "chapter": 5,
+      "event": 37,
+      "title": "火力汇向一艘舰",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "seydlitz",
+      "cam": [
+        -12321.002147114801,
+        78.66916651745808,
+        31583.658747405105
+      ],
+      "look": [
+        -11945.820312533579,
+        58.25820000000001,
+        31221.139717700753
+      ],
+      "xyz": [
+        -11940.42034796822,
+        -0.17261232382171302,
+        31226.9002767303
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 100,
+        "triangles": 516531,
+        "geometries": 201,
+        "onscreen": 53
+      },
+      "damage": "Q 炮塔右炮受损，左炮继续发射",
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 12,
+      "fish": 2,
+      "labels": [],
+      "audio": 13,
+      "detail": "英玛丽女王号和德塞德利茨号已交战多时。德德弗林格号转移火力，两艘德舰开始集中射击。烟雾让双方难以确认究竟是谁的炮弹命中。"
+    },
+    {
+      "name": "after-queen",
+      "t": 59161.50069999991,
+      "mode": "director",
+      "ship": "queenmary",
+      "period": "午后",
+      "chapter": 5,
+      "event": 38,
+      "title": "玛丽女王号爆炸",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "seydlitz",
+      "cam": [
+        -12314.138641253363,
+        78.61396912211794,
+        31593.528253707456
+      ],
+      "look": [
+        -11938.390347069413,
+        58.25820000000001,
+        31231.28902638417
+      ],
+      "xyz": [
+        -11932.996915591551,
+        -0.09760810844168716,
+        31237.05570259613
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 84,
+        "triangles": 530939,
+        "geometries": 201,
+        "onscreen": 53
+      },
+      "damage": "舰体前部剧烈爆炸，迅速沉没",
+      "loss": 0.02420483870821866,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 11,
+      "fish": 2,
+      "labels": [],
+      "audio": 14,
+      "detail": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。"
+    },
+    {
+      "name": "before-invincible",
+      "t": 66599.4,
+      "mode": "director",
+      "ship": "invincible",
+      "period": "午后",
+      "chapter": 9,
+      "event": 65,
+      "title": "一道横向火网",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        7562.810877996684,
+        63.737177100256815,
+        -5249.776212966154
+      ],
+      "look": [
+        7230.881822889465,
+        47.174400000000006,
+        -4988.672095803566
+      ],
+      "xyz": [
+        7227.0054168036895,
+        -0.19207567913682033,
+        -4993.756542363238
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 135,
+        "triangles": 574925,
+        "geometries": 225,
+        "onscreen": 109
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 10,
+      "fish": 1,
+      "labels": [],
+      "audio": 14,
+      "detail": "英铁公爵号向德国先导舰德国王号射击。英国侧舷炮能沿着德国纵队前端集中火力，后方德舰却会被前舰和烟雾遮挡。第一次横切正在形成。"
+    },
+    {
+      "name": "after-invincible",
+      "t": 66601.47020000005,
+      "mode": "director",
+      "ship": "invincible",
+      "period": "午后",
+      "chapter": 9,
+      "event": 66,
+      "title": "无敌号断裂",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        7571.9331310205225,
+        63.716592930751226,
+        -5245.899699370045
+      ],
+      "look": [
+        7240.013398082045,
+        47.174400000000006,
+        -4984.655115070185
+      ],
+      "xyz": [
+        7236.135579339927,
+        -0.040723171436733964,
+        -4989.738484303605
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 119,
+        "triangles": 589217,
+        "geometries": 225,
+        "onscreen": 109
+      },
+      "damage": "中部爆炸断裂，两端在浅水中露出",
+      "loss": 0.017502380953027613,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": -0.052,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 10,
+      "fish": 1,
+      "labels": [],
+      "audio": 21,
+      "detail": "烟雾间露出英无敌号的轮廓。德国炮弹击中舰体中部，弹药库爆炸，军舰折成两段。海底很浅，舰艏和舰艉仍伸出水面。"
+    },
+    {
+      "name": "before-turn",
+      "t": 66780,
+      "mode": "aerial",
+      "ship": "friedrichdergrosse",
+      "period": "午后",
+      "chapter": 10,
+      "event": 67,
+      "title": "首次战斗回转",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -7498.218164747335,
+        1048.8816,
+        4562.56756989841
+      ],
+      "look": [
+        -7747.1610183544935,
+        11.206000000000001,
+        5279.423643777794
+      ],
+      "xyz": [
+        -7755.432866096497,
+        0.04730296714484168,
+        5276.443235635757
+      ],
+      "fov": 41,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 125,
+        "triangles": 445196,
+        "geometries": 261,
+        "onscreen": 6
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 17,
+      "fish": 0,
+      "labels": [],
+      "audio": 21,
+      "detail": "德舍尔命令战列舰同时向右掉头。各舰各自转弯，避开英国战列线的炮口。走在队尾的旧舰还没有转到主力的航向上。领队的任务意外落在了第一分队。"
+    },
+    {
+      "name": "after-turn",
+      "t": 66895.51800000068,
+      "mode": "aerial",
+      "ship": "friedrichdergrosse",
+      "period": "午后",
+      "chapter": 10,
+      "event": 67,
+      "title": "首次战斗回转",
+      "play": false,
+      "speed": 60,
+      "rate": 60,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -6413.105242406864,
+        1048.8816,
+        5729.269716935538
+      ],
+      "look": [
+        -7071.550880744175,
+        11.206000000000001,
+        5352.037008419414
+      ],
+      "xyz": [
+        -7067.091988362301,
+        -0.03161150100917795,
+        5344.459107886491
+      ],
+      "fov": 41,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 89,
+        "triangles": 400701,
+        "geometries": 138,
+        "onscreen": 5
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 17,
+      "fish": 0,
+      "labels": [],
+      "audio": 37,
+      "detail": "德舍尔命令战列舰同时向右掉头。各舰各自转弯，避开英国战列线的炮口。走在队尾的旧舰还没有转到主力的航向上。领队的任务意外落在了第一分队。"
+    },
+    {
+      "name": "before-dusk",
+      "t": 72420,
+      "mode": "director",
+      "ship": "inflexible",
+      "period": "暮光",
+      "chapter": 12,
+      "event": 88,
+      "title": "落日",
+      "play": false,
+      "speed": 60,
+      "rate": 60,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -6946.209133672757,
+        11.022383993906733,
+        41420.34071030701
+      ],
+      "look": [
+        -6699.888083773335,
+        15.552,
+        41386.850581780105
+      ],
+      "xyz": [
+        -6698.755501408114,
+        -0.11513198385880463,
+        41403.22746528051
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 76,
+        "triangles": 418501,
+        "geometries": 156,
+        "onscreen": 9
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 0,
+      "fish": 0,
+      "labels": [],
+      "audio": 37,
+      "detail": "太阳退入西北方的海平线，北海仍保留着漫长的暮光。朝亮处看去，舰体会成为剪影。暗处的桅杆则很容易和烟层混在一起。"
+    },
+    {
+      "name": "after-dusk",
+      "t": 72421.90449999907,
+      "mode": "director",
+      "ship": "inflexible",
+      "period": "暮光",
+      "chapter": 12,
+      "event": 88,
+      "title": "落日",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -6963.679944912899,
+        10.872498765404828,
+        41430.321476859965
+      ],
+      "look": [
+        -6717.347205088492,
+        15.552,
+        41396.93103462379
+      ],
+      "xyz": [
+        -6716.221242022826,
+        0.10186470574032605,
+        41413.30837455355
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 55,
+        "triangles": 418455,
+        "geometries": 156,
+        "onscreen": 9
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 0,
+      "fish": 0,
+      "labels": [],
+      "audio": 37,
+      "detail": "太阳退入西北方的海平线，北海仍保留着漫长的暮光。朝亮处看去，舰体会成为剪影。暗处的桅杆则很容易和烟层混在一起。"
+    },
+    {
+      "name": "before-night",
+      "t": 86680,
+      "mode": "director",
+      "ship": "thuringen",
+      "period": "夜间",
+      "chapter": 13,
+      "event": 137,
+      "title": "距离只有一千米",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "blackprince",
+      "cam": [
+        2536.733555914679,
+        31.161848298100985,
+        125117.06790405516
+      ],
+      "look": [
+        2745.5173930250485,
+        11.871199999999998,
+        125047.90232467886
+      ],
+      "xyz": [
+        2749.4684733638055,
+        -0.3167405400572355,
+        125063.63208827266
+      ],
+      "fov": 34,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 127,
+        "triangles": 424737,
+        "geometries": 186,
+        "onscreen": 8
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 0,
+      "fish": 0,
+      "labels": [],
+      "audio": 37,
+      "detail": "德国舰列左侧，一艘竖着四座烟囱的军舰没有回应识别信号。德图林根号的主炮、副炮和小口径速射炮一起开火，英黑王子号来不及还击。"
+    },
+    {
+      "name": "after-night",
+      "t": 86681.90379999923,
+      "mode": "director",
+      "ship": "thuringen",
+      "period": "夜间",
+      "chapter": 13,
+      "event": 137,
+      "title": "距离只有一千米",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "blackprince",
+      "cam": [
+        2550.215550178834,
+        30.4653904321879,
+        125123.58917710907
+      ],
+      "look": [
+        2756.80201873496,
+        11.871199999999998,
+        125058.0874108198
+      ],
+      "xyz": [
+        2760.5331576140843,
+        -0.20961159546747316,
+        125073.87079135835
+      ],
+      "fov": 34,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 107,
+        "triangles": 424899,
+        "geometries": 186,
+        "onscreen": 8
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 1,
+      "fish": 0,
+      "labels": [],
+      "audio": 40,
+      "detail": "德国舰列左侧，一艘竖着四座烟囱的军舰没有回应识别信号。德图林根号的主炮、副炮和小口径速射炮一起开火，英黑王子号来不及还击。"
+    },
+    {
+      "name": "before-dawn",
+      "t": 95943,
+      "mode": "director",
+      "ship": "kinggeorgev",
+      "period": "拂晓",
+      "chapter": 14,
+      "event": 175,
+      "title": "英国舰队向北搜索",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        22076.641575207923,
+        121.59705648000015,
+        218370.4883922563
+      ],
+      "look": [
+        22338.87241107122,
+        18.21,
+        218003.79933400828
+      ],
+      "xyz": [
+        22344.728040384292,
+        0.09482181586098726,
+        218008.13156915284
+      ],
+      "fov": 28,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 83,
+        "triangles": 389744,
+        "geometries": 215,
+        "onscreen": 14
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0
+      },
+      "shells": 0,
+      "fish": 1,
+      "labels": [],
+      "audio": 40,
+      "detail": "黎明渐近，英杰利科改变航向寻找德舰。德国主力已经从夜间交叉点向东南远去。英莫尔兹比号最后一次放雷后，战场又隐入烟雾。"
+    },
+    {
+      "name": "after-dawn",
+      "t": 95973.43049999923,
+      "mode": "director",
+      "ship": "kinggeorgev",
+      "period": "拂晓",
+      "chapter": 14,
+      "event": 175,
+      "title": "英国舰队向北搜索",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        22402.697778470392,
+        148.67267679489802,
+        218677.50604955803
+      ],
+      "look": [
+        22327.528269947754,
+        14.568,
+        218262.1946741058
+      ],
+      "xyz": [
+        22324.307506236164,
+        0.11492183446544896,
+        218262.80348766845
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 61,
+        "triangles": 330892,
+        "geometries": 216,
+        "onscreen": 11
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 1,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 1
+      },
+      "shells": 0,
+      "fish": 1,
+      "labels": [
+        [
+          "kinggeorgev",
+          17
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "ironduke",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "newzealand",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "friedrichdergrosse",
+          14
+        ],
+        [
+          "colossus",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "galatea",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "faulknor",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "revenge",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "conqueror",
+          14
+        ],
+        [
+          "thunderer",
+          14
+        ],
+        [
+          "g39",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "shannon",
+          14
+        ],
+        [
+          "westfalen",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "comus",
+          14
+        ],
+        [
+          "caroline",
+          14
+        ],
+        [
+          "pillau",
+          14
+        ],
+        [
+          "royalist",
+          14
+        ],
+        [
+          "abdiel",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "obedient",
+          14
+        ],
+        [
+          "mindful",
+          14
+        ],
+        [
+          "marvel",
+          14
+        ],
+        [
+          "maenad",
+          14
+        ],
+        [
+          "noble",
+          14
+        ],
+        [
+          "g42",
+          14
+        ],
+        [
+          "moon",
+          14
+        ],
+        [
+          "g87",
+          14
+        ],
+        [
+          "g86",
+          14
+        ],
+        [
+          "v69",
+          14
+        ],
+        [
+          "v44",
+          14
+        ],
+        [
+          "v46",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "v30",
+          14
+        ],
+        [
+          "v189",
+          14
+        ],
+        [
+          "g8",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "s19",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v1",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "黎明渐近，英杰利科改变航向寻找德舰。德国主力已经从夜间交叉点向东南远去。英莫尔兹比号最后一次放雷后，战场又隐入烟雾。"
+    },
+    {
+      "name": "indefatigable-sink",
+      "t": 57825,
+      "mode": "director",
+      "ship": "indefatigable",
+      "period": "午后",
+      "chapter": 5,
+      "event": 32,
+      "title": "不倦号脱离纵队",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": "vondertann",
+      "cam": [
+        -20854.017141241515,
+        62.919123772373815,
+        10750.651862255532
+      ],
+      "look": [
+        -20215.673514370756,
+        49.853793065780906,
+        10581.974591117736
+      ],
+      "xyz": [
+        -20214.166543651834,
+        -0.023920299647832766,
+        10587.899137808607
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 84,
+        "triangles": 412705,
+        "geometries": 225,
+        "onscreen": 26
+      },
+      "damage": "前甲板和前炮塔再遭打击，秒数推演",
+      "loss": 0.6730769230769231,
+      "visible": true,
+      "section": null,
+      "split": 0.94,
+      "heel": 0.34095161194795964,
+      "plotted": {
+        "fish": 1,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 1
+      },
+      "shells": 17,
+      "fish": 0,
+      "labels": [
+        [
+          "kinggeorgev",
+          17
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "ironduke",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "newzealand",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "friedrichdergrosse",
+          14
+        ],
+        [
+          "colossus",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "galatea",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "faulknor",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "revenge",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "conqueror",
+          14
+        ],
+        [
+          "thunderer",
+          14
+        ],
+        [
+          "g39",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "shannon",
+          14
+        ],
+        [
+          "westfalen",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "comus",
+          14
+        ],
+        [
+          "caroline",
+          14
+        ],
+        [
+          "pillau",
+          14
+        ],
+        [
+          "royalist",
+          14
+        ],
+        [
+          "abdiel",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "obedient",
+          14
+        ],
+        [
+          "mindful",
+          14
+        ],
+        [
+          "marvel",
+          14
+        ],
+        [
+          "maenad",
+          14
+        ],
+        [
+          "noble",
+          14
+        ],
+        [
+          "g42",
+          14
+        ],
+        [
+          "moon",
+          14
+        ],
+        [
+          "g87",
+          14
+        ],
+        [
+          "g86",
+          14
+        ],
+        [
+          "v69",
+          14
+        ],
+        [
+          "v44",
+          14
+        ],
+        [
+          "v46",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "v30",
+          14
+        ],
+        [
+          "v189",
+          14
+        ],
+        [
+          "g8",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "s19",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v1",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "德冯·德·坦恩号的射击击中英军队尾。英不倦号舰艉受创，偏离航线。片刻之后，舰艏附近发生了第二次猛烈爆炸。后来的海底调查找到了分离的舰艉。"
+    },
+    {
+      "name": "queen-sink",
+      "t": 59180,
+      "mode": "director",
+      "ship": "queenmary",
+      "period": "午后",
+      "chapter": 5,
+      "event": 38,
+      "title": "玛丽女王号爆炸",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": "seydlitz",
+      "cam": [
+        -12463.811314363926,
+        81.00885846327708,
+        31816.8085124839
+      ],
+      "look": [
+        -11896.511411160667,
+        77.61827221175504,
+        31298.82251652899
+      ],
+      "xyz": [
+        -11891.669921875,
+        -0.05953685630394752,
+        31304.2265625
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 100,
+        "triangles": 505553,
+        "geometries": 234,
+        "onscreen": 52
+      },
+      "damage": "舰体前部剧烈爆炸，迅速沉没",
+      "loss": 0.3225806451612903,
+      "visible": true,
+      "section": null,
+      "split": 0.2630740965960535,
+      "heel": -0.15523607955424143,
+      "plotted": {
+        "fish": 1,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 1
+      },
+      "shells": 10,
+      "fish": 3,
+      "labels": [
+        [
+          "kinggeorgev",
+          17
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "ironduke",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "newzealand",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "friedrichdergrosse",
+          14
+        ],
+        [
+          "colossus",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "galatea",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "faulknor",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "revenge",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "conqueror",
+          14
+        ],
+        [
+          "thunderer",
+          14
+        ],
+        [
+          "g39",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "shannon",
+          14
+        ],
+        [
+          "westfalen",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "comus",
+          14
+        ],
+        [
+          "caroline",
+          14
+        ],
+        [
+          "pillau",
+          14
+        ],
+        [
+          "royalist",
+          14
+        ],
+        [
+          "abdiel",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "obedient",
+          14
+        ],
+        [
+          "mindful",
+          14
+        ],
+        [
+          "marvel",
+          14
+        ],
+        [
+          "maenad",
+          14
+        ],
+        [
+          "noble",
+          14
+        ],
+        [
+          "g42",
+          14
+        ],
+        [
+          "moon",
+          14
+        ],
+        [
+          "g87",
+          14
+        ],
+        [
+          "g86",
+          14
+        ],
+        [
+          "v69",
+          14
+        ],
+        [
+          "v44",
+          14
+        ],
+        [
+          "v46",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "v30",
+          14
+        ],
+        [
+          "v189",
+          14
+        ],
+        [
+          "g8",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "s19",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v1",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。"
+    },
+    {
+      "name": "queen-last",
+      "t": 59225,
+      "mode": "director",
+      "ship": "queenmary",
+      "period": "午后",
+      "chapter": 5,
+      "event": 38,
+      "title": "玛丽女王号爆炸",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": "seydlitz",
+      "cam": [
+        -12510.689872899748,
+        73.30733414348124,
+        31807.545691703417
+      ],
+      "look": [
+        -11878.575599756809,
+        52.924218226317834,
+        31338.756256544344
+      ],
+      "xyz": [
+        -11874.307467616658,
+        -0.019787399334516863,
+        31344.623690344073
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 99,
+        "triangles": 458276,
+        "geometries": 243,
+        "onscreen": 50
+      },
+      "damage": "舰体前部剧烈爆炸，迅速沉没",
+      "loss": 1,
+      "visible": false,
+      "section": null,
+      "split": 0.611,
+      "heel": -0.64,
+      "plotted": {
+        "fish": 1,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 1
+      },
+      "shells": 10,
+      "fish": 4,
+      "labels": [
+        [
+          "kinggeorgev",
+          17
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "ironduke",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "newzealand",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "friedrichdergrosse",
+          14
+        ],
+        [
+          "colossus",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "galatea",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "faulknor",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "revenge",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "conqueror",
+          14
+        ],
+        [
+          "thunderer",
+          14
+        ],
+        [
+          "g39",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "shannon",
+          14
+        ],
+        [
+          "westfalen",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "comus",
+          14
+        ],
+        [
+          "caroline",
+          14
+        ],
+        [
+          "pillau",
+          14
+        ],
+        [
+          "royalist",
+          14
+        ],
+        [
+          "abdiel",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "obedient",
+          14
+        ],
+        [
+          "mindful",
+          14
+        ],
+        [
+          "marvel",
+          14
+        ],
+        [
+          "maenad",
+          14
+        ],
+        [
+          "noble",
+          14
+        ],
+        [
+          "g42",
+          14
+        ],
+        [
+          "moon",
+          14
+        ],
+        [
+          "g87",
+          14
+        ],
+        [
+          "g86",
+          14
+        ],
+        [
+          "v69",
+          14
+        ],
+        [
+          "v44",
+          14
+        ],
+        [
+          "v46",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "v30",
+          14
+        ],
+        [
+          "v189",
+          14
+        ],
+        [
+          "g8",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "s19",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v1",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。"
+    },
+    {
+      "name": "invincible-wreck",
+      "t": 66661,
+      "mode": "director",
+      "ship": "invincible",
+      "period": "午后",
+      "chapter": 9,
+      "event": 66,
+      "title": "无敌号断裂",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        7682.686996582018,
+        60.72884303923347,
+        -5469.956996725422
+      ],
+      "look": [
+        7314.58334130782,
+        48.41722989197308,
+        -4953.866268404762
+      ],
+      "xyz": [
+        7309.831985625647,
+        -0.05813326635273748,
+        -4957.32207427626
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 141,
+        "triangles": 687075,
+        "geometries": 243,
+        "onscreen": 91
+      },
+      "damage": "中部爆炸断裂，两端在浅水中露出",
+      "loss": 0.7261904761904762,
+      "visible": true,
+      "section": null,
+      "split": 1.3798263830853683,
+      "heel": -0.1712224650028849,
+      "plotted": {
+        "fish": 1,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 1
+      },
+      "shells": 13,
+      "fish": 1,
+      "labels": [
+        [
+          "kinggeorgev",
+          17
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "ironduke",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "newzealand",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "friedrichdergrosse",
+          14
+        ],
+        [
+          "colossus",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "galatea",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "faulknor",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "revenge",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "conqueror",
+          14
+        ],
+        [
+          "thunderer",
+          14
+        ],
+        [
+          "g39",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "shannon",
+          14
+        ],
+        [
+          "westfalen",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "comus",
+          14
+        ],
+        [
+          "caroline",
+          14
+        ],
+        [
+          "pillau",
+          14
+        ],
+        [
+          "royalist",
+          14
+        ],
+        [
+          "abdiel",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "obedient",
+          14
+        ],
+        [
+          "mindful",
+          14
+        ],
+        [
+          "marvel",
+          14
+        ],
+        [
+          "maenad",
+          14
+        ],
+        [
+          "noble",
+          14
+        ],
+        [
+          "g42",
+          14
+        ],
+        [
+          "moon",
+          14
+        ],
+        [
+          "g87",
+          14
+        ],
+        [
+          "g86",
+          14
+        ],
+        [
+          "v69",
+          14
+        ],
+        [
+          "v44",
+          14
+        ],
+        [
+          "v46",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "v30",
+          14
+        ],
+        [
+          "v189",
+          14
+        ],
+        [
+          "g8",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "s19",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v1",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "烟雾间露出英无敌号的轮廓。德国炮弹击中舰体中部，弹药库爆炸，军舰折成两段。海底很浅，舰艏和舰艉仍伸出水面。"
+    },
+    {
+      "name": "end",
+      "t": 129600,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 15,
+      "event": 220,
+      "title": "谁赢得了日德兰",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -8000.668116179268,
+        40.62901330740083,
+        13951.219428678856
+      ],
+      "look": [
+        -8414.914916943088,
+        20.878,
+        13791.288686025528
+      ],
+      "xyz": [
+        -8409.83984375,
+        -0.09524579115386614,
+        13779.2158203125
+      ],
+      "fov": 29,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 139,
+        "triangles": 540919,
+        "geometries": 279,
+        "onscreen": 14
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 1,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 1
+      },
+      "shells": 0,
+      "fish": 0,
+      "labels": [
+        [
+          "kinggeorgev",
+          17
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "ironduke",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "newzealand",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "friedrichdergrosse",
+          14
+        ],
+        [
+          "colossus",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "galatea",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "faulknor",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "revenge",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "conqueror",
+          14
+        ],
+        [
+          "thunderer",
+          14
+        ],
+        [
+          "g39",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "shannon",
+          14
+        ],
+        [
+          "westfalen",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "comus",
+          14
+        ],
+        [
+          "caroline",
+          14
+        ],
+        [
+          "pillau",
+          14
+        ],
+        [
+          "royalist",
+          14
+        ],
+        [
+          "abdiel",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "obedient",
+          14
+        ],
+        [
+          "mindful",
+          14
+        ],
+        [
+          "marvel",
+          14
+        ],
+        [
+          "maenad",
+          14
+        ],
+        [
+          "noble",
+          14
+        ],
+        [
+          "g42",
+          14
+        ],
+        [
+          "moon",
+          14
+        ],
+        [
+          "g87",
+          14
+        ],
+        [
+          "g86",
+          14
+        ],
+        [
+          "v69",
+          14
+        ],
+        [
+          "v44",
+          14
+        ],
+        [
+          "v46",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "v30",
+          14
+        ],
+        [
+          "v189",
+          14
+        ],
+        [
+          "g8",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "s19",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v1",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "英国损失十四艘军舰，德国十一艘。按本展采用的统计，英方阵亡 6,094 人，德方 2,551 人。德国造成的损失较多，英国仍掌握北海出口，封锁继续。"
+    },
+    {
+      "name": "target-dual",
+      "t": 69850.8,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "黄昏",
+      "chapter": 11,
+      "event": 81,
+      "title": "杰利科向外规避",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": "s35",
+      "cam": [
+        8859.041705121592,
+        30.343705772876437,
+        9535.164515176533
+      ],
+      "look": [
+        8591.234304151634,
+        19.169800000000002,
+        9458.597694518532
+      ],
+      "xyz": [
+        8594.809777775086,
+        -0.014093198048945797,
+        9447.785547073736
+      ],
+      "fov": 32,
+      "mapping": false,
+      "enhanced": true,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 157,
+        "triangles": 684805,
+        "geometries": 281,
+        "onscreen": 102
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 2,
+        "shell": 14,
+        "shellTips": 8,
+        "fishTips": 1
+      },
+      "shells": 16,
+      "fish": 2,
+      "labels": [
+        [
+          "ironduke",
+          17
+        ],
+        [
+          "s35",
+          16
+        ],
+        [
+          "faulknor",
+          15
+        ],
+        [
+          "derfflinger",
+          14
+        ],
+        [
+          "moltke",
+          14
+        ],
+        [
+          "vondertann",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "friedrichdergrosse",
+          14
+        ],
+        [
+          "blanche",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "英国战列线背向鱼雷来向转开，延长来雷追上舰艇的距离。舰队没有遭到这轮雷击的直接重创，却把有利射界也一并让了出去。"
+    },
+    {
+      "name": "both-on",
+      "t": 70305,
+      "mode": "tactical",
+      "ship": "ironduke",
+      "period": "黄昏",
+      "chapter": 11,
+      "event": 84,
+      "title": "S35 断裂",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        10939.235838566277,
+        31.873764034475293,
+        12316.447435561522
+      ],
+      "look": [
+        10693.926207323668,
+        12.337000000000002,
+        12391.01119620591
+      ],
+      "xyz": [
+        10691.462790235139,
+        -0.05773986478015586,
+        12381.650100955463
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": true,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 157,
+        "triangles": 684805,
+        "geometries": 281,
+        "onscreen": 102
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 32,
+        "shell": 10,
+        "shellTips": 10,
+        "fishTips": 32
+      },
+      "shells": 12,
+      "fish": 32,
+      "labels": [
+        [
+          "ironduke",
+          17
+        ],
+        [
+          "lion",
+          14
+        ],
+        [
+          "princessroyal",
+          14
+        ],
+        [
+          "lutzow",
+          14
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "kinggeorgev",
+          14
+        ],
+        [
+          "orion",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "posen",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "southampton",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "hannover",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "stettin",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "tipperary",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "marksman",
+          14
+        ],
+        [
+          "b98",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "blackprince",
+          14
+        ],
+        [
+          "wiesbaden",
+          14
+        ],
+        [
+          "birmingham",
+          14
+        ],
+        [
+          "nottingham",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "birkenhead",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "cordelia",
+          14
+        ],
+        [
+          "canterbury",
+          14
+        ],
+        [
+          "elbing",
+          14
+        ],
+        [
+          "phaeton",
+          14
+        ],
+        [
+          "active",
+          14
+        ],
+        [
+          "stuttgart",
+          14
+        ],
+        [
+          "munchen",
+          14
+        ],
+        [
+          "hamburg",
+          14
+        ],
+        [
+          "frauenlob",
+          14
+        ],
+        [
+          "b109",
+          14
+        ],
+        [
+          "termagant",
+          14
+        ],
+        [
+          "mischief",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "magic",
+          14
+        ],
+        [
+          "nicator",
+          14
+        ],
+        [
+          "petard",
+          14
+        ],
+        [
+          "g88",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "s33",
+          14
+        ],
+        [
+          "g40",
+          14
+        ],
+        [
+          "g38",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "g9",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v4",
+          14
+        ],
+        [
+          "v6",
+          14
+        ],
+        [
+          "v3",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "艇群转回烟幕后，德S35 被一枚重弹击断。几个小时前从 德V29 救上来的部分艇员也在船上。负伤的 德V28 让出了指挥权。"
+    },
+    {
+      "name": "fish-only",
+      "t": 70305,
+      "mode": "tactical",
+      "ship": "ironduke",
+      "period": "黄昏",
+      "chapter": 11,
+      "event": 84,
+      "title": "S35 断裂",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        10939.235838566277,
+        31.873764034475293,
+        12316.447435561522
+      ],
+      "look": [
+        10693.926207323668,
+        12.337000000000002,
+        12391.01119620591
+      ],
+      "xyz": [
+        10691.462790235139,
+        -0.05773986478015586,
+        12381.650100955463
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": true,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 157,
+        "triangles": 684805,
+        "geometries": 281,
+        "onscreen": 102
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 32,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 32
+      },
+      "shells": 12,
+      "fish": 32,
+      "labels": [
+        [
+          "ironduke",
+          17
+        ],
+        [
+          "lion",
+          14
+        ],
+        [
+          "princessroyal",
+          14
+        ],
+        [
+          "lutzow",
+          14
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "kinggeorgev",
+          14
+        ],
+        [
+          "orion",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "posen",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "southampton",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "hannover",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "stettin",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "tipperary",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "marksman",
+          14
+        ],
+        [
+          "b98",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "blackprince",
+          14
+        ],
+        [
+          "wiesbaden",
+          14
+        ],
+        [
+          "birmingham",
+          14
+        ],
+        [
+          "nottingham",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "birkenhead",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "cordelia",
+          14
+        ],
+        [
+          "canterbury",
+          14
+        ],
+        [
+          "elbing",
+          14
+        ],
+        [
+          "phaeton",
+          14
+        ],
+        [
+          "active",
+          14
+        ],
+        [
+          "stuttgart",
+          14
+        ],
+        [
+          "munchen",
+          14
+        ],
+        [
+          "hamburg",
+          14
+        ],
+        [
+          "frauenlob",
+          14
+        ],
+        [
+          "b109",
+          14
+        ],
+        [
+          "termagant",
+          14
+        ],
+        [
+          "mischief",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "magic",
+          14
+        ],
+        [
+          "nicator",
+          14
+        ],
+        [
+          "petard",
+          14
+        ],
+        [
+          "g88",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "s33",
+          14
+        ],
+        [
+          "g40",
+          14
+        ],
+        [
+          "g38",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "g9",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v4",
+          14
+        ],
+        [
+          "v6",
+          14
+        ],
+        [
+          "v3",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "艇群转回烟幕后，德S35 被一枚重弹击断。几个小时前从 德V29 救上来的部分艇员也在船上。负伤的 德V28 让出了指挥权。"
+    },
+    {
+      "name": "both-off",
+      "t": 70305,
+      "mode": "tactical",
+      "ship": "ironduke",
+      "period": "黄昏",
+      "chapter": 11,
+      "event": 84,
+      "title": "S35 断裂",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        10939.235838566277,
+        31.873764034475293,
+        12316.447435561522
+      ],
+      "look": [
+        10693.926207323668,
+        12.337000000000002,
+        12391.01119620591
+      ],
+      "xyz": [
+        10691.462790235139,
+        -0.05773986478015586,
+        12381.650100955463
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": true,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 157,
+        "triangles": 684805,
+        "geometries": 281,
+        "onscreen": 102
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 0
+      },
+      "shells": 12,
+      "fish": 32,
+      "labels": [
+        [
+          "ironduke",
+          17
+        ],
+        [
+          "lion",
+          14
+        ],
+        [
+          "princessroyal",
+          14
+        ],
+        [
+          "lutzow",
+          14
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "kinggeorgev",
+          14
+        ],
+        [
+          "orion",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "posen",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "southampton",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "hannover",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "stettin",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "tipperary",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "marksman",
+          14
+        ],
+        [
+          "b98",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "blackprince",
+          14
+        ],
+        [
+          "wiesbaden",
+          14
+        ],
+        [
+          "birmingham",
+          14
+        ],
+        [
+          "nottingham",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "birkenhead",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "cordelia",
+          14
+        ],
+        [
+          "canterbury",
+          14
+        ],
+        [
+          "elbing",
+          14
+        ],
+        [
+          "phaeton",
+          14
+        ],
+        [
+          "active",
+          14
+        ],
+        [
+          "stuttgart",
+          14
+        ],
+        [
+          "munchen",
+          14
+        ],
+        [
+          "hamburg",
+          14
+        ],
+        [
+          "frauenlob",
+          14
+        ],
+        [
+          "b109",
+          14
+        ],
+        [
+          "termagant",
+          14
+        ],
+        [
+          "mischief",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "magic",
+          14
+        ],
+        [
+          "nicator",
+          14
+        ],
+        [
+          "petard",
+          14
+        ],
+        [
+          "g88",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "s33",
+          14
+        ],
+        [
+          "g40",
+          14
+        ],
+        [
+          "g38",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "g9",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v4",
+          14
+        ],
+        [
+          "v6",
+          14
+        ],
+        [
+          "v3",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "艇群转回烟幕后，德S35 被一枚重弹击断。几个小时前从 德V29 救上来的部分艇员也在船上。负伤的 德V28 让出了指挥权。"
+    },
+    {
+      "name": "shell-only",
+      "t": 70305,
+      "mode": "tactical",
+      "ship": "ironduke",
+      "period": "黄昏",
+      "chapter": 11,
+      "event": 84,
+      "title": "S35 断裂",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        10939.235838566277,
+        31.873764034475293,
+        12316.447435561522
+      ],
+      "look": [
+        10693.926207323668,
+        12.337000000000002,
+        12391.01119620591
+      ],
+      "xyz": [
+        10691.462790235139,
+        -0.05773986478015586,
+        12381.650100955463
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": true,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 157,
+        "triangles": 684805,
+        "geometries": 281,
+        "onscreen": 102
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 10,
+        "shellTips": 10,
+        "fishTips": 0
+      },
+      "shells": 12,
+      "fish": 32,
+      "labels": [
+        [
+          "ironduke",
+          17
+        ],
+        [
+          "lion",
+          14
+        ],
+        [
+          "princessroyal",
+          14
+        ],
+        [
+          "lutzow",
+          14
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "kinggeorgev",
+          14
+        ],
+        [
+          "orion",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "posen",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "southampton",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "hannover",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "stettin",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "tipperary",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "marksman",
+          14
+        ],
+        [
+          "b98",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "blackprince",
+          14
+        ],
+        [
+          "wiesbaden",
+          14
+        ],
+        [
+          "birmingham",
+          14
+        ],
+        [
+          "nottingham",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "birkenhead",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "cordelia",
+          14
+        ],
+        [
+          "canterbury",
+          14
+        ],
+        [
+          "elbing",
+          14
+        ],
+        [
+          "phaeton",
+          14
+        ],
+        [
+          "active",
+          14
+        ],
+        [
+          "stuttgart",
+          14
+        ],
+        [
+          "munchen",
+          14
+        ],
+        [
+          "hamburg",
+          14
+        ],
+        [
+          "frauenlob",
+          14
+        ],
+        [
+          "b109",
+          14
+        ],
+        [
+          "termagant",
+          14
+        ],
+        [
+          "mischief",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "magic",
+          14
+        ],
+        [
+          "nicator",
+          14
+        ],
+        [
+          "petard",
+          14
+        ],
+        [
+          "g88",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "s33",
+          14
+        ],
+        [
+          "g40",
+          14
+        ],
+        [
+          "g38",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "g9",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v4",
+          14
+        ],
+        [
+          "v6",
+          14
+        ],
+        [
+          "v3",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "艇群转回烟幕后，德S35 被一枚重弹击断。几个小时前从 德V29 救上来的部分艇员也在船上。负伤的 德V28 让出了指挥权。"
+    },
+    {
+      "name": "restored",
+      "t": 70305,
+      "mode": "tactical",
+      "ship": "ironduke",
+      "period": "黄昏",
+      "chapter": 11,
+      "event": 84,
+      "title": "S35 断裂",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        10939.235838566277,
+        31.873764034475293,
+        12316.447435561522
+      ],
+      "look": [
+        10693.926207323668,
+        12.337000000000002,
+        12391.01119620591
+      ],
+      "xyz": [
+        10691.462790235139,
+        -0.05773986478015586,
+        12381.650100955463
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": true,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 157,
+        "triangles": 684805,
+        "geometries": 281,
+        "onscreen": 102
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 32,
+        "shell": 10,
+        "shellTips": 10,
+        "fishTips": 32
+      },
+      "shells": 12,
+      "fish": 32,
+      "labels": [
+        [
+          "ironduke",
+          17
+        ],
+        [
+          "lion",
+          14
+        ],
+        [
+          "princessroyal",
+          14
+        ],
+        [
+          "lutzow",
+          14
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "kinggeorgev",
+          14
+        ],
+        [
+          "orion",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "posen",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "southampton",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "hannover",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "stettin",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "tipperary",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "marksman",
+          14
+        ],
+        [
+          "b98",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "blackprince",
+          14
+        ],
+        [
+          "wiesbaden",
+          14
+        ],
+        [
+          "birmingham",
+          14
+        ],
+        [
+          "nottingham",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "birkenhead",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "cordelia",
+          14
+        ],
+        [
+          "canterbury",
+          14
+        ],
+        [
+          "elbing",
+          14
+        ],
+        [
+          "phaeton",
+          14
+        ],
+        [
+          "active",
+          14
+        ],
+        [
+          "stuttgart",
+          14
+        ],
+        [
+          "munchen",
+          14
+        ],
+        [
+          "hamburg",
+          14
+        ],
+        [
+          "frauenlob",
+          14
+        ],
+        [
+          "b109",
+          14
+        ],
+        [
+          "termagant",
+          14
+        ],
+        [
+          "mischief",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "magic",
+          14
+        ],
+        [
+          "nicator",
+          14
+        ],
+        [
+          "petard",
+          14
+        ],
+        [
+          "g88",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "s33",
+          14
+        ],
+        [
+          "g40",
+          14
+        ],
+        [
+          "g38",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "g9",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v4",
+          14
+        ],
+        [
+          "v6",
+          14
+        ],
+        [
+          "v3",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "艇群转回烟幕后，德S35 被一枚重弹击断。几个小时前从 德V29 救上来的部分艇员也在船上。负伤的 德V28 让出了指挥权。"
+    },
+    {
+      "name": "pick-map-ironduke",
+      "t": 70305,
+      "mode": "tactical",
+      "ship": "ironduke",
+      "period": "黄昏",
+      "chapter": 11,
+      "event": 84,
+      "title": "S35 断裂",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "subject",
+      "control": "",
+      "aim": null,
+      "cam": [
+        10939.235838566277,
+        31.873764034475293,
+        12316.447435561522
+      ],
+      "look": [
+        10693.926207323668,
+        12.337000000000002,
+        12391.01119620591
+      ],
+      "xyz": [
+        10691.462790235139,
+        -0.05773986478015586,
+        12381.650100955463
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": true,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 157,
+        "triangles": 684805,
+        "geometries": 281,
+        "onscreen": 102
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 32,
+        "shell": 10,
+        "shellTips": 10,
+        "fishTips": 32
+      },
+      "shells": 12,
+      "fish": 32,
+      "labels": [
+        [
+          "ironduke",
+          17
+        ],
+        [
+          "lion",
+          14
+        ],
+        [
+          "princessroyal",
+          14
+        ],
+        [
+          "lutzow",
+          14
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "kinggeorgev",
+          14
+        ],
+        [
+          "orion",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "posen",
+          14
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "southampton",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "castor",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "hannover",
+          14
+        ],
+        [
+          "fearless",
+          14
+        ],
+        [
+          "stettin",
+          14
+        ],
+        [
+          "agincourt",
+          14
+        ],
+        [
+          "valiant",
+          14
+        ],
+        [
+          "tipperary",
+          14
+        ],
+        [
+          "kempenfelt",
+          14
+        ],
+        [
+          "marksman",
+          14
+        ],
+        [
+          "b98",
+          14
+        ],
+        [
+          "g41",
+          14
+        ],
+        [
+          "v28",
+          14
+        ],
+        [
+          "g11",
+          14
+        ],
+        [
+          "s24",
+          14
+        ],
+        [
+          "hercules",
+          14
+        ],
+        [
+          "blackprince",
+          14
+        ],
+        [
+          "wiesbaden",
+          14
+        ],
+        [
+          "birmingham",
+          14
+        ],
+        [
+          "nottingham",
+          14
+        ],
+        [
+          "dublin",
+          14
+        ],
+        [
+          "birkenhead",
+          14
+        ],
+        [
+          "yarmouth",
+          14
+        ],
+        [
+          "cordelia",
+          14
+        ],
+        [
+          "canterbury",
+          14
+        ],
+        [
+          "elbing",
+          14
+        ],
+        [
+          "phaeton",
+          14
+        ],
+        [
+          "active",
+          14
+        ],
+        [
+          "stuttgart",
+          14
+        ],
+        [
+          "munchen",
+          14
+        ],
+        [
+          "hamburg",
+          14
+        ],
+        [
+          "frauenlob",
+          14
+        ],
+        [
+          "b109",
+          14
+        ],
+        [
+          "termagant",
+          14
+        ],
+        [
+          "mischief",
+          14
+        ],
+        [
+          "martial",
+          14
+        ],
+        [
+          "magic",
+          14
+        ],
+        [
+          "nicator",
+          14
+        ],
+        [
+          "petard",
+          14
+        ],
+        [
+          "g88",
+          14
+        ],
+        [
+          "s50",
+          14
+        ],
+        [
+          "s36",
+          14
+        ],
+        [
+          "s34",
+          14
+        ],
+        [
+          "s33",
+          14
+        ],
+        [
+          "g40",
+          14
+        ],
+        [
+          "g38",
+          14
+        ],
+        [
+          "g7",
+          14
+        ],
+        [
+          "g9",
+          14
+        ],
+        [
+          "s16",
+          14
+        ],
+        [
+          "v2",
+          14
+        ],
+        [
+          "v4",
+          14
+        ],
+        [
+          "v6",
+          14
+        ],
+        [
+          "v3",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "艇群转回烟幕后，德S35 被一枚重弹击断。几个小时前从 德V29 救上来的部分艇员也在船上。负伤的 德V28 让出了指挥权。"
+    },
+    {
+      "name": "pick-3d",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 15,
+      "rate": 15,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 290,
+        "onscreen": 41
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 18,
+        "shellTips": 18,
+        "fishTips": 0
+      },
+      "shells": 5,
+      "fish": 0,
+      "labels": [
+        [
+          "lion",
+          17
+        ],
+        [
+          "lutzow",
+          16
+        ],
+        [
+          "lydiard",
+          15
+        ],
+        [
+          "petard",
+          16
+        ],
+        [
+          "nomad",
+          15
+        ],
+        [
+          "liberty",
+          15
+        ],
+        [
+          "nicator",
+          15
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+    },
+    {
+      "name": "manual",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 15,
+      "panel": null,
+      "control": "",
+      "aim": "lutzow",
+      "held": "lion",
+      "cam": [
+        -23523.24885367561,
+        91.88571114061976,
+        7390.990617056645
+      ],
+      "look": [
+        -23594.194217008906,
+        16.14945608260212,
+        7146.170310491669
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 58,
+        "triangles": 468751,
+        "geometries": 293,
+        "onscreen": 23
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 18,
+        "shellTips": 18,
+        "fishTips": 0
+      },
+      "shells": 5,
+      "fish": 0,
+      "labels": [
+        [
+          "lion",
+          17
+        ],
+        [
+          "lutzow",
+          16
+        ],
+        [
+          "lydiard",
+          15
+        ],
+        [
+          "petard",
+          16
+        ],
+        [
+          "nomad",
+          15
+        ],
+        [
+          "liberty",
+          15
+        ],
+        [
+          "nicator",
+          15
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ]
+      ],
+      "audio": 40,
+      "detail": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+    },
+    {
+      "name": "auto release",
+      "t": 56890.08539999975,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": true,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23769.071964765983,
+        33.319570466689164,
+        7336.836596022764
+      ],
+      "look": [
+        -23526.56635241606,
+        21.553400000000003,
+        7151.287593291696
+      ],
+      "xyz": [
+        -23519.219071083477,
+        -0.2671655922636366,
+        7161.773768620189
+      ],
+      "fov": 32,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 92,
+        "triangles": 504783,
+        "geometries": 112,
+        "onscreen": 41
+      },
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 18,
+        "shellTips": 18,
+        "fishTips": 0
+      },
+      "shells": 6,
+      "fish": 0,
+      "labels": [
+        [
+          "lion",
+          17
+        ],
+        [
+          "lutzow",
+          16
+        ],
+        [
+          "lydiard",
+          15
+        ],
+        [
+          "petard",
+          16
+        ],
+        [
+          "nomad",
+          15
+        ],
+        [
+          "liberty",
+          15
+        ],
+        [
+          "nicator",
+          15
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ]
+      ],
+      "audio": 44,
+      "detail": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+    },
+    {
+      "name": "slow",
+      "t": 59157.98412000003,
+      "mode": "director",
+      "ship": "queenmary",
+      "period": "午后",
+      "chapter": 5,
+      "event": 37,
+      "title": "火力汇向一艘舰",
+      "play": true,
+      "speed": 600,
+      "rate": 0.4,
+      "panel": null,
+      "control": "",
+      "aim": "seydlitz",
+      "cam": [
+        -12326.591840050263,
+        78.69813851137569,
+        31576.03326192521
+      ],
+      "look": [
+        -11951.751768487336,
+        58.25820000000001,
+        31213.32182838221
+      ],
+      "xyz": [
+        -11946.347673174081,
+        -0.13932285884755904,
+        31219.07851245251
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 100,
+        "triangles": 516557,
+        "geometries": 121,
+        "onscreen": 53
+      },
+      "damage": "Q 炮塔右炮受损，左炮继续发射",
+      "loss": 0,
+      "visible": true,
+      "section": null,
+      "split": 0,
+      "heel": 0,
+      "plotted": {
+        "fish": 0,
+        "shell": 18,
+        "shellTips": 18,
+        "fishTips": 0
+      },
+      "shells": 12,
+      "fish": 2,
+      "labels": [
+        [
+          "lion",
+          17
+        ],
+        [
+          "lutzow",
+          16
+        ],
+        [
+          "lydiard",
+          15
+        ],
+        [
+          "petard",
+          16
+        ],
+        [
+          "nomad",
+          15
+        ],
+        [
+          "liberty",
+          15
+        ],
+        [
+          "nicator",
+          15
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ]
+      ],
+      "audio": 49,
+      "detail": "英玛丽女王号和德塞德利茨号已交战多时。德德弗林格号转移火力，两艘德舰开始集中射击。烟雾让双方难以确认究竟是谁的炮弹命中。"
+    },
+    {
+      "name": "pre-rewind",
+      "t": 59221.99,
+      "mode": "director",
+      "ship": "queenmary",
+      "period": "午后",
+      "chapter": 5,
+      "event": 38,
+      "title": "玛丽女王号爆炸",
+      "play": false,
+      "speed": 600,
+      "rate": 0.4,
+      "panel": null,
+      "control": "",
+      "aim": "seydlitz",
+      "cam": [
+        -12509.348064532729,
+        73.3955395339193,
+        31808.605510259596
+      ],
+      "look": [
+        -11878.927741092793,
+        53.15792481636741,
+        31337.899801419575
+      ],
+      "xyz": [
+        -11874.640642025517,
+        -0.009256765783815757,
+        31343.753391168382
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 128,
+        "triangles": 748985,
+        "geometries": 130,
+        "onscreen": 51
+      },
+      "damage": "舰体前部剧烈爆炸，迅速沉没",
+      "loss": 0.9998387096773865,
+      "visible": true,
+      "section": null,
+      "split": 0.611,
+      "heel": -0.64,
+      "plotted": {
+        "fish": 0,
+        "shell": 18,
+        "shellTips": 18,
+        "fishTips": 0
+      },
+      "shells": 10,
+      "fish": 4,
+      "labels": [
+        [
+          "lion",
+          17
+        ],
+        [
+          "lutzow",
+          16
+        ],
+        [
+          "lydiard",
+          15
+        ],
+        [
+          "petard",
+          16
+        ],
+        [
+          "nomad",
+          15
+        ],
+        [
+          "liberty",
+          15
+        ],
+        [
+          "nicator",
+          15
+        ],
+        [
+          "frankfurt",
+          14
+        ],
+        [
+          "regensburg",
+          14
+        ],
+        [
+          "derfflinger",
+          14
+        ]
+      ],
+      "audio": 49,
+      "detail": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。"
+    },
+    {
+      "name": "post-rewind",
+      "t": 59221.99,
+      "mode": "director",
+      "ship": "queenmary",
+      "period": "午后",
+      "chapter": 5,
+      "event": 38,
+      "title": "玛丽女王号爆炸",
+      "play": false,
+      "speed": 600,
+      "rate": 0.4,
+      "panel": null,
+      "control": "",
+      "aim": "seydlitz",
+      "cam": [
+        -12509.348064532729,
+        73.3955395339193,
+        31808.605510259596
+      ],
+      "look": [
+        -11878.927741092793,
+        53.15792481636741,
+        31337.899801419575
+      ],
+      "xyz": [
+        -11874.640642025517,
+        -0.009256765783815757,
+        31343.753391168382
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 128,
+        "triangles": 748985,
+        "geometries": 164,
+        "onscreen": 51
+      },
+      "damage": "舰体前部剧烈爆炸，迅速沉没",
+      "loss": 0.9998387096773865,
+      "visible": true,
+      "section": null,
+      "split": 0.611,
+      "heel": -0.64,
+      "plotted": {
+        "fish": 0,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 0
+      },
+      "shells": 10,
+      "fish": 4,
+      "labels": [
+        [
+          "ironduke",
+          17
+        ],
+        [
+          "lion",
+          14
+        ],
+        [
+          "princessroyal",
+          14
+        ],
+        [
+          "lutzow",
+          14
+        ],
+        [
+          "barham",
+          14
+        ],
+        [
+          "benbow",
+          14
+        ],
+        [
+          "marlborough",
+          14
+        ],
+        [
+          "kinggeorgev",
+          14
+        ],
+        [
+          "newzealand",
+          14
+        ],
+        [
+          "orion",
+          14
+        ],
+        [
+          "konig",
+          14
+        ],
+        [
+          "invincible",
+          14
+        ],
+        [
+          "kaiser",
+          14
+        ],
+        [
+          "friedrichdergrosse",
+          14
+        ],
+        [
+          "colossus",
+          14
+        ],
+        [
+          "superb",
+          14
+        ],
+        [
+          "defence",
+          14
+        ],
+        [
+          "minotaur",
+          14
+        ],
+        [
+          "southampton",
+          14
+        ],
+        [
+          "falmouth",
+          14
+        ],
+        [
+          "champion",
+          14
+        ],
+        [
+          "galatea",
+          14
+        ],
+        [
+          "deutschland",
+          14
+        ]
+      ],
+      "audio": 49,
+      "detail": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。"
+    }
+  ],
+  "env": {
+    "source": "http://127.0.0.1:1922/assets/index-N3re5VGF.js",
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "width": 1536,
+    "height": 864,
+    "dpr": 1,
+    "content": 12409308,
+    "nav": {
+      "name": "http://127.0.0.1:1922/?inspect=1&quality=2&speed=1",
+      "entryType": "navigation",
+      "startTime": 0,
+      "duration": 161.69999998807907,
+      "navigationId": 6424,
+      "initiatorType": "navigation",
+      "deliveryType": "",
+      "nextHopProtocol": "http/1.1",
+      "renderBlockingStatus": "non-blocking",
+      "contentType": "text/html",
+      "contentEncoding": "",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedRouterSource": "",
+      "workerFinalRouterSource": "",
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 1.2999999970197678,
+      "domainLookupStart": 1.2999999970197678,
+      "domainLookupEnd": 1.2999999970197678,
+      "connectStart": 1.2999999970197678,
+      "secureConnectionStart": 0,
+      "connectEnd": 1.2999999970197678,
+      "requestStart": 3,
+      "responseStart": 4.5999999940395355,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 4.5999999940395355,
+      "responseEnd": 5.5,
+      "transferSize": 2321,
+      "encodedBodySize": 2021,
+      "decodedBodySize": 2021,
+      "responseStatus": 200,
+      "serverTiming": [],
+      "unloadEventStart": 0,
+      "unloadEventEnd": 0,
+      "domInteractive": 44.29999999701977,
+      "domContentLoadedEventStart": 97.5,
+      "domContentLoadedEventEnd": 97.69999998807907,
+      "domComplete": 161.59999999403954,
+      "loadEventStart": 161.69999998807907,
+      "loadEventEnd": 161.69999998807907,
+      "type": "navigate",
+      "redirectCount": 0,
+      "activationStart": 0,
+      "criticalCHRestart": 0,
+      "notRestoredReasons": null,
+      "confidence": {
+        "randomizedTriggerRate": 0.4994798,
+        "value": "high"
+      }
+    },
+    "ready": 5402
+  },
+  "failures": [],
+  "messages": []
+}

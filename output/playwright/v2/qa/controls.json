@@ -1,0 +1,6425 @@
+{
+  "checks": [
+    {
+      "name": "start",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 34,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "#forward",
+      "t": 56899.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23658.619755122505,
+        32.91527260723968,
+        7361.89108087969
+      ],
+      "look": [
+        -23417.529087257575,
+        21.553400000000003,
+        7180.860757358324
+      ],
+      "xyz": [
+        -23410.282688065105,
+        -0.013472968910626984,
+        7191.416898449809
+      ],
+      "fov": 32,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 92,
+        "triangles": 504645,
+        "geometries": 34,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "#back",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 34,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "#previous",
+      "t": 56760,
+      "mode": "director",
+      "ship": "short184",
+      "period": "午后",
+      "chapter": 3,
+      "event": 27,
+      "title": "收回天线",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23879.14642040352,
+        194.3088382213604,
+        3129.707277107768
+      ],
+      "look": [
+        -23901.34564588782,
+        184.95707822136038,
+        3112.9861101721767
+      ],
+      "xyz": [
+        -23901.14453125,
+        183.21467822136037,
+        3112.7255859375
+      ],
+      "fov": 35,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 35,
+        "triangles": 196336,
+        "geometries": 38,
+        "onscreen": 5
+      },
+      "out": {}
+    },
+    {
+      "name": "#next",
+      "t": 56880,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23875.376116725776,
+        42.4428865967582,
+        7281.746646071197
+      ],
+      "look": [
+        -23656.573442776957,
+        22.8338,
+        7105.325139698173
+      ],
+      "xyz": [
+        -23639.078316179726,
+        -0.10357458043206233,
+        7133.1448584298005
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 92,
+        "triangles": 501377,
+        "geometries": 39,
+        "onscreen": 43
+      },
+      "out": {}
+    },
+    {
+      "name": "End",
+      "t": 129600,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 15,
+      "event": 220,
+      "title": "谁赢得了日德兰",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -8000.668116179268,
+        40.62901330740083,
+        13951.219428678856
+      ],
+      "look": [
+        -8414.914916943088,
+        20.878,
+        13791.288686025528
+      ],
+      "xyz": [
+        -8409.83984375,
+        -0.09524579115386614,
+        13779.2158203125
+      ],
+      "fov": 29,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 139,
+        "triangles": 540919,
+        "geometries": 79,
+        "onscreen": 14
+      },
+      "out": {
+        "label": "播放（空格）"
+      }
+    },
+    {
+      "name": "Home",
+      "t": -22800,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 0,
+      "event": 0,
+      "title": "封锁线两端",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -538226.492270736,
+        155.636,
+        -206975.58794018565
+      ],
+      "look": [
+        -538500.5860256215,
+        15.184000000000001,
+        -207322.4201818528
+      ],
+      "xyz": [
+        -538503.25,
+        0.033854554501146134,
+        -207320.28125
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 139,
+        "triangles": 540919,
+        "geometries": 79,
+        "onscreen": 14
+      },
+      "out": {
+        "label": "播放（空格）"
+      }
+    },
+    {
+      "name": "ArrowRight",
+      "t": -22785,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 0,
+      "event": 0,
+      "title": "封锁线两端",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -538226.4893152851,
+        155.63545398209962,
+        -206975.59254559423
+      ],
+      "look": [
+        -538500.5860507243,
+        15.184000000000001,
+        -207322.4202131171
+      ],
+      "xyz": [
+        -538503.25,
+        -0.06326639729086883,
+        -207320.28125
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 139,
+        "triangles": 540919,
+        "geometries": 79,
+        "onscreen": 14
+      },
+      "out": {
+        "label": "播放（空格）"
+      }
+    },
+    {
+      "name": "Shift+ArrowLeft",
+      "t": -22800,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 0,
+      "event": 0,
+      "title": "封锁线两端",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -538226.492270736,
+        155.636,
+        -206975.58794018565
+      ],
+      "look": [
+        -538500.5860256215,
+        15.184000000000001,
+        -207322.4201818528
+      ],
+      "xyz": [
+        -538503.25,
+        0.033854554501146134,
+        -207320.28125
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 139,
+        "triangles": 540919,
+        "geometries": 79,
+        "onscreen": 14
+      },
+      "out": {
+        "label": "播放（空格）"
+      }
+    },
+    {
+      "name": "]",
+      "t": -18000,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 1,
+      "event": 1,
+      "title": "截获的出击信号",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -564033.5951114182,
+        174.988,
+        110978.68193180911
+      ],
+      "look": [
+        -564509.267296385,
+        17.072,
+        111122.81695405213
+      ],
+      "xyz": [
+        -564508.125,
+        -0.10514694965412613,
+        111126.484375
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 139,
+        "triangles": 540919,
+        "geometries": 79,
+        "onscreen": 14
+      },
+      "out": {
+        "label": "播放（空格）"
+      }
+    },
+    {
+      "name": "[",
+      "t": -22800,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 0,
+      "event": 0,
+      "title": "封锁线两端",
+      "play": false,
+      "speed": "guide",
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -538226.492270736,
+        155.636,
+        -206975.58794018565
+      ],
+      "look": [
+        -538500.5860256215,
+        15.184000000000001,
+        -207322.4201818528
+      ],
+      "xyz": [
+        -538503.25,
+        0.033854554501146134,
+        -207320.28125
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 139,
+        "triangles": 540919,
+        "geometries": 79,
+        "onscreen": 14
+      },
+      "out": {
+        "label": "播放（空格）"
+      }
+    },
+    {
+      "name": "play",
+      "t": -22691.09019773551,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 0,
+      "event": 0,
+      "title": "封锁线两端",
+      "play": true,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -538226.3385972469,
+        155.60759174623823,
+        -206975.82757971517
+      ],
+      "look": [
+        -538500.5873321547,
+        15.184000000000001,
+        -207322.42180808284
+      ],
+      "xyz": [
+        -538503.25,
+        -0.0866311941791637,
+        -207320.28125
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 139,
+        "triangles": 540919,
+        "geometries": 79,
+        "onscreen": 14
+      },
+      "out": {}
+    },
+    {
+      "name": "pause",
+      "t": -22666.69552577515,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 0,
+      "event": 0,
+      "title": "封锁线两端",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -538226.262906423,
+        155.59358656737223,
+        -206975.94574301073
+      ],
+      "look": [
+        -538500.5879766368,
+        15.184000000000001,
+        -207322.4226095154
+      ],
+      "xyz": [
+        -538503.25,
+        -0.034174893434501495,
+        -207320.28125
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 139,
+        "triangles": 540919,
+        "geometries": 79,
+        "onscreen": 14
+      },
+      "out": {}
+    },
+    {
+      "name": "home",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate guide",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 0.25",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 0.25,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 0.5",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 0.5,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 1",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 5",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 5,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 15",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 15,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 30",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 30,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 60",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 60,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 120",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 120,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 300",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 300,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 600",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 600,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "rate 1800",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1800,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "input -1 16:00:00",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1800,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "calendar",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496853,
+        "geometries": 79,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "input 0 23:59:59",
+      "t": 86399,
+      "mode": "director",
+      "ship": "s24",
+      "period": "夜间",
+      "chapter": 13,
+      "event": 135,
+      "title": "搜索线再次分开",
+      "play": false,
+      "speed": 1800,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        7289.588603595809,
+        51.59533391075554,
+        132703.23271448503
+      ],
+      "look": [
+        7153.381103318029,
+        5.72,
+        132656.1836670395
+      ],
+      "xyz": [
+        7152.971788376004,
+        -0.19665441374880982,
+        132657.4038433703
+      ],
+      "fov": 34,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 59,
+        "triangles": 221388,
+        "geometries": 92,
+        "onscreen": 17
+      },
+      "out": {
+        "number": "第十三章",
+        "headline": "暗夜交错",
+        "interval": "21:58 — 02:39",
+        "copy": "德科赫分出第十四半队向东南偏东搜索。几分钟后，本队右舷前方又出现炮火。他决定收住其余六艘艇，避免把它们送进交火双方之间。",
+        "subject": "S24\nSMS S24\nV1（S13 批次）级鱼雷艇\n16.8 节　156°",
+        "hour": "23:59:59",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "16.8 节　156°",
+        "fps": "",
+        "meteo": "夜间\n南风 5.4 m/s",
+        "orders": "",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "cross",
+      "t": 86414,
+      "mode": "director",
+      "ship": "blackprince",
+      "period": "夜间",
+      "chapter": 13,
+      "event": 136,
+      "title": "误入德国战列线",
+      "play": false,
+      "speed": 1800,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        3177.0877459543976,
+        11.483682078227341,
+        123536.52458951663
+      ],
+      "look": [
+        2909.561645830728,
+        9.702,
+        123471.88866734404
+      ],
+      "xyz": [
+        2910.239751859678,
+        0.22720349615368576,
+        123469.20088829556
+      ],
+      "fov": 28,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 79,
+        "triangles": 324508,
+        "geometries": 113,
+        "onscreen": 26
+      },
+      "out": {
+        "number": "第十三章",
+        "headline": "暗夜交错",
+        "interval": "21:58 — 02:39",
+        "copy": "早已和队伍失散的英黑王子号驶近德国战列舰。探照灯突然罩住它，德图林根号等舰在近距离开火。这艘装甲巡洋舰很快爆炸沉没。",
+        "subject": "黑王子号\nHMS Black Prince\n爱丁堡公爵级装甲巡洋舰\n11.1 节　144°",
+        "hour": "00:00:14",
+        "day": "1916.06.01",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "11.1 节　144°",
+        "fps": "",
+        "meteo": "夜间\n南风 5.4 m/s",
+        "orders": "",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "input 0 16:26:45",
+      "t": 59205,
+      "mode": "director",
+      "ship": "queenmary",
+      "period": "午后",
+      "chapter": 5,
+      "event": 38,
+      "title": "玛丽女王号爆炸",
+      "play": false,
+      "speed": 1800,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "seydlitz",
+      "cam": [
+        -12494.378714504921,
+        75.2635968852715,
+        31817.087643990606
+      ],
+      "look": [
+        -11881.959139519835,
+        60.31185534816159,
+        31330.47477194307
+      ],
+      "xyz": [
+        -11877.49830759441,
+        -0.05383820964449945,
+        31336.19707129675
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 132,
+        "triangles": 758324,
+        "geometries": 137,
+        "onscreen": 51
+      },
+      "out": {
+        "number": "第五章",
+        "headline": "火焰穿过炮塔",
+        "interval": "16:02 — 16:33",
+        "copy": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。",
+        "subject": "玛丽女王号\nHMS Queen Mary\n玛丽女王级战列巡洋舰\n正在沉没",
+        "hour": "16:26:45",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "正在沉没",
+        "fps": "",
+        "meteo": "午后\n西北风 3.3 m/s",
+        "orders": "",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "paused drag",
+      "t": 92539.60695015849,
+      "mode": "director",
+      "ship": "abdiel",
+      "period": "夜间",
+      "chapter": 13,
+      "event": 154,
+      "title": "舰艉的八十枚水雷",
+      "play": false,
+      "speed": 1,
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        90171.76813995048,
+        7.508894378853571,
+        211362.45720380938
+      ],
+      "look": [
+        90167.1711841617,
+        3.069,
+        211396.22763415158
+      ],
+      "xyz": [
+        90191.0003506915,
+        0.12056817499094552,
+        211434.80311582706
+      ],
+      "fov": 29,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 11,
+        "triangles": 205372,
+        "geometries": 363,
+        "onscreen": 1
+      },
+      "out": {}
+    },
+    {
+      "name": "running drag",
+      "t": 57720.027799999996,
+      "mode": "director",
+      "ship": "indefatigable",
+      "period": "午后",
+      "chapter": 5,
+      "event": 32,
+      "title": "不倦号脱离纵队",
+      "play": true,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": "vondertann",
+      "cam": [
+        -20643.8129142761,
+        66.34003094862408,
+        10693.139235184433
+      ],
+      "look": [
+        -20244.241865354583,
+        49.085399854767545,
+        10510.473546729758
+      ],
+      "xyz": [
+        -20241.567855882222,
+        -0.04043923636183335,
+        10516.56507856516
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 92,
+        "triangles": 438973,
+        "geometries": 527,
+        "onscreen": 37
+      },
+      "out": {}
+    },
+    {
+      "name": "chapter 0",
+      "t": -22800,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 0,
+      "event": 0,
+      "title": "封锁线两端",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -538226.492270736,
+        155.636,
+        -206975.58794018565
+      ],
+      "look": [
+        -538500.5860256215,
+        15.184000000000001,
+        -207322.4201818528
+      ],
+      "xyz": [
+        -538503.25,
+        0.033854554501146134,
+        -207320.28125
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 71,
+        "triangles": 441997,
+        "geometries": 527,
+        "onscreen": 37
+      },
+      "out": {
+        "events": [
+          "0"
+        ]
+      }
+    },
+    {
+      "name": "chapter 1",
+      "t": -18000,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 1,
+      "event": 1,
+      "title": "截获的出击信号",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -564033.5951114182,
+        174.988,
+        110978.68193180911
+      ],
+      "look": [
+        -564509.267296385,
+        17.072,
+        111122.81695405213
+      ],
+      "xyz": [
+        -564508.125,
+        -0.10514694965412613,
+        111126.484375
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 71,
+        "triangles": 441997,
+        "geometries": 527,
+        "onscreen": 37
+      },
+      "out": {
+        "events": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ]
+      }
+    },
+    {
+      "name": "chapter 2",
+      "t": 51600,
+      "mode": "director",
+      "ship": "fjord",
+      "period": "午后",
+      "chapter": 2,
+      "event": 13,
+      "title": "一艘丹麦商船",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -15757.113697463548,
+        17.492416287810983,
+        18082.555421463047
+      ],
+      "look": [
+        -15709.184386577344,
+        10.7325,
+        18181.157799897686
+      ],
+      "xyz": [
+        -15712.23046875,
+        0.27467236683162616,
+        18182.525390625
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 27,
+        "triangles": 179146,
+        "geometries": 528,
+        "onscreen": 1
+      },
+      "out": {
+        "events": [
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "21"
+        ]
+      }
+    },
+    {
+      "name": "chapter 3",
+      "t": 54600,
+      "mode": "director",
+      "ship": "defence",
+      "period": "午后",
+      "chapter": 3,
+      "event": 20,
+      "title": "向两翼展开的巡洋舰",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -82462.18074248491,
+        129.724,
+        -57089.91765674481
+      ],
+      "look": [
+        -82820.91219426716,
+        12.655999999999999,
+        -57174.044220355
+      ],
+      "xyz": [
+        -82821.54090470076,
+        -0.009590019388339213,
+        -57171.266892691456
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 27,
+        "triangles": 179146,
+        "geometries": 528,
+        "onscreen": 1
+      },
+      "out": {
+        "events": [
+          "20",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27"
+        ]
+      }
+    },
+    {
+      "name": "chapter 4",
+      "t": 56880,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": "lutzow",
+      "cam": [
+        -23875.376116725776,
+        42.4428865967582,
+        7281.746646071197
+      ],
+      "look": [
+        -23656.573442776957,
+        22.8338,
+        7105.325139698173
+      ],
+      "xyz": [
+        -23639.078316179726,
+        -0.10357458043206233,
+        7133.1448584298005
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 92,
+        "triangles": 501377,
+        "geometries": 528,
+        "onscreen": 43
+      },
+      "out": {
+        "events": [
+          "28",
+          "29",
+          "30",
+          "31"
+        ]
+      }
+    },
+    {
+      "name": "chapter 5",
+      "t": 57720,
+      "mode": "director",
+      "ship": "indefatigable",
+      "period": "午后",
+      "chapter": 5,
+      "event": 32,
+      "title": "不倦号脱离纵队",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": "vondertann",
+      "cam": [
+        -20643.816882054653,
+        66.34008178041398,
+        10693.094315263972
+      ],
+      "look": [
+        -20244.250325144363,
+        49.08540000000001,
+        10510.419273476922
+      ],
+      "xyz": [
+        -20241.576171875,
+        -0.03975554392571728,
+        10516.5107421875
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 89,
+        "triangles": 438531,
+        "geometries": 528,
+        "onscreen": 37
+      },
+      "out": {
+        "events": [
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39"
+        ]
+      }
+    },
+    {
+      "name": "chapter 6",
+      "t": 59580,
+      "mode": "director",
+      "ship": "southampton",
+      "period": "午后",
+      "chapter": 6,
+      "event": 40,
+      "title": "主力就在东南",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -1354.5847531231739,
+        36.166,
+        41401.93555966858
+      ],
+      "look": [
+        -1540.6986155094721,
+        11.823500000000001,
+        41417.00989982466
+      ],
+      "xyz": [
+        -1540.9667641701194,
+        0.04308307542775432,
+        41406.85914099658
+      ],
+      "fov": 39,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 123,
+        "triangles": 319280,
+        "geometries": 528,
+        "onscreen": 8
+      },
+      "out": {
+        "events": [
+          "40",
+          "41",
+          "42",
+          "43"
+        ]
+      }
+    },
+    {
+      "name": "chapter 7",
+      "t": 60900,
+      "mode": "director",
+      "ship": "warspite",
+      "period": "午后",
+      "chapter": 7,
+      "event": 44,
+      "title": "分队在炮火下转向",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -12808.053753520262,
+        743.598,
+        35037.20396556463
+      ],
+      "look": [
+        -12443.114472399642,
+        17.8542,
+        35408.204617878924
+      ],
+      "xyz": [
+        -12447.500065293163,
+        -0.05386762939609442,
+        35412.41884756088
+      ],
+      "fov": 38,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 152,
+        "triangles": 489352,
+        "geometries": 578,
+        "onscreen": 3
+      },
+      "out": {
+        "events": [
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "50",
+          "51",
+          "52",
+          "53",
+          "54",
+          "55"
+        ]
+      }
+    },
+    {
+      "name": "chapter 8",
+      "t": 64800,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 8,
+      "event": 56,
+      "title": "六列战舰驶来",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -18600.965480150913,
+        155.636,
+        -12036.836652073383
+      ],
+      "look": [
+        -19036.83425375157,
+        15.184000000000001,
+        -12110.58217754417
+      ],
+      "xyz": [
+        -19037.378131601545,
+        -0.08211564361720675,
+        -12107.209347005244
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 152,
+        "triangles": 489352,
+        "geometries": 578,
+        "onscreen": 3
+      },
+      "out": {
+        "events": [
+          "56",
+          "57",
+          "58",
+          "59",
+          "60",
+          "61",
+          "62",
+          "63"
+        ]
+      }
+    },
+    {
+      "name": "chapter 9",
+      "t": 66240,
+      "mode": "director",
+      "ship": "invincible",
+      "period": "午后",
+      "chapter": 9,
+      "event": 64,
+      "title": "胡德赶到",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": "lutzow",
+      "cam": [
+        3935.7302962868903,
+        24.40238007935829,
+        -6542.254833811849
+      ],
+      "look": [
+        3860.3552951264105,
+        12.4416,
+        -6340.429895968122
+      ],
+      "xyz": [
+        3850.828369140625,
+        0.10319686964641786,
+        -6344.5205078125
+      ],
+      "fov": 34,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 118,
+        "triangles": 541893,
+        "geometries": 587,
+        "onscreen": 94
+      },
+      "out": {
+        "events": [
+          "64",
+          "65",
+          "66"
+        ]
+      }
+    },
+    {
+      "name": "chapter 10",
+      "t": 66780,
+      "mode": "director",
+      "ship": "friedrichdergrosse",
+      "period": "午后",
+      "chapter": 10,
+      "event": 67,
+      "title": "首次战斗回转",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -7333.0172121114165,
+        115.50800000000001,
+        5220.468502364575
+      ],
+      "look": [
+        -7754.526988655199,
+        17.240000000000002,
+        5283.279477444043
+      ],
+      "xyz": [
+        -7755.432866096497,
+        0.04730296714484168,
+        5276.443235635757
+      ],
+      "fov": 28,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 120,
+        "triangles": 460418,
+        "geometries": 613,
+        "onscreen": 17
+      },
+      "out": {
+        "events": [
+          "67",
+          "68",
+          "69",
+          "70",
+          "71",
+          "72",
+          "73",
+          "74",
+          "75"
+        ]
+      }
+    },
+    {
+      "name": "chapter 11",
+      "t": 69180,
+      "mode": "director",
+      "ship": "derfflinger",
+      "period": "黄昏",
+      "chapter": 11,
+      "event": 76,
+      "title": "战列巡洋舰掩护",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -191.66463647431397,
+        42.93321031562176,
+        6419.061274083127
+      ],
+      "look": [
+        96.55798113324299,
+        25.248,
+        6266.171411218308
+      ],
+      "xyz": [
+        102.03776793181896,
+        -0.13741171428680976,
+        6277.544067576528
+      ],
+      "fov": 34,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 137,
+        "triangles": 511902,
+        "geometries": 638,
+        "onscreen": 47
+      },
+      "out": {
+        "events": [
+          "76",
+          "77",
+          "78",
+          "79",
+          "80",
+          "81",
+          "82",
+          "83",
+          "84",
+          "85",
+          "86"
+        ]
+      }
+    },
+    {
+      "name": "chapter 12",
+      "t": 71700,
+      "mode": "director",
+      "ship": "lion",
+      "period": "黄昏",
+      "chapter": 12,
+      "event": 87,
+      "title": "向西寻找舍尔",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -1897.6984217070053,
+        13.390083930265765,
+        38171.75140807889
+      ],
+      "look": [
+        -1598.073949419798,
+        19.206,
+        38104.8905299821
+      ],
+      "xyz": [
+        -1594.9749190661373,
+        -0.13329658407085632,
+        38124.925263318655
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 118,
+        "triangles": 579403,
+        "geometries": 632,
+        "onscreen": 17
+      },
+      "out": {
+        "events": [
+          "87",
+          "88",
+          "89",
+          "90",
+          "91",
+          "92",
+          "93",
+          "94",
+          "95",
+          "96",
+          "97",
+          "98",
+          "99",
+          "100",
+          "101",
+          "102",
+          "103",
+          "104",
+          "105",
+          "106",
+          "107",
+          "108",
+          "109",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114"
+        ]
+      }
+    },
+    {
+      "name": "chapter 13",
+      "t": 79080,
+      "mode": "director",
+      "ship": "garland",
+      "period": "夜间",
+      "chapter": 13,
+      "event": 115,
+      "title": "黑暗中的红灯",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": "s24",
+      "cam": [
+        -16252.706991857793,
+        11.69311891318168,
+        76988.8456820991
+      ],
+      "look": [
+        -16301.953542445086,
+        6.846,
+        76859.07665086005
+      ],
+      "xyz": [
+        -16296.541015625,
+        0.08312215329618963,
+        76857.2734375
+      ],
+      "fov": 38,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 69,
+        "triangles": 244524,
+        "geometries": 632,
+        "onscreen": 12
+      },
+      "out": {
+        "events": [
+          "115",
+          "116",
+          "117",
+          "118",
+          "119",
+          "120",
+          "121",
+          "122",
+          "123",
+          "124",
+          "125",
+          "126",
+          "127",
+          "128",
+          "129",
+          "130",
+          "131",
+          "132",
+          "133",
+          "134",
+          "135",
+          "136",
+          "137",
+          "138",
+          "139",
+          "140",
+          "141",
+          "142",
+          "143",
+          "144",
+          "145",
+          "146",
+          "147",
+          "148",
+          "149",
+          "150",
+          "151",
+          "152",
+          "153",
+          "154",
+          "155",
+          "156",
+          "157",
+          "158",
+          "159",
+          "160",
+          "161",
+          "162",
+          "163",
+          "164",
+          "165",
+          "166",
+          "167",
+          "168",
+          "169",
+          "170",
+          "171",
+          "172",
+          "173",
+          "174"
+        ]
+      }
+    },
+    {
+      "name": "chapter 14",
+      "t": 95940,
+      "mode": "director",
+      "ship": "kinggeorgev",
+      "period": "拂晓",
+      "chapter": 14,
+      "event": 175,
+      "title": "英国舰队向北搜索",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        22085.92081973792,
+        122.007,
+        218351.76628358627
+      ],
+      "look": [
+        22337.475405431454,
+        18.21,
+        217978.47286655748
+      ],
+      "xyz": [
+        22343.44921875,
+        -0.06020883487640401,
+        217982.640625
+      ],
+      "fov": 28,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 81,
+        "triangles": 383670,
+        "geometries": 659,
+        "onscreen": 13
+      },
+      "out": {
+        "events": [
+          "175",
+          "176",
+          "177",
+          "178",
+          "179",
+          "180",
+          "181",
+          "182",
+          "183",
+          "184",
+          "185",
+          "186",
+          "187",
+          "188",
+          "189",
+          "190",
+          "191",
+          "192",
+          "193",
+          "194",
+          "195",
+          "196",
+          "197",
+          "198",
+          "199",
+          "200",
+          "201",
+          "202",
+          "203",
+          "204",
+          "205",
+          "206",
+          "207",
+          "208",
+          "209",
+          "210",
+          "211",
+          "212",
+          "213",
+          "214",
+          "215",
+          "216",
+          "217",
+          "218",
+          "219"
+        ]
+      }
+    },
+    {
+      "name": "chapter 15",
+      "t": 129600,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 15,
+      "event": 220,
+      "title": "谁赢得了日德兰",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "chapters",
+      "aim": null,
+      "cam": [
+        -8000.668116179268,
+        40.62901330740083,
+        13951.219428678856
+      ],
+      "look": [
+        -8414.914916943088,
+        20.878,
+        13791.288686025528
+      ],
+      "xyz": [
+        -8409.83984375,
+        -0.09524579115386614,
+        13779.2158203125
+      ],
+      "fov": 29,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 139,
+        "triangles": 540919,
+        "geometries": 684,
+        "onscreen": 14
+      },
+      "out": {
+        "events": [
+          "220"
+        ]
+      }
+    },
+    {
+      "name": "chapter21",
+      "t": 55200,
+      "mode": "director",
+      "ship": "short184",
+      "period": "午后",
+      "chapter": 2,
+      "event": 21,
+      "title": "云隙中的三艘巡洋舰",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -39570.51040666007,
+        307.65770027402243,
+        -10864.03570657695
+      ],
+      "look": [
+        -39563.51953125,
+        303.0685002740224,
+        -10839.619140625
+      ],
+      "xyz": [
+        -39563.51953125,
+        300.22258027402245,
+        -10839.619140625
+      ],
+      "fov": 37,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 63,
+        "triangles": 271386,
+        "geometries": 691,
+        "onscreen": 45
+      },
+      "out": {
+        "number": "第二章",
+        "headline": "海平线上的商船",
+        "interval": "14:20 — 15:10",
+        "copy": "雾中出现了短暂的缺口。观察员英特鲁因看见三艘巡洋舰和五艘驱逐舰。飞行员继续靠近，这才能看清舰型和队形。",
+        "subject": "肖特 184 · 8359\nShort 184\n水上飞机\n112 km/h　300 m",
+        "hour": "15:20:00",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "112 km/h　300 m",
+        "fps": "",
+        "meteo": "午后\n西南风 2.7 m/s",
+        "orders": "",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "chapter20",
+      "t": 54600,
+      "mode": "director",
+      "ship": "defence",
+      "period": "午后",
+      "chapter": 3,
+      "event": 20,
+      "title": "向两翼展开的巡洋舰",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -82462.18074248491,
+        129.724,
+        -57089.91765674481
+      ],
+      "look": [
+        -82820.91219426716,
+        12.655999999999999,
+        -57174.044220355
+      ],
+      "xyz": [
+        -82821.54090470076,
+        -0.009590019388339213,
+        -57171.266892691456
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 63,
+        "triangles": 271386,
+        "geometries": 691,
+        "onscreen": 45
+      },
+      "out": {
+        "number": "第三章",
+        "headline": "战列巡洋舰交锋",
+        "interval": "15:10 — 15:48",
+        "copy": "英杰利科命令巡洋舰把警戒幕中心保持在主力前方十六海里，相邻舰位相隔八海里。扫过的海面更宽了。雾一浓，队尾就可能看不见下一艘舰。",
+        "subject": "防御号\nHMS Defence\n弥诺陶洛斯级装甲巡洋舰\n18.7 节　127°",
+        "hour": "15:10:00",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "18.7 节　127°",
+        "fps": "",
+        "meteo": "午后\n南风 2.8 m/s",
+        "orders": "",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "begin",
+      "t": -22786.983265249557,
+      "mode": "director",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 0,
+      "event": 0,
+      "title": "封锁线两端",
+      "play": true,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -538226.4900445243,
+        155.63558870982624,
+        -206975.5914092261
+      ],
+      "look": [
+        -538500.5860445303,
+        15.184000000000001,
+        -207322.42020540277
+      ],
+      "xyz": [
+        -538503.25,
+        -0.04021296789713517,
+        -207320.28125
+      ],
+      "fov": 34,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 63,
+        "triangles": 271386,
+        "geometries": 691,
+        "onscreen": 45
+      },
+      "out": {}
+    },
+    {
+      "name": "view director",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 691,
+        "onscreen": 41
+      },
+      "out": {
+        "aria": "5 月 31 日 15:48:04 GMT，第一轮重炮齐射"
+      }
+    },
+    {
+      "name": "view strategy",
+      "t": 56884.245,
+      "mode": "strategy",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23383.796043733902,
+        35.95548753802273,
+        6942.125498683659
+      ],
+      "look": [
+        -23580.95995127646,
+        13.871,
+        7152.427324622284
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 691,
+        "onscreen": 41
+      },
+      "out": {
+        "aria": "5 月 31 日 15:48:04 GMT，第一轮重炮齐射"
+      }
+    },
+    {
+      "name": "view tactical",
+      "t": 56884.245,
+      "mode": "tactical",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23383.796043733902,
+        35.95548753802273,
+        6942.125498683659
+      ],
+      "look": [
+        -23580.95995127646,
+        13.871,
+        7152.427324622284
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 691,
+        "onscreen": 41
+      },
+      "out": {
+        "aria": "5 月 31 日 15:48:04 GMT，第一轮重炮齐射"
+      }
+    },
+    {
+      "name": "zoomIn",
+      "t": 56884.245,
+      "mode": "tactical",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23383.796043733902,
+        35.95548753802273,
+        6942.125498683659
+      ],
+      "look": [
+        -23580.95995127646,
+        13.871,
+        7152.427324622284
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 691,
+        "onscreen": 41
+      },
+      "out": {
+        "z": 0.024535937660022402
+      }
+    },
+    {
+      "name": "zoomOut",
+      "t": 56884.245,
+      "mode": "tactical",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23383.796043733902,
+        35.95548753802273,
+        6942.125498683659
+      ],
+      "look": [
+        -23580.95995127646,
+        13.871,
+        7152.427324622284
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 691,
+        "onscreen": 41
+      },
+      "out": {
+        "z": 0.015824175824175824
+      }
+    },
+    {
+      "name": "recenter",
+      "t": 56884.245,
+      "mode": "tactical",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23383.796043733902,
+        35.95548753802273,
+        6942.125498683659
+      ],
+      "look": [
+        -23580.95995127646,
+        13.871,
+        7152.427324622284
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 691,
+        "onscreen": 41
+      },
+      "out": {
+        "z": 0.015824175824175824
+      }
+    },
+    {
+      "name": "view aerial",
+      "t": 56884.245,
+      "mode": "aerial",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -22667.628577078718,
+        1298.3256,
+        6960.319366731676
+      ],
+      "look": [
+        -23586.476656961768,
+        13.871,
+        7155.360816830289
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 41,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 38,
+        "triangles": 428119,
+        "geometries": 576,
+        "onscreen": 5
+      },
+      "out": {
+        "aria": "5 月 31 日 15:48:04 GMT，第一轮重炮齐射"
+      }
+    },
+    {
+      "name": "view follow",
+      "t": 56884.245,
+      "mode": "follow",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23383.796043733902,
+        35.95548753802273,
+        6942.125498683659
+      ],
+      "look": [
+        -23580.95995127646,
+        13.871,
+        7152.427324622284
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 34,
+        "triangles": 419503,
+        "geometries": 576,
+        "onscreen": 3
+      },
+      "out": {
+        "aria": "5 月 31 日 15:48:04 GMT，第一轮重炮齐射"
+      }
+    },
+    {
+      "name": "view bridge",
+      "t": 56884.245,
+      "mode": "bridge",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23556.070094395487,
+        21.7685977788349,
+        7154.069888747031
+      ],
+      "look": [
+        -23424.700118441328,
+        19.077174435050825,
+        7185.165377452037
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 54,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 38,
+        "triangles": 413765,
+        "geometries": 576,
+        "onscreen": 17
+      },
+      "out": {
+        "aria": "5 月 31 日 15:48:04 GMT，第一轮重炮齐射"
+      }
+    },
+    {
+      "name": "view sea",
+      "t": 56884.245,
+      "mode": "sea",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23328.777412587508,
+        7.338471414837291,
+        7002.532984030987
+      ],
+      "look": [
+        -23583.389346997883,
+        13.871,
+        7154.2370252479095
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 60,
+        "triangles": 493273,
+        "geometries": 579,
+        "onscreen": 8
+      },
+      "out": {
+        "aria": "5 月 31 日 15:48:04 GMT，第一轮重炮齐射"
+      }
+    },
+    {
+      "name": "view free",
+      "t": 56884.245,
+      "mode": "free",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23328.777412587508,
+        7.338471414837291,
+        7002.532984030987
+      ],
+      "look": [
+        -23583.389346997883,
+        13.871,
+        7154.2370252479095
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 60,
+        "triangles": 493273,
+        "geometries": 579,
+        "onscreen": 8
+      },
+      "out": {
+        "aria": "5 月 31 日 15:48:04 GMT，第一轮重炮齐射"
+      }
+    },
+    {
+      "name": "W",
+      "t": 56884.245,
+      "mode": "free",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23371.1790881249,
+        7.338471414837291,
+        7027.7969432726695
+      ],
+      "look": [
+        -23625.791022535275,
+        13.871,
+        7179.500984489592
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 60,
+        "triangles": 494317,
+        "geometries": 579,
+        "onscreen": 8
+      },
+      "out": {}
+    },
+    {
+      "name": "pan",
+      "t": 56884.245,
+      "mode": "free",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23794.292806318754,
+        74.4983187045196,
+        6943.247933114713
+      ],
+      "look": [
+        -23625.791022535275,
+        13.871,
+        7179.500984489592
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": {}
+    },
+    {
+      "name": "view command",
+      "t": 56884.245,
+      "mode": "command",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -82695.0257648902,
+        31.990687538022733,
+        -62574.22295047154
+      ],
+      "look": [
+        -82933.08594174379,
+        12.337000000000002,
+        -62479.018319395866
+      ],
+      "xyz": [
+        -82936.33841160138,
+        0.08641727033597332,
+        -62488.13533468956
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": {
+        "aria": "5 月 31 日 15:48:04 GMT，第一轮重炮齐射"
+      }
+    },
+    {
+      "name": "command jellicoe",
+      "t": 56884.245,
+      "mode": "command",
+      "ship": "ironduke",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -82695.0257648902,
+        31.990687538022733,
+        -62574.22295047154
+      ],
+      "look": [
+        -82933.08594174379,
+        12.337000000000002,
+        -62479.018319395866
+      ],
+      "xyz": [
+        -82936.33841160138,
+        0.08641727033597332,
+        -62488.13533468956
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": {
+        "number": "英国大舰队",
+        "headline": "英杰利科",
+        "interval": "15:45 GMT",
+        "copy": "已报敌战列巡洋舰五艘、大批驱逐舰。敌方战列舰位置尚未确定。",
+        "subject": "铁公爵号\nHMS Iron Duke\n铁公爵级战列舰\n20.3 节　128°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "20.3 节　128°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "友舰位置为推演 · 敌情按报告更新",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "command beatty",
+      "t": 56884.245,
+      "mode": "command",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -23383.796043733902,
+        35.95548753802273,
+        6942.125498683659
+      ],
+      "look": [
+        -23580.95995127646,
+        13.871,
+        7152.427324622284
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": {
+        "number": "英国战列巡洋舰队",
+        "headline": "英贝蒂",
+        "interval": "15:48 GMT",
+        "copy": "敌方大型巡洋舰已进入交战距离。到现在还不能确认敌主力位置。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "友舰位置为推演 · 敌情按报告更新",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "command scheer",
+      "t": 56884.245,
+      "mode": "command",
+      "ship": "friedrichdergrosse",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        24808.853591964824,
+        29.067487538022732,
+        68826.38180396588
+      ],
+      "look": [
+        25041.737299821976,
+        11.206000000000001,
+        68827.55009503792
+      ],
+      "xyz": [
+        25041.361279605695,
+        0.0734961538033792,
+        68836.33445082289
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": {
+        "number": "德国公海舰队",
+        "headline": "德舍尔",
+        "interval": "15:40 GMT",
+        "copy": "全速前进，与前卫会合。",
+        "subject": "腓特烈大帝号\nSMS Friedrich der Große\n皇帝级战列舰\n15.2 节　330°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "15.2 节　330°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "友舰位置为推演 · 敌情按报告更新",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "command hipper",
+      "t": 56884.245,
+      "mode": "command",
+      "ship": "lutzow",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -11810.812739512514,
+        35.451487538022725,
+        -1266.952699926876
+      ],
+      "look": [
+        -12094.116262213973,
+        13.676,
+        -1289.7459273370744
+      ],
+      "xyz": [
+        -12092.85252983077,
+        -0.021779750095341884,
+        -1300.4016518372503
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": {
+        "number": "德国侦察部队",
+        "headline": "德希佩尔",
+        "interval": "15:42 GMT",
+        "copy": "第 1 侦察集群各舰保持约 500 米的舰距，准备集中炮火。",
+        "subject": "吕措夫号\nSMS Lützow\n德弗林格级战列巡洋舰\n21.5 节　155°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "21.5 节　155°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "友舰位置为推演 · 敌情按报告更新",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "intelligence",
+      "t": 56884.245,
+      "mode": "command",
+      "ship": "lutzow",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "command",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -11810.812739512514,
+        35.451487538022725,
+        -1266.952699926876
+      ],
+      "look": [
+        -12094.116262213973,
+        13.676,
+        -1289.7459273370744
+      ],
+      "xyz": [
+        -12092.85252983077,
+        -0.021779750095341884,
+        -1300.4016518372503
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": "希佩尔 · 情报记录\n德国侦察部队　/　SMS Lützow\n\n只列当前时刻以前的代表性消息与命令。均为转述，接报分钟不明时，按战史选定展示时点。\n\n本方舰艇采用战后推演的完整位置。敌情取目击时的复原位置，在两千米网格上取整后冻结，以虚线圈示意不确定范围。圈的扩大和消失为教学处理，不能当作误差统计。\n5 月 31 日　15:42 GMT\n队形命令\n\n第 1 侦察集群各舰保持约 500 米的舰距，准备集中炮火。\n\n信号 1751　G5 · SG31\n5 月 31 日　15:30 GMT\n向全队通报\n\n命第 2 侦察集群靠近我方重舰。\n\n"
+    },
+    {
+      "name": "history guarded",
+      "t": 56884.245,
+      "mode": "command",
+      "ship": "lutzow",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "history",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -11810.812739512514,
+        35.451487538022725,
+        -1266.952699926876
+      ],
+      "look": [
+        -12094.116262213973,
+        13.676,
+        -1289.7459273370744
+      ],
+      "xyz": [
+        -12092.85252983077,
+        -0.021779750095341884,
+        -1300.4016518372503
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": "指挥官视角\n时点限制\n完整战史包含后续事件\n\n当前海图与战报只显示指挥官当时可能掌握的情报。完整资料会披露双方舰位和战役结局。\n\n退出指挥官视角并查阅\n留在当前视角"
+    },
+    {
+      "name": "history method",
+      "t": 56884.245,
+      "mode": "tactical",
+      "ship": "lutzow",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "history",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -11810.812739512514,
+        35.451487538022725,
+        -1266.952699926876
+      ],
+      "look": [
+        -12094.116262213973,
+        13.676,
+        -1289.7459273370744
+      ],
+      "xyz": [
+        -12092.85252983077,
+        -0.021779750095341884,
+        -1300.4016518372503
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": "史料考证\nArchive　/　Sources & methods\n考证说明\n损失与战果\n资料目录\n数据下载\n从战报到海图\n\n1916 年 5 月 31 日，两支舰队接近时，没有一个人能看到全局。战报中的目击、发报、接收和执行，可能相隔数分钟，甚至数小时。\n\n本展以英方官方战史和战报为骨架，参照德方海战史图、两国指挥官的记述、馆藏档案与现代海床调查。每一条事件解说均列有依据和校勘说明。\n\n当前事件的依据　→ \n原始炮表与复原距离　→\n如何判断可信程度\n史料确认\n\n参战编制、重要命令、关键遭遇以及舰艇损失。事件虽有记录，若时刻、归因或对应舰只存在争议，仍在事件页单独说明。\n\n合理推演\n\n将航迹图与战报提供的方位、距离、时刻、航速及队形拟合到同一海面。位置读"
+    },
+    {
+      "name": "history losses",
+      "t": 56884.245,
+      "mode": "tactical",
+      "ship": "lutzow",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "history",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -11810.812739512514,
+        35.451487538022725,
+        -1266.952699926876
+      ],
+      "look": [
+        -12094.116262213973,
+        13.676,
+        -1289.7459273370744
+      ],
+      "xyz": [
+        -12092.85252983077,
+        -0.021779750095341884,
+        -1300.4016518372503
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": "史料考证\nArchive　/　Sources & methods\n考证说明\n损失与战果\n资料目录\n数据下载\n二十五艘军舰，八千六百四十五人\n\n两军宣布的战果和当夜各舰自行估计的数字出入很大。这里列出确认的舰艇损失。人员统计采用德国联邦国防军军事史与社会科学中心列出的阵亡数，因计入伤重后亡人员等口径不同，另有不同统计。\n\n参战舰艇\n损失舰艇\n阵亡人数\n英\n151\n14\n6,094\n德\n99\n11\n2,551\n战术和战略的两种尺度\n\n英军失去了三艘战列巡洋舰。爆炸之所以致命，与炮塔防护、弹药输送和阻断传火的措施有关。海底调查也提醒我们，不能把三艘舰的毁坏过程想成完全一样。\n\n德国造成了更大损失，并在夜间撤走主力。舍尔没有消灭英国舰队中足以改变力量对比的部分"
+    },
+    {
+      "name": "history sources",
+      "t": 56884.245,
+      "mode": "tactical",
+      "ship": "lutzow",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "history",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -11810.812739512514,
+        35.451487538022725,
+        -1266.952699926876
+      ],
+      "look": [
+        -12094.116262213973,
+        13.676,
+        -1289.7459273370744
+      ],
+      "xyz": [
+        -12092.85252983077,
+        -0.021779750095341884,
+        -1300.4016518372503
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": "史料考证\nArchive　/　Sources & methods\n考证说明\n损失与战果\n资料目录\n数据下载\n\n共收录 618 项出版物、馆藏、航迹图及索引。单舰历史影像的提供者、来源和许可另见舰艇档案。外部文献需联网，部分为大幅地图或整册扫描件。\n\nFGB\n英国皇家海军白船旗\nWikimedia Commons\n\n公有领域图形。网页与导出模型按旗面实际比例贴图。"
+    },
+    {
+      "name": "history data",
+      "t": 56884.245,
+      "mode": "tactical",
+      "ship": "lutzow",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "history",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -11810.812739512514,
+        35.451487538022725,
+        -1266.952699926876
+      ],
+      "look": [
+        -12094.116262213973,
+        13.676,
+        -1289.7459273370744
+      ],
+      "xyz": [
+        -12092.85252983077,
+        -0.021779750095341884,
+        -1300.4016518372503
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 413453,
+        "geometries": 579,
+        "onscreen": 3
+      },
+      "out": "史料考证\nArchive　/　Sources & methods\n考证说明\n损失与战果\n资料目录\n数据下载\n复原底稿\n\n资料使用统一舰艇代号，并按 GMT 时点关联。秒数从 1916 年 5 月 31 日零时起算，负值表示前一天，超过 86,400 秒进入次日。\n\n原始炮表与复原距离　→\n舰艇、编制、事件和资料索引\nbattle.json\n舰艇名录与技术资料 · CSV\nfleet.csv\n舰厂、下水与动力 · CSV\nconstruction.csv\n本役结局与此后舰历 · CSV\naftermath.csv\n原始炮表与复原对照 · CSV\nrange-observations.csv\n主力舰用弹表与演示核对 · CSV\nammunition.csv"
+    },
+    {
+      "name": "film",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 579,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "layers toggled",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "layers",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": true,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "name": false,
+        "dense": true,
+        "country": true,
+        "unit": true,
+        "track": false,
+        "heading": true,
+        "speed": true,
+        "aim": false,
+        "distance": false,
+        "reach": true,
+        "shell": false,
+        "fish": false,
+        "sight": true,
+        "wind": false,
+        "grid": false,
+        "rose": false,
+        "orders": true,
+        "event": true,
+        "mine": false,
+        "shoal": false
+      }
+    },
+    {
+      "name": "layers defaults",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "layers",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": true,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "name": true,
+        "dense": false,
+        "country": false,
+        "unit": false,
+        "track": true,
+        "heading": false,
+        "speed": false,
+        "aim": true,
+        "distance": true,
+        "reach": false,
+        "shell": true,
+        "fish": true,
+        "sight": false,
+        "wind": true,
+        "grid": true,
+        "rose": true,
+        "orders": false,
+        "event": false,
+        "mine": true,
+        "shoal": true
+      }
+    },
+    {
+      "name": "quality -1",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "quality 0",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 0,
+      "level": 0,
+      "canvas": [
+        1167,
+        656
+      ],
+      "stats": {
+        "calls": 32,
+        "triangles": 181864,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "quality 1",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1443,
+        812
+      ],
+      "stats": {
+        "calls": 68,
+        "triangles": 434585,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "quality 2",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 2,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "quality 3",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 3,
+      "level": 3,
+      "canvas": [
+        1751,
+        984
+      ],
+      "stats": {
+        "calls": 67,
+        "triangles": 629485,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "comment panel",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 3,
+      "level": 3,
+      "canvas": [
+        1751,
+        984
+      ],
+      "stats": {
+        "calls": 67,
+        "triangles": 629485,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "comment subtitle",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 3,
+      "level": 3,
+      "canvas": [
+        1751,
+        984
+      ],
+      "stats": {
+        "calls": 67,
+        "triangles": 629485,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+      }
+    },
+    {
+      "name": "comment off",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 3,
+      "level": 3,
+      "canvas": [
+        1751,
+        984
+      ],
+      "stats": {
+        "calls": 67,
+        "triangles": 629485,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "switch stats",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 3,
+      "level": 3,
+      "canvas": [
+        1751,
+        984
+      ],
+      "stats": {
+        "calls": 67,
+        "triangles": 629485,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 — 16:02",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "暂停　极高 114%　67 次绘制　629k 三角形",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "switch captions",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 3,
+      "level": 3,
+      "canvas": [
+        1751,
+        984
+      ],
+      "stats": {
+        "calls": 67,
+        "triangles": 629485,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 GMT",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "暂停　极高 114%　67 次绘制　629k 三角形",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "switch slow",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "settings",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 3,
+      "level": 3,
+      "canvas": [
+        1751,
+        984
+      ],
+      "stats": {
+        "calls": 67,
+        "triangles": 629485,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "number": "第四章",
+        "headline": "向南奔驶",
+        "interval": "15:48 GMT",
+        "copy": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°",
+        "hour": "15:48:04",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "23.7 节　103°",
+        "fps": "暂停　极高 114%　67 次绘制　629k 三角形",
+        "meteo": "午后\n西风 2.6 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "guide",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": "guide",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "观展指南\nViewing guide\n\n初次进入时，战场停在两列战列巡洋舰开始交火的一刻。选择「从序章播放」可从战前部署开始。\n\n从序章播放 · 约 68 分钟\n控制镜头\n\n拖动旋转，滚轮或双指缩放。电影导演中拖动会环绕画面中的舰艇，暂停时保留角度，播放时松手约三秒后逐渐恢复。自由观察时，按住右键拖动或使用 W A S D 平移，Q E 上下移动，Shift 加速。回到导演模式按 D。\n\n点击舰艇或舰名标签查看详细资料。战术图层中可分别开关炮弹轨迹和鱼雷轨迹。海图可拖动和缩放，用定位键重新跟随焦点。指挥官模式以虚线区域显示有限的敌情报告。\n\n快捷键\n空格\n播放或暂停\n←　→\n前后移动 15 秒，按住 Shift 移动 5 分钟\n[　]\n上一个或下一个历"
+    },
+    {
+      "name": "fullscreen",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": true
+    },
+    {
+      "name": "clean",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23814.00239979962,
+        38.99891823453248,
+        7289.804852954599
+      ],
+      "look": [
+        -23595.08228056686,
+        22.8338,
+        7134.641245946324
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496747,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "awake pure"
+    },
+    {
+      "name": "back",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "awake"
+    },
+    {
+      "name": "faders",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "sound",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "levels": {
+          "music": 46,
+          "ambient": 70,
+          "action": 74,
+          "voice": 1
+        },
+        "enabled": true
+      }
+    },
+    {
+      "name": "mute",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": "guide",
+      "rate": 234.1139343604739,
+      "panel": null,
+      "control": "sound",
+      "aim": "lutzow",
+      "cam": [
+        -23824.552952184324,
+        38.99891823453248,
+        7271.934140453844
+      ],
+      "look": [
+        -23604.212662875005,
+        22.8338,
+        7115.763962133551
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496811,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": false
+    },
+    {
+      "name": "audio",
+      "t": 56885.4166999999,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": true,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23810.178908167138,
+        37.90446718184433,
+        7268.9134191249095
+      ],
+      "look": [
+        -23589.70033146287,
+        22.8338,
+        7118.769270629725
+      ],
+      "xyz": [
+        -23574.689848090806,
+        -0.32744871060896924,
+        7148.004550582155
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496811,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {
+        "buffers": [
+          "impact",
+          "column",
+          "heavy",
+          "turbine",
+          "spray",
+          "north-sea"
+        ],
+        "loops": [
+          "music",
+          "spray",
+          "turbine",
+          "wind",
+          "fire",
+          "flood"
+        ],
+        "enabled": true,
+        "voices": "Microsoft Huihui - Chinese (Simplified, PRC)",
+        "shots": 5,
+        "ctx": "running",
+        "gain": 1,
+        "sources": 14
+      }
+    },
+    {
+      "name": "notes pauses",
+      "t": 56885.5207999999,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "notes",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23808.90615519631,
+        37.827891967213624,
+        7268.783259446823
+      ],
+      "look": [
+        -23588.423167571607,
+        22.8338,
+        7119.045916247612
+      ],
+      "xyz": [
+        -23573.452919476145,
+        -0.3268781919602452,
+        7148.301819530886
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496855,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "第一轮重炮齐射\n第四章　/　向南奔驶\n5 月 31 日 15:48 GMT　 ·　下个时点前 4 分钟\n\n德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。\n\n当时的局势\n\n德希佩尔沿东侧向南航行。英国战列巡洋舰紧追不舍，一步步驶向德国公海舰队的主力。\n\n狮号　HMS Lion\n\n狮号在这一时点的复原位置\n56°56.1′ N 05°36.6′ E　103°　23.7 kn\n\n射击时段指向吕措夫号，复原距离约 14.3 千米。狮号中部受创后仍作战\n\n回到时点\n从海图观察\n史料与校勘\n\n双方不同舰炮在约 15 时 47 至 49 分开火。德弗林格号报告初始射距约 15 千米。\n\n事件以史料为据。单舰瞬时位置、命令执行过程和逐次齐射为合理推演，烟焰及舱室损伤外观为艺术性复原。\n原始炮表与复原距离　→\nC\n《海军作战史》第三卷 · 英国官方战史\n朱利安·科贝特\n\n交战经过及图 17–45。附录 A–D 为编制，附录 E 后列损失、伤亡与中弹表。修订版及转录中的排印、定位错误需另校。\n\nD\n日德兰海战官方报告与附录\n英国海军部 · 1920\n\n舰队及分队长战报、信号和航迹。各舰报时未必一致，部分命中为自报。\n\nQ\n南奔的战列巡洋舰 · 馆藏 125049\n格林尼治皇家博物馆 RMG\n\nW. L. Wyllie 描绘的 15 时 50 分附近战列巡洋舰队。构图与辨识层次参考。\n\nG5\n格罗斯 · 航迹图 5\n奥托·格罗斯 · 德方官方战史\n\n德方侦察群、战斗转向及鱼雷艇队位置。图面用德方舰时，换算至 GMT 减一小时。以图面为准。\n\nH6\n哈珀 · 航迹图 6\nJ. E. T. 哈珀 · 英国海军部\n\n图 I 从英国舰时正午起，V 为南奔，VIII 会师，X 主力交锋，XV 是夜间航迹，XVIII 至次日正午。读原图的英国舰时。\n\n本章时点\n15:48\n第一轮重炮齐射\n15:52\n跨射\n15:56\n追赶中的重炮\n16:00\n狮号的 Q 炮塔"
+    },
+    {
+      "name": "close resumes",
+      "t": 56885.66069999988,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": true,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23807.19853993941,
+        37.73199850442837,
+        7268.6530145010065
+      ],
+      "look": [
+        -23586.710851085107,
+        22.8338,
+        7119.4205702414465
+      ],
+      "xyz": [
+        -23571.790627252558,
+        -0.32310573926578545,
+        7148.702017025146
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 91,
+        "triangles": 496881,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "catalog",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "250 艘"
+    },
+    {
+      "name": "filter GB",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "151 艘"
+    },
+    {
+      "name": "filter DE",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "99 艘"
+    },
+    {
+      "name": "filter BB",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "16 艘"
+    },
+    {
+      "name": "filter lost",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "0 艘"
+    },
+    {
+      "name": "filter photo",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "11 艘"
+    },
+    {
+      "name": "search zzzzzz",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "0 艘"
+    },
+    {
+      "name": "search lutzow",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "1 艘"
+    },
+    {
+      "name": "search 狮号",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "1 艘"
+    },
+    {
+      "name": "search Chatfield",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "1 艘"
+    },
+    {
+      "name": "search 玛丽女王",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "archive",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "1 艘"
+    },
+    {
+      "name": "open queen",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "photo",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "photo",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": {}
+    },
+    {
+      "name": "folio current",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "战位"
+    },
+    {
+      "name": "folio career",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "舰历"
+    },
+    {
+      "name": "folio design",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "舰型"
+    },
+    {
+      "name": "folio battery",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "火控"
+    },
+    {
+      "name": "folio service",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "战斗"
+    },
+    {
+      "name": "folio bibliography",
+      "t": 56885.76489999987,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23805.929118183143,
+        37.66612735544961,
+        7268.590966341351
+      ],
+      "look": [
+        -23585.438686850084,
+        22.8338,
+        7119.701828716367
+      ],
+      "xyz": [
+        -23570.552534006853,
+        -0.3180479707712677,
+        7149.000611259128
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 70,
+        "triangles": 496853,
+        "geometries": 138,
+        "onscreen": 41
+      },
+      "out": "出处"
+    },
+    {
+      "name": "follow queen",
+      "t": 56885.76489999987,
+      "mode": "follow",
+      "ship": "queenmary",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": null,
+      "cam": [
+        -24824.56260411556,
+        35.89181827654468,
+        6793.573922769124
+      ],
+      "look": [
+        -24958.15821054872,
+        13.871,
+        7049.019960852171
+      ],
+      "xyz": [
+        -24967.60501994548,
+        -0.04547309942243542,
+        7043.615685897906
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 53,
+        "triangles": 454908,
+        "geometries": 154,
+        "onscreen": 2
+      },
+      "out": {}
+    },
+    {
+      "name": "follow after loss",
+      "t": 71700,
+      "mode": "follow",
+      "ship": "queenmary",
+      "period": "黄昏",
+      "chapter": 12,
+      "event": 87,
+      "title": "向西寻找舍尔",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": null,
+      "cam": [
+        -11590.627232041616,
+        35.90728856311736,
+        31404.781126529528
+      ],
+      "look": [
+        -11875.211753487327,
+        9.422644,
+        31358.823378716064
+      ],
+      "xyz": [
+        -11873.072265625,
+        0,
+        31348.15234375
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 43,
+        "triangles": 185122,
+        "geometries": 154,
+        "onscreen": 24
+      },
+      "out": {
+        "number": "第十二章",
+        "headline": "最后的暮光",
+        "interval": "19:55 GMT",
+        "copy": "英贝蒂在最后的日光中寻找德国前卫。烟云、低雾和逆光不断改变射击条件。英国大舰队的位置看似有利，前方却很少出现完整目标。",
+        "subject": "玛丽女王号\nHMS Queen Mary\n玛丽女王级战列巡洋舰\n已沉没",
+        "hour": "19:55:00",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "已沉没",
+        "fps": "暂停　高 100%　43 次绘制　185k 三角形",
+        "meteo": "黄昏\n西南风 3.7 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    },
+    {
+      "name": "back to director",
+      "t": 71700,
+      "mode": "director",
+      "ship": "lion",
+      "period": "黄昏",
+      "chapter": 12,
+      "event": 87,
+      "title": "向西寻找舍尔",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": null,
+      "cam": [
+        -1897.6984217070053,
+        13.390083930265765,
+        38171.75140807889
+      ],
+      "look": [
+        -1598.073949419798,
+        19.206,
+        38104.8905299821
+      ],
+      "xyz": [
+        -1594.9749190661373,
+        -0.13329658407085632,
+        38124.925263318655
+      ],
+      "fov": 33,
+      "mapping": false,
+      "enhanced": false,
+      "quality": -1,
+      "level": 2,
+      "canvas": [
+        1536,
+        864
+      ],
+      "stats": {
+        "calls": 97,
+        "triangles": 579361,
+        "geometries": 172,
+        "onscreen": 17
+      },
+      "out": {
+        "number": "第十二章",
+        "headline": "最后的暮光",
+        "interval": "19:55 GMT",
+        "copy": "英贝蒂在最后的日光中寻找德国前卫。烟云、低雾和逆光不断改变射击条件。英国大舰队的位置看似有利，前方却很少出现完整目标。",
+        "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n20.7 节　235°",
+        "hour": "19:55:00",
+        "day": "1916.05.31",
+        "message": "指定时刻超出展览范围。请选择 5 月 30 日 17:40 到 6 月 1 日 12:00 之间。",
+        "shipSpeed": "20.7 节　235°",
+        "fps": "暂停　高 100%　97 次绘制　579k 三角形",
+        "meteo": "黄昏\n西南风 3.7 m/s",
+        "orders": "15:47　英贝蒂 · 开火令开火接战。",
+        "subtitle": ""
+      }
+    }
+  ],
+  "env": {
+    "source": "http://127.0.0.1:1922/assets/index-N3re5VGF.js",
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "width": 1536,
+    "height": 864,
+    "dpr": 1,
+    "content": 12409308,
+    "nav": {
+      "name": "http://127.0.0.1:1922/?inspect=1",
+      "entryType": "navigation",
+      "startTime": 0,
+      "duration": 197.6000000089407,
+      "navigationId": 4248,
+      "initiatorType": "navigation",
+      "deliveryType": "",
+      "nextHopProtocol": "http/1.1",
+      "renderBlockingStatus": "non-blocking",
+      "contentType": "text/html",
+      "contentEncoding": "",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedRouterSource": "",
+      "workerFinalRouterSource": "",
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 1.7999999970197678,
+      "domainLookupStart": 1.7999999970197678,
+      "domainLookupEnd": 1.7999999970197678,
+      "connectStart": 1.7999999970197678,
+      "secureConnectionStart": 0,
+      "connectEnd": 1.7999999970197678,
+      "requestStart": 4.100000008940697,
+      "responseStart": 5.700000002980232,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 5.700000002980232,
+      "responseEnd": 6.600000008940697,
+      "transferSize": 2321,
+      "encodedBodySize": 2021,
+      "decodedBodySize": 2021,
+      "responseStatus": 200,
+      "serverTiming": [],
+      "unloadEventStart": 0,
+      "unloadEventEnd": 0,
+      "domInteractive": 20.200000002980232,
+      "domContentLoadedEventStart": 107.40000000596046,
+      "domContentLoadedEventEnd": 107.5,
+      "domComplete": 197.6000000089407,
+      "loadEventStart": 197.6000000089407,
+      "loadEventEnd": 197.6000000089407,
+      "type": "navigate",
+      "redirectCount": 0,
+      "activationStart": 0,
+      "criticalCHRestart": 0,
+      "notRestoredReasons": null,
+      "confidence": {
+        "randomizedTriggerRate": 0.4994798,
+        "value": "low"
+      }
+    },
+    "ready": 5592
+  },
+  "failures": [],
+  "messages": []
+}

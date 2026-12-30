@@ -1,0 +1,2154 @@
+[
+  {
+    "label": "guns",
+    "t": 56882,
+    "ms": 6900,
+    "init": {
+      "levels": {
+        "music": 0,
+        "ambient": 69,
+        "action": 73,
+        "voice": 0
+      },
+      "ready": {},
+      "sampleRate": 48000
+    },
+    "peak": 0.364539,
+    "rms": 0.054421926016214144,
+    "speech": 0,
+    "samples": [
+      {
+        "t": 56882.1,
+        "rms": 0.021906,
+        "peak": 0.063685,
+        "speaking": false,
+        "shots": 2,
+        "context": "running"
+      },
+      {
+        "t": 56882.18,
+        "rms": 0.035887,
+        "peak": 0.15725,
+        "speaking": false,
+        "shots": 2,
+        "context": "running"
+      },
+      {
+        "t": 56882.28,
+        "rms": 0.066011,
+        "peak": 0.182612,
+        "speaking": false,
+        "shots": 2,
+        "context": "running"
+      },
+      {
+        "t": 56882.38,
+        "rms": 0.028359,
+        "peak": 0.089978,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56882.46,
+        "rms": 0.046234,
+        "peak": 0.13458,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56882.59,
+        "rms": 0.087733,
+        "peak": 0.313997,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56882.67,
+        "rms": 0.061528,
+        "peak": 0.206225,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56882.72,
+        "rms": 0.061606,
+        "peak": 0.159003,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56882.79,
+        "rms": 0.072025,
+        "peak": 0.233012,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56882.94,
+        "rms": 0.067432,
+        "peak": 0.192807,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56883.06,
+        "rms": 0.068577,
+        "peak": 0.168996,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56883.15,
+        "rms": 0.061844,
+        "peak": 0.20178,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56883.28,
+        "rms": 0.065683,
+        "peak": 0.202274,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56883.35,
+        "rms": 0.052025,
+        "peak": 0.164044,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56883.47,
+        "rms": 0.063716,
+        "peak": 0.175108,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56883.52,
+        "rms": 0.049714,
+        "peak": 0.191038,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56883.67,
+        "rms": 0.04368,
+        "peak": 0.123695,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56883.76,
+        "rms": 0.035911,
+        "peak": 0.104262,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56883.82,
+        "rms": 0.032271,
+        "peak": 0.096314,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56883.95,
+        "rms": 0.036923,
+        "peak": 0.119122,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56884.03,
+        "rms": 0.030671,
+        "peak": 0.091885,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56884.18,
+        "rms": 0.02931,
+        "peak": 0.087908,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56884.28,
+        "rms": 0.029187,
+        "peak": 0.089213,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56884.38,
+        "rms": 0.026437,
+        "peak": 0.081925,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56884.48,
+        "rms": 0.024233,
+        "peak": 0.081857,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56884.59,
+        "rms": 0.026618,
+        "peak": 0.082392,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56884.71,
+        "rms": 0.028279,
+        "peak": 0.0919,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56884.79,
+        "rms": 0.023482,
+        "peak": 0.073633,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56884.88,
+        "rms": 0.024841,
+        "peak": 0.078064,
+        "speaking": false,
+        "shots": 3,
+        "context": "running"
+      },
+      {
+        "t": 56884.97,
+        "rms": 0.043736,
+        "peak": 0.13233,
+        "speaking": false,
+        "shots": 6,
+        "context": "running"
+      },
+      {
+        "t": 56885.08,
+        "rms": 0.055136,
+        "peak": 0.134351,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56885.17,
+        "rms": 0.112602,
+        "peak": 0.348943,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56885.28,
+        "rms": 0.051901,
+        "peak": 0.180199,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56885.38,
+        "rms": 0.067567,
+        "peak": 0.177192,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56885.5,
+        "rms": 0.113219,
+        "peak": 0.364539,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56885.58,
+        "rms": 0.082579,
+        "peak": 0.229957,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56885.66,
+        "rms": 0.086669,
+        "peak": 0.275097,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56885.78,
+        "rms": 0.097579,
+        "peak": 0.286813,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56885.88,
+        "rms": 0.108347,
+        "peak": 0.298785,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56885.97,
+        "rms": 0.103605,
+        "peak": 0.357488,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56886.08,
+        "rms": 0.101026,
+        "peak": 0.288359,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56886.19,
+        "rms": 0.087299,
+        "peak": 0.226851,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56886.27,
+        "rms": 0.067725,
+        "peak": 0.201185,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56886.38,
+        "rms": 0.06748,
+        "peak": 0.177944,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56886.47,
+        "rms": 0.055009,
+        "peak": 0.174319,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56886.58,
+        "rms": 0.040998,
+        "peak": 0.121984,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56886.68,
+        "rms": 0.044156,
+        "peak": 0.135366,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56886.78,
+        "rms": 0.043062,
+        "peak": 0.138828,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56886.88,
+        "rms": 0.04223,
+        "peak": 0.13239,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56886.99,
+        "rms": 0.038014,
+        "peak": 0.129842,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56887.07,
+        "rms": 0.031784,
+        "peak": 0.099369,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56887.19,
+        "rms": 0.030862,
+        "peak": 0.099535,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56887.28,
+        "rms": 0.033954,
+        "peak": 0.09973,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56887.38,
+        "rms": 0.033854,
+        "peak": 0.096158,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56887.48,
+        "rms": 0.028257,
+        "peak": 0.076285,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56887.59,
+        "rms": 0.022499,
+        "peak": 0.067756,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56887.68,
+        "rms": 0.023796,
+        "peak": 0.063353,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56887.78,
+        "rms": 0.029015,
+        "peak": 0.097118,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56887.89,
+        "rms": 0.031531,
+        "peak": 0.107232,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56887.98,
+        "rms": 0.027673,
+        "peak": 0.114089,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56888.06,
+        "rms": 0.031336,
+        "peak": 0.118962,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56888.18,
+        "rms": 0.027464,
+        "peak": 0.083802,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56888.28,
+        "rms": 0.029256,
+        "peak": 0.102171,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56888.38,
+        "rms": 0.032512,
+        "peak": 0.100305,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56888.48,
+        "rms": 0.03183,
+        "peak": 0.103272,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56888.58,
+        "rms": 0.025429,
+        "peak": 0.086995,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56888.69,
+        "rms": 0.023017,
+        "peak": 0.07726,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56888.78,
+        "rms": 0.024738,
+        "peak": 0.082525,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56888.88,
+        "rms": 0.023962,
+        "peak": 0.079647,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      },
+      {
+        "t": 56888.99,
+        "rms": 0.021089,
+        "peak": 0.063567,
+        "speaking": false,
+        "shots": 7,
+        "context": "running"
+      }
+    ]
+  },
+  {
+    "label": "explosion",
+    "t": 59157,
+    "ms": 7700,
+    "init": {
+      "levels": {
+        "music": 0,
+        "ambient": 69,
+        "action": 73,
+        "voice": 0
+      },
+      "ready": {},
+      "sampleRate": 48000
+    },
+    "peak": 0.593822,
+    "rms": 0.09070062320119145,
+    "speech": 0,
+    "samples": [
+      {
+        "t": 59157.09,
+        "rms": 0.007545,
+        "peak": 0.02556,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59157.18,
+        "rms": 0.01221,
+        "peak": 0.044335,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59157.27,
+        "rms": 0.016337,
+        "peak": 0.046506,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59157.38,
+        "rms": 0.016545,
+        "peak": 0.045128,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59157.47,
+        "rms": 0.016139,
+        "peak": 0.049615,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59157.58,
+        "rms": 0.016828,
+        "peak": 0.054898,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59157.68,
+        "rms": 0.018543,
+        "peak": 0.062564,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59157.78,
+        "rms": 0.015405,
+        "peak": 0.049247,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59157.88,
+        "rms": 0.0155,
+        "peak": 0.054321,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59157.98,
+        "rms": 0.016275,
+        "peak": 0.048307,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59158.07,
+        "rms": 0.017486,
+        "peak": 0.056676,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59158.18,
+        "rms": 0.014836,
+        "peak": 0.054338,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59158.28,
+        "rms": 0.01301,
+        "peak": 0.042576,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59158.38,
+        "rms": 0.014552,
+        "peak": 0.043439,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59158.48,
+        "rms": 0.012803,
+        "peak": 0.045476,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59158.58,
+        "rms": 0.014719,
+        "peak": 0.055473,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59158.67,
+        "rms": 0.012779,
+        "peak": 0.034953,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59158.78,
+        "rms": 0.013514,
+        "peak": 0.050114,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59158.88,
+        "rms": 0.013962,
+        "peak": 0.046508,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59158.97,
+        "rms": 0.014311,
+        "peak": 0.048321,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59159.08,
+        "rms": 0.013913,
+        "peak": 0.037377,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59159.18,
+        "rms": 0.013186,
+        "peak": 0.045248,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59159.28,
+        "rms": 0.012486,
+        "peak": 0.037409,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59159.38,
+        "rms": 0.012411,
+        "peak": 0.039961,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59159.48,
+        "rms": 0.011638,
+        "peak": 0.034173,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59159.58,
+        "rms": 0.012553,
+        "peak": 0.044582,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59159.68,
+        "rms": 0.014641,
+        "peak": 0.042128,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59159.78,
+        "rms": 0.014105,
+        "peak": 0.045039,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59159.88,
+        "rms": 0.014899,
+        "peak": 0.051208,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59159.98,
+        "rms": 0.01256,
+        "peak": 0.040115,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59160.23,
+        "rms": 0.012023,
+        "peak": 0.060634,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59160.43,
+        "rms": 0.015383,
+        "peak": 0.050486,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59160.53,
+        "rms": 0.017645,
+        "peak": 0.046112,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59160.63,
+        "rms": 0.018014,
+        "peak": 0.062922,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59160.73,
+        "rms": 0.016656,
+        "peak": 0.046504,
+        "speaking": false,
+        "shots": 8,
+        "context": "running"
+      },
+      {
+        "t": 59160.83,
+        "rms": 0.017795,
+        "peak": 0.05239,
+        "speaking": false,
+        "shots": 9,
+        "context": "running"
+      },
+      {
+        "t": 59160.93,
+        "rms": 0.020458,
+        "peak": 0.068564,
+        "speaking": false,
+        "shots": 9,
+        "context": "running"
+      },
+      {
+        "t": 59161.02,
+        "rms": 0.01952,
+        "peak": 0.056222,
+        "speaking": false,
+        "shots": 9,
+        "context": "running"
+      },
+      {
+        "t": 59161.13,
+        "rms": 0.019184,
+        "peak": 0.059354,
+        "speaking": false,
+        "shots": 9,
+        "context": "running"
+      },
+      {
+        "t": 59161.22,
+        "rms": 0.021725,
+        "peak": 0.074158,
+        "speaking": false,
+        "shots": 9,
+        "context": "running"
+      },
+      {
+        "t": 59161.32,
+        "rms": 0.019131,
+        "peak": 0.061695,
+        "speaking": false,
+        "shots": 9,
+        "context": "running"
+      },
+      {
+        "t": 59161.43,
+        "rms": 0.019479,
+        "peak": 0.053532,
+        "speaking": false,
+        "shots": 9,
+        "context": "running"
+      },
+      {
+        "t": 59161.52,
+        "rms": 0.021714,
+        "peak": 0.068057,
+        "speaking": false,
+        "shots": 9,
+        "context": "running"
+      },
+      {
+        "t": 59161.63,
+        "rms": 0.198522,
+        "peak": 0.348977,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59161.72,
+        "rms": 0.136277,
+        "peak": 0.253198,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59161.83,
+        "rms": 0.196324,
+        "peak": 0.593822,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59161.92,
+        "rms": 0.116544,
+        "peak": 0.394416,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59162.02,
+        "rms": 0.065535,
+        "peak": 0.167118,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59162.13,
+        "rms": 0.066059,
+        "peak": 0.212381,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59162.23,
+        "rms": 0.162412,
+        "peak": 0.353257,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59162.33,
+        "rms": 0.186544,
+        "peak": 0.521264,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59162.43,
+        "rms": 0.156654,
+        "peak": 0.512209,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59162.53,
+        "rms": 0.134671,
+        "peak": 0.432646,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59162.63,
+        "rms": 0.093429,
+        "peak": 0.278547,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59162.72,
+        "rms": 0.148171,
+        "peak": 0.390947,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59162.83,
+        "rms": 0.177279,
+        "peak": 0.458125,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59162.93,
+        "rms": 0.16334,
+        "peak": 0.431623,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59163.02,
+        "rms": 0.124398,
+        "peak": 0.412806,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59163.13,
+        "rms": 0.151882,
+        "peak": 0.363347,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59163.22,
+        "rms": 0.170486,
+        "peak": 0.449357,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59163.33,
+        "rms": 0.128883,
+        "peak": 0.343758,
+        "speaking": false,
+        "shots": 11,
+        "context": "running"
+      },
+      {
+        "t": 59163.43,
+        "rms": 0.123864,
+        "peak": 0.370911,
+        "speaking": false,
+        "shots": 12,
+        "context": "running"
+      },
+      {
+        "t": 59163.53,
+        "rms": 0.147887,
+        "peak": 0.405543,
+        "speaking": false,
+        "shots": 12,
+        "context": "running"
+      },
+      {
+        "t": 59163.63,
+        "rms": 0.148085,
+        "peak": 0.489541,
+        "speaking": false,
+        "shots": 12,
+        "context": "running"
+      },
+      {
+        "t": 59163.72,
+        "rms": 0.123278,
+        "peak": 0.401298,
+        "speaking": false,
+        "shots": 12,
+        "context": "running"
+      },
+      {
+        "t": 59163.82,
+        "rms": 0.138978,
+        "peak": 0.365215,
+        "speaking": false,
+        "shots": 12,
+        "context": "running"
+      },
+      {
+        "t": 59163.93,
+        "rms": 0.098727,
+        "peak": 0.280203,
+        "speaking": false,
+        "shots": 12,
+        "context": "running"
+      },
+      {
+        "t": 59164.02,
+        "rms": 0.142583,
+        "peak": 0.410573,
+        "speaking": false,
+        "shots": 12,
+        "context": "running"
+      },
+      {
+        "t": 59164.11,
+        "rms": 0.14301,
+        "peak": 0.449058,
+        "speaking": false,
+        "shots": 13,
+        "context": "running"
+      },
+      {
+        "t": 59164.22,
+        "rms": 0.142773,
+        "peak": 0.423555,
+        "speaking": false,
+        "shots": 13,
+        "context": "running"
+      },
+      {
+        "t": 59164.32,
+        "rms": 0.11511,
+        "peak": 0.416392,
+        "speaking": false,
+        "shots": 13,
+        "context": "running"
+      }
+    ]
+  },
+  {
+    "label": "music",
+    "t": 56885,
+    "ms": 3000,
+    "init": {
+      "levels": {
+        "music": 45,
+        "ambient": 0,
+        "action": 0,
+        "voice": 0
+      },
+      "ready": {},
+      "sampleRate": 48000
+    },
+    "peak": 0.023854,
+    "rms": 0.006765697079218218,
+    "speech": 0,
+    "samples": [
+      {
+        "t": 56885.1,
+        "rms": 0.002458,
+        "peak": 0.006292,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56885.18,
+        "rms": 0.003886,
+        "peak": 0.008347,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56885.28,
+        "rms": 0.00495,
+        "peak": 0.01018,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56885.38,
+        "rms": 0.004866,
+        "peak": 0.011505,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56885.49,
+        "rms": 0.004956,
+        "peak": 0.012246,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56885.56,
+        "rms": 0.005282,
+        "peak": 0.011981,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56885.68,
+        "rms": 0.006707,
+        "peak": 0.012309,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56885.78,
+        "rms": 0.006884,
+        "peak": 0.013454,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56885.88,
+        "rms": 0.006704,
+        "peak": 0.014533,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56885.98,
+        "rms": 0.004564,
+        "peak": 0.012001,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56886.08,
+        "rms": 0.004731,
+        "peak": 0.01375,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56886.18,
+        "rms": 0.004942,
+        "peak": 0.01193,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56886.28,
+        "rms": 0.00516,
+        "peak": 0.01212,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56886.38,
+        "rms": 0.005187,
+        "peak": 0.011043,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56886.48,
+        "rms": 0.005772,
+        "peak": 0.015939,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56886.58,
+        "rms": 0.007493,
+        "peak": 0.01969,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56886.68,
+        "rms": 0.007636,
+        "peak": 0.021052,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56886.78,
+        "rms": 0.00876,
+        "peak": 0.023854,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56886.88,
+        "rms": 0.008874,
+        "peak": 0.021949,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56886.98,
+        "rms": 0.008365,
+        "peak": 0.019361,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56887.08,
+        "rms": 0.007488,
+        "peak": 0.019922,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56887.17,
+        "rms": 0.007863,
+        "peak": 0.021804,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56887.28,
+        "rms": 0.007838,
+        "peak": 0.021187,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56887.38,
+        "rms": 0.007528,
+        "peak": 0.021084,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56887.48,
+        "rms": 0.007669,
+        "peak": 0.018888,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56887.58,
+        "rms": 0.007646,
+        "peak": 0.019172,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56887.68,
+        "rms": 0.007654,
+        "peak": 0.020937,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56887.78,
+        "rms": 0.007837,
+        "peak": 0.022277,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56887.88,
+        "rms": 0.007841,
+        "peak": 0.020706,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56887.98,
+        "rms": 0.008273,
+        "peak": 0.022535,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      },
+      {
+        "t": 56888.08,
+        "rms": 0.007894,
+        "peak": 0.020739,
+        "speaking": false,
+        "shots": 17,
+        "context": "running"
+      }
+    ]
+  },
+  {
+    "label": "ambient",
+    "t": 56885,
+    "ms": 2500,
+    "init": {
+      "levels": {
+        "music": 0,
+        "ambient": 69,
+        "action": 0,
+        "voice": 0
+      },
+      "ready": {},
+      "sampleRate": 48000
+    },
+    "peak": 0.090193,
+    "rms": 0.022601104020821633,
+    "speech": 0,
+    "samples": [
+      {
+        "t": 56885.09,
+        "rms": 0.012468,
+        "peak": 0.049712,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56885.19,
+        "rms": 0.021219,
+        "peak": 0.082891,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56885.29,
+        "rms": 0.023494,
+        "peak": 0.083562,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56885.38,
+        "rms": 0.026945,
+        "peak": 0.072412,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56885.48,
+        "rms": 0.027676,
+        "peak": 0.089341,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56885.59,
+        "rms": 0.030241,
+        "peak": 0.080878,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56885.68,
+        "rms": 0.026178,
+        "peak": 0.090127,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56885.78,
+        "rms": 0.02553,
+        "peak": 0.084024,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56885.88,
+        "rms": 0.02635,
+        "peak": 0.08917,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56885.98,
+        "rms": 0.023117,
+        "peak": 0.081758,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56886.08,
+        "rms": 0.021144,
+        "peak": 0.059161,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56886.18,
+        "rms": 0.023444,
+        "peak": 0.083605,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56886.28,
+        "rms": 0.020849,
+        "peak": 0.063443,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56886.38,
+        "rms": 0.018145,
+        "peak": 0.054512,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56886.48,
+        "rms": 0.018378,
+        "peak": 0.05584,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56886.59,
+        "rms": 0.019218,
+        "peak": 0.058341,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56886.68,
+        "rms": 0.021099,
+        "peak": 0.063159,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56886.79,
+        "rms": 0.023347,
+        "peak": 0.064137,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56886.88,
+        "rms": 0.020195,
+        "peak": 0.063924,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56886.99,
+        "rms": 0.019491,
+        "peak": 0.053275,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56887.09,
+        "rms": 0.020013,
+        "peak": 0.057305,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56887.18,
+        "rms": 0.019401,
+        "peak": 0.062128,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56887.28,
+        "rms": 0.026024,
+        "peak": 0.090193,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56887.38,
+        "rms": 0.022379,
+        "peak": 0.065471,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      },
+      {
+        "t": 56887.49,
+        "rms": 0.020967,
+        "peak": 0.053362,
+        "speaking": false,
+        "shots": 21,
+        "context": "running"
+      }
+    ]
+  },
+  {
+    "label": "voice",
+    "t": 56885,
+    "ms": 3100,
+    "init": {
+      "levels": {
+        "music": 0,
+        "ambient": 0,
+        "action": 0,
+        "voice": 60
+      },
+      "ready": {},
+      "sampleRate": 48000
+    },
+    "peak": 0.000052,
+    "rms": 0.000002772634126602354,
+    "speech": 32,
+    "samples": [
+      {
+        "t": 56885.08,
+        "rms": 0.000014,
+        "peak": 0.000052,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56885.17,
+        "rms": 0.000007,
+        "peak": 0.000031,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56885.27,
+        "rms": 0.000001,
+        "peak": 0.000006,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56885.38,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56885.49,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56885.58,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56885.67,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56885.79,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56885.88,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56885.99,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56886.07,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56886.18,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56886.28,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56886.38,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56886.48,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56886.58,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56886.68,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56886.78,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56886.88,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56886.97,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56887.08,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56887.17,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56887.28,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56887.38,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56887.48,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56887.58,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56887.68,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56887.78,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56887.88,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56887.98,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56888.08,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      },
+      {
+        "t": 56888.19,
+        "rms": 0,
+        "peak": 0,
+        "speaking": true,
+        "shots": 25,
+        "context": "running"
+      }
+    ]
+  },
+  {
+    "label": "silent",
+    "t": 56885,
+    "ms": 2400,
+    "init": {
+      "levels": {
+        "music": 0,
+        "ambient": 0,
+        "action": 0,
+        "voice": 0
+      },
+      "ready": {},
+      "sampleRate": 48000
+    },
+    "peak": 0,
+    "rms": 0,
+    "speech": 0,
+    "samples": [
+      {
+        "t": 56885.09,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56885.18,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56885.28,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56885.38,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56885.48,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56885.58,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56885.69,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56885.79,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56885.87,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56885.98,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56886.08,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56886.18,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56886.28,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56886.38,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56886.49,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56886.58,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56886.69,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56886.79,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56886.88,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56886.98,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56887.08,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56887.19,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56887.29,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56887.38,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      },
+      {
+        "t": 56887.48,
+        "rms": 0,
+        "peak": 0,
+        "speaking": false,
+        "shots": 29,
+        "context": "running"
+      }
+    ]
+  }
+]

@@ -1,0 +1,632 @@
+{
+ "task": "performance",
+ "version": "4fa76f4",
+ "base": "http://127.0.0.1:1922/",
+ "chrome": "159.0.8154.113",
+ "start": "2026-12-30T12:49:21.718Z",
+ "console": [],
+ "failures": [],
+ "frames": [
+  {
+   "name": "perf-opening-auto",
+   "t": 56889.607499999875,
+   "ship": "lion",
+   "mode": "director",
+   "aim": "lutzow",
+   "mapping": false,
+   "cut": "28:1:lion",
+   "fov": 32,
+   "pos": {
+    "x": -23774.82343293268,
+    "y": 33.322716287952154,
+    "z": 7335.618595438075
+   },
+   "look": {
+    "x": -23532.24987673609,
+    "y": 21.553400000000003,
+    "z": 7149.840485873439
+   },
+   "event": 28,
+   "title": "第一轮重炮齐射",
+   "state": {
+    "serial": 24,
+    "x": -23524.897490236883,
+    "z": 7160.323082344079,
+    "vx": 11.881808611741812,
+    "vz": 3.025669416948156,
+    "speed": 23.83347179726815,
+    "bearing": 1.8203274732142942,
+    "heave": -0.26589841273408726,
+    "pitch": 0.0015488285751975122,
+    "roll": 0.0019061705477626527,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": false,
+    "sinking": false,
+    "lost": false,
+    "visible": true,
+    "charred": 0,
+    "trim": 0,
+    "list": 0,
+    "sink": 0,
+    "split": 0,
+    "fracture": 0,
+    "gap": 0,
+    "severity": 0,
+    "cap": 0,
+    "progress": 0
+   },
+   "weather": {
+    "time": 56889.607499999875,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.018453747435841,
+    "windSpeed": 2.631628046669999,
+    "flowX": 0.9535266696476311,
+    "flowZ": 0.30130862959878413,
+    "visibility": 15909.63415237143,
+    "cloud": 0.6704518292381428,
+    "swell": 0.8281926830474285
+   },
+   "stats": {
+    "calls": 71,
+    "triangles": 504771,
+    "geometries": 35,
+    "onscreen": 41
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": false,
+   "enhanced": false,
+   "speed": 1,
+   "endT": 56889.607499999875
+  },
+  {
+   "name": "perf-2k-auto",
+   "t": 59167.42580000016,
+   "ship": "queenmary",
+   "mode": "director",
+   "aim": "seydlitz",
+   "mapping": false,
+   "cut": "lossqueenmaryloss",
+   "fov": 36,
+   "pos": {
+    "x": -12297.71582813666,
+    "y": 78.29967707598756,
+    "z": 31620.319165310695
+   },
+   "look": {
+    "x": -11919.261030123218,
+    "y": 58.24831643478028,
+    "z": 31259.147301272365
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 26,
+    "x": -11913.896641253355,
+    "z": 31264.941003861633,
+    "vx": 2.791829611641698,
+    "vz": 4.2765719169395835,
+    "speed": 9.927581296943456,
+    "bearing": 2.5623681514894923,
+    "heave": 0.051729934617183296,
+    "pitch": 0.0003416895662702072,
+    "roll": 0.007844744720987291,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": -0.012548732779662716,
+    "list": -0.012228474177514994,
+    "sink": 0.29069309469787685,
+    "split": 0.00809286701165114,
+    "fracture": 0.345,
+    "gap": 0.10670590297237723,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.11977096774447296
+   },
+   "weather": {
+    "time": 59167.42580000016,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.574069069018336,
+    "windSpeed": 3.2870424311299007,
+    "flowX": 0.651163305270343,
+    "flowZ": 0.7589376455739971,
+    "visibility": 14037.02162534314,
+    "cloud": 0.6798148918732844,
+    "swell": 0.7907404325068629
+   },
+   "stats": {
+    "calls": 84,
+    "triangles": 519871,
+    "geometries": 148,
+    "onscreen": 53
+   },
+   "level": 2,
+   "ratio": 0.77,
+   "running": false,
+   "clean": false,
+   "enhanced": false,
+   "speed": 1,
+   "endT": 59167.42580000016
+  },
+  {
+   "name": "perf-4k-auto",
+   "t": 59169.80670000006,
+   "ship": "queenmary",
+   "mode": "director",
+   "aim": "seydlitz",
+   "mapping": false,
+   "cut": "lossqueenmaryloss",
+   "fov": 36,
+   "pos": {
+    "x": -12293.162523879153,
+    "y": 78.09552835740753,
+    "z": 31629.35360822332
+   },
+   "look": {
+    "x": -11913.079236704003,
+    "y": 58.23234920766831,
+    "z": 31268.74886998492
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 26,
+    "x": -11907.7317085455,
+    "z": 31274.558138461587,
+    "vx": 2.378516974154887,
+    "vz": 3.783479270701098,
+    "speed": 8.6870622167599,
+    "bearing": 2.5803483201245965,
+    "heave": -0.12792148468110193,
+    "pitch": -0.0004659984313826614,
+    "roll": -0.0007226063285449615,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": -0.025674488506859116,
+    "list": -0.02845733326600991,
+    "sink": 0.7603174215207017,
+    "split": 0.03302189218832773,
+    "fracture": 0.345,
+    "gap": 0.3288856878296432,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.15817258064611628
+   },
+   "weather": {
+    "time": 59169.80670000006,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.574286550752108,
+    "windSpeed": 3.287298976713031,
+    "flowX": 0.6509982347971998,
+    "flowZ": 0.7590792437492478,
+    "visibility": 14036.288637962765,
+    "cloud": 0.6798185568101862,
+    "swell": 0.7907257727592554
+   },
+   "stats": {
+    "calls": 40,
+    "triangles": 191118,
+    "geometries": 148,
+    "onscreen": 53
+   },
+   "level": 0,
+   "ratio": 0.6042000000000001,
+   "running": false,
+   "clean": false,
+   "enhanced": false,
+   "speed": 1,
+   "endT": 59169.80670000006
+  },
+  {
+   "name": "perf-1080-auto",
+   "t": 59169.3172999998,
+   "ship": "queenmary",
+   "mode": "director",
+   "aim": "seydlitz",
+   "mapping": false,
+   "cut": "lossqueenmaryloss",
+   "fov": 36,
+   "pos": {
+    "x": -12293.989043607924,
+    "y": 78.14152406019943,
+    "z": 31627.60258728472
+   },
+   "look": {
+    "x": -11914.268896480758,
+    "y": 58.23619790957219,
+    "z": 31266.873468763093
+   },
+   "event": 38,
+   "title": "玛丽女王号爆炸",
+   "state": {
+    "serial": 26,
+    "x": -11908.917626061311,
+    "z": 31272.67929019834,
+    "vx": 2.4675459167652254,
+    "vz": 3.8939085003808547,
+    "speed": 8.960955765226412,
+    "bearing": 2.5766524511107503,
+    "heave": -0.09742626246780561,
+    "pitch": -0.00021939321989453966,
+    "roll": 0.0011629155379291557,
+    "adrift": false,
+    "blast": 0,
+    "foregone": 0,
+    "stern": 0,
+    "water": 0,
+    "deadMachinery": true,
+    "sinking": true,
+    "lost": false,
+    "visible": true,
+    "charred": 1,
+    "trim": -0.02263662000425929,
+    "list": -0.024621141346811082,
+    "sink": 0.6471203067004563,
+    "split": 0.026658575884385968,
+    "fracture": 0.345,
+    "gap": 0.27406301235714636,
+    "severity": 1,
+    "cap": 0,
+    "progress": 0.15027903225481784
+   },
+   "weather": {
+    "time": 59169.3172999998,
+    "light": 1,
+    "blueHour": 1,
+    "warm": 0,
+    "period": "午后",
+    "wind": 5.574242013624245,
+    "windSpeed": 3.287246439871245,
+    "flowX": 0.6510320413608799,
+    "flowZ": 0.7590502494047977,
+    "visibility": 14036.438743225015,
+    "cloud": 0.679817806283875,
+    "swell": 0.7907287748645003
+   },
+   "stats": {
+    "calls": 83,
+    "triangles": 517323,
+    "geometries": 148,
+    "onscreen": 53
+   },
+   "level": 2,
+   "ratio": 1,
+   "running": false,
+   "clean": false,
+   "enhanced": false,
+   "speed": 1,
+   "endT": 59169.3172999998
+  }
+ ],
+ "readyMs": 4851,
+ "device": {
+  "gl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "vendor": "Google Inc. (NVIDIA)",
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "devicePixelRatio": 1,
+  "cores": 32,
+  "width": 1920,
+  "height": 1080
+ },
+ "results": [
+  {
+   "width": 1920,
+   "height": 1080,
+   "q": -1,
+   "t": 56882,
+   "speed": 1,
+   "ms": 7600,
+   "name": "opening-auto",
+   "full": {
+    "n": 654,
+    "fps": 86,
+    "p50": 13.8,
+    "p95": 20.8,
+    "max": 83.4,
+    "over50": 1,
+    "over100": 0
+   },
+   "last": {
+    "n": 266,
+    "fps": 88.3,
+    "p50": 13.8,
+    "p95": 20.7,
+    "max": 27.7,
+    "over50": 0,
+    "over100": 0
+   },
+   "drawing": [
+    1920,
+    1080
+   ],
+   "endLevel": 2
+  },
+  {
+   "width": 1920,
+   "height": 1080,
+   "q": 2,
+   "t": 56903,
+   "speed": 1,
+   "ms": 5200,
+   "name": "splash",
+   "full": {
+    "n": 392,
+    "fps": 75.3,
+    "p50": 13.9,
+    "p95": 27.7,
+    "max": 97,
+    "over50": 4,
+    "over100": 0
+   },
+   "last": {
+    "n": 190,
+    "fps": 62.9,
+    "p50": 13.9,
+    "p95": 34.7,
+    "max": 97,
+    "over50": 4,
+    "over100": 0
+   },
+   "drawing": [
+    1920,
+    1080
+   ],
+   "endLevel": 2
+  },
+  {
+   "width": 1920,
+   "height": 1080,
+   "q": 2,
+   "t": 59159,
+   "speed": 1,
+   "ms": 6500,
+   "name": "queen-explosion",
+   "full": {
+    "n": 375,
+    "fps": 57.7,
+    "p50": 13.9,
+    "p95": 34.7,
+    "max": 659.7,
+    "over50": 10,
+    "over100": 1
+   },
+   "last": {
+    "n": 170,
+    "fps": 55.8,
+    "p50": 13.9,
+    "p95": 55.5,
+    "max": 97.2,
+    "over50": 9,
+    "over100": 0
+   },
+   "drawing": [
+    1920,
+    1080
+   ],
+   "endLevel": 2
+  },
+  {
+   "width": 1920,
+   "height": 1080,
+   "q": 2,
+   "t": 80404,
+   "speed": 1,
+   "ms": 5100,
+   "name": "searchlight",
+   "full": {
+    "n": 400,
+    "fps": 78.2,
+    "p50": 13.9,
+    "p95": 20.8,
+    "max": 27.9,
+    "over50": 0,
+    "over100": 0
+   },
+   "last": {
+    "n": 240,
+    "fps": 79.4,
+    "p50": 13.8,
+    "p95": 20.9,
+    "max": 27.9,
+    "over50": 0,
+    "over100": 0
+   },
+   "drawing": [
+    1920,
+    1080
+   ],
+   "endLevel": 2
+  },
+  {
+   "width": 1920,
+   "height": 1080,
+   "q": 2,
+   "t": 66780,
+   "speed": 15,
+   "ms": 4900,
+   "name": "turn",
+   "full": {
+    "n": 246,
+    "fps": 49.8,
+    "p50": 14,
+    "p95": 48.5,
+    "max": 90.2,
+    "over50": 11,
+    "over100": 0
+   },
+   "last": {
+    "n": 117,
+    "fps": 38.2,
+    "p50": 20.9,
+    "p95": 62.7,
+    "max": 90.2,
+    "over50": 11,
+    "over100": 0
+   },
+   "drawing": [
+    1920,
+    1080
+   ],
+   "endLevel": 2
+  },
+  {
+   "width": 1920,
+   "height": 1080,
+   "q": 3,
+   "t": 59159,
+   "speed": 1,
+   "ms": 6000,
+   "name": "ultra-explosion",
+   "full": {
+    "n": 267,
+    "fps": 44.5,
+    "p50": 20.3,
+    "p95": 41.7,
+    "max": 215.3,
+    "over50": 10,
+    "over100": 4
+   },
+   "last": {
+    "n": 161,
+    "fps": 52.9,
+    "p50": 14.1,
+    "p95": 34.6,
+    "max": 48.7,
+    "over50": 0,
+    "over100": 0
+   },
+   "drawing": [
+    2188,
+    1231
+   ],
+   "endLevel": 3
+  },
+  {
+   "width": 2560,
+   "height": 1440,
+   "q": -1,
+   "t": 59159,
+   "speed": 1,
+   "ms": 8400,
+   "name": "2k-auto",
+   "full": {
+    "n": 406,
+    "fps": 48.2,
+    "p50": 20.8,
+    "p95": 34.8,
+    "max": 104.3,
+    "over50": 3,
+    "over100": 1
+   },
+   "last": {
+    "n": 120,
+    "fps": 39.5,
+    "p50": 20.9,
+    "p95": 41.9,
+    "max": 104.3,
+    "over50": 3,
+    "over100": 1
+   },
+   "drawing": [
+    1971,
+    1108
+   ],
+   "endLevel": 2
+  },
+  {
+   "width": 3840,
+   "height": 2160,
+   "q": -1,
+   "t": 59159,
+   "speed": 1,
+   "ms": 11500,
+   "name": "4k-auto",
+   "full": {
+    "n": 320,
+    "fps": 27.8,
+    "p50": 21,
+    "p95": 90.3,
+    "max": 617.9,
+    "over50": 48,
+    "over100": 14
+   },
+   "last": {
+    "n": 132,
+    "fps": 39.7,
+    "p50": 14,
+    "p95": 41.7,
+    "max": 617.9,
+    "over50": 5,
+    "over100": 2
+   },
+   "drawing": [
+    2320,
+    1305
+   ],
+   "endLevel": 0
+  },
+  {
+   "width": 1920,
+   "height": 1080,
+   "q": -1,
+   "t": 59159,
+   "speed": 1,
+   "ms": 10300,
+   "name": "1080-auto",
+   "full": {
+    "n": 958,
+    "fps": 92.9,
+    "p50": 7,
+    "p95": 20.7,
+    "max": 104.1,
+    "over50": 4,
+    "over100": 1
+   },
+   "last": {
+    "n": 302,
+    "fps": 100,
+    "p50": 7,
+    "p95": 14,
+    "max": 21.1,
+    "over50": 0,
+    "over100": 0
+   },
+   "drawing": [
+    1920,
+    1080
+   ],
+   "endLevel": 2
+  }
+ ],
+ "end": "2026-12-30T12:50:40.673Z"
+}

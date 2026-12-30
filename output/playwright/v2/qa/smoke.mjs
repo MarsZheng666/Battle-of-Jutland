@@ -1,0 +1,28 @@
+import {open,save} from './base.mjs'
+const {page:p,browser,failures,messages,env,frame,watch,snap,click,press,drag}=await open()
+try {
+ const start=await snap()
+ console.log(env,start)
+ await watch('opening')
+ const {events,db,views,stats}=await p.evaluate(()=>{const a=jutland;return {events:a.db.chron.map(e=>[e.id,e.time,e.chapter,e.ship,e.shot,e.title]),db:Object.keys(a.db),views:[...document.querySelectorAll('button')].map(b=>[b.id,b.title,b.innerText]),stats:{t:a.director.tour.duration,losses:a.director.losses,sample:Object.keys(a.focus.state)}}})
+ save('inventory',{env,start,events,db,views,stats})
+ console.log(db,views)
+ await drag(985,524,1240,604)
+ await watch('orbit')
+ const orbit=await snap()
+ await click('#recover')
+ const restored=await snap()
+ await click('#play')
+ await p.waitForTimeout(1600)
+ await watch('live')
+ const live=await snap()
+ await click('#play')
+ await click('#subject')
+ await p.waitForTimeout(800)
+ await watch('ship')
+ const detail=await p.locator('#sheet').innerText()
+ const controls=await p.locator('#sheet button').evaluateAll(bs=>bs.map(b=>[b.title,b.innerText,b.dataset.act,b.dataset.key]))
+ console.log(detail.slice(0,1300),controls.slice(0,50))
+ save('smoke',{orbit,restored,live,controls,detail,failures,messages})
+}finally{await browser.close()}
+

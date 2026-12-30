@@ -1,0 +1,386 @@
+{
+  "log": [
+    {
+      "token": "load",
+      "utc": "2026-12-30T12:47:32.289Z",
+      "details": {
+        "url": "http://127.0.0.1:1922/?inspect=1",
+        "view": [
+          1920,
+          1080,
+          1
+        ],
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "sea": true,
+        "mode": "director",
+        "t": 56884.245,
+        "current": "第一轮重炮齐射",
+        "chapter": "向南奔驶",
+        "focus": "lion",
+        "ms": 4399,
+        "version": "159.0.8154.113"
+      }
+    },
+    {
+      "token": "home",
+      "utc": "2026-12-30T12:47:32.557Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "data",
+      "utc": "2026-12-30T12:47:32.587Z",
+      "details": {
+        "count": 253,
+        "source": [
+          "operationM",
+          "version",
+          "ranges",
+          "contacts",
+          "assists",
+          "transfers",
+          "start",
+          "end",
+          "chapters",
+          "chron",
+          "ships",
+          "classes",
+          "units",
+          "damage",
+          "gunfire",
+          "torpedoes",
+          "searchlights",
+          "sources"
+        ],
+        "example": {
+          "id": 28,
+          "time": 56880,
+          "chapter": 4,
+          "ship": "lion",
+          "title": "第一轮重炮齐射",
+          "detail": "吕措夫号和狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。",
+          "refs": [
+            "C",
+            "D",
+            "Q",
+            "G5",
+            "H6"
+          ],
+          "note": "双方不同舰炮在约 15 时 47 至 49 分开火。德弗林格号报告初始射距约 15 千米。",
+          "approx": false,
+          "shot": "salvo"
+        },
+        "details": [
+          "name",
+          "captain",
+          "commission",
+          "completed",
+          "reference",
+          "hits",
+          "build",
+          "id",
+          "cn",
+          "flag",
+          "fleet",
+          "unit",
+          "order",
+          "class",
+          "figures",
+          "later",
+          "serial",
+          "spec",
+          "plan",
+          "formation",
+          "photo",
+          "track",
+          "damage",
+          "loss",
+          "lossAt",
+          "windows",
+          "salvos",
+          "gun",
+          "state",
+          "mounts",
+          "mountByName"
+        ],
+        "photos": 0,
+        "labels": [
+          "canvas",
+          "g",
+          "sim",
+          "coast",
+          "base",
+          "w",
+          "h",
+          "z",
+          "x",
+          "y",
+          "manual",
+          "zoomed",
+          "taps",
+          "typography",
+          "labels",
+          "plotted",
+          "points",
+          "groups",
+          "priority",
+          "probe",
+          "dpr",
+          "ratio",
+          "baseKey"
+        ],
+        "tourMinutes": 68.17019339625283
+      }
+    },
+    {
+      "token": "play1920",
+      "utc": "2026-12-30T12:47:37.678Z",
+      "details": {
+        "start": 56884.48027058824,
+        "end": 56901.32882371891,
+        "frames": 538,
+        "millis": 4802.29999999702,
+        "mean": 112.02965245826664,
+        "p50ms": 8.599999994039536,
+        "p95ms": 11.900000005960464,
+        "maxms": 44.79999999701977,
+        "changes": [
+          [
+            2,
+            1,
+            false,
+            "lion"
+          ]
+        ]
+      }
+    },
+    {
+      "token": "runningpause",
+      "utc": "2026-12-30T12:47:38.219Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56903.60350369928,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "orbit",
+      "utc": "2026-12-30T12:47:39.123Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "pinned": "lion",
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "orbit-zoom",
+      "utc": "2026-12-30T12:47:39.420Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "pinned": "lion",
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "orbit-reset",
+      "utc": "2026-12-30T12:47:39.748Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "enhanced",
+      "utc": "2026-12-30T12:47:40.220Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "layers",
+      "utc": "2026-12-30T12:47:40.681Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": "layers"
+      }
+    },
+    {
+      "token": "layers",
+      "utc": "2026-12-30T12:47:40.690Z",
+      "details": "- region \"控制选单\":\n  - heading \"战术图层 恢复默认\" [level=3]:\n    - text: 战术图层\n    - button \"恢复默认\"\n  - paragraph: 弹道与雷迹按已行进的距离绘制。\n  - checkbox \"炮弹轨迹\" [checked]\n  - text: 炮弹轨迹\n  - checkbox \"鱼雷轨迹\" [checked]\n  - text: 鱼雷轨迹\n  - checkbox \"舰艇名称\" [checked]\n  - text: 舰艇名称\n  - checkbox \"展开远舰名\"\n  - text: 展开远舰名\n  - checkbox \"舰艇国籍\"\n  - text: 舰艇国籍\n  - checkbox \"舰级与编队\"\n  - text: 舰级与编队\n  - checkbox \"历史航迹\" [checked]\n  - text: 历史航迹\n  - checkbox \"当前航向\"\n  - text: 当前航向\n  - checkbox \"当前航速\"\n  - text: 当前航速\n  - checkbox \"射击目标\" [checked]\n  - text: 射击目标\n  - checkbox \"交战距离\" [checked]\n  - text: 交战距离\n  - checkbox \"主炮射程\"\n  - text: 主炮射程\n  - checkbox \"能见度范围\"\n  - text: 能见度范围\n  - checkbox \"风向与风速\" [checked]\n  - text: 风向与风速\n  - checkbox \"经纬网格\" [checked]\n  - text: 经纬网格\n  - checkbox \"指北针与比例尺\" [checked]\n  - text: 指北针与比例尺\n  - checkbox \"战术命令\"\n  - text: 战术命令\n  - checkbox \"关键事件\"\n  - text: 关键事件\n  - checkbox \"布雷与触雷\" [checked]\n  - text: 布雷与触雷\n  - checkbox \"霍恩礁水道\" [checked]\n  - text: 霍恩礁水道\n  - paragraph: 炮弹实线，鱼雷虚线。关闭标线仍保留水花和尾流。"
+    },
+    {
+      "token": "views",
+      "utc": "2026-12-30T12:47:41.296Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": "view"
+      }
+    },
+    {
+      "token": "cameras",
+      "utc": "2026-12-30T12:47:41.306Z",
+      "details": "- region \"控制选单\":\n  - heading \"观察视角 V\" [level=3]\n  - button \"电影导演 自动取景，拖动可环舰观察\" [pressed]\n  - button \"战略全局 北海水域与两军部署\"\n  - button \"战术海图 编队、射线及历史航迹\"\n  - button \"战术俯瞰 俯视三维舰队\"\n  - button \"单舰跟随 绕当前舰艇观察\"\n  - button \"舰桥视角 站在舰桥向外观察\"\n  - button \"海面低机位 贴近水面跟拍\"\n  - button \"自由观察 拖动、滚轮及 WASD\"\n  - button \"指挥官视角 按当时情报限制敌情\""
+    },
+    {
+      "token": "chapters",
+      "utc": "2026-12-30T12:47:41.908Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": "chapters"
+      }
+    },
+    {
+      "token": "chapters",
+      "utc": "2026-12-30T12:47:41.919Z",
+      "details": "- region \"控制选单\":\n  - heading \"战役章节 16 章 · 221 个时点 从序章播放\" [level=3]:\n    - text: 战役章节 16 章 · 221 个时点\n    - button \"从序章播放\"\n  - button \"序章 北海的封锁\"\n  - button \"第一章 驶离锚地\"\n  - button \"第二章 海平线上的商船\"\n  - button \"第三章 战列巡洋舰交锋\"\n  - button \"第四章 向南奔驶\"\n  - button \"第五章 火焰穿过炮塔\"\n  - button \"第六章 南方出现桅影\"\n  - button \"第七章 向北奔驶\"\n  - button \"第八章 六列展开\"\n  - button \"第九章 横在敌人前方\"\n  - button \"第十章 舍尔的两次回转\"\n  - button \"第十一章 掩护撤退\"\n  - button \"第十二章 最后的暮光\"\n  - button \"第十三章 暗夜交错\"\n  - button \"第十四章 穿过霍恩礁\"\n  - button \"终章 留在北海的人\"\n  - text: 5 月 31 日 15:48 GMT\n  - heading \"向南奔驶\" [level=2]\n  - paragraph: 希佩尔沿东侧向南航行。英国战列巡洋舰紧追不舍，一步步驶向德国公海舰队的主力。\n  - button \"15:48 第一轮重炮齐射\":\n    - time: 15:48\n    - text: 第一轮重炮齐射\n  - button \"15:52 跨射\":\n    - time: 15:52\n    - text: 跨射\n  - button \"15:56 追赶中的重炮\":\n    - time: 15:56\n    - text: 追赶中的重炮\n  - button \"16:00 狮号的 Q 炮塔\":\n    - time: 16:00\n    - text: 狮号的 Q 炮塔"
+    },
+    {
+      "token": "subject",
+      "utc": "2026-12-30T12:47:42.872Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "subject",
+      "utc": "2026-12-30T12:47:42.901Z",
+      "details": "- dialog \"英国军旗 狮号\":\n  - document:\n    - heading \"英国军旗 狮号\" [level=2]:\n      - img \"英国军旗\"\n      - text: 狮号\n    - text: HMS Lion / 狮级战列巡洋舰\n    - button \"关闭面板\"\n    - text: 舰型复原\n    - button \"三维\"\n    - button \"侧视\"\n    - button \"俯视\"\n    - button \"标尺\"\n    - text: 拖动旋转 · 滚轮缩放 · 右键平移 · 双击重置 213.4 m\n    - figure \"本舰 · 历史照片 1915 1915 年照片，可见舷侧防雷网杆。照片早于本役。 HMS Lion (Lion-class battlecruiser).jpg Unknown member of the UK armed services(?) · Public domain\":\n      - button \"本舰 · 历史照片\":\n        - img \"本舰 · 历史照片\"\n      - text: 本舰 · 历史照片 1915\n      - paragraph: 1915 年照片，可见舷侧防雷网杆。照片早于本役。\n      - link \"HMS Lion (Lion-class battlecruiser).jpg\":\n        - /url: https://commons.wikimedia.org/wiki/File:HMS_Lion_(Lion-class_battlecruiser).jpg\n      - text: Unknown member of the UK armed services(?) ·\n      - link \"Public domain\":\n        - /url: https://commons.wikimedia.org/wiki/File:HMS_Lion_(Lion-class_battlecruiser).jpg\n    - navigation \"舰艇档案分节\":\n      - button \"战位\"\n      - button \"舰历\"\n      - button \"舰型\"\n      - button \"火控\"\n      - button \"战斗\"\n      - button \"出处\"\n    - time: 5 月 31 日 15:48 GMT\n    - text: 正在交战 103° 真航向 23.7 节 56°56.1′ N 05°36.6′ E 位置 · 推演\n    - term: 交战目标\n    - definition:\n      - button \"德国军旗 吕措夫号\":\n        - img \"德国军旗\"\n        - text: 吕措夫号\n    - term: 相对方位\n    - definition: 左50° 14.26 km\n    - term: 飞来炮弹\n    - definition:\n      - button \"德国军旗 吕措夫号\":\n        - img \"德国军旗\"\n        - text: 吕措夫号\n    - term: 本舰在空炮弹\n    - definition: 3 发\n    - text: 依当前演示的射线与弹道推算。\n    - button \"跟随此舰\"\n    - button \"海图定位\"\n    - heading \"战斗序列\" [level=3]\n    - term: 所属\n    - definition: 英国皇家海军\n    - term: 编队\n    - definition: 战列巡洋舰队旗舰 · 指挥舰\n    - term: 编队指挥\n    - definition:\n      - button \"贝蒂\"\n      - text: David Beatty\n    - term: 舰长\n    - definition: Alfred Ernle Montacute Chatfield\n    - term: 服役\n    - definition: 1912 年\n    - heading \"建造与动力 据舰表\" [level=3]\n    - term: 承造厂\n    - definition: 德文波特皇家船厂 Devonport DY\n    - term: 下水\n    - definition: 1910-08-06\n    - term: 主机\n    - definition: 蒸汽轮机\n    - term: 表列功率\n    - definition: 70,000 轴马力\n    - text: 功率沿用分类表口径，单舰实载和试航数据可有差别。\n    - link \"建造资料\":\n      - /url: https://naval-history.net/WW1NavyBritishShips-Dittmar3WarshipsA.htm\n    - heading \"技术诸元 舰级代表值\" [level=3]\n    - term: 全长 / 宽 / 吃水\n    - definition: 213.4 / 27 / 9.9 m\n    - term: 排水量\n    - definition: 约 26,690 公吨\n    - term: 最高航速\n    - definition: 27.5 节\n    - term: 主炮\n    - definition: 8 × 343 mm\n    - term: 其他武备\n    - definition: 16 × 102 mm · 2 × 533 mm 鱼雷管\n    - term: 主装甲带\n    - definition: 最厚约 229 mm\n    - term: 烟囱\n    - definition: 3 座\n    - term: 推进轴\n    - definition: 4 轴\n    - term: 甲板鱼雷管\n    - definition: 未列或水下式\n    - group: 同级参战舰 1 艘\n    - text: 尺度按舰级归纳，设计、常备与实载状态存在差异。原图不足的细部为艺术性复原。\n    - heading \"舰型辨识 1916 年 · 据图推演\" [level=3]\n    - paragraph: 据 NPB5846、5847 定位主炮弹药筒。第三座为 Q 炮塔，在第二、第三烟囱之间。参照格林尼治馆藏 116756、116801，舷侧保留收起的防雷网和斜撑。本模型按B、X 塔配备基线约 2.74 米的测距仪复原。未把战后照片中的大型测距仪套用到本役。\n    - text: 标尺在侧视和俯视图上显示主炮位置。数字按模型顺序标示，字母沿用英舰炮位名。馆藏照片可能摄于其他年份。\n    - heading \"主炮火控 15:48:04 GMT · 推演\" [level=3]\n    - term: 演示初速\n    - definition: 777 m/s\n    - term: 仰角上限\n    - definition: 20°\n    - term: 演示射程\n    - definition: 21.78 km\n    - link \"射表参考 · NBR34\":\n      - /url: https://www.navweaps.com/Weapons/WNBR_135-45_mk5.php\n    - text: 实际射程还受炮架、弹种及火控条件约束。\n    - table:\n      - rowgroup:\n        - row \"炮位 相对方向 仰角 真方位 状态\":\n          - columnheader \"炮位\"\n          - columnheader \"相对方向\"\n          - columnheader \"仰角\"\n          - columnheader \"真方位\"\n          - columnheader \"状态\"\n      - rowgroup:\n        - row \"A×2 左49° 9.8° 054° 刚开火\":\n          - rowheader \"A×2\"\n          - cell \"左49°\"\n          - cell \"9.8°\"\n          - cell \"054°\"\n          - cell \"刚开火\"\n        - row \"B×2 左49° 10.0° 055° 刚开火\":\n          - rowheader \"B×2\"\n          - cell \"左49°\"\n          - cell \"10.0°\"\n          - cell \"055°\"\n          - cell \"刚开火\"\n        - row \"Q×2 左48° 9.9° 055° 刚开火\":\n          - rowheader \"Q×2\"\n          - cell \"左48°\"\n          - cell \"9.9°\"\n          - cell \"055°\"\n          - cell \"刚开火\"\n        - row \"X×2 左48° 10.0° 056° —\":\n          - rowheader \"X×2\"\n          - cell \"左48°\"\n          - cell \"10.0°\"\n          - cell \"056°\"\n          - cell \"—\"\n    - text: 左右以舰艏为准，不计波浪引起的瞬时倾斜。字母与标尺图对应。横线表示当前没有显示故障或射击提示。\n    - heading \"用弹对照 5 月 31 日 15:48:04 GMT\" [level=4]\n    - table \"逐舰用弹与本展对照\":\n      - rowgroup:\n        - row \"武备 藤本表 演示 已发\":\n          - columnheader \"武备\"\n          - columnheader \"藤本表\"\n          - columnheader \"演示\"\n          - columnheader \"已发\"\n      - rowgroup:\n        - row \"主炮 326 365 3\":\n          - rowheader \"主炮\"\n          - cell \"326\"\n          - cell \"365\"\n          - cell \"3\"\n        - row \"副炮 — 0 0\":\n          - rowheader \"副炮\"\n          - cell \"—\"\n          - cell \"0\"\n          - cell \"0\"\n    - text: 炮弹按发、鱼雷按枚。藤本表为战后汇编。横线表示未列数值。演示列为全程复原数，已发列统计至当前时刻。演示中的 0 只表示未编排此项。\n    - link \"藤本原表\":\n      - /url: https://navgunschl2.sakura.ne.jp/tenji/fujimoto/Fujimoto_Jutland_No1_BW.pdf#page=57\n    - link \"对照表 CSV\":\n      - /url: ./data/ammunition.csv\n    - heading \"最近的射击演示\" [level=4]\n    - button \"5 月 31 日 15:48:04 吕措夫号 · 343 mm\"\n    - button \"5 月 31 日 15:48:40 吕措夫号 · 343 mm\"\n    - heading \"日德兰战历\" [level=3]\n    - paragraph: 贝蒂的旗舰率高速前卫追赶希佩尔，随后调头把德国舰队引向杰利科。中部 Q 炮塔遭重创，火势威胁弹药库，舰上采取了隔离与灌水措施。\n    - button \"19:00 截获的出击信号\":\n      - time: 19:00\n      - text: 截获的出击信号\n    - button \"14:00 两处会合点\":\n      - time: 14:00\n      - text: 两处会合点\n    - button \"14:32 转向信号拉开队形\":\n      - time: 14:32\n      - text: 转向信号拉开队形\n    - button \"15:30 一个没能转达的转向\":\n      - time: 15:30\n      - text: 一个没能转达的转向\n    - button \"15:34 六艘对五艘\":\n      - time: 15:34\n      - text: 六艘对五艘\n    - button \"15:48 第一轮重炮齐射\":\n      - time: 15:48\n      - text: 第一轮重炮齐射\n    - button \"16:00 狮号的 Q 炮塔\":\n      - time: 16:00\n      - text: 狮号的 Q 炮塔\n    - button \"16:40 贝蒂下令掉头\":\n      - time: 16:40\n      - text: 贝蒂下令掉头\n    - button \"18:14 迟来的方位\":\n      - time: 18:14\n      - text: 迟来的方位\n    - button \"18:40 烟雾吞没了敌人\":\n      - time: 18:40\n      - text: 烟雾吞没了敌人\n    - button \"19:55 向西寻找舍尔\":\n      - time: 19:55\n      - text: 向西寻找舍尔\n    - button \"20:19 最后的重炮对射\":\n      - time: 20:19\n      - text: 最后的重炮对射\n    - button \"21:27 让驱逐舰殿后\":\n      - time: 21:27\n      - text: 让驱逐舰殿后\n    - button \"04:20 失去接触\":\n      - time: 04:20\n      - text: 失去接触\n    - button \"04:40 寻找吕措夫号\":\n      - time: 04:40\n      - text: 寻找吕措夫号\n    - button \"05:40 两支舰队重新靠近\":\n      - time: 05:40\n      - text: 两支舰队重新靠近\n    - heading \"本舰战损与结局\" [level=3]\n    - paragraph: 战史附表所列中弹 大口径 12 发\n    - button \"16:00 Q 炮塔中弹，炮塔停用 C · D · G5\":\n      - time: 16:00\n      - text: Q 炮塔中弹，炮塔停用 C · D · G5\n    - button \"16:28 中部炮位药包燃烧，弹药库隔离 C · D\":\n      - time: 16:28\n      - text: 中部炮位药包燃烧，弹药库隔离 C · D\n    - paragraph: 本役幸存。部分损伤未留下可据以定位的记录。\n    - heading \"此后舰历\" [level=4]\n    - paragraph: 1924 年 1 月售予贾罗的 Hughes Bolckow 拆船厂。\n    - link \"舰历依据 · YD\":\n      - /url: https://naval-history.net/WW1NavyBritishShips-Dittmar3WarshipsA.htm\n    - heading \"交火时段选录\" [level=3]\n    - text: 点选时间回到战场。交火对象以目击报告和相对位置推定。场景内的射次和逐发命中归属均为推演。\n    - button \"15:48 至 16:13 吕措夫号 狮号中部受创后仍作战 C · D · G5\":\n      - time: 15:48\n      - text: 至 16:13 吕措夫号 狮号中部受创后仍作战 C · D · G5\n    - button \"16:29 至 16:40 吕措夫号 记录约 12 km，复原初距 13.3 km。约数，舍尔记 16 时 20 分两军战巡约 12 千米 C · S · G7\":\n      - time: 16:29\n      - text: 至 16:40 吕措夫号 记录约 12 km，复原初距 13.3 km。约数，舍尔记 16 时 20 分两军战巡约 12 千米 C · S · G7\n    - button \"17:35 至 17:55 吕措夫号 再度接触 C · G10\":\n      - time: 17:35\n      - text: 至 17:55 吕措夫号 再度接触 C · G10\n    - button \"20:19 至 20:32 德弗林格号 最后的暮光交战 C · G30 · H14\":\n      - time: 20:19\n      - text: 至 20:32 德弗林格号 最后的暮光交战 C · G30 · H14\n    - heading \"资料出处\" [level=3]\n    - link \"单舰索引 · HMS Lion\":\n      - /url: https://en.wikipedia.org/wiki/HMS_Lion_(1910)\n    - link \"C 《海军作战史》第三卷 · 英国官方战史 朱利安·科贝特 交战经过及图 17–45。附录 A–D 为编制，附录 E 后列损失、伤亡与中弹表。修订版及转录中的排印、定位错误需另校。\":\n      - /url: https://www.naval-history.net/WW1Book-RN3b.htm\n      - text: C 《海军作战史》第三卷 · 英国官方战史\n      - emphasis: 朱利安·科贝特\n      - paragraph: 交战经过及图 17–45。附录 A–D 为编制，附录 E 后列损失、伤亡与中弹表。修订版及转录中的排印、定位错误需另校。\n    - link \"D 日德兰海战官方报告与附录 英国海军部 · 1920 舰队及分队长战报、信号和航迹。各舰报时未必一致，部分命中为自报。\":\n      - /url: https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf\n      - text: D 日德兰海战官方报告与附录\n      - emphasis: 英国海军部 · 1920\n      - paragraph: 舰队及分队长战报、信号和航迹。各舰报时未必一致，部分命中为自报。\n    - link \"B 舰艇名录和各舰资料卡 日德兰海战百年纪念项目 检索舰名、舰级和参数。若干年份、甲板装甲数值与同级条目矛盾，不能据此单独定论。\":\n      - /url: https://www.jutland1916.com/ships-table/\n      - text: B 舰艇名录和各舰资料卡\n      - emphasis: 日德兰海战百年纪念项目\n      - paragraph: 检索舰名、舰级和参数。若干年份、甲板装甲数值与同级条目矛盾，不能据此单独定论。\n    - link \"O 日德兰海战战斗序列 GWPDA 海军史档案 以 V. E. Tarrant 等资料汇编的英文战斗序列。备用索引，编制以官方附录为主。\":\n      - /url: https://www.gwpda.org/naval/jutob.htm\n      - text: O 日德兰海战战斗序列\n      - emphasis: GWPDA 海军史档案\n      - paragraph: 以 V. E. Tarrant 等资料汇编的英文战斗序列。备用索引，编制以官方附录为主。\n    - link \"T 战列舰与战列巡洋舰技术索引 Navypedia · 英国 舰体尺度与武备配置参照，需区分设计、完工及改装状态。\":\n      - /url: https://www.navypedia.org/ships/uk/uk_battleships.htm\n      - text: T 战列舰与战列巡洋舰技术索引\n      - emphasis: Navypedia · 英国\n      - paragraph: 舰体尺度与武备配置参照，需区分设计、完工及改装状态。\n    - link \"FGB 英国皇家海军白船旗 Wikimedia Commons 公有领域图形。网页与导出模型按旗面实际比例贴图。\":\n      - /url: https://commons.wikimedia.org/wiki/File%3ANaval_ensign_of_the_United_Kingdom.svg\n      - text: FGB 英国皇家海军白船旗\n      - emphasis: Wikimedia Commons\n      - paragraph: 公有领域图形。网页与导出模型按旗面实际比例贴图。\n    - link \"HA11 HMS Hampshire · § 11.3.5 Anchors University of Dundee · archaeological survey 沉舰调查，两舷主锚和右舷备用锚。其余英舰结合舰艏照片、图纸类推，不能据此断定所有舰的锚位。\":\n      - /url: https://discovery.dundee.ac.uk/ws/portalfiles/portal/41490021/HMS_Hampshire_report.pdf#page=80\n      - text: HA11 HMS Hampshire · § 11.3.5 Anchors\n      - emphasis: University of Dundee · archaeological survey\n      - paragraph: 沉舰调查，两舷主锚和右舷备用锚。其余英舰结合舰艏照片、图纸类推，不能据此断定所有舰的锚位。\n    - link \"RF9 Progress in Gunnery · p. 63 King’s College London · study 战争前期的配置。无畏号至猎户座级各有一座带 9 英尺测距仪的炮塔，狮号和皇家公主号各有两座。\":\n      - /url: https://kclpure.kcl.ac.uk/ws/portalfiles/portal/2931913/274933.pdf#page=64\n      - text: RF9 Progress in Gunnery · p. 63\n      - emphasis: King’s College London · study\n      - paragraph: 战争前期的配置。无畏号至猎户座级各有一座带 9 英尺测距仪的炮塔，狮号和皇家公主号各有两座。\n    - link \"RFL HMS Lion · study of ‘B’ turret Royal Museums Greenwich 侧面写生，英舰 B 炮塔的正面倾斜与侧梯。炮塔高度和顶部细节仍属推演。\":\n      - /url: https://www.rmg.co.uk/collections/objects/rmgc-object-116840\n      - text: RFL HMS Lion · study of ‘B’ turret\n      - emphasis: Royal Museums Greenwich\n      - paragraph: 侧面写生，英舰 B 炮塔的正面倾斜与侧梯。炮塔高度和顶部细节仍属推演。\n    - link \"LY 狮级战列巡洋舰 · 建造与火控 The Dreadnought Project 涉及同级及近似舰型炮塔测距仪配置差异。\":\n      - /url: https://dreadnoughtproject.org/tfs/index.php/Lion_Class_Battlecruiser_%281910%29\n      - text: LY 狮级战列巡洋舰 · 建造与火控\n      - emphasis: The Dreadnought Project\n      - paragraph: 涉及同级及近似舰型炮塔测距仪配置差异。\n    - link \"FRV 皇家海军中将指挥旗 皇家格林尼治博物馆 白底红十字，靠旗杆一边的上角有一个红圆点。\":\n      - /url: https://www.rmg.co.uk/collections/objects/rmgc-object-792\n      - text: FRV 皇家海军中将指挥旗\n      - emphasis: 皇家格林尼治博物馆\n      - paragraph: 白底红十字，靠旗杆一边的上角有一个红圆点。\n    - link \"J 《大舰队 1914–1916》第十二章 约翰·杰利科 航行命令、会合计划、战列舰队视野及指挥判断。战后回忆录有辩护色彩。\":\n      - /url: https://www.wtj.com/archives/jellicoe/jellicoe12b.htm\n      - text: J 《大舰队 1914–1916》第十二章\n      - emphasis: 约翰·杰利科\n      - paragraph: 航行命令、会合计划、战列舰队视野及指挥判断。战后回忆录有辩护色彩。\n    - link \"Q 南奔的战列巡洋舰 · 馆藏 125049 格林尼治皇家博物馆 RMG W. L. Wyllie 描绘的 15 时 50 分附近战列巡洋舰队。构图与辨识层次参考。\":\n      - /url: https://www.rmg.co.uk/collections/objects/rmgc-object-125049\n      - text: Q 南奔的战列巡洋舰 · 馆藏 125049\n      - emphasis: 格林尼治皇家博物馆 RMG\n      - paragraph: W. L. Wyllie 描绘的 15 时 50 分附近战列巡洋舰队。构图与辨识层次参考。\n    - link \"YD British Warships 1914–1919 · Warships A M. Dittmar、J. Colledge · Naval-History.net 整编 逐舰查询承造厂、下水、动力及舰历。用战前下水、军舰类型和同名舰序号交叉识别。shp 是轴马力，ihp 是指示马力。\":\n      - /url: https://naval-history.net/WW1NavyBritishShips-Dittmar3WarshipsA.htm\n      - text: YD British Warships 1914–1919 · Warships A\n      - emphasis: M. Dittmar、J. Colledge · Naval-History.net 整编\n      - paragraph: 逐舰查询承造厂、下水、动力及舰历。用战前下水、军舰类型和同名舰序号交叉识别。shp 是轴马力，ihp 是指示马力。\n    - link \"FJ0 日德兰海战的舰船工程研究 · 出处与图版说明 海军造船大佐藤本喜久雄 · 海軍砲術学校 资料展示 日本海军造船军官战后整理，包含主力舰、巡洋舰与驱逐舰两卷。不能当作随舰日志。\":\n      - /url: https://navgunschl2.sakura.ne.jp/tenji/20-fujimoto_jutland.html\n      - text: FJ0 日德兰海战的舰船工程研究 · 出处与图版说明\n      - emphasis: 海军造船大佐藤本喜久雄 · 海軍砲術学校 资料展示\n      - paragraph: 日本海军造船军官战后整理，包含主力舰、巡洋舰与驱逐舰两卷。不能当作随舰日志。\n    - link \"FJ51 英国各主力舰发射弹数 藤本喜久雄 · 主力舰篇 · 第 51 页 校勘参照。部分数字与英方单舰报告有差别。报告未存的损失舰数字尤须审慎。未计入其他弹种，空栏不代表零。\":\n      - /url: https://navgunschl2.sakura.ne.jp/tenji/fujimoto/Fujimoto_Jutland_No1_BW.pdf#page=57\n      - text: FJ51 英国各主力舰发射弹数\n      - emphasis: 藤本喜久雄 · 主力舰篇 · 第 51 页\n      - paragraph: 校勘参照。部分数字与英方单舰报告有差别。报告未存的损失舰数字尤须审慎。未计入其他弹种，空栏不代表零。\n    - link \"NBR34 英国 13.5 英寸 Mk V 托尼·迪朱利安 · NavWeaps 轻、重弹的飞行时间、仰角和炮座速率。采用当时 4crh 弹的射表节点，远距离能否瞄准还受棱镜安装情况限制。\":\n      - /url: https://www.navweaps.com/Weapons/WNBR_135-45_mk5.php\n      - text: NBR34 英国 13.5 英寸 Mk V\n      - emphasis: 托尼·迪朱利安 · NavWeaps\n      - paragraph: 轻、重弹的飞行时间、仰角和炮座速率。采用当时 4crh 弹的射表节点，远距离能否瞄准还受棱镜安装情况限制。\n    - link \"PRC 皇家公主号装甲指挥塔画稿 皇家格林尼治博物馆 指挥塔观察窗、前突露天平台与舰桥撑杆的关系。画作不能确定实际尺寸。\":\n      - /url: https://www.rmg.co.uk/collections/objects/rmgc-object-116839\n      - text: PRC 皇家公主号装甲指挥塔画稿\n      - emphasis: 皇家格林尼治博物馆\n      - paragraph: 指挥塔观察窗、前突露天平台与舰桥撑杆的关系。画作不能确定实际尺寸。\n    - link \"PRA 锚地内的狮号与长公主号 皇家格林尼治博物馆 馆藏题名推定 1916 年初。用于上层建筑轮廓对照。\":\n      - /url: https://www.rmg.co.uk/collections/objects/rmgc-object-126258\n      - text: PRA 锚地内的狮号与长公主号\n      - emphasis: 皇家格林尼治博物馆\n      - paragraph: 馆藏题名推定 1916 年初。用于上层建筑轮廓对照。\n    - link \"NPB5846 狮号下甲板图 英国皇家格林尼治博物馆 对照弹药通道、炮座和锅炉舱间距，甲板平面与船体总长之间存在换算误差。\":\n      - /url: https://www.rmg.co.uk/collections/objects/rmgc-object-59803\n      - text: NPB5846 狮号下甲板图\n      - emphasis: 英国皇家格林尼治博物馆\n      - paragraph: 对照弹药通道、炮座和锅炉舱间距，甲板平面与船体总长之间存在换算误差。\n    - link \"NPB5847 狮号舱底布置图 英国皇家格林尼治博物馆 配合 NPB5846 推算弹药舱中心纵距。不能从这张下层图确定上层建筑细节。\":\n      - /url: https://www.rmg.co.uk/collections/objects/rmgc-object-59804\n      - text: NPB5847 狮号舱底布置图\n      - emphasis: 英国皇家格林尼治博物馆\n      - paragraph: 配合 NPB5846 推算弹药舱中心纵距。不能从这张下层图确定上层建筑细节。\n    - link \"LNET 狮号 · 日德兰海战习作 英国皇家格林尼治博物馆 馆方依据舷侧防雷网在战后修理时拆除、桅楼尚未扩大判断该画的时期。本役保留网架。\":\n      - /url: https://www.rmg.co.uk/collections/objects/rmgc-object-116756\n      - text: LNET 狮号 · 日德兰海战习作\n      - emphasis: 英国皇家格林尼治博物馆\n      - paragraph: 馆方依据舷侧防雷网在战后修理时拆除、桅楼尚未扩大判断该画的时期。本役保留网架。\n    - link \"PNET 日德兰海战后的长公主号 英国皇家格林尼治博物馆 防雷网在六月至七月修理时拆除。与狮号资料及战前照片相互印证。\":\n      - /url: https://www.rmg.co.uk/collections/objects/rmgc-object-116801\n      - text: PNET 日德兰海战后的长公主号\n      - emphasis: 英国皇家格林尼治博物馆\n      - paragraph: 防雷网在六月至七月修理时拆除。与狮号资料及战前照片相互印证。\n    - link \"LUS 英舰前部炮廓及舰桥改造 美国海军学会 · 1912 年 6 月 当年的专业简报记述狮级将 4 英寸副炮置于有掩护的炮廓，由此改变舰桥与司令塔布置。\":\n      - /url: https://www.usni.org/magazines/proceedings/1912/june/professional-notes\n      - text: LUS 英舰前部炮廓及舰桥改造\n      - emphasis: 美国海军学会 · 1912 年 6 月\n      - paragraph: 当年的专业简报记述狮级将 4 英寸副炮置于有掩护的炮廓，由此改变舰桥与司令塔布置。\n    - link \"LAS 狮号 1916 年轮廓推演 Alexpl · 现代绘制 用于比较前后炮廓形状、吊杆与舷侧网具。按舱底图修正炮位。并非原始建造图。\":\n      - /url: https://commons.wikimedia.org/wiki/File:Lion1916.png\n      - text: LAS 狮号 1916 年轮廓推演\n      - emphasis: Alexpl · 现代绘制\n      - paragraph: 用于比较前后炮廓形状、吊杆与舷侧网具。按舱底图修正炮位。并非原始建造图。\n    - link \"G5 格罗斯 · 航迹图 5 奥托·格罗斯 · 德方官方战史 德方侦察群、战斗转向及鱼雷艇队位置。图面用德方舰时，换算至 GMT 减一小时。以图面为准。\":\n      - /url: https://www.jutland1916.com/wp-content/uploads/05.jpg\n      - text: G5 格罗斯 · 航迹图 5\n      - emphasis: 奥托·格罗斯 · 德方官方战史\n      - paragraph: 德方侦察群、战斗转向及鱼雷艇队位置。图面用德方舰时，换算至 GMT 减一小时。以图面为准。\n    - link \"S 《世界大战中的德国公海舰队》 赖因哈德·舍尔 该英译本首遇脚注用德国夏令时，示例 16 时 28 分即 GMT 14 时 28 分。德方转向与夜航意图参照作者自述，结合战图校勘。\":\n      - /url: https://www.naval-history.net/WW1Book-Adm_Scheer-Germanys_High_Sea_Fleet.htm\n      - text: S 《世界大战中的德国公海舰队》\n      - emphasis: 赖因哈德·舍尔\n      - paragraph: 该英译本首遇脚注用德国夏令时，示例 16 时 28 分即 GMT 14 时 28 分。德方转向与夜航意图参照作者自述，结合战图校勘。\n    - link \"G7 格罗斯 · 航迹图 7 奥托·格罗斯 · 德方官方战史 德方侦察群、战斗转向及鱼雷艇队位置。图面用德方舰时，换算至 GMT 减一小时。以图面为准。\":\n      - /url: https://www.jutland1916.com/wp-content/uploads/07.jpg\n      - text: G7 格罗斯 · 航迹图 7\n      - emphasis: 奥托·格罗斯 · 德方官方战史\n      - paragraph: 德方侦察群、战斗转向及鱼雷艇队位置。图面用德方舰时，换算至 GMT 减一小时。以图面为准。\n    - link \"G10 格罗斯 · 航迹图 10 奥托·格罗斯 · 德方官方战史 德方侦察群、战斗转向及鱼雷艇队位置。图面用德方舰时，换算至 GMT 减一小时。以图面为准。\":\n      - /url: https://www.jutland1916.com/wp-content/uploads/10.jpg\n      - text: G10 格罗斯 · 航迹图 10\n      - emphasis: 奥托·格罗斯 · 德方官方战史\n      - paragraph: 德方侦察群、战斗转向及鱼雷艇队位置。图面用德方舰时，换算至 GMT 减一小时。以图面为准。\n    - link \"G30 格罗斯 · 航迹图 30 奥托·格罗斯 · 德方官方战史 德方侦察群、战斗转向及鱼雷艇队位置。图面用德方舰时，换算至 GMT 减一小时。以图面为准。\":\n      - /url: https://www.jutland1916.com/wp-content/uploads/30.jpg\n      - text: G30 格罗斯 · 航迹图 30\n      - emphasis: 奥托·格罗斯 · 德方官方战史\n      - paragraph: 德方侦察群、战斗转向及鱼雷艇队位置。图面用德方舰时，换算至 GMT 减一小时。以图面为准。\n    - link \"H14 哈珀 · 航迹图 14 J. E. T. 哈珀 · 英国海军部 图 I 从英国舰时正午起，V 为南奔，VIII 会师，X 主力交锋，XV 是夜间航迹，XVIII 至次日正午。读原图的英国舰时。\":\n      - /url: https://www.jutland1916.com/wp-content/uploads/141.jpg\n      - text: H14 哈珀 · 航迹图 14\n      - emphasis: J. E. T. 哈珀 · 英国海军部\n      - paragraph: 图 I 从英国舰时正午起，V 为南奔，VIII 会师，X 主力交锋，XV 是夜间航迹，XVIII 至次日正午。读原图的英国舰时。"
+    }
+  ],
+  "errors": []
+}

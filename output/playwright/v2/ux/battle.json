@@ -1,0 +1,2998 @@
+{
+  "log": [
+    {
+      "token": "load",
+      "utc": "2026-12-30T12:49:23.724Z",
+      "details": {
+        "url": "http://127.0.0.1:1922/?inspect=1",
+        "view": [
+          1600,
+          900,
+          1
+        ],
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "sea": true,
+        "mode": "director",
+        "t": 56884.245,
+        "current": "第一轮重炮齐射",
+        "chapter": "向南奔驶",
+        "focus": "lion",
+        "ms": 5863,
+        "version": "159.0.8154.113"
+      }
+    },
+    {
+      "token": "start",
+      "utc": "2026-12-30T12:49:23.732Z",
+      "details": {
+        "t": 56884.245,
+        "stamp": "1916.05.31 15:48:04",
+        "chapter": "向南奔驶",
+        "range": "15:48 — 16:02",
+        "id": 28,
+        "title": "第一轮重炮齐射",
+        "focus": "lion",
+        "sim": {
+          "speed": 23.735037387029447,
+          "bearing": 1.803220259564272,
+          "x": -23588.61299365625,
+          "z": 7144.689150555157,
+          "roll": 0.00007593881647292839,
+          "pitch": 0.002066171492053671,
+          "heave": -0.24822089869858927,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": "lutzow",
+          "head": 54.672200546642785,
+          "targetBearing": 53.844456789547806,
+          "error": 0.827743757094936
+        },
+        "map": false,
+        "labels": 0,
+        "paths": {
+          "fish": 0,
+          "shell": 0
+        },
+        "note": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+      }
+    },
+    {
+      "token": "chapter-structure",
+      "utc": "2026-12-30T12:49:23.743Z",
+      "details": {
+        "chapters": [
+          {
+            "id": 0,
+            "title": "北海的封锁",
+            "time": -22800
+          },
+          {
+            "id": 1,
+            "title": "驶离锚地",
+            "time": -18000
+          },
+          {
+            "id": 2,
+            "title": "海平线上的商船",
+            "time": 51600
+          },
+          {
+            "id": 3,
+            "title": "战列巡洋舰交锋",
+            "time": 54600
+          },
+          {
+            "id": 4,
+            "title": "向南奔驶",
+            "time": 56880
+          },
+          {
+            "id": 5,
+            "title": "火焰穿过炮塔",
+            "time": 57720
+          },
+          {
+            "id": 6,
+            "title": "南方出现桅影",
+            "time": 59580
+          },
+          {
+            "id": 7,
+            "title": "向北奔驶",
+            "time": 60900
+          },
+          {
+            "id": 8,
+            "title": "六列展开",
+            "time": 64800
+          },
+          {
+            "id": 9,
+            "title": "横在敌人前方",
+            "time": 66240
+          },
+          {
+            "id": 10,
+            "title": "舍尔的两次回转",
+            "time": 66780
+          },
+          {
+            "id": 11,
+            "title": "掩护撤退",
+            "time": 69180
+          },
+          {
+            "id": 12,
+            "title": "最后的暮光",
+            "time": 71700
+          },
+          {
+            "id": 13,
+            "title": "暗夜交错",
+            "time": 79080
+          },
+          {
+            "id": 14,
+            "title": "穿过霍恩礁",
+            "time": 95940
+          },
+          {
+            "id": 15,
+            "title": "留在北海的人",
+            "time": 129600
+          }
+        ],
+        "backtracking": [
+          {
+            "id": 21,
+            "time": 55200,
+            "chapter": 2,
+            "ship": "engadine",
+            "title": "云隙中的三艘巡洋舰",
+            "detail": "雾中出现了短暂的缺口。观察员特鲁因看见三艘巡洋舰和五艘驱逐舰。飞行员继续靠近，这才能看清舰型和队形。",
+            "refs": [
+              "D265",
+              "D266",
+              "RNAS",
+              "S18W",
+              "G4"
+            ],
+            "note": "拉特兰记起飞约十分钟后目击，特鲁因记约 15 时 20 分。低云下视界从几乎看不见到约四英里不等，短时可达七至十英里。",
+            "approx": true,
+            "shot": "scout"
+          }
+        ],
+        "outOfOrder": [
+          {
+            "id": 21,
+            "time": 55200,
+            "chapter": 2,
+            "ship": "engadine",
+            "title": "云隙中的三艘巡洋舰",
+            "detail": "雾中出现了短暂的缺口。观察员特鲁因看见三艘巡洋舰和五艘驱逐舰。飞行员继续靠近，这才能看清舰型和队形。",
+            "refs": [
+              "D265",
+              "D266",
+              "RNAS",
+              "S18W",
+              "G4"
+            ],
+            "note": "拉特兰记起飞约十分钟后目击，特鲁因记约 15 时 20 分。低云下视界从几乎看不见到约四英里不等，短时可达七至十英里。",
+            "approx": true,
+            "shot": "scout"
+          }
+        ],
+        "damages": [
+          {
+            "ship": "lion",
+            "time": 57600,
+            "kind": "turret",
+            "desc": "Q 炮塔中弹，炮塔停用",
+            "refs": [
+              "C",
+              "D",
+              "G5"
+            ],
+            "at": -0.09,
+            "power": 0.77,
+            "style": "flash",
+            "duration": 360,
+            "disabled": [
+              "Q"
+            ]
+          },
+          {
+            "ship": "indefatigable",
+            "time": 57720,
+            "kind": "lost",
+            "desc": "舰艉爆炸，继而舰艏爆炸沉没",
+            "refs": [
+              "A",
+              "N",
+              "C",
+              "H5"
+            ],
+            "at": -0.65,
+            "power": 1,
+            "style": "double",
+            "duration": 156,
+            "disabled": []
+          },
+          {
+            "ship": "indefatigable",
+            "time": 57736,
+            "kind": "hit",
+            "desc": "前甲板和前炮塔再遭打击，秒数推演",
+            "refs": [
+              "A",
+              "N"
+            ],
+            "at": 0.68,
+            "power": 0.19,
+            "style": "forehit",
+            "duration": 12,
+            "disabled": [
+              "A"
+            ]
+          },
+          {
+            "ship": "queenmary",
+            "time": 58800,
+            "kind": "hit",
+            "desc": "Q 炮塔右炮受损，左炮继续发射",
+            "refs": [
+              "D150",
+              "C",
+              "G6"
+            ],
+            "at": -0.088,
+            "power": 0.39,
+            "style": "minor",
+            "duration": 92,
+            "disabled": [
+              "Q右炮"
+            ]
+          },
+          {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          {
+            "ship": "lion",
+            "time": 59280,
+            "kind": "fire",
+            "desc": "中部炮位药包燃烧，弹药库隔离",
+            "refs": [
+              "C",
+              "D"
+            ],
+            "at": -0.09,
+            "power": 0.68,
+            "style": "flash",
+            "duration": 215,
+            "disabled": [
+              "Q"
+            ]
+          },
+          {
+            "ship": "invincible",
+            "time": 66600,
+            "kind": "lost",
+            "desc": "中部爆炸断裂，两端在浅水中露出",
+            "refs": [
+              "C",
+              "V",
+              "W",
+              "GB"
+            ],
+            "at": 0.01,
+            "power": 1,
+            "style": "split",
+            "duration": 84,
+            "disabled": []
+          }
+        ],
+        "refs": 0,
+        "torpedoes": [
+          [
+            59150,
+            59806.88538020407,
+            "nestor",
+            "lutzow",
+            "miss"
+          ],
+          [
+            59163,
+            59819.88538020407,
+            "nestor",
+            "lutzow",
+            "miss"
+          ]
+        ]
+      }
+    },
+    {
+      "token": "prologue",
+      "utc": "2026-12-30T12:49:24.708Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": -22674.608576755123,
+        "id": 0,
+        "mode": "director",
+        "current": "封锁线两端",
+        "subject": "ironduke",
+        "map": true,
+        "play": true,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "chapter2",
+      "utc": "2026-12-30T12:49:25.641Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 51600,
+        "id": 13,
+        "mode": "director",
+        "current": "一艘丹麦商船",
+        "subject": "fjord",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": "chapters"
+      }
+    },
+    {
+      "token": "chronology-19",
+      "utc": "2026-12-30T12:49:25.852Z",
+      "details": {
+        "t": 54480,
+        "stamp": "1916.05.31 15:08:00",
+        "chapter": "海平线上的商船",
+        "range": "14:20 — 15:10",
+        "id": 19,
+        "title": "从海面起飞",
+        "focus": "short184",
+        "sim": {
+          "speed": 46.60069912368528,
+          "bearing": 0.2180207222700119,
+          "x": -45356.83984375,
+          "z": 11192.21484375,
+          "roll": -0.019433792182904006,
+          "pitch": 0.06523875050395367,
+          "heave": -0.37678568580348376,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": -119.99701033193385,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 24,
+        "paths": {
+          "fish": 0,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 0
+        },
+        "note": "英拉特兰驾驶英肖特 184 型水上飞机离水。最后收到的消息说敌舰向北航行。低云迫使机组把高度保持在三百米上下。"
+      }
+    },
+    {
+      "token": "chapter-19",
+      "utc": "2026-12-30T12:49:26.142Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 54480,
+        "id": 19,
+        "mode": "director",
+        "current": "从海面起飞",
+        "subject": "short184",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "chronology-20",
+      "utc": "2026-12-30T12:49:26.374Z",
+      "details": {
+        "t": 54600,
+        "stamp": "1916.05.31 15:10:00",
+        "chapter": "战列巡洋舰交锋",
+        "range": "15:10 — 15:48",
+        "id": 20,
+        "title": "向两翼展开的巡洋舰",
+        "focus": "defence",
+        "sim": {
+          "speed": 18.747748229908577,
+          "bearing": 2.212295711040497,
+          "x": -82821.54090470076,
+          "z": -57171.266892691456,
+          "roll": 0.00027103481957034027,
+          "pitch": -0.0017350997992998246,
+          "heave": -0.009590019388339213,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": -76.80198908976462,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": true,
+        "labels": 39,
+        "paths": {
+          "fish": 0,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 0
+        },
+        "note": "英杰利科命令巡洋舰把警戒幕中心保持在主力前方十六海里，相邻舰位相隔八海里。扫过的海面更宽了。雾一浓，队尾就可能看不见下一艘舰。"
+      }
+    },
+    {
+      "token": "chapter-20",
+      "utc": "2026-12-30T12:49:26.664Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 54600,
+        "id": 20,
+        "mode": "director",
+        "current": "向两翼展开的巡洋舰",
+        "subject": "defence",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "chronology-21",
+      "utc": "2026-12-30T12:49:26.862Z",
+      "details": {
+        "t": 55200,
+        "stamp": "1916.05.31 15:20:00",
+        "chapter": "海平线上的商船",
+        "range": "14:20 — 15:10",
+        "id": 21,
+        "title": "云隙中的三艘巡洋舰",
+        "focus": "short184",
+        "sim": {
+          "speed": 60.70567395933785,
+          "bearing": 0.8905138969421387,
+          "x": -39563.51953125,
+          "z": -10839.619140625,
+          "roll": 0.03446377485305229,
+          "pitch": 0.045623980704558746,
+          "heave": 300.22258027402245,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": 164.02268789253014,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 39,
+        "paths": {
+          "fish": 0,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 0
+        },
+        "note": "雾中出现了短暂的缺口。观察员英特鲁因看见三艘巡洋舰和五艘驱逐舰。飞行员继续靠近，这才能看清舰型和队形。"
+      }
+    },
+    {
+      "token": "chapter-21",
+      "utc": "2026-12-30T12:49:27.124Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 55200,
+        "id": 21,
+        "mode": "director",
+        "current": "云隙中的三艘巡洋舰",
+        "subject": "short184",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "chronology-22",
+      "utc": "2026-12-30T12:49:27.282Z",
+      "details": {
+        "t": 55320,
+        "stamp": "1916.05.31 15:22:00",
+        "chapter": "战列巡洋舰交锋",
+        "range": "15:10 — 15:48",
+        "id": 22,
+        "title": "德国前卫先看见敌人",
+        "focus": "lutzow",
+        "sim": {
+          "speed": 17.83779367401856,
+          "bearing": -0.7918352335691452,
+          "x": -14993.682496622205,
+          "z": -2407.0244245529175,
+          "roll": -0.004313941792756218,
+          "pitch": 0.0009205035942532094,
+          "heave": 0.006151408432629749,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": 89.3205705090173,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 39,
+        "paths": {
+          "fish": 0,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 0
+        },
+        "note": "德希佩尔从东面辨认出英国重舰。英方朝雾层较厚的一侧观察，较晚才认出对手。侦察优势在同一块海面上并不对称。"
+      }
+    },
+    {
+      "token": "chapter-22",
+      "utc": "2026-12-30T12:49:27.550Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 55320,
+        "id": 22,
+        "mode": "director",
+        "current": "德国前卫先看见敌人",
+        "subject": "lutzow",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "previous",
+      "utc": "2026-12-30T12:49:27.705Z",
+      "details": {
+        "t": 55200,
+        "stamp": "1916.05.31 15:20:00",
+        "chapter": "海平线上的商船",
+        "range": "14:20 — 15:10",
+        "id": 21,
+        "title": "云隙中的三艘巡洋舰",
+        "focus": "short184",
+        "sim": {
+          "speed": 60.70567395933785,
+          "bearing": 0.8905138969421387,
+          "x": -39563.51953125,
+          "z": -10839.619140625,
+          "roll": 0.03446377485305229,
+          "pitch": 0.045623980704558746,
+          "heave": 300.22258027402245,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": 164.02268789253014,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 39,
+        "paths": {
+          "fish": 0,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 0
+        },
+        "note": "雾中出现了短暂的缺口。观察员英特鲁因看见三艘巡洋舰和五艘驱逐舰。飞行员继续靠近，这才能看清舰型和队形。"
+      }
+    },
+    {
+      "token": "+15",
+      "utc": "2026-12-30T12:49:27.895Z",
+      "details": {
+        "t": 55215,
+        "stamp": "1916.05.31 15:20:15",
+        "chapter": "海平线上的商船",
+        "range": "14:20 — 15:10",
+        "id": 21,
+        "title": "云隙中的三艘巡洋舰",
+        "focus": "short184",
+        "sim": {
+          "speed": 60.81463416425263,
+          "bearing": 1.0359082221984863,
+          "x": -39179.890625,
+          "z": -11107.3349609375,
+          "roll": 0.03511126866342522,
+          "pitch": 0.04230025073287768,
+          "heave": 301.71282873014644,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": 175.3219190948737,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 39,
+        "paths": {
+          "fish": 0,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 0
+        },
+        "note": "雾中出现了短暂的缺口。观察员英特鲁因看见三艘巡洋舰和五艘驱逐舰。飞行员继续靠近，这才能看清舰型和队形。"
+      }
+    },
+    {
+      "token": "-15",
+      "utc": "2026-12-30T12:49:28.064Z",
+      "details": {
+        "t": 55200,
+        "stamp": "1916.05.31 15:20:00",
+        "chapter": "海平线上的商船",
+        "range": "14:20 — 15:10",
+        "id": 21,
+        "title": "云隙中的三艘巡洋舰",
+        "focus": "short184",
+        "sim": {
+          "speed": 60.70567395933785,
+          "bearing": 0.8905138969421387,
+          "x": -39563.51953125,
+          "z": -10839.619140625,
+          "roll": 0.03446377485305229,
+          "pitch": 0.045623980704558746,
+          "heave": 300.22258027402245,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": 164.02268789253014,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 39,
+        "paths": {
+          "fish": 0,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 0
+        },
+        "note": "雾中出现了短暂的缺口。观察员英特鲁因看见三艘巡洋舰和五艘驱逐舰。飞行员继续靠近，这才能看清舰型和队形。"
+      }
+    },
+    {
+      "token": "explosion-jump",
+      "utc": "2026-12-30T12:49:29.124Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 59160,
+        "id": 38,
+        "mode": "director",
+        "current": "玛丽女王号爆炸",
+        "subject": "queenmary",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "explosion-moving",
+      "utc": "2026-12-30T12:49:31.334Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 59161.26499999995,
+        "id": 38,
+        "mode": "director",
+        "current": "玛丽女王号爆炸",
+        "subject": "queenmary",
+        "map": false,
+        "play": true,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "explosion-perf",
+      "utc": "2026-12-30T12:49:33.804Z",
+      "details": {
+        "start": 59161.38309999994,
+        "end": 59163.84139999985,
+        "frames": 240,
+        "millis": 2460.5,
+        "mean": 97.54115017272912,
+        "p50ms": 9.900000005960464,
+        "p95ms": 14.899999991059303,
+        "maxms": 18.5,
+        "changes": [
+          [
+            2,
+            1,
+            false,
+            "queenmary"
+          ]
+        ]
+      }
+    },
+    {
+      "token": "explosion-smoke",
+      "utc": "2026-12-30T12:49:34.165Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 59164.08459999986,
+        "id": 38,
+        "mode": "director",
+        "current": "玛丽女王号爆炸",
+        "subject": "queenmary",
+        "map": false,
+        "play": true,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "restore-before",
+      "utc": "2026-12-30T12:49:34.936Z",
+      "details": {
+        "t": 59165,
+        "stamp": "1916.05.31 16:26:05",
+        "chapter": "火焰穿过炮塔",
+        "range": "16:02 — 16:33",
+        "id": 38,
+        "title": "玛丽女王号爆炸",
+        "focus": "queenmary",
+        "sim": {
+          "speed": 10.953923616291066,
+          "bearing": 2.5440489053726196,
+          "x": -11921.128083467484,
+          "z": 31254.072838306427,
+          "roll": 0.001294233948507543,
+          "pitch": 0.0016827576296417589,
+          "heave": 0.1545115273098488,
+          "damage": {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          "sinking": true,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": "seydlitz",
+          "head": 46.19982973762255,
+          "targetBearing": 48.5399816639631,
+          "error": 2.3401519263405817
+        },
+        "map": false,
+        "labels": 39,
+        "paths": {
+          "fish": 0,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 0
+        },
+        "note": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。"
+      }
+    },
+    {
+      "token": "restore-before",
+      "utc": "2026-12-30T12:49:35.227Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 59165,
+        "id": 38,
+        "mode": "director",
+        "current": "玛丽女王号爆炸",
+        "subject": "queenmary",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "scrub-night",
+      "utc": "2026-12-30T12:49:36.197Z",
+      "details": {
+        "t": 89705.9456760493,
+        "stamp": "1916.06.01 00:55:05",
+        "chapter": "暗夜交错",
+        "range": "21:58 — 02:39",
+        "id": 150,
+        "title": "仅剩一门炮还击",
+        "focus": "broke",
+        "sim": {
+          "speed": 4.88146556654325,
+          "bearing": 0.6573329011524346,
+          "x": -6779.553971658385,
+          "z": 109844.34511670847,
+          "roll": -0.012085482359974267,
+          "pitch": -0.005231806817767651,
+          "heave": 0.12776859937069843,
+          "damage": {
+            "ship": "broke",
+            "shooter": "g88",
+            "time": 89594,
+            "kind": "hit",
+            "desc": "舯部再中一发，左舷后炮还击。德国艇队很快脱离",
+            "refs": [
+              "D324",
+              "GE178"
+            ],
+            "at": -0.1,
+            "power": 0.38,
+            "style": "minor",
+            "duration": 65,
+            "disabled": []
+          },
+          "sinking": false,
+          "lost": false
+        },
+        "period": "夜间",
+        "shot": {
+          "aim": "g88",
+          "head": 154.03308052963425,
+          "targetBearing": 154.0701285480275,
+          "error": 0.03704801839330685
+        },
+        "map": false,
+        "labels": 39,
+        "paths": {
+          "fish": 0,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 0
+        },
+        "note": "两艘德国艇从左后方出现。探照灯一亮，英布罗克号立刻又中两发。前部人员伤亡惨重，联络中断，只有左舷后炮来得及还击。德方误以为它正在沉没。"
+      }
+    },
+    {
+      "token": "scrub-night",
+      "utc": "2026-12-30T12:49:36.478Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 89705.9456760493,
+        "id": 150,
+        "mode": "director",
+        "current": "仅剩一门炮还击",
+        "subject": "broke",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "夜间",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "scrub-return",
+      "utc": "2026-12-30T12:49:37.477Z",
+      "details": {
+        "t": 56880,
+        "stamp": "1916.05.31 15:48:00",
+        "chapter": "向南奔驶",
+        "range": "15:48 — 16:02",
+        "id": 28,
+        "title": "第一轮重炮齐射",
+        "focus": "lion",
+        "sim": {
+          "speed": 23.680142717437278,
+          "bearing": 1.7896780456815446,
+          "x": -23639.078316179726,
+          "z": 7133.1448584298005,
+          "roll": 0.0019056650464924635,
+          "pitch": -0.0005889490478229154,
+          "heave": -0.10357458043206233,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": "lutzow",
+          "head": 51.12062304158255,
+          "targetBearing": 53.749926272141906,
+          "error": 2.6293032305593442
+        },
+        "map": false,
+        "labels": 65,
+        "paths": {
+          "fish": 0,
+          "shell": 5,
+          "shellTips": 5,
+          "fishTips": 0
+        },
+        "note": "德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。"
+      }
+    },
+    {
+      "token": "scrub-return",
+      "utc": "2026-12-30T12:49:37.766Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56880,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "restore-after",
+      "utc": "2026-12-30T12:49:38.270Z",
+      "details": {
+        "t": 59165,
+        "stamp": "1916.05.31 16:26:05",
+        "chapter": "火焰穿过炮塔",
+        "range": "16:02 — 16:33",
+        "id": 38,
+        "title": "玛丽女王号爆炸",
+        "focus": "queenmary",
+        "sim": {
+          "speed": 10.953923616291066,
+          "bearing": 2.5440489053726196,
+          "x": -11921.128083467484,
+          "z": 31254.072838306427,
+          "roll": 0.001294233948507543,
+          "pitch": 0.0016827576296417589,
+          "heave": 0.1545115273098488,
+          "damage": {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          "sinking": true,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": "seydlitz",
+          "head": 46.19982973762255,
+          "targetBearing": 48.5399816639631,
+          "error": 2.3401519263405817
+        },
+        "map": false,
+        "labels": 65,
+        "paths": {
+          "fish": 0,
+          "shell": 5,
+          "shellTips": 5,
+          "fishTips": 0
+        },
+        "note": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。"
+      }
+    },
+    {
+      "token": "restore-after",
+      "utc": "2026-12-30T12:49:38.555Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 59165,
+        "id": 38,
+        "mode": "director",
+        "current": "玛丽女王号爆炸",
+        "subject": "queenmary",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "scrub-playing",
+      "utc": "2026-12-30T12:49:39.997Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 69000.41510000003,
+        "id": 75,
+        "mode": "director",
+        "current": "再次落入战列线前方",
+        "subject": "konig",
+        "map": false,
+        "play": true,
+        "speed": 1,
+        "weather": "黄昏",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-lion-hit",
+      "utc": "2026-12-30T12:49:40.733Z",
+      "details": {
+        "t": 57601,
+        "stamp": "1916.05.31 16:00:01",
+        "chapter": "向南奔驶",
+        "range": "15:48 — 16:02",
+        "id": 31,
+        "title": "狮号的 Q 炮塔",
+        "focus": "lion",
+        "sim": {
+          "speed": 26.370000187896135,
+          "bearing": 2.9620788431167604,
+          "x": -18938.80590671133,
+          "z": 14331.052166756073,
+          "roll": 0.00893144800035471,
+          "pitch": -0.002919707973268888,
+          "heave": -0.0029608727259159417,
+          "damage": {
+            "ship": "lion",
+            "time": 57600,
+            "kind": "turret",
+            "desc": "Q 炮塔中弹，炮塔停用",
+            "refs": [
+              "C",
+              "D",
+              "G5"
+            ],
+            "at": -0.09,
+            "power": 0.77,
+            "style": "flash",
+            "duration": 360,
+            "disabled": [
+              "Q"
+            ]
+          },
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": "lutzow",
+          "head": 49.54805990638458,
+          "targetBearing": 52.015434888039856,
+          "error": 2.4673749816553254
+        },
+        "map": false,
+        "labels": 65,
+        "paths": {
+          "fish": 0,
+          "shell": 5,
+          "shellTips": 5,
+          "fishTips": 0
+        },
+        "note": "德吕措夫号一发重弹击穿英狮号中部炮塔。炮塔失去战斗力，传火威胁弹药库。封闭通道和灌水等措施帮助旗舰躲过了更大的灾难。"
+      }
+    },
+    {
+      "token": "lion-hit",
+      "utc": "2026-12-30T12:49:40.880Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 57601,
+        "id": 31,
+        "mode": "director",
+        "current": "狮号的 Q 炮塔",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-indefatigable",
+      "utc": "2026-12-30T12:49:41.422Z",
+      "details": {
+        "t": 57724,
+        "stamp": "1916.05.31 16:02:04",
+        "chapter": "火焰穿过炮塔",
+        "range": "16:02 — 16:33",
+        "id": 32,
+        "title": "不倦号脱离纵队",
+        "focus": "indefatigable",
+        "sim": {
+          "speed": 3.565877371470099,
+          "bearing": 2.95747701327006,
+          "x": -20240.29701002393,
+          "z": 10524.025144932782,
+          "roll": -0.00247052405683546,
+          "pitch": 0.0014199130333661025,
+          "heave": 0.026817019242844044,
+          "damage": {
+            "ship": "indefatigable",
+            "time": 57720,
+            "kind": "lost",
+            "desc": "舰艉爆炸，继而舰艏爆炸沉没",
+            "refs": [
+              "A",
+              "N",
+              "C",
+              "H5"
+            ],
+            "at": -0.65,
+            "power": 1,
+            "style": "double",
+            "duration": 156,
+            "disabled": []
+          },
+          "sinking": true,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": "vondertann",
+          "head": 65.62887876387431,
+          "targetBearing": 68.10786015272221,
+          "error": 2.478981388847842
+        },
+        "map": false,
+        "labels": 65,
+        "paths": {
+          "fish": 0,
+          "shell": 5,
+          "shellTips": 5,
+          "fishTips": 0
+        },
+        "note": "德冯·德·坦恩号的射击击中英军队尾。英不倦号舰艉受创，偏离航线。片刻之后，舰艏附近发生了第二次猛烈爆炸。后来的海底调查找到了分离的舰艉。"
+      }
+    },
+    {
+      "token": "indefatigable",
+      "utc": "2026-12-30T12:49:41.563Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 57724,
+        "id": 32,
+        "mode": "director",
+        "current": "不倦号脱离纵队",
+        "subject": "indefatigable",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-queen-sink",
+      "utc": "2026-12-30T12:49:42.103Z",
+      "details": {
+        "t": 59189,
+        "stamp": "1916.05.31 16:26:29",
+        "chapter": "火焰穿过炮塔",
+        "range": "16:02 — 16:33",
+        "id": 38,
+        "title": "玛丽女王号爆炸",
+        "focus": "queenmary",
+        "sim": {
+          "speed": 3.0971567636102373,
+          "bearing": 2.7000046730041505,
+          "x": -11883.524409946709,
+          "z": 31321.042013871072,
+          "roll": 0.007122619228732616,
+          "pitch": -0.0004298999945178231,
+          "heave": 0.06904957836594813,
+          "damage": {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          "sinking": true,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": "seydlitz",
+          "head": 48.96612472723731,
+          "targetBearing": 49.355087906614926,
+          "error": 0.3889631793775834
+        },
+        "map": false,
+        "labels": 65,
+        "paths": {
+          "fish": 0,
+          "shell": 5,
+          "shellTips": 5,
+          "fishTips": 0
+        },
+        "note": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。"
+      }
+    },
+    {
+      "token": "queen-sink",
+      "utc": "2026-12-30T12:49:42.229Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 59189,
+        "id": 38,
+        "mode": "director",
+        "current": "玛丽女王号爆炸",
+        "subject": "queenmary",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-queen-last",
+      "utc": "2026-12-30T12:49:42.726Z",
+      "details": {
+        "t": 59226,
+        "stamp": "1916.05.31 16:27:06",
+        "chapter": "火焰穿过炮塔",
+        "range": "16:02 — 16:33",
+        "id": 38,
+        "title": "玛丽女王号爆炸",
+        "focus": "queenmary",
+        "sim": {
+          "speed": 0.5306792569303447,
+          "bearing": 2.7727501732962474,
+          "x": -11874.207652761028,
+          "z": 31344.885428238023,
+          "roll": -0.007822455142183087,
+          "pitch": 0.0004454608922789272,
+          "heave": -0.01954843295998649,
+          "damage": {
+            "ship": "queenmary",
+            "time": 59160,
+            "kind": "lost",
+            "desc": "舰体前部剧烈爆炸，迅速沉没",
+            "refs": [
+              "C",
+              "D",
+              "A",
+              "M"
+            ],
+            "at": 0.5,
+            "power": 1,
+            "style": "forward",
+            "duration": 62,
+            "disabled": []
+          },
+          "sinking": true,
+          "lost": true
+        },
+        "period": "午后",
+        "shot": {
+          "aim": "seydlitz",
+          "head": 53.49527914939379,
+          "targetBearing": 51.137595173601376,
+          "error": 2.3576839757923835
+        },
+        "map": false,
+        "labels": 65,
+        "paths": {
+          "fish": 0,
+          "shell": 5,
+          "shellTips": 5,
+          "fishTips": 0
+        },
+        "note": "前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。"
+      }
+    },
+    {
+      "token": "queen-last",
+      "utc": "2026-12-30T12:49:42.834Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 59226,
+        "id": 38,
+        "mode": "director",
+        "current": "玛丽女王号爆炸",
+        "subject": "queenmary",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-turn",
+      "utc": "2026-12-30T12:49:43.349Z",
+      "details": {
+        "t": 60000,
+        "stamp": "1916.05.31 16:40:00",
+        "chapter": "南方出现桅影",
+        "range": "16:33 — 16:55",
+        "id": 41,
+        "title": "贝蒂下令掉头",
+        "focus": "lion",
+        "sim": {
+          "speed": 18.99188916903572,
+          "bearing": 2.8500192165374756,
+          "x": -6934.724766250611,
+          "z": 42119.519938598634,
+          "roll": -0.0034838961307639095,
+          "pitch": 0.0007255500998116978,
+          "heave": 0.03861470353255211,
+          "damage": {
+            "ship": "lion",
+            "time": 59280,
+            "kind": "fire",
+            "desc": "中部炮位药包燃烧，弹药库隔离",
+            "refs": [
+              "C",
+              "D"
+            ],
+            "at": -0.09,
+            "power": 0.68,
+            "style": "flash",
+            "duration": 215,
+            "disabled": [
+              "Q"
+            ]
+          },
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": 20.366896741871262,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 65,
+        "paths": {
+          "fish": 0,
+          "shell": 5,
+          "shellTips": 5,
+          "fishTips": 0
+        },
+        "note": "继续向南会让两支德国编队夹住自己。英贝蒂的战列巡洋舰依次掉头，把追击方向引向英杰利科。后方的快速战列舰仍在南下。"
+      }
+    },
+    {
+      "token": "turn",
+      "utc": "2026-12-30T12:49:43.461Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 60000,
+        "id": 41,
+        "mode": "director",
+        "current": "贝蒂下令掉头",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "turn-motion",
+      "utc": "2026-12-30T12:49:45.197Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 60001.548599999995,
+        "id": 41,
+        "mode": "director",
+        "current": "贝蒂下令掉头",
+        "subject": "lion",
+        "map": false,
+        "play": true,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "turn-map",
+      "utc": "2026-12-30T12:49:45.936Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 60001.80559999999,
+        "id": 41,
+        "mode": "tactical",
+        "current": "贝蒂下令掉头",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "map-turn",
+      "utc": "2026-12-30T12:49:45.942Z",
+      "details": {
+        "t": 60001.80559999999,
+        "stamp": "1916.05.31 16:40:01",
+        "chapter": "南方出现桅影",
+        "range": "16:33 — 16:55",
+        "id": 41,
+        "title": "贝蒂下令掉头",
+        "focus": "lion",
+        "sim": {
+          "speed": 19.1331699625068,
+          "bearing": 2.848672605190283,
+          "x": -6929.545242639804,
+          "z": 42136.45134274377,
+          "roll": -0.006577635931700014,
+          "pitch": 0.000047764442359436894,
+          "heave": 0.11665600466357831,
+          "damage": {
+            "ship": "lion",
+            "time": 59280,
+            "kind": "fire",
+            "desc": "中部炮位药包燃烧，弹药库隔离",
+            "refs": [
+              "C",
+              "D"
+            ],
+            "at": -0.09,
+            "power": 0.68,
+            "style": "flash",
+            "duration": 215,
+            "disabled": [
+              "Q"
+            ]
+          },
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": -76.9467410487396,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": true,
+        "labels": 58,
+        "paths": {
+          "fish": 1,
+          "shell": 3,
+          "shellTips": 3,
+          "fishTips": 1
+        },
+        "note": "继续向南会让两支德国编队夹住自己。英贝蒂的战列巡洋舰依次掉头，把追击方向引向英杰利科。后方的快速战列舰仍在南下。"
+      }
+    },
+    {
+      "token": "time-deployment",
+      "utc": "2026-12-30T12:49:46.769Z",
+      "details": {
+        "t": 65700,
+        "stamp": "1916.05.31 18:15:00",
+        "chapter": "六列展开",
+        "range": "18:00 — 18:24",
+        "id": 60,
+        "title": "向左翼展开",
+        "focus": "kinggeorgev",
+        "sim": {
+          "speed": 16.260373753733678,
+          "bearing": 2.009615216936384,
+          "x": -11944.196229539877,
+          "z": -10297.605145624011,
+          "roll": -0.0037836140777502214,
+          "pitch": -0.0009882018387612278,
+          "heave": 0.03287549977288472,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": -88.41472599155637,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 58,
+        "paths": {
+          "fish": 1,
+          "shell": 3,
+          "shellTips": 3,
+          "fishTips": 1
+        },
+        "note": "英杰利科选择以东侧的英乔治五世号为先导。各支队向左转入一条长纵列，争取让更多舷炮对准德国前卫。西侧舰艇要航行最远才能就位。"
+      }
+    },
+    {
+      "token": "deployment",
+      "utc": "2026-12-30T12:49:46.905Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 65700,
+        "id": 60,
+        "mode": "director",
+        "current": "向左翼展开",
+        "subject": "kinggeorgev",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-invincible-break",
+      "utc": "2026-12-30T12:49:47.470Z",
+      "details": {
+        "t": 66606,
+        "stamp": "1916.05.31 18:30:06",
+        "chapter": "横在敌人前方",
+        "range": "18:24 — 18:33",
+        "id": 66,
+        "title": "无敌号断裂",
+        "focus": "invincible",
+        "sim": {
+          "speed": 7.537315651510146,
+          "bearing": 1.984840703010559,
+          "x": 7253.795963623047,
+          "z": -4981.963842010498,
+          "roll": -0.0032780420486368993,
+          "pitch": 0.0008151271672665499,
+          "heave": 0.02051759762574563,
+          "damage": {
+            "ship": "invincible",
+            "time": 66600,
+            "kind": "lost",
+            "desc": "中部爆炸断裂，两端在浅水中露出",
+            "refs": [
+              "C",
+              "V",
+              "W",
+              "GB"
+            ],
+            "at": 0.01,
+            "power": 1,
+            "style": "split",
+            "duration": 84,
+            "disabled": []
+          },
+          "sinking": true,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": -128.2771848972832,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 58,
+        "paths": {
+          "fish": 1,
+          "shell": 3,
+          "shellTips": 3,
+          "fishTips": 1
+        },
+        "note": "烟雾间露出英无敌号的轮廓。德国炮弹击中舰体中部，弹药库爆炸，军舰折成两段。海底很浅，舰艏和舰艉仍伸出水面。"
+      }
+    },
+    {
+      "token": "invincible-break",
+      "utc": "2026-12-30T12:49:47.598Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 66606,
+        "id": 66,
+        "mode": "director",
+        "current": "无敌号断裂",
+        "subject": "invincible",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-invincible-sink",
+      "utc": "2026-12-30T12:49:48.206Z",
+      "details": {
+        "t": 66639,
+        "stamp": "1916.05.31 18:30:39",
+        "chapter": "横在敌人前方",
+        "range": "18:24 — 18:33",
+        "id": 66,
+        "title": "无敌号断裂",
+        "focus": "invincible",
+        "sim": {
+          "speed": 1.1064465187220682,
+          "bearing": 1.9850295782089233,
+          "x": 7304.248980507701,
+          "z": -4959.776665575627,
+          "roll": 0.0012480420924221062,
+          "pitch": 0.0005249093048552735,
+          "heave": -0.1475616247434103,
+          "damage": {
+            "ship": "invincible",
+            "time": 66600,
+            "kind": "lost",
+            "desc": "中部爆炸断裂，两端在浅水中露出",
+            "refs": [
+              "C",
+              "V",
+              "W",
+              "GB"
+            ],
+            "at": 0.01,
+            "power": 1,
+            "style": "split",
+            "duration": 84,
+            "disabled": []
+          },
+          "sinking": true,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": -146.12362513063178,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 58,
+        "paths": {
+          "fish": 1,
+          "shell": 3,
+          "shellTips": 3,
+          "fishTips": 1
+        },
+        "note": "烟雾间露出英无敌号的轮廓。德国炮弹击中舰体中部，弹药库爆炸，军舰折成两段。海底很浅，舰艏和舰艉仍伸出水面。"
+      }
+    },
+    {
+      "token": "invincible-sink",
+      "utc": "2026-12-30T12:49:48.352Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 66639,
+        "id": 66,
+        "mode": "director",
+        "current": "无敌号断裂",
+        "subject": "invincible",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-turn-one",
+      "utc": "2026-12-30T12:49:48.916Z",
+      "details": {
+        "t": 66780,
+        "stamp": "1916.05.31 18:33:00",
+        "chapter": "德舍尔的两次回转",
+        "range": "18:33 — 19:13",
+        "id": 67,
+        "title": "首次战斗回转",
+        "focus": "friedrichdergrosse",
+        "sim": {
+          "speed": 14.987295522817112,
+          "bearing": 0.7758277058601379,
+          "x": -7755.432866096497,
+          "z": 5276.443235635757,
+          "roll": -0.007921620591623928,
+          "pitch": 0.0008509651738742896,
+          "heave": 0.04730296714484168,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": -98.47552272180495,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 58,
+        "paths": {
+          "fish": 1,
+          "shell": 3,
+          "shellTips": 3,
+          "fishTips": 1
+        },
+        "note": "德舍尔命令战列舰同时向右掉头。各舰各自转弯，避开英国战列线的炮口。走在队尾的旧舰还没有转到主力的航向上。领队的任务意外落在了第一分队。"
+      }
+    },
+    {
+      "token": "turn-one",
+      "utc": "2026-12-30T12:49:49.079Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 66780,
+        "id": 67,
+        "mode": "director",
+        "current": "首次战斗回转",
+        "subject": "friedrichdergrosse",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "turn-one-motion",
+      "utc": "2026-12-30T12:49:50.840Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 66781.56250000001,
+        "id": 67,
+        "mode": "director",
+        "current": "首次战斗回转",
+        "subject": "friedrichdergrosse",
+        "map": false,
+        "play": true,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "turn-one-map",
+      "utc": "2026-12-30T12:49:51.577Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 66781.81240000002,
+        "id": 67,
+        "mode": "tactical",
+        "current": "首次战斗回转",
+        "subject": "friedrichdergrosse",
+        "map": true,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "map-turn-one",
+      "utc": "2026-12-30T12:49:51.583Z",
+      "details": {
+        "t": 66781.81240000002,
+        "stamp": "1916.05.31 18:33:01",
+        "chapter": "德舍尔的两次回转",
+        "range": "18:33 — 19:13",
+        "id": 67,
+        "title": "首次战斗回转",
+        "focus": "friedrichdergrosse",
+        "sim": {
+          "speed": 14.920298821262135,
+          "bearing": 0.7923927011158308,
+          "x": -7745.813300706519,
+          "z": 5266.350458124125,
+          "roll": -0.0018418326134668921,
+          "pitch": -0.0005967316340499073,
+          "heave": -0.21039967705778062,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "午后",
+        "shot": {
+          "aim": null,
+          "head": 165.23709895022827,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": true,
+        "labels": 72,
+        "paths": {
+          "fish": 0,
+          "shell": 28,
+          "shellTips": 28,
+          "fishTips": 0
+        },
+        "note": "德舍尔命令战列舰同时向右掉头。各舰各自转弯，避开英国战列线的炮口。走在队尾的旧舰还没有转到主力的航向上。领队的任务意外落在了第一分队。"
+      }
+    },
+    {
+      "token": "time-turn-three",
+      "utc": "2026-12-30T12:49:52.319Z",
+      "details": {
+        "t": 69420,
+        "stamp": "1916.05.31 19:17:00",
+        "chapter": "掩护撤退",
+        "range": "19:13 — 19:55",
+        "id": 78,
+        "title": "第三次战斗回转",
+        "focus": "friedrichdergrosse",
+        "sim": {
+          "speed": 13.96061691588361,
+          "bearing": 1.2501221895217896,
+          "x": -6624.033203125,
+          "z": 7047.3076171875,
+          "roll": 0.001263041108321848,
+          "pitch": -0.003587030068915206,
+          "heave": 0.05440243261318577,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "黄昏",
+        "shot": {
+          "aim": null,
+          "head": -71.30045056165572,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 72,
+        "paths": {
+          "fish": 0,
+          "shell": 28,
+          "shellTips": 28,
+          "fishTips": 0
+        },
+        "note": "前卫已挤成一团。德舍尔下令全队向右掉头，自己的旗舰却向左转出，给第 5、第 6 支队腾出水面。德国战列线在烟幕和鱼雷艇掩护下向西脱离。"
+      }
+    },
+    {
+      "token": "turn-three",
+      "utc": "2026-12-30T12:49:52.440Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 69420,
+        "id": 78,
+        "mode": "director",
+        "current": "第三次战斗回转",
+        "subject": "friedrichdergrosse",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "黄昏",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-flotilla",
+      "utc": "2026-12-30T12:49:52.962Z",
+      "details": {
+        "t": 69630,
+        "stamp": "1916.05.31 19:20:30",
+        "chapter": "掩护撤退",
+        "range": "19:13 — 19:55",
+        "id": 79,
+        "title": "鱼雷艇冲入火网",
+        "focus": "g41",
+        "sim": {
+          "speed": 30.864368411069503,
+          "bearing": 2.104573106765747,
+          "x": 224.17350430297859,
+          "z": 7779.9096712036135,
+          "roll": -0.002611350831278402,
+          "pitch": -0.003220543266634652,
+          "heave": -0.007879594837032482,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "黄昏",
+        "shot": {
+          "aim": null,
+          "head": -113.08105789436544,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 72,
+        "paths": {
+          "fish": 0,
+          "shell": 28,
+          "shellTips": 28,
+          "fishTips": 0
+        },
+        "note": "第 6 和第 9 鱼雷艇区舰队向东南偏东接近，战列巡洋舰的烟幕遮住了英舰。冲出烟幕后，迎面是正在倾泻炮火的一长列战列舰。"
+      }
+    },
+    {
+      "token": "flotilla",
+      "utc": "2026-12-30T12:49:53.094Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 69630,
+        "id": 79,
+        "mode": "director",
+        "current": "鱼雷艇冲入火网",
+        "subject": "g41",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "黄昏",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "flotilla-motion",
+      "utc": "2026-12-30T12:49:54.875Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 69631.55569999998,
+        "id": 79,
+        "mode": "director",
+        "current": "鱼雷艇冲入火网",
+        "subject": "g41",
+        "map": false,
+        "play": true,
+        "speed": 1,
+        "weather": "黄昏",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "flotilla-map",
+      "utc": "2026-12-30T12:49:55.778Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 69631.94449999997,
+        "id": 79,
+        "mode": "tactical",
+        "current": "鱼雷艇冲入火网",
+        "subject": "g41",
+        "map": true,
+        "play": false,
+        "speed": 1,
+        "weather": "黄昏",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "map-flotilla",
+      "utc": "2026-12-30T12:49:55.783Z",
+      "details": {
+        "t": 69631.94449999997,
+        "stamp": "1916.05.31 19:20:31",
+        "chapter": "掩护撤退",
+        "range": "19:13 — 19:55",
+        "id": 79,
+        "title": "鱼雷艇冲入火网",
+        "focus": "g41",
+        "sim": {
+          "speed": 30.86049277169701,
+          "bearing": 2.1096456308030267,
+          "x": 250.93226814798186,
+          "z": 7795.308180882282,
+          "roll": -0.007508295592670132,
+          "pitch": -0.003926935738256476,
+          "heave": -0.016360250191324283,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "黄昏",
+        "shot": {
+          "aim": null,
+          "head": -119.28986762745231,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": true,
+        "labels": 68,
+        "paths": {
+          "fish": 2,
+          "shell": 10,
+          "shellTips": 10,
+          "fishTips": 2
+        },
+        "note": "第 6 和第 9 鱼雷艇区舰队向东南偏东接近，战列巡洋舰的烟幕遮住了英舰。冲出烟幕后，迎面是正在倾泻炮火的一长列战列舰。"
+      }
+    },
+    {
+      "token": "time-sunset",
+      "utc": "2026-12-30T12:49:56.568Z",
+      "details": {
+        "t": 72421,
+        "stamp": "1916.05.31 20:07:01",
+        "chapter": "最后的暮光",
+        "range": "19:55 — 21:58",
+        "id": 88,
+        "title": "落日",
+        "focus": "inflexible",
+        "sim": {
+          "speed": 20.582207465351082,
+          "bearing": -2.0934334881165446,
+          "x": -6707.928280293556,
+          "z": 41408.523395550146,
+          "roll": -0.0034851931685758336,
+          "pitch": -0.002565570960511822,
+          "heave": 0.06577603790495001,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "暮光",
+        "shot": {
+          "aim": null,
+          "head": 82.26917527481343,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 68,
+        "paths": {
+          "fish": 2,
+          "shell": 10,
+          "shellTips": 10,
+          "fishTips": 2
+        },
+        "note": "太阳退入西北方的海平线，北海仍保留着漫长的暮光。朝亮处看去，舰体会成为剪影。暗处的桅杆则很容易和烟层混在一起。"
+      }
+    },
+    {
+      "token": "sunset",
+      "utc": "2026-12-30T12:49:56.706Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 72421,
+        "id": 88,
+        "mode": "director",
+        "current": "落日",
+        "subject": "inflexible",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "暮光",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-twilight",
+      "utc": "2026-12-30T12:49:57.299Z",
+      "details": {
+        "t": 73200,
+        "stamp": "1916.05.31 20:20:00",
+        "chapter": "最后的暮光",
+        "range": "19:55 — 21:58",
+        "id": 90,
+        "title": "最后的重炮对射",
+        "focus": "lion",
+        "sim": {
+          "speed": 16.785146481370255,
+          "bearing": -1.692240059375763,
+          "x": -15658.504072189331,
+          "z": 43848.07401287556,
+          "roll": 0.005258854541225569,
+          "pitch": -0.0005286120556069322,
+          "heave": 0.005622850529367764,
+          "damage": {
+            "ship": "lion",
+            "time": 59280,
+            "kind": "fire",
+            "desc": "中部炮位药包燃烧，弹药库隔离",
+            "refs": [
+              "C",
+              "D"
+            ],
+            "at": -0.09,
+            "power": 0.68,
+            "style": "flash",
+            "duration": 215,
+            "disabled": [
+              "Q"
+            ]
+          },
+          "sinking": false,
+          "lost": false
+        },
+        "period": "暮光",
+        "shot": {
+          "aim": "derfflinger",
+          "head": -34.63906568378092,
+          "targetBearing": -34.33964686671541,
+          "error": 0.2994188170655434
+        },
+        "map": false,
+        "labels": 68,
+        "paths": {
+          "fish": 2,
+          "shell": 10,
+          "shellTips": 10,
+          "fishTips": 2
+        },
+        "note": "英贝蒂再次接触德国战列巡洋舰。德国旧式战列舰一度上前掩护。遭遇短暂而断续，双方很快再次失去目标。"
+      }
+    },
+    {
+      "token": "twilight",
+      "utc": "2026-12-30T12:49:57.467Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 73200,
+        "id": 90,
+        "mode": "director",
+        "current": "最后的重炮对射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "暮光",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-night-fire",
+      "utc": "2026-12-30T12:49:58.172Z",
+      "details": {
+        "t": 79523,
+        "stamp": "1916.05.31 22:05:23",
+        "chapter": "暗夜交错",
+        "range": "21:58 — 02:39",
+        "id": 118,
+        "title": "火焰暴露了旗舰",
+        "focus": "castor",
+        "sim": {
+          "speed": 21.536202524981665,
+          "bearing": 2.8309399286905923,
+          "x": -22135.618390602394,
+          "z": 81811.08089693196,
+          "roll": 0.00460529646398827,
+          "pitch": -0.0007803188674146912,
+          "heave": -0.02241150858345914,
+          "damage": {
+            "ship": "castor",
+            "shooter": "elbing",
+            "time": 79521,
+            "kind": "hit",
+            "desc": "一艘机动艇中弹起火，火光照亮本舰。德方共记七次中弹，英方还报告多处碎片损伤",
+            "refs": [
+              "D303",
+              "D305",
+              "GE166",
+              "G33"
+            ],
+            "at": 0.066,
+            "power": 0.46,
+            "style": "fire",
+            "duration": 162,
+            "disabled": []
+          },
+          "sinking": false,
+          "lost": false
+        },
+        "period": "夜间",
+        "shot": {
+          "aim": "hamburg",
+          "head": -93.20499588066829,
+          "targetBearing": -91.48625623456059,
+          "error": 1.7187396461076787
+        },
+        "map": false,
+        "labels": 68,
+        "paths": {
+          "fish": 2,
+          "shell": 10,
+          "shellTips": 10,
+          "fishTips": 2
+        },
+        "note": "舰上的机动艇中弹起火。英卡斯托尔号在火光中接连被击中，传令线路也被打断。后面的驱逐舰有的被己方炮焰晃得看不见，有的仍相信打来炮弹的是友舰。"
+      }
+    },
+    {
+      "token": "night-fire",
+      "utc": "2026-12-30T12:49:58.297Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 79523,
+        "id": 118,
+        "mode": "director",
+        "current": "火焰暴露了旗舰",
+        "subject": "castor",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "夜间",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "night-fire-motion",
+      "utc": "2026-12-30T12:50:00.146Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 79524.51400000002,
+        "id": 118,
+        "mode": "director",
+        "current": "火焰暴露了旗舰",
+        "subject": "castor",
+        "map": false,
+        "play": true,
+        "speed": 1,
+        "weather": "夜间",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "night-fire-map",
+      "utc": "2026-12-30T12:50:01.087Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 79524.95850000004,
+        "id": 118,
+        "mode": "tactical",
+        "current": "火焰暴露了旗舰",
+        "subject": "castor",
+        "map": true,
+        "play": false,
+        "speed": 1,
+        "weather": "夜间",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "map-night-fire",
+      "utc": "2026-12-30T12:50:01.093Z",
+      "details": {
+        "t": 79524.95850000004,
+        "stamp": "1916.05.31 22:05:24",
+        "chapter": "暗夜交错",
+        "range": "21:58 — 02:39",
+        "id": 118,
+        "title": "火焰暴露了旗舰",
+        "focus": "castor",
+        "sim": {
+          "speed": 21.628260541489066,
+          "bearing": 2.8212202032802653,
+          "x": -22128.79406461852,
+          "z": 81831.73521537152,
+          "roll": 0.006516183958525037,
+          "pitch": 0.0010825029409469954,
+          "heave": -0.04598460453127531,
+          "damage": {
+            "ship": "castor",
+            "shooter": "elbing",
+            "time": 79521,
+            "kind": "hit",
+            "desc": "一艘机动艇中弹起火，火光照亮本舰。德方共记七次中弹，英方还报告多处碎片损伤",
+            "refs": [
+              "D303",
+              "D305",
+              "GE166",
+              "G33"
+            ],
+            "at": 0.066,
+            "power": 0.46,
+            "style": "fire",
+            "duration": 162,
+            "disabled": []
+          },
+          "sinking": false,
+          "lost": false
+        },
+        "period": "夜间",
+        "shot": {
+          "aim": null,
+          "head": -78.51964781568131,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": true,
+        "labels": 91,
+        "paths": {
+          "fish": 2,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 2
+        },
+        "note": "舰上的机动艇中弹起火。英卡斯托尔号在火光中接连被击中，传令线路也被打断。后面的驱逐舰有的被己方炮焰晃得看不见，有的仍相信打来炮弹的是友舰。"
+      }
+    },
+    {
+      "token": "time-night-encounter",
+      "utc": "2026-12-30T12:50:01.890Z",
+      "details": {
+        "t": 80408,
+        "stamp": "1916.05.31 22:20:08",
+        "chapter": "暗夜交错",
+        "range": "21:58 — 02:39",
+        "id": 121,
+        "title": "八百码",
+        "focus": "dublin",
+        "sim": {
+          "speed": 19.35250275212946,
+          "bearing": 2.9551269319322375,
+          "x": -19315.57874561168,
+          "z": 89121.54791290763,
+          "roll": 0.005276318390371556,
+          "pitch": 0.0030097105489024145,
+          "heave": -0.26566095241173215,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "夜间",
+        "shot": {
+          "aim": "stuttgart",
+          "head": -103.37955186733235,
+          "targetBearing": -101.8819412412593,
+          "error": 1.497610626073083
+        },
+        "map": false,
+        "labels": 91,
+        "paths": {
+          "fish": 2,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 2
+        },
+        "note": "英都柏林号先开火。德国探照灯立刻指向它和英南安普敦号。英诺丁汉号和英伯明翰号保持灯火管制，得以从暗处继续射击。"
+      }
+    },
+    {
+      "token": "night-encounter",
+      "utc": "2026-12-30T12:50:02.039Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 80408,
+        "id": 121,
+        "mode": "director",
+        "current": "八百码",
+        "subject": "dublin",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "夜间",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-blackprince",
+      "utc": "2026-12-30T12:50:02.655Z",
+      "details": {
+        "t": 87364,
+        "stamp": "1916.06.01 00:16:04",
+        "chapter": "暗夜交错",
+        "range": "21:58 — 02:39",
+        "id": 140,
+        "title": "黑王子号的最后几分钟",
+        "focus": "blackprince",
+        "sim": {
+          "speed": 1.6666426984811613,
+          "bearing": 2.164222478866577,
+          "x": 6257.624562188988,
+          "z": 126230.92281942505,
+          "roll": -0.01123753287453235,
+          "pitch": -0.00036996110517559667,
+          "heave": -0.11279257255011191,
+          "damage": {
+            "ship": "blackprince",
+            "time": 87360,
+            "kind": "lost",
+            "desc": "多舰近距离炮击后接连爆炸，实际时刻有不同记载",
+            "refs": [
+              "C",
+              "S",
+              "GB",
+              "G35",
+              "GE177"
+            ],
+            "at": -0.18,
+            "power": 0.95,
+            "style": "chain",
+            "duration": 78,
+            "disabled": []
+          },
+          "sinking": true,
+          "lost": false
+        },
+        "period": "夜间",
+        "shot": {
+          "aim": null,
+          "head": -117.9747578892546,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 91,
+        "paths": {
+          "fish": 2,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 2
+        },
+        "note": "德图林根号等舰的重炮在近距离撕开英黑王子号的装甲。火光冲出舰体，这艘寻找大舰队的装甲巡洋舰在爆炸中消失，全舰无人幸存。"
+      }
+    },
+    {
+      "token": "blackprince",
+      "utc": "2026-12-30T12:50:02.821Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 87364,
+        "id": 140,
+        "mode": "director",
+        "current": "黑王子号的最后几分钟",
+        "subject": "blackprince",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "夜间",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-night-explosion",
+      "utc": "2026-12-30T12:50:03.340Z",
+      "details": {
+        "t": 94205,
+        "stamp": "1916.06.01 02:10:05",
+        "chapter": "暗夜交错",
+        "range": "21:58 — 02:39",
+        "id": 164,
+        "title": "波美拉尼亚号爆炸",
+        "focus": "pommern",
+        "sim": {
+          "speed": 6.495060529808693,
+          "bearing": 2.265667676925659,
+          "x": 43902.054503414365,
+          "z": 160463.90642996188,
+          "roll": -0.010545851290570549,
+          "pitch": 0.0001708295790264589,
+          "heave": -0.03660461125169525,
+          "damage": {
+            "ship": "pommern",
+            "time": 94200,
+            "kind": "lost",
+            "desc": "鱼雷引爆弹药，舰体断裂，残存舰艉倾覆",
+            "refs": [
+              "DD",
+              "C",
+              "A",
+              "GB",
+              "GE191",
+              "D339"
+            ],
+            "at": 0.12,
+            "power": 1,
+            "style": "magazine",
+            "duration": 58,
+            "disabled": []
+          },
+          "sinking": true,
+          "lost": false
+        },
+        "period": "拂晓",
+        "shot": {
+          "aim": null,
+          "head": -112.33608858033087,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 91,
+        "paths": {
+          "fish": 2,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 2
+        },
+        "note": "鱼雷命中，几次爆炸接连响起。德波美拉尼亚号断成两截。德汉诺威号从右侧驶过时，舰艉正在翻覆，舵和螺旋桨露出水面。全舰无人获救。"
+      }
+    },
+    {
+      "token": "night-explosion",
+      "utc": "2026-12-30T12:50:03.476Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 94205,
+        "id": 164,
+        "mode": "director",
+        "current": "波美拉尼亚号爆炸",
+        "subject": "pommern",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "拂晓",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-dawn",
+      "utc": "2026-12-30T12:50:03.961Z",
+      "details": {
+        "t": 95940,
+        "stamp": "1916.06.01 02:39:00",
+        "chapter": "穿过霍恩礁",
+        "range": "02:39 — 12:00",
+        "id": 175,
+        "title": "英国舰队向北搜索",
+        "focus": "kinggeorgev",
+        "sim": {
+          "speed": 16.53277859290198,
+          "bearing": 3.087528944015503,
+          "x": 22343.44921875,
+          "z": 217982.640625,
+          "roll": -0.00805885111551776,
+          "pitch": -0.0006999740202550467,
+          "heave": -0.06020883487640401,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "拂晓",
+        "shot": {
+          "aim": null,
+          "head": 33.97520171966513,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 91,
+        "paths": {
+          "fish": 2,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 2
+        },
+        "note": "黎明渐近，英杰利科改变航向寻找德舰。德国主力已经从夜间交叉点向东南远去。英莫尔兹比号最后一次放雷后，战场又隐入烟雾。"
+      }
+    },
+    {
+      "token": "dawn",
+      "utc": "2026-12-30T12:50:04.077Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 95940,
+        "id": 175,
+        "mode": "director",
+        "current": "英国舰队向北搜索",
+        "subject": "kinggeorgev",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "拂晓",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-airship",
+      "utc": "2026-12-30T12:50:04.551Z",
+      "details": {
+        "t": 98040,
+        "stamp": "1916.06.01 03:14:00",
+        "chapter": "穿过霍恩礁",
+        "range": "02:39 — 12:00",
+        "id": 180,
+        "title": "被晨光照亮的飞艇",
+        "focus": "indomitable",
+        "sim": {
+          "speed": 19.145972061751852,
+          "bearing": -0.07415512310066805,
+          "x": 6929.6745389792595,
+          "z": 209483.31045469182,
+          "roll": 0.0001351327585615946,
+          "pitch": -0.0008716630257472787,
+          "heave": -0.14460370209709839,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "日出",
+        "shot": {
+          "aim": null,
+          "head": -32.92934072922682,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 91,
+        "paths": {
+          "fish": 2,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 2
+        },
+        "note": "海面有雾，从空中很难看清舰只。反过来，日出的天光正好勾出 德L 11 号飞艇的轮廓。英不挠号的瞭望员在右舷后方发现它。"
+      }
+    },
+    {
+      "token": "airship",
+      "utc": "2026-12-30T12:50:04.684Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 98040,
+        "id": 180,
+        "mode": "director",
+        "current": "被晨光照亮的飞艇",
+        "subject": "indomitable",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "日出",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "time-morning",
+      "utc": "2026-12-30T12:50:05.225Z",
+      "details": {
+        "t": 117600,
+        "stamp": "1916.06.01 08:40:00",
+        "chapter": "穿过霍恩礁",
+        "range": "02:39 — 12:00",
+        "id": 214,
+        "title": "折返接应",
+        "focus": "regensburg",
+        "sim": {
+          "speed": 13.914068297946821,
+          "bearing": 0.9178276062011719,
+          "x": 125708.25155431032,
+          "z": 294452.87567055225,
+          "roll": 0.006070565969236264,
+          "pitch": 0.00097818196247582,
+          "heave": -0.060848005842505715,
+          "sinking": false,
+          "lost": false
+        },
+        "period": "上午",
+        "shot": {
+          "aim": null,
+          "head": -150.96954821136055,
+          "targetBearing": null,
+          "error": null
+        },
+        "map": false,
+        "labels": 91,
+        "paths": {
+          "fish": 2,
+          "shell": 0,
+          "shellTips": 0,
+          "fishTips": 2
+        },
+        "note": "德雷根斯堡号再一次转向，带三艘第九区舰队的艇前往格罗迪布灯船方向，接应失去动力的 德G40 和它的同伴。"
+      }
+    },
+    {
+      "token": "morning",
+      "utc": "2026-12-30T12:50:05.373Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 117600,
+        "id": 214,
+        "mode": "director",
+        "current": "折返接应",
+        "subject": "regensburg",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "上午",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "end",
+      "utc": "2026-12-30T12:50:05.809Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 129600,
+        "id": 220,
+        "mode": "director",
+        "current": "谁赢得了日德兰",
+        "subject": "ironduke",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "end-losses",
+      "utc": "2026-12-30T12:50:06.341Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 129600,
+        "id": 220,
+        "mode": "director",
+        "current": "谁赢得了日德兰",
+        "subject": "ironduke",
+        "map": false,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "history",
+        "popup": ""
+      }
+    },
+    {
+      "token": "restart",
+      "utc": "2026-12-30T12:50:07.187Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": -22799.541799999988,
+        "id": 0,
+        "mode": "director",
+        "current": "封锁线两端",
+        "subject": "ironduke",
+        "map": true,
+        "play": true,
+        "speed": 1,
+        "weather": "午后",
+        "archive": null,
+        "popup": ""
+      }
+    },
+    {
+      "token": "start",
+      "utc": "2026-12-30T12:50:07.924Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": -22800,
+        "id": 0,
+        "mode": "director",
+        "current": "封锁线两端",
+        "subject": "ironduke",
+        "map": true,
+        "play": false,
+        "speed": 1,
+        "weather": "午后",
+        "archive": null,
+        "popup": ""
+      }
+    }
+  ],
+  "errors": []
+}

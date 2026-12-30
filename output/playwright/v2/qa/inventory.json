@@ -1,0 +1,2537 @@
+{
+  "env": {
+    "source": "http://127.0.0.1:1922/assets/index-N3re5VGF.js",
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "width": 1920,
+    "height": 1080,
+    "dpr": 1,
+    "content": 12409308,
+    "nav": {
+      "name": "http://127.0.0.1:1922/?inspect=1",
+      "entryType": "navigation",
+      "startTime": 0,
+      "duration": 172.09999999403954,
+      "navigationId": 1072,
+      "initiatorType": "navigation",
+      "deliveryType": "",
+      "nextHopProtocol": "http/1.1",
+      "renderBlockingStatus": "non-blocking",
+      "contentType": "text/html",
+      "contentEncoding": "",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedRouterSource": "",
+      "workerFinalRouterSource": "",
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 0.8999999910593033,
+      "domainLookupStart": 0.8999999910593033,
+      "domainLookupEnd": 0.8999999910593033,
+      "connectStart": 0.8999999910593033,
+      "secureConnectionStart": 0,
+      "connectEnd": 0.8999999910593033,
+      "requestStart": 2.5999999940395355,
+      "responseStart": 4.0999999940395355,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 4.0999999940395355,
+      "responseEnd": 4.799999997019768,
+      "transferSize": 2321,
+      "encodedBodySize": 2021,
+      "decodedBodySize": 2021,
+      "responseStatus": 200,
+      "serverTiming": [],
+      "unloadEventStart": 0,
+      "unloadEventEnd": 0,
+      "domInteractive": 18.099999994039536,
+      "domContentLoadedEventStart": 106.29999999701977,
+      "domContentLoadedEventEnd": 106.69999998807907,
+      "domComplete": 172,
+      "loadEventStart": 172.09999999403954,
+      "loadEventEnd": 172.09999999403954,
+      "type": "navigate",
+      "redirectCount": 0,
+      "activationStart": 0,
+      "criticalCHRestart": 0,
+      "notRestoredReasons": null,
+      "confidence": {
+        "randomizedTriggerRate": 0.4994798,
+        "value": "high"
+      }
+    },
+    "ready": 4960
+  },
+  "start": {
+    "t": 56884.245,
+    "mode": "director",
+    "ship": "lion",
+    "period": "午后",
+    "chapter": 4,
+    "event": 28,
+    "title": "第一轮重炮齐射",
+    "play": false,
+    "speed": "guide",
+    "rate": 1,
+    "panel": "",
+    "control": "",
+    "aim": "lutzow",
+    "cam": [
+      -23824.552952184324,
+      38.99891823453248,
+      7271.934140453844
+    ],
+    "look": [
+      -23604.212662875005,
+      22.8338,
+      7115.763962133551
+    ],
+    "xyz": [
+      -23588.61299365625,
+      -0.24822089869858927,
+      7144.689150555157
+    ],
+    "fov": 36,
+    "mapping": false,
+    "enhanced": false,
+    "quality": -1,
+    "level": 2,
+    "canvas": [
+      1920,
+      1080
+    ],
+    "stats": {
+      "calls": 91,
+      "triangles": 496853,
+      "geometries": 34,
+      "onscreen": 41
+    }
+  },
+  "events": [
+    [
+      0,
+      -22800,
+      0,
+      "ironduke",
+      "chart",
+      "封锁线两端"
+    ],
+    [
+      1,
+      -18000,
+      1,
+      "lion",
+      "chart",
+      "截获的出击信号"
+    ],
+    [
+      2,
+      -9000,
+      1,
+      "ironduke",
+      "line",
+      "斯卡帕湾出航"
+    ],
+    [
+      3,
+      -7200,
+      1,
+      "kinggeorgev",
+      "chart",
+      "两个港口同时起锚"
+    ],
+    [
+      4,
+      -5400,
+      1,
+      "ironduke",
+      "line",
+      "主力分路出海"
+    ],
+    [
+      5,
+      -4800,
+      1,
+      "barham",
+      "sea",
+      "最后离开的快速战列舰"
+    ],
+    [
+      6,
+      3600,
+      1,
+      "lutzow",
+      "line",
+      "希佩尔先行"
+    ],
+    [
+      7,
+      9000,
+      1,
+      "friedrichdergrosse",
+      "chart",
+      "公海舰队跟进"
+    ],
+    [
+      8,
+      14400,
+      1,
+      "galatea",
+      "sea",
+      "未能截住的舰队"
+    ],
+    [
+      9,
+      21600,
+      1,
+      "minotaur",
+      "line",
+      "主力舰以外的眼睛"
+    ],
+    [
+      10,
+      40500,
+      1,
+      "kinggeorgev",
+      "chart",
+      "比计划更早的会合"
+    ],
+    [
+      11,
+      45000,
+      1,
+      "ironduke",
+      "bridge",
+      "有矛盾的情报"
+    ],
+    [
+      12,
+      50400,
+      1,
+      "lion",
+      "chart",
+      "两处会合点"
+    ],
+    [
+      13,
+      51600,
+      2,
+      "galatea",
+      "scout",
+      "一艘丹麦商船"
+    ],
+    [
+      14,
+      52080,
+      2,
+      "galatea",
+      "salvo",
+      "第一声炮响"
+    ],
+    [
+      15,
+      52200,
+      2,
+      "hannover",
+      "line",
+      "主力收紧队形"
+    ],
+    [
+      16,
+      52320,
+      2,
+      "lion",
+      "line",
+      "转向信号拉开队形"
+    ],
+    [
+      17,
+      52560,
+      2,
+      "elbing",
+      "salvo",
+      "埃尔宾号还击"
+    ],
+    [
+      18,
+      54360,
+      2,
+      "engadine",
+      "sea",
+      "恩加丁号减速"
+    ],
+    [
+      19,
+      54480,
+      2,
+      "engadine",
+      "sea",
+      "从海面起飞"
+    ],
+    [
+      20,
+      54600,
+      3,
+      "defence",
+      "chart",
+      "向两翼展开的巡洋舰"
+    ],
+    [
+      21,
+      55200,
+      2,
+      "engadine",
+      "scout",
+      "云隙中的三艘巡洋舰"
+    ],
+    [
+      22,
+      55320,
+      3,
+      "lutzow",
+      "bridge",
+      "德国前卫先看见敌人"
+    ],
+    [
+      23,
+      55488,
+      3,
+      "engadine",
+      "attack",
+      "榴霰弹在机旁炸开"
+    ],
+    [
+      24,
+      55800,
+      3,
+      "engadine",
+      "scout",
+      "一个没能转达的转向"
+    ],
+    [
+      25,
+      56040,
+      3,
+      "lion",
+      "line",
+      "六艘对五艘"
+    ],
+    [
+      26,
+      56700,
+      3,
+      "derfflinger",
+      "bridge",
+      "测距仪里的灰影"
+    ],
+    [
+      27,
+      56760,
+      3,
+      "engadine",
+      "hit",
+      "收回天线"
+    ],
+    [
+      28,
+      56880,
+      4,
+      "lion",
+      "salvo",
+      "第一轮重炮齐射"
+    ],
+    [
+      29,
+      57120,
+      4,
+      "derfflinger",
+      "line",
+      "跨射"
+    ],
+    [
+      30,
+      57360,
+      4,
+      "barham",
+      "salvo",
+      "追赶中的重炮"
+    ],
+    [
+      31,
+      57600,
+      4,
+      "lion",
+      "hit",
+      "狮号的 Q 炮塔"
+    ],
+    [
+      32,
+      57720,
+      5,
+      "indefatigable",
+      "loss",
+      "不倦号脱离纵队"
+    ],
+    [
+      33,
+      57960,
+      5,
+      "barham",
+      "salvo",
+      "三百八十一毫米舰炮"
+    ],
+    [
+      34,
+      58260,
+      5,
+      "princessroyal",
+      "bridge",
+      "舰底下的鱼雷报告"
+    ],
+    [
+      35,
+      58500,
+      5,
+      "nestor",
+      "attack",
+      "驱逐舰穿入两线之间"
+    ],
+    [
+      36,
+      58800,
+      5,
+      "vondertann",
+      "hit",
+      "卡死的炮塔"
+    ],
+    [
+      37,
+      58860,
+      5,
+      "seydlitz",
+      "line",
+      "火力汇向一艘舰"
+    ],
+    [
+      38,
+      59160,
+      5,
+      "queenmary",
+      "loss",
+      "玛丽女王号爆炸"
+    ],
+    [
+      39,
+      59400,
+      5,
+      "petard",
+      "attack",
+      "撤退水道被切断"
+    ],
+    [
+      40,
+      59580,
+      6,
+      "southampton",
+      "scout",
+      "主力就在东南"
+    ],
+    [
+      41,
+      60000,
+      6,
+      "lion",
+      "turn",
+      "贝蒂下令掉头"
+    ],
+    [
+      42,
+      60420,
+      6,
+      "ironduke",
+      "line",
+      "旗舰收到报告"
+    ],
+    [
+      43,
+      60480,
+      6,
+      "konig",
+      "salvo",
+      "国王号进入炮战"
+    ],
+    [
+      44,
+      60900,
+      7,
+      "warspite",
+      "turn",
+      "分队在炮火下转向"
+    ],
+    [
+      45,
+      61020,
+      7,
+      "seydlitz",
+      "hit",
+      "塞德利茨号进水"
+    ],
+    [
+      46,
+      61080,
+      7,
+      "barham",
+      "hit",
+      "无线电室被毁"
+    ],
+    [
+      47,
+      61500,
+      7,
+      "nomad",
+      "loss",
+      "失速的小舰"
+    ],
+    [
+      48,
+      61800,
+      7,
+      "moresby",
+      "attack",
+      "舰艏前方两个罗经点"
+    ],
+    [
+      49,
+      62100,
+      7,
+      "vondertann",
+      "line",
+      "不能还击的战巡"
+    ],
+    [
+      50,
+      62400,
+      7,
+      "malaya",
+      "line",
+      "看得见却打不到"
+    ],
+    [
+      51,
+      63000,
+      7,
+      "malaya",
+      "hit",
+      "炮廓里的火"
+    ],
+    [
+      52,
+      63360,
+      7,
+      "blackprince",
+      "line",
+      "重新看见彼此"
+    ],
+    [
+      53,
+      63480,
+      7,
+      "chester",
+      "hit",
+      "切斯特号撞上前卫"
+    ],
+    [
+      54,
+      64200,
+      7,
+      "defence",
+      "salvo",
+      "从警戒线转入交战"
+    ],
+    [
+      55,
+      64560,
+      7,
+      "wiesbaden",
+      "hit",
+      "威斯巴登号失去动力"
+    ],
+    [
+      56,
+      64800,
+      8,
+      "ironduke",
+      "chart",
+      "六列战舰驶来"
+    ],
+    [
+      57,
+      64920,
+      8,
+      "ironduke",
+      "turn",
+      "先导舰向南转"
+    ],
+    [
+      58,
+      65160,
+      8,
+      "marlborough",
+      "line",
+      "在烟幕中找位置"
+    ],
+    [
+      59,
+      65640,
+      8,
+      "lion",
+      "bridge",
+      "迟来的方位"
+    ],
+    [
+      60,
+      65700,
+      8,
+      "kinggeorgev",
+      "turn",
+      "向左翼展开"
+    ],
+    [
+      61,
+      65880,
+      8,
+      "princessroyal",
+      "line",
+      "转向避让的代价"
+    ],
+    [
+      62,
+      65940,
+      8,
+      "warspite",
+      "hit",
+      "厌战号绕圈"
+    ],
+    [
+      63,
+      66000,
+      8,
+      "defence",
+      "loss",
+      "防御号突入交火区"
+    ],
+    [
+      64,
+      66240,
+      9,
+      "invincible",
+      "salvo",
+      "胡德赶到"
+    ],
+    [
+      65,
+      66540,
+      9,
+      "ironduke",
+      "salvo",
+      "一道横向火网"
+    ],
+    [
+      66,
+      66600,
+      9,
+      "invincible",
+      "loss",
+      "无敌号断裂"
+    ],
+    [
+      67,
+      66780,
+      10,
+      "friedrichdergrosse",
+      "turn",
+      "首次战斗回转"
+    ],
+    [
+      68,
+      66960,
+      10,
+      "westfalen",
+      "turn",
+      "谁在最前面"
+    ],
+    [
+      69,
+      67200,
+      10,
+      "lion",
+      "line",
+      "烟雾吞没了敌人"
+    ],
+    [
+      70,
+      67680,
+      10,
+      "lutzow",
+      "hit",
+      "旗舰掉队"
+    ],
+    [
+      71,
+      68040,
+      10,
+      "marlborough",
+      "hit",
+      "马尔伯勒号中雷"
+    ],
+    [
+      72,
+      68100,
+      10,
+      "friedrichdergrosse",
+      "turn",
+      "舍尔再向东"
+    ],
+    [
+      73,
+      68280,
+      10,
+      "g39",
+      "sea",
+      "把指挥官接上艇"
+    ],
+    [
+      74,
+      68520,
+      10,
+      "shark",
+      "loss",
+      "鲨鱼号最后的抵抗"
+    ],
+    [
+      75,
+      69000,
+      10,
+      "konig",
+      "line",
+      "再次落入战列线前方"
+    ],
+    [
+      76,
+      69180,
+      11,
+      "derfflinger",
+      "hit",
+      "战列巡洋舰掩护"
+    ],
+    [
+      77,
+      69300,
+      11,
+      "lutzow",
+      "hit",
+      "两艘战舰，两种判断"
+    ],
+    [
+      78,
+      69420,
+      11,
+      "friedrichdergrosse",
+      "turn",
+      "第三次战斗回转"
+    ],
+    [
+      79,
+      69600,
+      11,
+      "g41",
+      "attack",
+      "鱼雷艇冲入火网"
+    ],
+    [
+      80,
+      69720,
+      11,
+      "calliope",
+      "salvo",
+      "前卫的拦截令"
+    ],
+    [
+      81,
+      69780,
+      11,
+      "ironduke",
+      "turn",
+      "杰利科向外规避"
+    ],
+    [
+      82,
+      69900,
+      11,
+      "g41",
+      "attack",
+      "前甲板中弹之后"
+    ],
+    [
+      83,
+      70032,
+      11,
+      "v28",
+      "attack",
+      "烟幕裂开的一刻"
+    ],
+    [
+      84,
+      70182,
+      11,
+      "s35",
+      "loss",
+      "S35 断裂"
+    ],
+    [
+      85,
+      70500,
+      11,
+      "defender",
+      "sea",
+      "掩护中的拖缆"
+    ],
+    [
+      86,
+      71400,
+      11,
+      "v48",
+      "loss",
+      "雾里只看清一个字母"
+    ],
+    [
+      87,
+      71700,
+      12,
+      "lion",
+      "line",
+      "向西寻找舍尔"
+    ],
+    [
+      88,
+      72420,
+      12,
+      "inflexible",
+      "sea",
+      "落日"
+    ],
+    [
+      89,
+      72960,
+      12,
+      "castor",
+      "attack",
+      "烟幕后面"
+    ],
+    [
+      90,
+      73140,
+      12,
+      "lion",
+      "salvo",
+      "最后的重炮对射"
+    ],
+    [
+      91,
+      73560,
+      12,
+      "calliope",
+      "line",
+      "雾中露出战列舰"
+    ],
+    [
+      92,
+      73800,
+      12,
+      "calliope",
+      "salvo",
+      "在炮火中发射"
+    ],
+    [
+      93,
+      73890,
+      12,
+      "hannover",
+      "line",
+      "仍在向前的旧舰"
+    ],
+    [
+      94,
+      73980,
+      12,
+      "schlesien",
+      "salvo",
+      "二十三发主炮弹"
+    ],
+    [
+      95,
+      74040,
+      12,
+      "schlesien",
+      "hit",
+      "弹片扫过观测位置"
+    ],
+    [
+      96,
+      74100,
+      12,
+      "schleswigholstein",
+      "hit",
+      "八个罗经点"
+    ],
+    [
+      97,
+      74700,
+      12,
+      "caroline",
+      "night",
+      "三道陌生的舰影"
+    ],
+    [
+      98,
+      75000,
+      12,
+      "caroline",
+      "night",
+      "向友舰发出攻击令"
+    ],
+    [
+      99,
+      75045,
+      12,
+      "b98",
+      "line",
+      "在天黑之前暴露"
+    ],
+    [
+      100,
+      75540,
+      12,
+      "s50",
+      "hit",
+      "一发没炸的炮弹"
+    ],
+    [
+      101,
+      75600,
+      12,
+      "ironduke",
+      "chart",
+      "两位指挥官的夜战选择"
+    ],
+    [
+      102,
+      75900,
+      12,
+      "royalist",
+      "night",
+      "鱼雷已经出管"
+    ],
+    [
+      103,
+      75960,
+      12,
+      "caroline",
+      "night",
+      "他们究竟是谁"
+    ],
+    [
+      104,
+      76080,
+      12,
+      "westfalen",
+      "salvo",
+      "六个罗经点"
+    ],
+    [
+      105,
+      76620,
+      12,
+      "ironduke",
+      "turn",
+      "三列夜航"
+    ],
+    [
+      106,
+      77220,
+      12,
+      "lion",
+      "chart",
+      "让驱逐舰殿后"
+    ],
+    [
+      107,
+      77400,
+      12,
+      "hannover",
+      "scout",
+      "四道模糊的烟迹"
+    ],
+    [
+      108,
+      77460,
+      12,
+      "s23",
+      "night",
+      "差点打中自己人"
+    ],
+    [
+      109,
+      77520,
+      12,
+      "abdiel",
+      "line",
+      "封住回家的路"
+    ],
+    [
+      110,
+      77820,
+      12,
+      "v30",
+      "chart",
+      "追错了方向"
+    ],
+    [
+      111,
+      78120,
+      12,
+      "vondertann",
+      "line",
+      "跟不上前卫的战列巡洋舰"
+    ],
+    [
+      112,
+      78600,
+      12,
+      "deutschland",
+      "turn",
+      "夜间行军序列"
+    ],
+    [
+      113,
+      78900,
+      12,
+      "moltke",
+      "sea",
+      "毛奇号停车"
+    ],
+    [
+      114,
+      79020,
+      12,
+      "moorsom",
+      "turn",
+      "漏掉的燃油"
+    ],
+    [
+      115,
+      79080,
+      13,
+      "garland",
+      "night",
+      "黑暗中的红灯"
+    ],
+    [
+      116,
+      79248,
+      13,
+      "frankfurt",
+      "night",
+      "没有炮声的攻击"
+    ],
+    [
+      117,
+      79488,
+      13,
+      "castor",
+      "night",
+      "不完整的口令"
+    ],
+    [
+      118,
+      79521,
+      13,
+      "castor",
+      "hit",
+      "火焰暴露了旗舰"
+    ],
+    [
+      119,
+      79567,
+      13,
+      "magic",
+      "attack",
+      "只有三艘舰放雷"
+    ],
+    [
+      120,
+      80100,
+      13,
+      "southampton",
+      "night",
+      "前方的灯火"
+    ],
+    [
+      121,
+      80400,
+      13,
+      "dublin",
+      "night",
+      "八百码"
+    ],
+    [
+      122,
+      80580,
+      13,
+      "frauenlob",
+      "loss",
+      "近距离雷击"
+    ],
+    [
+      123,
+      80820,
+      13,
+      "regensburg",
+      "line",
+      "留在队尾的预备队"
+    ],
+    [
+      124,
+      81000,
+      13,
+      "moltke",
+      "night",
+      "三次错身"
+    ],
+    [
+      125,
+      81420,
+      13,
+      "dublin",
+      "sea",
+      "队伍散了"
+    ],
+    [
+      126,
+      83100,
+      13,
+      "ironduke",
+      "bridge",
+      "没有拼合的情报"
+    ],
+    [
+      127,
+      84600,
+      13,
+      "tipperary",
+      "night",
+      "第 4 区舰队迎敌"
+    ],
+    [
+      128,
+      84720,
+      13,
+      "rostock",
+      "hit",
+      "四座烟囱"
+    ],
+    [
+      129,
+      84780,
+      13,
+      "elbing",
+      "impact",
+      "穿越战列线"
+    ],
+    [
+      130,
+      85020,
+      13,
+      "spitfire",
+      "impact",
+      "左舷对左舷"
+    ],
+    [
+      131,
+      85200,
+      13,
+      "sparrowhawk",
+      "impact",
+      "失控的舵"
+    ],
+    [
+      132,
+      85260,
+      13,
+      "contest",
+      "impact",
+      "第二次碰撞"
+    ],
+    [
+      133,
+      85500,
+      13,
+      "seydlitz",
+      "night",
+      "黑暗中没有开火"
+    ],
+    [
+      134,
+      85530,
+      13,
+      "nerissa",
+      "night",
+      "看丢了领舰"
+    ],
+    [
+      135,
+      86100,
+      13,
+      "s24",
+      "chart",
+      "搜索线再次分开"
+    ],
+    [
+      136,
+      86400,
+      13,
+      "blackprince",
+      "night",
+      "误入德国战列线"
+    ],
+    [
+      137,
+      86680,
+      13,
+      "thuringen",
+      "salvo",
+      "距离只有一千米"
+    ],
+    [
+      138,
+      87000,
+      13,
+      "regensburg",
+      "line",
+      "向火光折返"
+    ],
+    [
+      139,
+      87120,
+      13,
+      "seydlitz",
+      "sea",
+      "一艘舰独自向东"
+    ],
+    [
+      140,
+      87360,
+      13,
+      "blackprince",
+      "loss",
+      "黑王子号的最后几分钟"
+    ],
+    [
+      141,
+      87420,
+      13,
+      "b98",
+      "chart",
+      "空无一舰的海面"
+    ],
+    [
+      142,
+      87480,
+      13,
+      "nassau",
+      "turn",
+      "倒车避撞"
+    ],
+    [
+      143,
+      87900,
+      13,
+      "ardent",
+      "night",
+      "穿过英国舰尾"
+    ],
+    [
+      144,
+      88080,
+      13,
+      "lydiard",
+      "line",
+      "纵队比想象中更长"
+    ],
+    [
+      145,
+      88200,
+      13,
+      "s32",
+      "sea",
+      "用海水维持蒸汽"
+    ],
+    [
+      146,
+      88600,
+      13,
+      "petard",
+      "night",
+      "灯光转向队尾"
+    ],
+    [
+      147,
+      88632,
+      13,
+      "westfalen",
+      "salvo",
+      "左右两舷相继开火"
+    ],
+    [
+      148,
+      88730,
+      13,
+      "turbulent",
+      "loss",
+      "没能跟上的最后一舰"
+    ],
+    [
+      149,
+      89280,
+      13,
+      "s53",
+      "night",
+      "莫尔斯灯光"
+    ],
+    [
+      150,
+      89555,
+      13,
+      "broke",
+      "night",
+      "仅剩一门炮还击"
+    ],
+    [
+      151,
+      90540,
+      13,
+      "elbing",
+      "profile",
+      "把人救走"
+    ],
+    [
+      152,
+      91080,
+      13,
+      "rostock",
+      "sea",
+      "还能再走一程"
+    ],
+    [
+      153,
+      91200,
+      13,
+      "lutzow",
+      "profile",
+      "不能再抢救的旗舰"
+    ],
+    [
+      154,
+      91440,
+      13,
+      "abdiel",
+      "sea",
+      "舰艉的八十枚水雷"
+    ],
+    [
+      155,
+      92700,
+      13,
+      "lutzow",
+      "loss",
+      "北海留下了旗舰"
+    ],
+    [
+      156,
+      92790,
+      13,
+      "tipperary",
+      "loss",
+      "弃舰的最后一分钟"
+    ],
+    [
+      157,
+      92820,
+      13,
+      "konig",
+      "scout",
+      "夜雾中的第一次接触"
+    ],
+    [
+      158,
+      92850,
+      13,
+      "wiesbaden",
+      "loss",
+      "最后的漂流"
+    ],
+    [
+      159,
+      93600,
+      13,
+      "faulknor",
+      "attack",
+      "第 12 区舰队的机会"
+    ],
+    [
+      160,
+      93720,
+      13,
+      "grosserkurfurst",
+      "attack",
+      "等一个回答"
+    ],
+    [
+      161,
+      93840,
+      13,
+      "abdiel",
+      "chart",
+      "雨幕中的退路"
+    ],
+    [
+      162,
+      93900,
+      13,
+      "elbing",
+      "loss",
+      "漂在海上的两国水兵"
+    ],
+    [
+      163,
+      94020,
+      13,
+      "hessen",
+      "attack",
+      "两支相向而行的纵队"
+    ],
+    [
+      164,
+      94200,
+      13,
+      "pommern",
+      "loss",
+      "波美拉尼亚号爆炸"
+    ],
+    [
+      165,
+      94320,
+      13,
+      "schleswigholstein",
+      "salvo",
+      "左舷一千五百米"
+    ],
+    [
+      166,
+      94347,
+      13,
+      "onslaught",
+      "hit",
+      "舰尾接管操舵"
+    ],
+    [
+      167,
+      94500,
+      13,
+      "v4",
+      "loss",
+      "V4 舰艏爆炸"
+    ],
+    [
+      168,
+      94800,
+      13,
+      "maenad",
+      "attack",
+      "转错一边的发射管"
+    ],
+    [
+      169,
+      94860,
+      13,
+      "marlborough",
+      "line",
+      "承压的水密舱壁"
+    ],
+    [
+      170,
+      95100,
+      13,
+      "garland",
+      "line",
+      "寻找掉队同伴"
+    ],
+    [
+      171,
+      95140,
+      13,
+      "v71",
+      "line",
+      "护住受伤的巡洋舰"
+    ],
+    [
+      172,
+      95280,
+      13,
+      "maenad",
+      "night",
+      "并没有第二艘战列舰沉没"
+    ],
+    [
+      173,
+      95700,
+      13,
+      "moresby",
+      "attack",
+      "西方的四艘军舰"
+    ],
+    [
+      174,
+      95820,
+      13,
+      "moresby",
+      "attack",
+      "最后一次放雷"
+    ],
+    [
+      175,
+      95940,
+      14,
+      "kinggeorgev",
+      "turn",
+      "英国舰队向北搜索"
+    ],
+    [
+      176,
+      96000,
+      14,
+      "seydlitz",
+      "sea",
+      "看不见的浅滩"
+    ],
+    [
+      177,
+      96300,
+      14,
+      "fearless",
+      "line",
+      "受伤旗舰旁的轻巡洋舰"
+    ],
+    [
+      178,
+      97200,
+      14,
+      "gloucester",
+      "scout",
+      "雾顶上的眼睛"
+    ],
+    [
+      179,
+      97800,
+      14,
+      "revenge",
+      "line",
+      "复仇号升旗"
+    ],
+    [
+      180,
+      98040,
+      14,
+      "indomitable",
+      "line",
+      "被晨光照亮的飞艇"
+    ],
+    [
+      181,
+      98220,
+      14,
+      "indomitable",
+      "salvo",
+      "主炮向空中开火"
+    ],
+    [
+      182,
+      98700,
+      14,
+      "champion",
+      "line",
+      "雾里相向的两队舰艇"
+    ],
+    [
+      183,
+      99000,
+      14,
+      "westfalen",
+      "chart",
+      "霍恩礁外"
+    ],
+    [
+      184,
+      99020,
+      14,
+      "g40",
+      "attack",
+      "撤退途中再度雷击"
+    ],
+    [
+      185,
+      99120,
+      14,
+      "g40",
+      "hit",
+      "轮机舱漏汽"
+    ],
+    [
+      186,
+      99297,
+      14,
+      "revenge",
+      "salvo",
+      "近在五千码以内"
+    ],
+    [
+      187,
+      99600,
+      14,
+      "collingwood",
+      "scout",
+      "两幅不同的海图"
+    ],
+    [
+      188,
+      99840,
+      14,
+      "ironduke",
+      "turn",
+      "西面又响起炮声"
+    ],
+    [
+      189,
+      99900,
+      14,
+      "neptune",
+      "salvo",
+      "从左舷越过舰尾"
+    ],
+    [
+      190,
+      100320,
+      14,
+      "agincourt",
+      "salvo",
+      "不停变换的目标"
+    ],
+    [
+      191,
+      100500,
+      14,
+      "ironduke",
+      "chart",
+      "迟到的敌情"
+    ],
+    [
+      192,
+      100560,
+      14,
+      "ironduke",
+      "salvo",
+      "让炮火指示方位"
+    ],
+    [
+      193,
+      101218,
+      14,
+      "marlborough",
+      "salvo",
+      "掉队舰的最后四炮"
+    ],
+    [
+      194,
+      101280,
+      14,
+      "friedrichdergrosse",
+      "line",
+      "各分队返港"
+    ],
+    [
+      195,
+      101400,
+      14,
+      "dublin",
+      "night",
+      "一海里之外的舰影"
+    ],
+    [
+      196,
+      101580,
+      14,
+      "kinggeorgev",
+      "turn",
+      "散开搜索"
+    ],
+    [
+      197,
+      101700,
+      14,
+      "laurel",
+      "turn",
+      "伤员需要上岸"
+    ],
+    [
+      198,
+      102000,
+      14,
+      "lion",
+      "sea",
+      "失去接触"
+    ],
+    [
+      199,
+      102300,
+      14,
+      "rostock",
+      "loss",
+      "没有回港的巡洋舰"
+    ],
+    [
+      200,
+      102600,
+      14,
+      "obdurate",
+      "sea",
+      "从晨雾中打捞"
+    ],
+    [
+      201,
+      102900,
+      14,
+      "friedrichdergrosse",
+      "chart",
+      "晚到的两份电报"
+    ],
+    [
+      202,
+      103200,
+      14,
+      "lion",
+      "bridge",
+      "寻找吕措夫号"
+    ],
+    [
+      203,
+      105600,
+      14,
+      "ostfriesland",
+      "sea",
+      "归途中的水雷"
+    ],
+    [
+      204,
+      106800,
+      14,
+      "lion",
+      "chart",
+      "两支舰队重新靠近"
+    ],
+    [
+      205,
+      107040,
+      14,
+      "pillau",
+      "line",
+      "一条只能慢慢走的水道"
+    ],
+    [
+      206,
+      108300,
+      14,
+      "sparrowhawk",
+      "hit",
+      "舰艏脱落"
+    ],
+    [
+      207,
+      108900,
+      14,
+      "nicator",
+      "turn",
+      "一支纵队分散返航"
+    ],
+    [
+      208,
+      109800,
+      14,
+      "dublin",
+      "sea",
+      "一块木板"
+    ],
+    [
+      209,
+      112500,
+      14,
+      "marksman",
+      "line",
+      "试着把它带回去"
+    ],
+    [
+      210,
+      114300,
+      14,
+      "engadine",
+      "line",
+      "拖缆断开以后"
+    ],
+    [
+      211,
+      115080,
+      14,
+      "warrior",
+      "line",
+      "两舰靠帮"
+    ],
+    [
+      212,
+      116100,
+      14,
+      "engadine",
+      "sea",
+      "海面上的孤舰"
+    ],
+    [
+      213,
+      117300,
+      14,
+      "g37",
+      "sea",
+      "一封迟到的拖航报告"
+    ],
+    [
+      214,
+      117600,
+      14,
+      "regensburg",
+      "line",
+      "折返接应"
+    ],
+    [
+      215,
+      118800,
+      14,
+      "seydlitz",
+      "sea",
+      "舰尾注水"
+    ],
+    [
+      216,
+      118980,
+      14,
+      "s32",
+      "sea",
+      "灯塔下的求援"
+    ],
+    [
+      217,
+      119400,
+      14,
+      "sparrowhawk",
+      "loss",
+      "最后的处置"
+    ],
+    [
+      218,
+      122400,
+      14,
+      "ironduke",
+      "sea",
+      "北海只剩残骸"
+    ],
+    [
+      219,
+      124260,
+      14,
+      "barham",
+      "line",
+      "第五战列舰分队归队"
+    ],
+    [
+      220,
+      129600,
+      15,
+      "ironduke",
+      "end",
+      "谁赢得了日德兰"
+    ]
+  ],
+  "db": [
+    "operationM",
+    "version",
+    "ranges",
+    "contacts",
+    "assists",
+    "transfers",
+    "start",
+    "end",
+    "chapters",
+    "chron",
+    "ships",
+    "classes",
+    "units",
+    "damage",
+    "gunfire",
+    "torpedoes",
+    "searchlights",
+    "sources"
+  ],
+  "views": [
+    [
+      "",
+      "返回开场镜头",
+      "日德兰海战\nBattle of Jutland"
+    ],
+    [
+      "nav-film",
+      "战役复现",
+      "战役复现"
+    ],
+    [
+      "nav-map",
+      "战术海图",
+      "战术海图"
+    ],
+    [
+      "nav-archive",
+      "舰艇档案",
+      "舰艇档案"
+    ],
+    [
+      "nav-history",
+      "史料考证",
+      "史料考证"
+    ],
+    [
+      "sound",
+      "声音控制（M）",
+      ""
+    ],
+    [
+      "settings",
+      "观看设置（,）",
+      ""
+    ],
+    [
+      "clean",
+      "纯净观赏（H）",
+      ""
+    ],
+    [
+      "fullscreen",
+      "全屏（F）",
+      ""
+    ],
+    [
+      "",
+      "德国 · 吕措夫号　SMS Lützow",
+      "德吕措夫号"
+    ],
+    [
+      "",
+      "英国 · 狮号　HMS Lion",
+      "英狮号"
+    ],
+    [
+      "notes",
+      "",
+      "事件详解"
+    ],
+    [
+      "zoomIn",
+      "放大海图",
+      ""
+    ],
+    [
+      "zoomOut",
+      "缩小海图",
+      ""
+    ],
+    [
+      "recenter",
+      "重置海图，跟随焦点",
+      ""
+    ],
+    [
+      "subject",
+      "打开舰艇详情（I）",
+      "狮号\nHMS Lion\n狮级战列巡洋舰\n23.7 节　103°"
+    ],
+    [
+      "recover",
+      "回到电影导演视角（D）",
+      "恢复导演"
+    ],
+    [
+      "view",
+      "选择视角（V）",
+      "电影导演"
+    ],
+    [
+      "real",
+      "按实际尺寸显示，不叠加战术标识",
+      "真实比例"
+    ],
+    [
+      "enhance",
+      "按同一比例增加标识与战术信息",
+      "战术增强"
+    ],
+    [
+      "",
+      "",
+      "战略"
+    ],
+    [
+      "",
+      "",
+      "战术"
+    ],
+    [
+      "",
+      "",
+      "指挥官"
+    ],
+    [
+      "layers",
+      "战术图层（L）",
+      ""
+    ],
+    [
+      "hour",
+      "输入日期与时间",
+      "15:48:04"
+    ],
+    [
+      "previous",
+      "上一事件（[）",
+      ""
+    ],
+    [
+      "back",
+      "后退 15 秒（←）",
+      ""
+    ],
+    [
+      "play",
+      "播放（空格）",
+      ""
+    ],
+    [
+      "forward",
+      "前进 15 秒（→）",
+      ""
+    ],
+    [
+      "next",
+      "下一事件（]）",
+      ""
+    ],
+    [
+      "speed",
+      "播放速度",
+      "导览"
+    ],
+    [
+      "chapters",
+      "战役章节",
+      "战役章节"
+    ],
+    [
+      "return",
+      "",
+      ""
+    ]
+  ],
+  "stats": {
+    "t": 4090.21160377517,
+    "losses": [
+      {
+        "ship": "indefatigable",
+        "time": 57720,
+        "kind": "lost",
+        "desc": "舰艉爆炸，继而舰艏爆炸沉没",
+        "refs": [
+          "A",
+          "N",
+          "C",
+          "H5"
+        ],
+        "at": -0.65,
+        "power": 1,
+        "style": "double",
+        "duration": 156,
+        "disabled": []
+      },
+      {
+        "ship": "indefatigable",
+        "time": 57766,
+        "kind": "lost",
+        "desc": "舰艉爆炸，继而舰艏爆炸沉没",
+        "refs": [
+          "A",
+          "N",
+          "C",
+          "H5"
+        ],
+        "at": -0.65,
+        "power": 1,
+        "style": "double",
+        "duration": 156,
+        "disabled": []
+      },
+      {
+        "ship": "queenmary",
+        "time": 59160,
+        "kind": "lost",
+        "desc": "舰体前部剧烈爆炸，迅速沉没",
+        "refs": [
+          "C",
+          "D",
+          "A",
+          "M"
+        ],
+        "at": 0.5,
+        "power": 1,
+        "style": "forward",
+        "duration": 62,
+        "disabled": []
+      },
+      {
+        "ship": "v29",
+        "time": 59192,
+        "kind": "lost",
+        "desc": "鱼雷命中后沉没，命中分秒据发射记录推算",
+        "refs": [
+          "C",
+          "DD",
+          "H5",
+          "G6"
+        ],
+        "at": -0.18,
+        "power": 0.6,
+        "style": "torpedo",
+        "duration": 285,
+        "disabled": []
+      },
+      {
+        "ship": "v27",
+        "time": 59520,
+        "kind": "lost",
+        "desc": "重创弃艇，己方处置",
+        "refs": [
+          "C",
+          "H5",
+          "G7"
+        ],
+        "at": -0.22,
+        "power": 0.5,
+        "style": "scuttle",
+        "duration": 195,
+        "disabled": []
+      },
+      {
+        "ship": "nomad",
+        "time": 61500,
+        "kind": "lost",
+        "desc": "失速后遭公海舰队炮击沉没",
+        "refs": [
+          "C",
+          "D",
+          "G8"
+        ],
+        "at": 0.06,
+        "power": 0.68,
+        "style": "gunfire",
+        "duration": 155,
+        "disabled": []
+      },
+      {
+        "ship": "nestor",
+        "time": 62700,
+        "kind": "lost",
+        "desc": "失去机动后被德国炮火击沉",
+        "refs": [
+          "C",
+          "D",
+          "G9"
+        ],
+        "at": -0.3,
+        "power": 0.67,
+        "style": "gunfire",
+        "duration": 125,
+        "disabled": []
+      },
+      {
+        "ship": "defence",
+        "time": 66000,
+        "kind": "lost",
+        "desc": "近距离重炮命中后爆炸沉没",
+        "refs": [
+          "C",
+          "D",
+          "GB",
+          "G13"
+        ],
+        "at": -0.5,
+        "power": 0.94,
+        "style": "chain",
+        "duration": 54,
+        "disabled": []
+      },
+      {
+        "ship": "invincible",
+        "time": 66600,
+        "kind": "lost",
+        "desc": "中部爆炸断裂，两端在浅水中露出",
+        "refs": [
+          "C",
+          "V",
+          "W",
+          "GB"
+        ],
+        "at": 0.01,
+        "power": 1,
+        "style": "split",
+        "duration": 84,
+        "disabled": []
+      },
+      {
+        "ship": "shark",
+        "time": 68520,
+        "kind": "lost",
+        "desc": "重创后中雷沉没",
+        "refs": [
+          "C",
+          "D"
+        ],
+        "at": -0.38,
+        "power": 0.61,
+        "style": "torpedo",
+        "duration": 145,
+        "disabled": []
+      },
+      {
+        "ship": "s35",
+        "shooter": "ironduke",
+        "time": 70182,
+        "kind": "lost",
+        "desc": "放雷后被大口径炮弹击断。艇上还有早先救起的 V29 艇员。确切时刻和命中归属有争议",
+        "refs": [
+          "GE132",
+          "G26",
+          "U",
+          "DD"
+        ],
+        "at": 0.08,
+        "power": 0.75,
+        "style": "break",
+        "duration": 25,
+        "disabled": []
+      },
+      {
+        "ship": "v48",
+        "time": 71400,
+        "kind": "lost",
+        "desc": "英国第 12 区舰队第一分队近前炮击，最后分钟推演",
+        "refs": [
+          "C",
+          "D332",
+          "D339",
+          "H14"
+        ],
+        "at": 0.16,
+        "power": 0.58,
+        "style": "gunfire",
+        "duration": 104,
+        "disabled": []
+      },
+      {
+        "ship": "frauenlob",
+        "time": 80580,
+        "kind": "lost",
+        "desc": "近战中雷后倾覆",
+        "refs": [
+          "C",
+          "GB",
+          "G34",
+          "D178"
+        ],
+        "at": 0.2,
+        "power": 0.78,
+        "style": "capsize",
+        "duration": 896,
+        "disabled": []
+      },
+      {
+        "ship": "fortune",
+        "time": 86340,
+        "kind": "lost",
+        "desc": "近战中遭德舰集中炮击",
+        "refs": [
+          "C",
+          "DD"
+        ],
+        "at": 0.27,
+        "power": 0.72,
+        "style": "gunfire",
+        "duration": 122,
+        "disabled": []
+      },
+      {
+        "ship": "blackprince",
+        "time": 87360,
+        "kind": "lost",
+        "desc": "多舰近距离炮击后接连爆炸，实际时刻有不同记载",
+        "refs": [
+          "C",
+          "S",
+          "GB",
+          "G35",
+          "GE177"
+        ],
+        "at": -0.18,
+        "power": 0.95,
+        "style": "chain",
+        "duration": 78,
+        "disabled": []
+      },
+      {
+        "ship": "ardent",
+        "time": 87900,
+        "kind": "lost",
+        "desc": "遭德舰炮火摧毁",
+        "refs": [
+          "C",
+          "DD",
+          "H15"
+        ],
+        "at": 0.12,
+        "power": 0.68,
+        "style": "gunfire",
+        "duration": 135,
+        "disabled": []
+      },
+      {
+        "ship": "turbulent",
+        "time": 88730,
+        "kind": "lost",
+        "desc": "队尾被照亮，在威斯特法伦号炮火下沉没。是否还遭撞击有不同记载",
+        "refs": [
+          "C",
+          "D225",
+          "D227",
+          "D230",
+          "D234",
+          "GE183"
+        ],
+        "at": -0.22,
+        "power": 0.66,
+        "style": "gunfire",
+        "duration": 80,
+        "disabled": []
+      },
+      {
+        "ship": "lutzow",
+        "time": 92700,
+        "kind": "lost",
+        "desc": "撤员后由 G38 发射两枚鱼雷自沉",
+        "refs": [
+          "GE197",
+          "SG1",
+          "LZ",
+          "S",
+          "GB"
+        ],
+        "at": 0.2,
+        "power": 0.77,
+        "style": "scuttle",
+        "duration": 205,
+        "disabled": []
+      },
+      {
+        "ship": "tipperary",
+        "time": 92790,
+        "kind": "lost",
+        "desc": "向右倾斜，舰艏没入水面，舰艉翘起",
+        "refs": [
+          "GE198",
+          "D328",
+          "C",
+          "DD",
+          "G35"
+        ],
+        "at": 0.68,
+        "power": 0.54,
+        "style": "flood",
+        "duration": 65,
+        "disabled": []
+      },
+      {
+        "ship": "wiesbaden",
+        "time": 92820,
+        "kind": "lost",
+        "desc": "长时间漂浮后倾覆，仅有一人生还。取与吕措夫号相近的估计时间",
+        "refs": [
+          "GE197",
+          "C",
+          "D",
+          "H18"
+        ],
+        "at": -0.24,
+        "power": 0.52,
+        "style": "capsize",
+        "duration": 365,
+        "disabled": []
+      },
+      {
+        "ship": "elbing",
+        "time": 93900,
+        "kind": "lost",
+        "desc": "留舰人员弃毁舰艇。最后入水时刻有争议",
+        "refs": [
+          "GE198",
+          "D328",
+          "SG1",
+          "C",
+          "G36"
+        ],
+        "at": -0.18,
+        "power": 0.6,
+        "style": "scuttle",
+        "duration": 222,
+        "disabled": []
+      },
+      {
+        "ship": "pommern",
+        "time": 94200,
+        "kind": "lost",
+        "desc": "鱼雷引爆弹药，舰体断裂，残存舰艉倾覆",
+        "refs": [
+          "DD",
+          "C",
+          "A",
+          "GB",
+          "GE191",
+          "D339"
+        ],
+        "at": 0.12,
+        "power": 1,
+        "style": "magazine",
+        "duration": 58,
+        "disabled": []
+      },
+      {
+        "ship": "v4",
+        "time": 94500,
+        "kind": "lost",
+        "desc": "舰艏爆炸后弃艇，原因有争议",
+        "refs": [
+          "A",
+          "C"
+        ],
+        "at": 0.72,
+        "power": 0.63,
+        "style": "bow",
+        "duration": 270,
+        "disabled": []
+      },
+      {
+        "ship": "rostock",
+        "time": 102300,
+        "kind": "lost",
+        "desc": "无法拖回，撤员后由 V71 与 V73 加速沉没",
+        "refs": [
+          "GE200",
+          "GE211",
+          "SG1",
+          "C",
+          "GB",
+          "G36"
+        ],
+        "at": -0.11,
+        "power": 0.54,
+        "style": "scuttle",
+        "duration": 222,
+        "disabled": []
+      },
+      {
+        "ship": "sparrowhawk",
+        "time": 119400,
+        "kind": "lost",
+        "desc": "拖缆断裂，神射手号救人后将其击沉",
+        "refs": [
+          "A2",
+          "D321",
+          "H18"
+        ],
+        "at": 0.12,
+        "power": 0.45,
+        "style": "gunfire",
+        "duration": 208,
+        "disabled": []
+      }
+    ],
+    "sample": [
+      "serial",
+      "x",
+      "z",
+      "vx",
+      "vz",
+      "speed",
+      "bearing",
+      "heave",
+      "pitch",
+      "roll",
+      "adrift",
+      "blast",
+      "foregone",
+      "stern",
+      "water",
+      "deadMachinery",
+      "disabled",
+      "damage",
+      "fires",
+      "sinking",
+      "lost",
+      "visible",
+      "charred",
+      "trim",
+      "list",
+      "sink",
+      "sections",
+      "split",
+      "fracture",
+      "gap",
+      "severity",
+      "cap",
+      "progress",
+      "salvo",
+      "window",
+      "target"
+    ]
+  }
+}

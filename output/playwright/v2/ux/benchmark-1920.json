@@ -1,0 +1,124 @@
+{
+  "log": [
+    {
+      "token": "load",
+      "utc": "2026-12-30T12:54:45.085Z",
+      "details": {
+        "url": "http://127.0.0.1:1922/?inspect=1&speed=1&stats=1",
+        "view": [
+          1920,
+          1080,
+          1
+        ],
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "sea": true,
+        "mode": "director",
+        "t": 56884.245,
+        "current": "第一轮重炮齐射",
+        "chapter": "向南奔驶",
+        "focus": "lion",
+        "ms": 4852,
+        "version": "159.0.8154.113"
+      }
+    },
+    {
+      "token": "early",
+      "utc": "2026-12-30T12:54:48.162Z",
+      "details": {
+        "start": 56884.613099999995,
+        "end": 56887.05750000005,
+        "frames": 123,
+        "millis": 2412,
+        "mean": 50.995024875621894,
+        "p50ms": 17.600000008940697,
+        "p95ms": 28.599999994039536,
+        "maxms": 81,
+        "changes": [
+          [
+            2,
+            1,
+            false,
+            "lion"
+          ],
+          [
+            2,
+            0.885,
+            false,
+            "lion"
+          ]
+        ]
+      }
+    },
+    {
+      "token": "steady",
+      "utc": "2026-12-30T12:54:54.383Z",
+      "details": {
+        "start": 56887.05750000005,
+        "end": 56893.27280000006,
+        "frames": 417,
+        "millis": 6213.9000000059605,
+        "mean": 67.1076135759507,
+        "p50ms": 14.200000002980232,
+        "p95ms": 24.299999997019768,
+        "maxms": 34.1000000089407,
+        "changes": [
+          [
+            2,
+            0.885,
+            false,
+            "lion"
+          ],
+          [
+            2,
+            0.9550000000000001,
+            false,
+            "lion"
+          ]
+        ]
+      }
+    },
+    {
+      "token": "playing-1920",
+      "utc": "2026-12-30T12:54:54.834Z",
+      "details": {
+        "viewport": [
+          1920,
+          1080
+        ],
+        "t": 56893.516000000054,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": true,
+        "speed": 1,
+        "weather": "午后",
+        "archive": "",
+        "popup": ""
+      }
+    },
+    {
+      "token": "last",
+      "utc": "2026-12-30T12:54:55.159Z",
+      "details": {
+        "time": 56893.87000000007,
+        "quality": -1,
+        "level": 2,
+        "ratio": 0.9550000000000001,
+        "draw": {
+          "calls": 71,
+          "triangles": 504743,
+          "geometries": 35,
+          "onscreen": 41
+        },
+        "render": [
+          1833,
+          1031
+        ]
+      }
+    }
+  ],
+  "errors": []
+}

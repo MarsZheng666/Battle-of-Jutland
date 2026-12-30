@@ -1,0 +1,743 @@
+{
+  "flow": [
+    {
+      "k": "beatty",
+      "t": 60000,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 6,
+      "event": 41,
+      "title": "贝蒂下令掉头",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "officer",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -7147.551571341,
+        142.978,
+        42665.55936987634
+      ],
+      "look": [
+        -6942.6780033015375,
+        21.340000000000003,
+        42116.420048856766
+      ],
+      "xyz": [
+        -6934.724766250611,
+        0.03861470353255211,
+        42119.519938598634
+      ],
+      "fov": 28,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 103,
+        "triangles": 462633,
+        "geometries": 51,
+        "onscreen": 32
+      },
+      "text": "贝蒂\nDavid Beatty\n\n战列巡洋舰队司令\n\n英国皇家海军　·　战列巡洋舰队旗舰\n\n狮号　HMS Lion\n以当时掌握的情报观察\n解说中的记录\n19:00\n5 月 30 日　截获的出击信号\n22:00\n5 月 30 日　两个港口同时起锚\n22:30\n5 月 30 日　主力分路出海\n22:40\n5 月 30 日　最后离开的快速战列舰\n14:0",
+      "id": "贝蒂"
+    },
+    {
+      "k": "pointOfView",
+      "t": 60000,
+      "mode": "command",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 6,
+      "event": 41,
+      "title": "贝蒂下令掉头",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": null,
+      "cam": [
+        -6625.98693040211,
+        35.7804882956991,
+        42203.94672399368
+      ],
+      "look": [
+        -6937.5955161832035,
+        13.871,
+        42130.01789984759
+      ],
+      "xyz": [
+        -6934.724766250611,
+        0.03861470353255211,
+        42119.519938598634
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 103,
+        "triangles": 462633,
+        "geometries": 51,
+        "onscreen": 32
+      },
+      "text": "",
+      "id": null
+    },
+    {
+      "k": "omniscient",
+      "t": 60000,
+      "mode": "tactical",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 6,
+      "event": 41,
+      "title": "贝蒂下令掉头",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": null,
+      "cam": [
+        -6625.98693040211,
+        35.7804882956991,
+        42203.94672399368
+      ],
+      "look": [
+        -6937.5955161832035,
+        13.871,
+        42130.01789984759
+      ],
+      "xyz": [
+        -6934.724766250611,
+        0.03861470353255211,
+        42119.519938598634
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 103,
+        "triangles": 462633,
+        "geometries": 51,
+        "onscreen": 32
+      },
+      "text": "吕措夫号\nSMS Lützow　/　德弗林格级战列巡洋舰\n 舰型复原\n三维\n侧视\n俯视\n标尺\n拖动旋转 · 滚轮缩放 · 右键平移 · 双击重置\n210.4 m\n本舰 · 明信片　\n\n约 1916 年的德国明信片，烟云和轮廓有印刷处理。\n\nSMS Luetzow.jpg　佚名 · 德国明信片 · Public domain\n战位\n舰历\n舰型\n火控\n",
+      "id": "lutzow"
+    },
+    {
+      "k": "findShip",
+      "t": 60000,
+      "mode": "tactical",
+      "ship": "lutzow",
+      "period": "午后",
+      "chapter": 6,
+      "event": 41,
+      "title": "贝蒂下令掉头",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": null,
+      "cam": [
+        4990.808934717028,
+        35.276488295699096,
+        31133.84827354213
+      ],
+      "look": [
+        4675.0751096043505,
+        13.676,
+        31137.597046083523
+      ],
+      "xyz": [
+        4675.312415485029,
+        -0.07176278267025518,
+        31126.869270448333
+      ],
+      "fov": 36,
+      "mapping": true,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 103,
+        "triangles": 462633,
+        "geometries": 51,
+        "onscreen": 32
+      },
+      "text": "",
+      "id": null
+    },
+    {
+      "k": "locate",
+      "t": 58160.07484584535,
+      "mode": "follow",
+      "ship": "lutzow",
+      "period": "午后",
+      "chapter": 5,
+      "event": 33,
+      "title": "三百八十一毫米舰炮",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": null,
+      "cam": [
+        -4973.857924413431,
+        35.453296396032016,
+        11957.539088380247
+      ],
+      "look": [
+        -5288.771961115069,
+        13.676,
+        11934.49454229816
+      ],
+      "xyz": [
+        -5287.625605350661,
+        -0.04544739708617802,
+        11923.825552063774
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 111,
+        "triangles": 377300,
+        "geometries": 79,
+        "onscreen": 16
+      },
+      "text": "",
+      "id": null
+    },
+    {
+      "k": "story-link",
+      "t": 56884,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23852.032962300447,
+        39.26388647016737,
+        7290.2918512634615
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "xyz": [
+        -23591.52453372486,
+        -0.23019488178999659,
+        7144.0029840935795
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 89,
+        "triangles": 434313,
+        "geometries": 104,
+        "onscreen": 41
+      },
+      "text": "狮号\nHMS Lion　/　狮级战列巡洋舰\n 舰型复原\n三维\n侧视\n俯视\n标尺\n拖动旋转 · 滚轮缩放 · 右键平移 · 双击重置\n213.4 m\n本舰 · 历史照片　1915\n\n1915 年照片，可见舷侧防雷网杆。照片早于本役。\n\nHMS Lion (Lion-class battlecruiser).jpg　Unknown member of ",
+      "id": "lion"
+    },
+    {
+      "k": "officer",
+      "t": 56884,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "officer",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23852.032962300447,
+        39.26388647016737,
+        7290.2918512634615
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "xyz": [
+        -23591.52453372486,
+        -0.23019488178999659,
+        7144.0029840935795
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 89,
+        "triangles": 434313,
+        "geometries": 104,
+        "onscreen": 41
+      },
+      "text": "贝蒂\nDavid Beatty\n\n战列巡洋舰队司令\n\n英国皇家海军　·　战列巡洋舰队旗舰\n\n狮号　HMS Lion\n以当时掌握的情报观察\n解说中的记录\n19:00\n5 月 30 日　截获的出击信号\n22:00\n5 月 30 日　两个港口同时起锚\n22:30\n5 月 30 日　主力分路出海\n22:40\n5 月 30 日　最后离开的快速战列舰\n14:0",
+      "id": "贝蒂"
+    },
+    {
+      "k": "backSheet",
+      "t": 56884,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23852.032962300447,
+        39.26388647016737,
+        7290.2918512634615
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "xyz": [
+        -23591.52453372486,
+        -0.23019488178999659,
+        7144.0029840935795
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 89,
+        "triangles": 434313,
+        "geometries": 104,
+        "onscreen": 41
+      },
+      "text": "狮号\nHMS Lion　/　狮级战列巡洋舰\n 舰型复原\n三维\n侧视\n俯视\n标尺\n拖动旋转 · 滚轮缩放 · 右键平移 · 双击重置\n213.4 m\n本舰 · 历史照片　1915\n\n1915 年照片，可见舷侧防雷网杆。照片早于本役。\n\nHMS Lion (Lion-class battlecruiser).jpg　Unknown member of ",
+      "id": "lion"
+    },
+    {
+      "k": "g39",
+      "t": 56884,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23852.032962300447,
+        39.26388647016737,
+        7290.2918512634615
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "xyz": [
+        -23591.52453372486,
+        -0.23019488178999659,
+        7144.0029840935795
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 89,
+        "triangles": 434313,
+        "geometries": 104,
+        "onscreen": 41
+      },
+      "text": "G39\nSMS G39　/　G37级鱼雷艇\n 舰型复原\n三维\n侧视\n俯视\n标尺\n拖动旋转 · 滚轮缩放 · 右键平移 · 双击重置\n79.5 m\n本舰及同级舰暂无经核对的可用图像。查阅单舰资料\n战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n131°\n真航向\n20.8\n节\n57°00.1′ N 05°43.5′ E",
+      "id": "g39"
+    },
+    {
+      "k": "air",
+      "t": 56884,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": "subject",
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23852.032962300447,
+        39.26388647016737,
+        7290.2918512634615
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "xyz": [
+        -23591.52453372486,
+        -0.23019488178999659,
+        7144.0029840935795
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 89,
+        "triangles": 434313,
+        "geometries": 104,
+        "onscreen": 41
+      },
+      "text": "肖特 184 · 8359\n英国皇家海军航空队 / 恩加丁号\n 场景复原\n三维\n侧视\n俯视\n标尺\n拖动旋转 · 滚轮缩放 · 右键平移 · 双击重置\n12.38 m\n\n对照同型机历史照片\n\n5 月 31 日　15:48 GMT\n水上检修\n274°\n真航向\n65.5\n千米 / 时\n0 米\n高度 · 推演\n\n5 月 31 日 15:06–16:00 G",
+      "id": "short184"
+    },
+    {
+      "k": "follow",
+      "t": 56884,
+      "mode": "follow",
+      "ship": "short184",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": null,
+      "cam": [
+        -26728.891693876525,
+        5.263047625008111,
+        2333.2192797294474
+      ],
+      "look": [
+        -26711.90625,
+        2.502038319455934,
+        2309.667724609375
+      ],
+      "xyz": [
+        -26711.90625,
+        0.12075831945593397,
+        2309.667724609375
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 29,
+        "triangles": 199362,
+        "geometries": 108,
+        "onscreen": 23
+      },
+      "text": "",
+      "id": null
+    },
+    {
+      "k": "follow",
+      "t": 97800,
+      "mode": "follow",
+      "ship": "l11",
+      "period": "拂晓",
+      "chapter": 14,
+      "event": 179,
+      "title": "复仇号升旗",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": null,
+      "cam": [
+        13386.039093363494,
+        1187.468,
+        219075.19478474988
+      ],
+      "look": [
+        13630.7197265625,
+        1159.019,
+        219091.59375
+      ],
+      "xyz": [
+        13630.7197265625,
+        1160,
+        219091.59375
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 33,
+        "triangles": 108270,
+        "geometries": 110,
+        "onscreen": 1
+      },
+      "text": "",
+      "id": null
+    },
+    {
+      "k": "follow",
+      "t": 51600,
+      "mode": "follow",
+      "ship": "fjord",
+      "period": "午后",
+      "chapter": 2,
+      "event": 13,
+      "title": "一艘丹麦商船",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": null,
+      "cam": [
+        -15714.682934976303,
+        13.380801551304042,
+        18063.31055130366
+      ],
+      "look": [
+        -15708.176826409546,
+        9.6195,
+        18182.441999824074
+      ],
+      "xyz": [
+        -15712.23046875,
+        0.27467236683162616,
+        18182.525390625
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 27,
+        "triangles": 120268,
+        "geometries": 236,
+        "onscreen": 1
+      },
+      "text": "",
+      "id": null
+    },
+    {
+      "k": "order layer",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "period": "午后",
+      "chapter": 4,
+      "event": 28,
+      "title": "第一轮重炮齐射",
+      "play": false,
+      "speed": 1,
+      "rate": 1,
+      "panel": null,
+      "control": "",
+      "aim": "lutzow",
+      "cam": [
+        -23849.039288417993,
+        38.99891823453248,
+        7289.232915262812
+      ],
+      "look": [
+        -23604.561373446933,
+        22.8338,
+        7115.954756755876
+      ],
+      "xyz": [
+        -23588.61299365625,
+        -0.24822089869858927,
+        7144.689150555157
+      ],
+      "fov": 36,
+      "mapping": false,
+      "enhanced": false,
+      "quality": 1,
+      "level": 1,
+      "canvas": [
+        1353,
+        846
+      ],
+      "stats": {
+        "calls": 68,
+        "triangles": 434387,
+        "geometries": 236,
+        "onscreen": 41
+      },
+      "text": "",
+      "id": null
+    }
+  ],
+  "env": {
+    "source": "http://127.0.0.1:1922/assets/index-N3re5VGF.js",
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "width": 1440,
+    "height": 900,
+    "dpr": 1,
+    "content": 12409308,
+    "nav": {
+      "name": "http://127.0.0.1:1922/?inspect=1&quality=1&speed=1",
+      "entryType": "navigation",
+      "startTime": 0,
+      "duration": 158.70000000298023,
+      "navigationId": 3281,
+      "initiatorType": "navigation",
+      "deliveryType": "",
+      "nextHopProtocol": "http/1.1",
+      "renderBlockingStatus": "non-blocking",
+      "contentType": "text/html",
+      "contentEncoding": "",
+      "workerStart": 0,
+      "workerRouterEvaluationStart": 0,
+      "workerCacheLookupStart": 0,
+      "workerMatchedRouterSource": "",
+      "workerFinalRouterSource": "",
+      "workerMatchedSourceType": "",
+      "workerFinalSourceType": "",
+      "redirectStart": 0,
+      "redirectEnd": 0,
+      "fetchStart": 1.2000000029802322,
+      "domainLookupStart": 1.2000000029802322,
+      "domainLookupEnd": 1.2000000029802322,
+      "connectStart": 1.2000000029802322,
+      "secureConnectionStart": 0,
+      "connectEnd": 1.2000000029802322,
+      "requestStart": 3.0999999940395355,
+      "responseStart": 5.700000002980232,
+      "firstInterimResponseStart": 0,
+      "finalResponseHeadersStart": 5.700000002980232,
+      "responseEnd": 6.700000002980232,
+      "transferSize": 2321,
+      "encodedBodySize": 2021,
+      "decodedBodySize": 2021,
+      "responseStatus": 200,
+      "serverTiming": [],
+      "unloadEventStart": 0,
+      "unloadEventEnd": 0,
+      "domInteractive": 46.79999999701977,
+      "domContentLoadedEventStart": 99.09999999403954,
+      "domContentLoadedEventEnd": 99.29999999701977,
+      "domComplete": 158.70000000298023,
+      "loadEventStart": 158.70000000298023,
+      "loadEventEnd": 158.70000000298023,
+      "type": "navigate",
+      "redirectCount": 0,
+      "activationStart": 0,
+      "criticalCHRestart": 0,
+      "notRestoredReasons": null,
+      "confidence": {
+        "randomizedTriggerRate": 0.4994798,
+        "value": "high"
+      }
+    },
+    "ready": 4172
+  },
+  "messages": [],
+  "failures": []
+}

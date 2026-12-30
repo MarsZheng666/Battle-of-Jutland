@@ -1,0 +1,1556 @@
+{
+  "samples": 4613979,
+  "min": {
+    "t": 118488,
+    "a": "marksman",
+    "b": "sparrowhawk",
+    "distance": 10.678937037898107
+  },
+  "intrusions": [
+    {
+      "a": "elbing",
+      "b": "posen",
+      "inset": 10.797237450392487,
+      "t": 84784,
+      "distance": 125.29269089933324,
+      "angle": 34.700001079150084
+    },
+    {
+      "a": "broke",
+      "b": "sparrowhawk",
+      "inset": 4.293045355261121,
+      "t": 85200,
+      "distance": 64.35349732361996,
+      "angle": 119.99999821666235
+    },
+    {
+      "a": "nassau",
+      "b": "spitfire",
+      "inset": 1.176877926153054,
+      "t": 85032,
+      "distance": 109.69123850129333,
+      "angle": 170.99999792831935
+    },
+    {
+      "a": "s53",
+      "b": "elbing",
+      "inset": 1.0908554187080313,
+      "t": 91544,
+      "distance": 22.642486497613273,
+      "angle": 18.848586390799642
+    },
+    {
+      "a": "contest",
+      "b": "sparrowhawk",
+      "inset": 0.5291872660086057,
+      "t": 85264,
+      "distance": 46.411326023589666,
+      "angle": 96.37695215986157
+    }
+  ],
+  "mismatches": [],
+  "speed": [
+    {
+      "id": "v45",
+      "speedLimit": 34.5,
+      "top": 34.351518958765155,
+      "topTime": 92680
+    },
+    {
+      "id": "v44",
+      "speedLimit": 34.5,
+      "top": 34.23520343588039,
+      "topTime": 71456
+    },
+    {
+      "id": "pelican",
+      "speedLimit": 34,
+      "top": 33.80763477687615,
+      "topTime": 58184
+    },
+    {
+      "id": "s54",
+      "speedLimit": 34,
+      "top": 33.80749536708613,
+      "topTime": 71976
+    },
+    {
+      "id": "munster",
+      "speedLimit": 34,
+      "top": 33.786995226527964,
+      "topTime": 97424
+    },
+    {
+      "id": "nonsuch",
+      "speedLimit": 34,
+      "top": 33.78368892881688,
+      "topTime": 97728
+    },
+    {
+      "id": "nessus",
+      "speedLimit": 34,
+      "top": 33.77599022518944,
+      "topTime": 97080
+    },
+    {
+      "id": "v71",
+      "speedLimit": 34,
+      "top": 33.77229888261467,
+      "topTime": 106832
+    },
+    {
+      "id": "menace",
+      "speedLimit": 34,
+      "top": 33.76877492553049,
+      "topTime": 97408
+    },
+    {
+      "id": "moresby",
+      "speedLimit": 34,
+      "top": 33.766764260359025,
+      "topTime": 53600
+    },
+    {
+      "id": "narborough",
+      "speedLimit": 34,
+      "top": 33.76573042407905,
+      "topTime": 58080
+    },
+    {
+      "id": "maryrose",
+      "speedLimit": 34,
+      "top": 33.76417936857502,
+      "topTime": 93856
+    },
+    {
+      "id": "g87",
+      "speedLimit": 34,
+      "top": 33.75811334222807,
+      "topTime": 71368
+    },
+    {
+      "id": "opal",
+      "speedLimit": 34,
+      "top": 33.7580061594321,
+      "topTime": 97696
+    },
+    {
+      "id": "s53",
+      "speedLimit": 34,
+      "top": 33.75792221878307,
+      "topTime": 63168
+    },
+    {
+      "id": "s51",
+      "speedLimit": 34,
+      "top": 33.75734890100855,
+      "topTime": 62208
+    },
+    {
+      "id": "nicator",
+      "speedLimit": 34,
+      "top": 33.757295726405715,
+      "topTime": 57936
+    },
+    {
+      "id": "mindful",
+      "speedLimit": 34,
+      "top": 33.756678980210836,
+      "topTime": 93536
+    },
+    {
+      "id": "s52",
+      "speedLimit": 34,
+      "top": 33.75613549065144,
+      "topTime": 62216
+    },
+    {
+      "id": "v73",
+      "speedLimit": 34,
+      "top": 33.75602492748359,
+      "topTime": 71464
+    },
+    {
+      "id": "maenad",
+      "speedLimit": 34,
+      "top": 33.75348507280259,
+      "topTime": 93536
+    },
+    {
+      "id": "noble",
+      "speedLimit": 34,
+      "top": 33.75295857974295,
+      "topTime": 93472
+    },
+    {
+      "id": "onslow",
+      "speedLimit": 34,
+      "top": 33.75183001572606,
+      "topTime": 53448
+    },
+    {
+      "id": "onslaught",
+      "speedLimit": 34,
+      "top": 33.75179342638935,
+      "topTime": 95520
+    },
+    {
+      "id": "narwhal",
+      "speedLimit": 34,
+      "top": 33.75152836579852,
+      "topTime": 97216
+    },
+    {
+      "id": "g88",
+      "speedLimit": 34,
+      "top": 33.74453092294167,
+      "topTime": 71264
+    },
+    {
+      "id": "marvel",
+      "speedLimit": 34,
+      "top": 33.744455535430646,
+      "topTime": 71752
+    },
+    {
+      "id": "obedient",
+      "speedLimit": 34,
+      "top": 33.74270690258052,
+      "topTime": 71688
+    },
+    {
+      "id": "petard",
+      "speedLimit": 34,
+      "top": 33.73994921675961,
+      "topTime": 58128
+    },
+    {
+      "id": "nomad",
+      "speedLimit": 34,
+      "top": 33.73458498660578,
+      "topTime": 58008
+    },
+    {
+      "id": "nestor",
+      "speedLimit": 34,
+      "top": 33.73447257389868,
+      "topTime": 57992
+    },
+    {
+      "id": "ophelia",
+      "speedLimit": 34,
+      "top": 33.731975033851434,
+      "topTime": 61088
+    },
+    {
+      "id": "nerissa",
+      "speedLimit": 35,
+      "top": 33.62350109289473,
+      "topTime": 107176
+    },
+    {
+      "id": "g86",
+      "speedLimit": 34,
+      "top": 33.54370998616738,
+      "topTime": 67864
+    },
+    {
+      "id": "b109",
+      "speedLimit": 36,
+      "top": 33.51726845862145,
+      "topTime": 52568
+    },
+    {
+      "id": "b110",
+      "speedLimit": 36,
+      "top": 33.512124207333024,
+      "topTime": 52576
+    },
+    {
+      "id": "g40",
+      "speedLimit": 33.5,
+      "top": 33.33937851923716,
+      "topTime": 97816
+    },
+    {
+      "id": "g38",
+      "speedLimit": 33.5,
+      "top": 33.30311866315934,
+      "topTime": 94272
+    },
+    {
+      "id": "g37",
+      "speedLimit": 33.5,
+      "top": 33.28388271125867,
+      "topTime": 94360
+    },
+    {
+      "id": "v28",
+      "speedLimit": 33.5,
+      "top": 33.27263904545959,
+      "topTime": 60256
+    },
+    {
+      "id": "s34",
+      "speedLimit": 33.5,
+      "top": 33.2603753239965,
+      "topTime": 56744
+    },
+    {
+      "id": "g42",
+      "speedLimit": 33.5,
+      "top": 33.25809735345111,
+      "topTime": 85920
+    },
+    {
+      "id": "v48",
+      "speedLimit": 33.5,
+      "top": 33.25460143182445,
+      "topTime": 62408
+    },
+    {
+      "id": "v27",
+      "speedLimit": 33.5,
+      "top": 33.25031356236394,
+      "topTime": 56752
+    },
+    {
+      "id": "v26",
+      "speedLimit": 33.5,
+      "top": 33.24408651336754,
+      "topTime": 62200
+    },
+    {
+      "id": "v30",
+      "speedLimit": 33.5,
+      "top": 33.239119236702855,
+      "topTime": 57152
+    },
+    {
+      "id": "s36",
+      "speedLimit": 33.5,
+      "top": 33.235888343763015,
+      "topTime": 64072
+    },
+    {
+      "id": "s33",
+      "speedLimit": 33.5,
+      "top": 33.23518377311078,
+      "topTime": 85832
+    },
+    {
+      "id": "v29",
+      "speedLimit": 33.5,
+      "top": 33.23441311616446,
+      "topTime": 57024
+    },
+    {
+      "id": "s35",
+      "speedLimit": 33.5,
+      "top": 33.23344009433865,
+      "topTime": 56872
+    },
+    {
+      "id": "b112",
+      "speedLimit": 36,
+      "top": 33.107580348337805,
+      "topTime": 92208
+    },
+    {
+      "id": "b111",
+      "speedLimit": 36,
+      "top": 33.10757024457509,
+      "topTime": 92304
+    },
+    {
+      "id": "b97",
+      "speedLimit": 36,
+      "top": 33.107567380598645,
+      "topTime": 92232
+    },
+    {
+      "id": "b98",
+      "speedLimit": 36,
+      "top": 33.10756703206885,
+      "topTime": 92128
+    },
+    {
+      "id": "g103",
+      "speedLimit": 33.5,
+      "top": 33.1075605409291,
+      "topTime": 92328
+    },
+    {
+      "id": "g101",
+      "speedLimit": 33.5,
+      "top": 33.10755400789572,
+      "topTime": 92152
+    },
+    {
+      "id": "g102",
+      "speedLimit": 33.5,
+      "top": 33.10754764398629,
+      "topTime": 92184
+    },
+    {
+      "id": "g104",
+      "speedLimit": 33.5,
+      "top": 33.10754647933803,
+      "topTime": 92352
+    },
+    {
+      "id": "abdiel",
+      "speedLimit": 34,
+      "top": 33.00057597805903,
+      "topTime": 94960
+    },
+    {
+      "id": "s15",
+      "speedLimit": 32.5,
+      "top": 32.27067389577861,
+      "topTime": 78784
+    },
+    {
+      "id": "s24",
+      "speedLimit": 32.5,
+      "top": 32.267242630652866,
+      "topTime": 78728
+    },
+    {
+      "id": "s20",
+      "speedLimit": 32.5,
+      "top": 32.26542879392607,
+      "topTime": 78816
+    },
+    {
+      "id": "s19",
+      "speedLimit": 32.5,
+      "top": 32.25889036413307,
+      "topTime": 78832
+    },
+    {
+      "id": "s23",
+      "speedLimit": 32.5,
+      "top": 32.25666628822962,
+      "topTime": 78856
+    },
+    {
+      "id": "s18",
+      "speedLimit": 32.5,
+      "top": 32.25405711109731,
+      "topTime": 78768
+    },
+    {
+      "id": "s16",
+      "speedLimit": 32.5,
+      "top": 32.2235273844235,
+      "topTime": 78752
+    },
+    {
+      "id": "s17",
+      "speedLimit": 32.5,
+      "top": 32.220560018061654,
+      "topTime": 78808
+    },
+    {
+      "id": "morris",
+      "speedLimit": 34,
+      "top": 32.15477921423471,
+      "topTime": 88272
+    },
+    {
+      "id": "marksman",
+      "speedLimit": 34,
+      "top": 32.010105633891165,
+      "topTime": 93296
+    },
+    {
+      "id": "obdurate",
+      "speedLimit": 34,
+      "top": 31.861480234584388,
+      "topTime": 57920
+    },
+    {
+      "id": "termagant",
+      "speedLimit": 32,
+      "top": 31.777964692266035,
+      "topTime": 57928
+    },
+    {
+      "id": "v189",
+      "speedLimit": 32,
+      "top": 31.76635053007254,
+      "topTime": 78832
+    },
+    {
+      "id": "turbulent",
+      "speedLimit": 32,
+      "top": 31.752071208097497,
+      "topTime": 58248
+    },
+    {
+      "id": "g39",
+      "speedLimit": 33.5,
+      "top": 31.727170030253188,
+      "topTime": 118336
+    },
+    {
+      "id": "morningstar",
+      "speedLimit": 35,
+      "top": 31.31685705541605,
+      "topTime": 70032
+    },
+    {
+      "id": "v5",
+      "speedLimit": 32,
+      "top": 31.141948921238562,
+      "topTime": 89720
+    },
+    {
+      "id": "g7",
+      "speedLimit": 32,
+      "top": 31.14194355529689,
+      "topTime": 89760
+    },
+    {
+      "id": "v1",
+      "speedLimit": 32,
+      "top": 31.14186423364698,
+      "topTime": 89592
+    },
+    {
+      "id": "g8",
+      "speedLimit": 32,
+      "top": 31.141811042391783,
+      "topTime": 89680
+    },
+    {
+      "id": "g11",
+      "speedLimit": 32,
+      "top": 31.141694609242037,
+      "topTime": 89424
+    },
+    {
+      "id": "v3",
+      "speedLimit": 32,
+      "top": 31.14158242900671,
+      "topTime": 89632
+    },
+    {
+      "id": "v69",
+      "speedLimit": 34,
+      "top": 31.06410548393297,
+      "topTime": 78720
+    },
+    {
+      "id": "mounsey",
+      "speedLimit": 35,
+      "top": 30.96601556515704,
+      "topTime": 69984
+    },
+    {
+      "id": "moon",
+      "speedLimit": 35,
+      "top": 30.91709001109473,
+      "topTime": 70000
+    },
+    {
+      "id": "g41",
+      "speedLimit": 33.5,
+      "top": 30.86033709144862,
+      "topTime": 69632
+    },
+    {
+      "id": "manners",
+      "speedLimit": 34,
+      "top": 30.587103157366315,
+      "topTime": 70000
+    },
+    {
+      "id": "v46",
+      "speedLimit": 34.5,
+      "top": 30.583195827024113,
+      "topTime": 78800
+    },
+    {
+      "id": "milbrook",
+      "speedLimit": 34,
+      "top": 30.37836049644729,
+      "topTime": 70008
+    },
+    {
+      "id": "kempenfelt",
+      "speedLimit": 34,
+      "top": 30.17331519447154,
+      "topTime": 69992
+    },
+    {
+      "id": "s50",
+      "speedLimit": 34,
+      "top": 30.091123665129228,
+      "topTime": 74648
+    },
+    {
+      "id": "faulknor",
+      "speedLimit": 30,
+      "top": 29.839780180737662,
+      "topTime": 94208
+    },
+    {
+      "id": "michael",
+      "speedLimit": 34,
+      "top": 29.796642001743667,
+      "topTime": 69984
+    },
+    {
+      "id": "christopher",
+      "speedLimit": 29,
+      "top": 28.96245587134237,
+      "topTime": 65936
+    },
+    {
+      "id": "marne",
+      "speedLimit": 34,
+      "top": 28.911059553013384,
+      "topTime": 72488
+    },
+    {
+      "id": "liberty",
+      "speedLimit": 29,
+      "top": 28.834084743776177,
+      "topTime": 88160
+    },
+    {
+      "id": "acasta",
+      "speedLimit": 29,
+      "top": 28.811994211545382,
+      "topTime": 69488
+    },
+    {
+      "id": "unity",
+      "speedLimit": 29,
+      "top": 28.807592514703238,
+      "topTime": 94408
+    },
+    {
+      "id": "landrail",
+      "speedLimit": 29,
+      "top": 28.805054544021093,
+      "topTime": 89264
+    },
+    {
+      "id": "lydiard",
+      "speedLimit": 29,
+      "top": 28.793709946447326,
+      "topTime": 89192
+    },
+    {
+      "id": "shark",
+      "speedLimit": 29,
+      "top": 28.788823591585135,
+      "topTime": 62136
+    },
+    {
+      "id": "laurel",
+      "speedLimit": 29,
+      "top": 28.781384466903884,
+      "topTime": 89264
+    },
+    {
+      "id": "ossory",
+      "speedLimit": 34,
+      "top": 28.77977487360521,
+      "topTime": 72488
+    },
+    {
+      "id": "garland",
+      "speedLimit": 29,
+      "top": 28.777831453814976,
+      "topTime": 87336
+    },
+    {
+      "id": "minion",
+      "speedLimit": 34,
+      "top": 28.76719975642324,
+      "topTime": 72488
+    },
+    {
+      "id": "magic",
+      "speedLimit": 34,
+      "top": 28.765873757206457,
+      "topTime": 72488
+    },
+    {
+      "id": "mystic",
+      "speedLimit": 34,
+      "top": 28.710766808505653,
+      "topTime": 72496
+    },
+    {
+      "id": "martial",
+      "speedLimit": 34,
+      "top": 28.70859348384446,
+      "topTime": 72488
+    },
+    {
+      "id": "mons",
+      "speedLimit": 34,
+      "top": 28.621168381065488,
+      "topTime": 72496
+    },
+    {
+      "id": "mandate",
+      "speedLimit": 34,
+      "top": 28.620560410731418,
+      "topTime": 72472
+    },
+    {
+      "id": "castor",
+      "speedLimit": 28.5,
+      "top": 28.39054570574828,
+      "topTime": 79912
+    },
+    {
+      "id": "comus",
+      "speedLimit": 28.5,
+      "top": 28.376602159465254,
+      "topTime": 75768
+    },
+    {
+      "id": "phaeton",
+      "speedLimit": 28.5,
+      "top": 28.350638900745583,
+      "topTime": 51608
+    },
+    {
+      "id": "constance",
+      "speedLimit": 28.5,
+      "top": 28.33673001084381,
+      "topTime": 74008
+    },
+    {
+      "id": "calliope",
+      "speedLimit": 28.5,
+      "top": 28.333483424334506,
+      "topTime": 73936
+    },
+    {
+      "id": "canterbury",
+      "speedLimit": 28.5,
+      "top": 28.328686534302758,
+      "topTime": 69368
+    },
+    {
+      "id": "moorsom",
+      "speedLimit": 34,
+      "top": 28.31436575322674,
+      "topTime": 60264
+    },
+    {
+      "id": "champion",
+      "speedLimit": 28.5,
+      "top": 28.314296915249393,
+      "topTime": 61504
+    },
+    {
+      "id": "royalist",
+      "speedLimit": 28.5,
+      "top": 28.305626216234614,
+      "topTime": 97824
+    },
+    {
+      "id": "caroline",
+      "speedLimit": 28.5,
+      "top": 28.30292757876744,
+      "topTime": 97272
+    },
+    {
+      "id": "galatea",
+      "speedLimit": 28.5,
+      "top": 28.2770179369469,
+      "topTime": 8504
+    },
+    {
+      "id": "inconstant",
+      "speedLimit": 28.5,
+      "top": 28.275399083334936,
+      "topTime": 8696
+    },
+    {
+      "id": "cordelia",
+      "speedLimit": 28.5,
+      "top": 28.272129440550803,
+      "topTime": 9168
+    },
+    {
+      "id": "tiger",
+      "speedLimit": 28,
+      "top": 27.775274050464198,
+      "topTime": 59896
+    },
+    {
+      "id": "frankfurt",
+      "speedLimit": 27.5,
+      "top": 27.32499351746012,
+      "topTime": 59496
+    },
+    {
+      "id": "pillau",
+      "speedLimit": 27.5,
+      "top": 27.32114372824388,
+      "topTime": 59608
+    },
+    {
+      "id": "regensburg",
+      "speedLimit": 27.5,
+      "top": 27.32037169545665,
+      "topTime": 105432
+    },
+    {
+      "id": "elbing",
+      "speedLimit": 27.5,
+      "top": 27.317848375630184,
+      "topTime": 59552
+    },
+    {
+      "id": "wiesbaden",
+      "speedLimit": 27.5,
+      "top": 27.313976185316303,
+      "topTime": 59664
+    },
+    {
+      "id": "princessroyal",
+      "speedLimit": 27.5,
+      "top": 27.273093506674748,
+      "topTime": 66824
+    },
+    {
+      "id": "lion",
+      "speedLimit": 27.5,
+      "top": 27.269957003034737,
+      "topTime": 66768
+    },
+    {
+      "id": "owl",
+      "speedLimit": 29,
+      "top": 27.07316291654556,
+      "topTime": 63784
+    },
+    {
+      "id": "rostock",
+      "speedLimit": 27.5,
+      "top": 27.06484999716347,
+      "topTime": 75960
+    },
+    {
+      "id": "acheron",
+      "speedLimit": 27,
+      "top": 26.918679337647358,
+      "topTime": 67336
+    },
+    {
+      "id": "defender",
+      "speedLimit": 27,
+      "top": 26.863529310454517,
+      "topTime": 57856
+    },
+    {
+      "id": "goshawk",
+      "speedLimit": 27,
+      "top": 26.86282115483054,
+      "topTime": 58128
+    },
+    {
+      "id": "lizard",
+      "speedLimit": 27,
+      "top": 26.862660974436928,
+      "topTime": 58088
+    },
+    {
+      "id": "lapwing",
+      "speedLimit": 27,
+      "top": 26.862600400069372,
+      "topTime": 58168
+    },
+    {
+      "id": "ariel",
+      "speedLimit": 27,
+      "top": 26.862545801083645,
+      "topTime": 57936
+    },
+    {
+      "id": "badger",
+      "speedLimit": 27,
+      "top": 26.861828700607305,
+      "topTime": 58048
+    },
+    {
+      "id": "attack",
+      "speedLimit": 27,
+      "top": 26.86072421770448,
+      "topTime": 57976
+    },
+    {
+      "id": "hydra",
+      "speedLimit": 27,
+      "top": 26.860710485041896,
+      "topTime": 58008
+    },
+    {
+      "id": "queenmary",
+      "speedLimit": 28,
+      "top": 26.831553482156313,
+      "topTime": 58032
+    },
+    {
+      "id": "seydlitz",
+      "speedLimit": 26.5,
+      "top": 26.302657718096057,
+      "topTime": 80672
+    },
+    {
+      "id": "lutzow",
+      "speedLimit": 26.4,
+      "top": 26.22677615839726,
+      "topTime": 67264
+    },
+    {
+      "id": "s32",
+      "speedLimit": 33.5,
+      "top": 26.115835105952968,
+      "topTime": 77768
+    },
+    {
+      "id": "derfflinger",
+      "speedLimit": 26.5,
+      "top": 25.4774480070587,
+      "topTime": 71064
+    },
+    {
+      "id": "chester",
+      "speedLimit": 25.5,
+      "top": 25.34787587489629,
+      "topTime": 68744
+    },
+    {
+      "id": "nottingham",
+      "speedLimit": 25.5,
+      "top": 25.346747134968965,
+      "topTime": 69992
+    },
+    {
+      "id": "moltke",
+      "speedLimit": 25.5,
+      "top": 25.346086020916324,
+      "topTime": 79912
+    },
+    {
+      "id": "birkenhead",
+      "speedLimit": 25.5,
+      "top": 25.34390998161505,
+      "topTime": 59928
+    },
+    {
+      "id": "invincible",
+      "speedLimit": 25.5,
+      "top": 25.340572149305146,
+      "topTime": 59936
+    },
+    {
+      "id": "dublin",
+      "speedLimit": 25.5,
+      "top": 25.340006887277028,
+      "topTime": 70040
+    },
+    {
+      "id": "southampton",
+      "speedLimit": 25.5,
+      "top": 25.336268565556928,
+      "topTime": 62864
+    },
+    {
+      "id": "indomitable",
+      "speedLimit": 25.5,
+      "top": 25.33503783695661,
+      "topTime": 61856
+    },
+    {
+      "id": "inflexible",
+      "speedLimit": 25.5,
+      "top": 25.334820687557563,
+      "topTime": 61792
+    },
+    {
+      "id": "birmingham",
+      "speedLimit": 25.5,
+      "top": 25.332118141557338,
+      "topTime": 69936
+    },
+    {
+      "id": "porpoise",
+      "speedLimit": 29,
+      "top": 25.186024225538464,
+      "topTime": 87424
+    },
+    {
+      "id": "gloucester",
+      "speedLimit": 25,
+      "top": 24.87808352607745,
+      "topTime": 60528
+    },
+    {
+      "id": "falmouth",
+      "speedLimit": 25,
+      "top": 24.874980891672372,
+      "topTime": 60368
+    },
+    {
+      "id": "newzealand",
+      "speedLimit": 25,
+      "top": 24.853246405270077,
+      "topTime": 53688
+    },
+    {
+      "id": "fearless",
+      "speedLimit": 25,
+      "top": 24.85107803048016,
+      "topTime": 63328
+    },
+    {
+      "id": "indefatigable",
+      "speedLimit": 25,
+      "top": 24.84664378081384,
+      "topTime": 55120
+    },
+    {
+      "id": "yarmouth",
+      "speedLimit": 25,
+      "top": 24.845877153024176,
+      "topTime": 59232
+    },
+    {
+      "id": "g9",
+      "speedLimit": 32,
+      "top": 24.842453195577463,
+      "topTime": 72760
+    },
+    {
+      "id": "g10",
+      "speedLimit": 32,
+      "top": 24.832289603676948,
+      "topTime": 72768
+    },
+    {
+      "id": "v4",
+      "speedLimit": 32,
+      "top": 24.82216629122113,
+      "topTime": 72768
+    },
+    {
+      "id": "v2",
+      "speedLimit": 32,
+      "top": 24.81653952294041,
+      "topTime": 72760
+    },
+    {
+      "id": "v6",
+      "speedLimit": 32,
+      "top": 24.813278093323785,
+      "topTime": 72768
+    },
+    {
+      "id": "contest",
+      "speedLimit": 29,
+      "top": 24.702348222199834,
+      "topTime": 84680
+    },
+    {
+      "id": "vondertann",
+      "speedLimit": 24.8,
+      "top": 24.62651625812349,
+      "topTime": 71168
+    },
+    {
+      "id": "valiant",
+      "speedLimit": 24,
+      "top": 23.935438071891983,
+      "topTime": 65832
+    },
+    {
+      "id": "malaya",
+      "speedLimit": 24,
+      "top": 23.883542573017166,
+      "topTime": 50200
+    },
+    {
+      "id": "barham",
+      "speedLimit": 24,
+      "top": 23.87520687473743,
+      "topTime": 48824
+    },
+    {
+      "id": "warspite",
+      "speedLimit": 24,
+      "top": 23.869160849350084,
+      "topTime": 49112
+    },
+    {
+      "id": "stettin",
+      "speedLimit": 24,
+      "top": 23.842220966153285,
+      "topTime": 58648
+    },
+    {
+      "id": "stuttgart",
+      "speedLimit": 24,
+      "top": 23.82504882830698,
+      "topTime": 58808
+    },
+    {
+      "id": "cochrane",
+      "speedLimit": 23,
+      "top": 22.885527813148336,
+      "topTime": 70256
+    },
+    {
+      "id": "minotaur",
+      "speedLimit": 23,
+      "top": 22.874508070793073,
+      "topTime": 70488
+    },
+    {
+      "id": "warrior",
+      "speedLimit": 23,
+      "top": 22.87206809177976,
+      "topTime": 65664
+    },
+    {
+      "id": "defence",
+      "speedLimit": 23,
+      "top": 22.845969843431483,
+      "topTime": 65504
+    },
+    {
+      "id": "dukeofedinburgh",
+      "speedLimit": 23,
+      "top": 22.84563715516118,
+      "topTime": 72816
+    },
+    {
+      "id": "shannon",
+      "speedLimit": 23,
+      "top": 22.83203639912319,
+      "topTime": 71424
+    },
+    {
+      "id": "spitfire",
+      "speedLimit": 29,
+      "top": 22.655089921741435,
+      "topTime": 54008
+    },
+    {
+      "id": "oak",
+      "speedLimit": 27,
+      "top": 22.655081646032468,
+      "topTime": 54064
+    },
+    {
+      "id": "sparrowhawk",
+      "speedLimit": 29,
+      "top": 22.655080324038927,
+      "topTime": 54048
+    },
+    {
+      "id": "tipperary",
+      "speedLimit": 30,
+      "top": 22.65508012399888,
+      "topTime": 53968
+    },
+    {
+      "id": "ambuscade",
+      "speedLimit": 29,
+      "top": 22.655078653795854,
+      "topTime": 54320
+    },
+    {
+      "id": "ardent",
+      "speedLimit": 29,
+      "top": 22.655076694645906,
+      "topTime": 54360
+    },
+    {
+      "id": "achates",
+      "speedLimit": 29,
+      "top": 22.655074825013358,
+      "topTime": 54280
+    },
+    {
+      "id": "broke",
+      "speedLimit": 30,
+      "top": 22.655071513731063,
+      "topTime": 54160
+    },
+    {
+      "id": "boadicea",
+      "speedLimit": 25,
+      "top": 22.655061482683248,
+      "topTime": 53792
+    },
+    {
+      "id": "active",
+      "speedLimit": 25,
+      "top": 22.65505563360202,
+      "topTime": 54032
+    },
+    {
+      "id": "blanche",
+      "speedLimit": 25,
+      "top": 22.65505563360202,
+      "topTime": 54272
+    },
+    {
+      "id": "fortune",
+      "speedLimit": 29,
+      "top": 22.655052237605567,
+      "topTime": 54392
+    },
+    {
+      "id": "bellona",
+      "speedLimit": 25,
+      "top": 22.65505209610796,
+      "topTime": 54512
+    },
+    {
+      "id": "canada",
+      "speedLimit": 22.75,
+      "top": 22.570823588232425,
+      "topTime": 53608
+    },
+    {
+      "id": "hampshire",
+      "speedLimit": 22,
+      "top": 22.085808220921145,
+      "topTime": 129552
+    },
+    {
+      "id": "hamburg",
+      "speedLimit": 22,
+      "top": 21.94687872612688,
+      "topTime": 60184
+    },
+    {
+      "id": "munchen",
+      "speedLimit": 22,
+      "top": 21.89220886449271,
+      "topTime": 57616
+    },
+    {
+      "id": "agincourt",
+      "speedLimit": 22,
+      "top": 21.83937784243988,
+      "topTime": 62056
+    },
+    {
+      "id": "hardy",
+      "speedLimit": 29,
+      "top": 21.67539709624043,
+      "topTime": 56096
+    },
+    {
+      "id": "frauenlob",
+      "speedLimit": 21.5,
+      "top": 21.4528758300567,
+      "topTime": 59824
+    },
+    {
+      "id": "blackprince",
+      "speedLimit": 23,
+      "top": 21.356334958653772,
+      "topTime": 58624
+    },
+    {
+      "id": "engadine",
+      "speedLimit": 21.5,
+      "top": 21.343111559081027,
+      "topTime": 4240
+    },
+    {
+      "id": "midge",
+      "speedLimit": 29,
+      "top": 21.19808838818944,
+      "topTime": 56088
+    },
+    {
+      "id": "mischief",
+      "speedLimit": 34,
+      "top": 21.163553059080126,
+      "topTime": 66040
+    },
+    {
+      "id": "ironduke",
+      "speedLimit": 21.25,
+      "top": 21.129829255489856,
+      "topTime": 99200
+    },
+    {
+      "id": "marlborough",
+      "speedLimit": 21.25,
+      "top": 21.102513738199203,
+      "topTime": 66040
+    },
+    {
+      "id": "benbow",
+      "speedLimit": 21.25,
+      "top": 21.100711514406182,
+      "topTime": 101272
+    },
+    {
+      "id": "hercules",
+      "speedLimit": 21,
+      "top": 20.89766823263709,
+      "topTime": 66144
+    },
+    {
+      "id": "royaloak",
+      "speedLimit": 21,
+      "top": 20.89696848844387,
+      "topTime": 99288
+    },
+    {
+      "id": "temeraire",
+      "speedLimit": 21,
+      "top": 20.896323213070957,
+      "topTime": 101456
+    },
+    {
+      "id": "vanguard",
+      "speedLimit": 21,
+      "top": 20.8958681299676,
+      "topTime": 101512
+    },
+    {
+      "id": "bellerophon",
+      "speedLimit": 21,
+      "top": 20.89325045406129,
+      "topTime": 101400
+    },
+    {
+      "id": "colossus",
+      "speedLimit": 21,
+      "top": 20.885936886174335,
+      "topTime": 103240
+    },
+    {
+      "id": "stvincent",
+      "speedLimit": 21,
+      "top": 20.876905129413398,
+      "topTime": 101544
+    },
+    {
+      "id": "neptune",
+      "speedLimit": 21,
+      "top": 20.875412287715786,
+      "topTime": 101480
+    },
+    {
+      "id": "markgraf",
+      "speedLimit": 21,
+      "top": 20.873711777546315,
+      "topTime": 15560
+    },
+    {
+      "id": "thunderer",
+      "speedLimit": 21,
+      "top": 20.87342612355055,
+      "topTime": 99288
+    },
+    {
+      "id": "grosserkurfurst",
+      "speedLimit": 21,
+      "top": 20.8728880959553,
+      "topTime": 15552
+    },
+    {
+      "id": "conqueror",
+      "speedLimit": 21,
+      "top": 20.861209171281864,
+      "topTime": 61744
+    },
+    {
+      "id": "revenge",
+      "speedLimit": 21,
+      "top": 20.860879513370662,
+      "topTime": 60352
+    },
+    {
+      "id": "kinggeorgev",
+      "speedLimit": 21,
+      "top": 20.858805180944742,
+      "topTime": 62800
+    },
+    {
+      "id": "superb",
+      "speedLimit": 21,
+      "top": 20.858804116363643,
+      "topTime": 63024
+    },
+    {
+      "id": "orion",
+      "speedLimit": 21,
+      "top": 20.85854376071578,
+      "topTime": 60304
+    },
+    {
+      "id": "erin",
+      "speedLimit": 21,
+      "top": 20.85846049392018,
+      "topTime": 62968
+    },
+    {
+      "id": "ajax",
+      "speedLimit": 21,
+      "top": 20.858173171997937,
+      "topTime": 62856
+    },
+    {
+      "id": "monarch",
+      "speedLimit": 21,
+      "top": 20.8555736752403,
+      "topTime": 60360
+    },
+    {
+      "id": "collingwood",
+      "speedLimit": 21,
+      "top": 20.8555736752403,
+      "topTime": 60360
+    },
+    {
+      "id": "centurion",
+      "speedLimit": 21,
+      "top": 20.855501957178944,
+      "topTime": 62920
+    },
+    {
+      "id": "kronprinz",
+      "speedLimit": 21,
+      "top": 20.855380343217572,
+      "topTime": 15576
+    },
+    {
+      "id": "prinzregentluitpold",
+      "speedLimit": 21,
+      "top": 20.854158307609744,
+      "topTime": 15552
+    },
+    {
+      "id": "kaiser",
+      "speedLimit": 21,
+      "top": 20.849148934382992,
+      "topTime": 15576
+    },
+    {
+      "id": "konig",
+      "speedLimit": 21,
+      "top": 20.84671249311769,
+      "topTime": 72504
+    },
+    {
+      "id": "kaiserin",
+      "speedLimit": 21,
+      "top": 20.846419569644407,
+      "topTime": 72400
+    },
+    {
+      "id": "friedrichdergrosse",
+      "speedLimit": 21,
+      "top": 20.833638271423013,
+      "topTime": 72424
+    },
+    {
+      "id": "helgoland",
+      "speedLimit": 20.5,
+      "top": 20.388846435436367,
+      "topTime": 58488
+    },
+    {
+      "id": "ostfriesland",
+      "speedLimit": 20.5,
+      "top": 20.372478638767085,
+      "topTime": 58672
+    },
+    {
+      "id": "thuringen",
+      "speedLimit": 20.5,
+      "top": 20.34900746673957,
+      "topTime": 14800
+    },
+    {
+      "id": "oldenburg",
+      "speedLimit": 20.5,
+      "top": 20.34857495563949,
+      "topTime": 14880
+    },
+    {
+      "id": "nassau",
+      "speedLimit": 19,
+      "top": 18.963119716659598,
+      "topTime": 85184
+    },
+    {
+      "id": "rheinland",
+      "speedLimit": 19,
+      "top": 18.932116559511805,
+      "topTime": 76016
+    },
+    {
+      "id": "posen",
+      "speedLimit": 19,
+      "top": 18.91981380928649,
+      "topTime": 76216
+    },
+    {
+      "id": "westfalen",
+      "speedLimit": 19,
+      "top": 18.903034961171645,
+      "topTime": 75744
+    },
+    {
+      "id": "deutschland",
+      "speedLimit": 18,
+      "top": 17.934183907714793,
+      "topTime": 17168
+    },
+    {
+      "id": "hannover",
+      "speedLimit": 18,
+      "top": 17.92928100761896,
+      "topTime": 86488
+    },
+    {
+      "id": "hessen",
+      "speedLimit": 18,
+      "top": 17.92236443200064,
+      "topTime": 73368
+    },
+    {
+      "id": "schleswigholstein",
+      "speedLimit": 18,
+      "top": 17.918029897328374,
+      "topTime": 75096
+    },
+    {
+      "id": "pommern",
+      "speedLimit": 18,
+      "top": 17.915457692032042,
+      "topTime": 58344
+    },
+    {
+      "id": "schlesien",
+      "speedLimit": 18,
+      "top": 17.8979244909067,
+      "topTime": 13792
+    }
+  ],
+  "messages": [],
+  "failures": []
+}

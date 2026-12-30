@@ -1,0 +1,33 @@
+import {run,save} from './common.mjs'
+const results={}
+for(const [width,height] of [[1920,1080],[2560,1440],[3840,2160]])await run('benchmark-'+width,async({page,app,load,record,wait,press,click,shot,perf})=>{
+ await load('&speed=1&stats=1')
+ await click('play')
+ record('early',await perf(2400))
+ record('steady',await perf(6200))
+ await shot('playing-'+width)
+ await click('play')
+ record('last',await app(()=>({time:jutland.t,quality:jutland.quality,level:jutland.level,ratio:jutland.sea.ratio,draw:jutland.sea.stat,render:[document.querySelector('#sea').width,document.querySelector('#sea').height]})))
+},{width,height})
+await run('diagnostic',async({page,app,load,record,wait,press,click,shot,time,view,perf})=>{
+ await load('&speed=1&t=56880')
+ await click('sound');await click('mute');await press('Escape')
+ await page.waitForFunction(()=>jutland.audio.listening)
+ await app(()=>{let a=window.jutland.audio,ctx=a.ctx;window.probes={};for(let [key,node] of Object.entries({...a.live,out:a.out})){let z=ctx.createAnalyser();z.fftSize=2048;node.connect(z);window.probes[key]=z}})
+ await click('play')
+ record('audio',await app(async()=>{let a=jutland.audio, array=new Float32Array(2048),waves=[],start=performance.now();while(performance.now()-start<6700){let point={t:jutland.t,shots:a.shotCount,src:a.sources.size};for(let [k,p]of Object.entries(window.probes)){p.getFloatTimeDomainData(array);point[k]=Math.sqrt(array.reduce((s,x)=>s+x*x,0)/array.length)}waves.push(point);await new Promise(r=>setTimeout(r,80))}return {samples:waves,ctx:a.ctx.state,rate:a.ctx.sampleRate}}))
+ await click('play');await wait(600)
+ record('paused',await app(()=>{let z=window.probes.out,b=new Float32Array(2048);z.getFloatTimeDomainData(b);return {volume:jutland.audio.out.gain.value,peak:Math.max(...b),run:jutland.running}}))
+ const focus=()=>{let n=document.activeElement;return {id:n.id,action:n.dataset.act,key:n.dataset.key,role:n.tagName,menu:jutland.control,view:jutland.director.mode,comment:jutland.commentary,dialog:jutland.archive.type,run:jutland.running,t:jutland.t}}
+ await page.locator('#settings').focus();await press('Enter');record('open-settings',await app(focus));await press('Tab');record('tab-settings',await app(focus));await shot('keyboard-settings')
+ await press('Escape');await page.locator('#view').focus();await press('Enter');await press('Tab');record('tab-view',await app(focus));await shot('keyboard-view')
+ await press('Escape');await page.locator('#speed').focus();await press('Enter');await press('Tab');record('tab-speed',await app(focus));await shot('keyboard-speed')
+ await press('Escape');await page.locator('#rail').focus();await press('ArrowRight');record('slider-key',await app(focus))
+ await press('i');record('open-dialog',await app(focus));await press('Shift+Tab');record('trap',await app(focus));await press('Escape');record('dialog-exit',await app(focus))
+ await click('settings');await click('comment','subtitle');await click('quality',1);await press('Escape')
+ await click('layers');await page.locator('label:has([data-layer=fish])').click();await press('Escape')
+ await load('&chartOnly=1')
+ record('fallback',await app(()=>{let a=jutland;return {mode:a.director.mode,webgl:!!a.sea,quality:a.quality,layer:a.layers.fish,commentary:a.commentary,film:document.getElementById('nav-film').disabled,nightMessages:document.getElementById('message').textContent}}));await shot('fallback')
+ await click('view');await shot('fallback-views');await press('Escape');await click('subject');await shot('fallback-ship');await click('close')
+ await click('play');await wait(650);await shot('fallback-play')
+})

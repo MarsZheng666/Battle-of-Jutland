@@ -1,0 +1,592 @@
+[
+  [
+    "after-end-play",
+    {
+      "time": 129600,
+      "event": 220,
+      "chapter": "留在北海的人",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "ironduke",
+      "setting": null,
+      "dir": "终章\n12:00 GMT\n留在北海的人\n\n英国损失十四艘军舰，德国十一艘。按本展采用的统计，英方阵亡 6,094 人，德方 2,551 人。德国造成的损失较多，英国仍掌握北海出口，封锁继续。\n\n战役总结",
+      "enhanced": false,
+      "shot": "ironduke",
+      "height": 40.62901330740083,
+      "station": [
+        -8409.83984375,
+        13779.2158203125,
+        10.920829942224021,
+        -0.24782916903495789,
+        -0.013959762548264172,
+        0.0016825812137599172,
+        0,
+        0,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": false,
+      "simlevel": 2,
+      "performance": {
+        "calls": 118,
+        "triangles": 540877,
+        "geometries": 196,
+        "onscreen": 14
+      }
+    }
+  ],
+  [
+    "restore-59162",
+    {
+      "time": 59162,
+      "event": 38,
+      "chapter": "火焰穿过炮塔",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "queenmary",
+      "setting": "seydlitz",
+      "aimError": -2.4117972402486885,
+      "dir": "第五章\n16:02 — 16:33\n火焰穿过炮塔\n\n前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。\n\n事件详解",
+      "enhanced": false,
+      "shot": "queenmary",
+      "height": 78.59673634019204,
+      "station": [
+        -11931.21148651123,
+        31239.55401916504,
+        11.89335649285357,
+        2.521393394470215,
+        -0.008952411830955862,
+        0.00016562741749960824,
+        0,
+        0,
+        0,
+        [
+          "Q右炮"
+        ]
+      ],
+      "lost": false,
+      "sinking": true,
+      "simlevel": 2,
+      "performance": {
+        "calls": 105,
+        "triangles": 531037,
+        "geometries": 205,
+        "onscreen": 53
+      }
+    }
+  ],
+  [
+    "restore-57722",
+    {
+      "time": 57722,
+      "event": 32,
+      "chapter": "火焰穿过炮塔",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "indefatigable",
+      "setting": "vondertann",
+      "aimError": -2.4830054355097673,
+      "dir": "第五章\n16:02 — 16:33\n火焰穿过炮塔\n\n德冯·德·坦恩号的射击击中英军队尾。英不倦号舰艉受创，偏离航线。片刻之后，舰艏附近发生了第二次猛烈爆炸。后来的海底调查找到了分离的舰艉。\n\n事件详解",
+      "enhanced": false,
+      "shot": "indefatigable",
+      "height": 66.33556767427493,
+      "station": [
+        -20240.956654337388,
+        10520.344069635037,
+        3.7040194935607733,
+        2.9736600716908774,
+        0.002622081895819154,
+        -0.00024789285935434776,
+        0.02147612394180981,
+        0.002135631001371742,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": true,
+      "simlevel": 2,
+      "performance": {
+        "calls": 92,
+        "triangles": 449969,
+        "geometries": 214,
+        "onscreen": 37
+      }
+    }
+  ],
+  [
+    "restore-66658",
+    {
+      "time": 66658,
+      "event": 66,
+      "chapter": "横在敌人前方",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "invincible",
+      "setting": null,
+      "dir": "第九章\n18:24 — 18:33\n横在敌人前方\n\n烟雾间露出英无敌号的轮廓。德国炮弹击中舰体中部，弹药库爆炸，军舰折成两段。海底很浅，舰艏和舰艉仍伸出水面。\n\n事件详解",
+      "enhanced": false,
+      "shot": "invincible",
+      "height": 61.09176668180343,
+      "station": [
+        7309.591954979578,
+        -4957.427593536844,
+        0.20901299738469742,
+        1.9850295782089233,
+        -0.0010507229046875111,
+        0.0017148460848646252,
+        48.546463552008056,
+        1.3619999328283525,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": true,
+      "simlevel": 2,
+      "performance": {
+        "calls": 141,
+        "triangles": 688279,
+        "geometries": 234,
+        "onscreen": 92
+      }
+    }
+  ],
+  [
+    "restore-56884",
+    {
+      "time": 56884,
+      "event": 28,
+      "chapter": "向南奔驶",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "lion",
+      "targ": "lutzow",
+      "setting": "lutzow",
+      "aimError": 0.5684155264190167,
+      "dir": "第四章\n15:48 — 16:02\n向南奔驶\n\n德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。\n\n事件详解",
+      "enhanced": false,
+      "shot": "lion",
+      "height": 39.26388647016737,
+      "station": [
+        -23591.52453372486,
+        7144.0029840935795,
+        23.73131538848898,
+        1.8024386712482998,
+        0.0011171832575270111,
+        0.0019956054597043667,
+        0,
+        0,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": false,
+      "simlevel": 2,
+      "performance": {
+        "calls": 91,
+        "triangles": 496869,
+        "geometries": 244,
+        "onscreen": 42
+      }
+    }
+  ],
+  [
+    "restore-79523",
+    {
+      "time": 79523,
+      "event": 118,
+      "chapter": "暗夜交错",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "castor",
+      "targ": "hamburg",
+      "setting": "hamburg",
+      "aimError": -1.7187396461076787,
+      "dir": "第十三章\n21:58 — 02:39\n暗夜交错\n\n舰上的机动艇中弹起火。英卡斯托尔号在火光中接连被击中，传令线路也被打断。后面的驱逐舰有的被己方炮焰晃得看不见，有的仍相信打来炮弹的是友舰。\n\n事件详解",
+      "enhanced": false,
+      "shot": "castor",
+      "height": 27.094065593255547,
+      "station": [
+        -22135.618390602394,
+        81811.08089693196,
+        21.536202524981665,
+        2.8309399286905923,
+        0.00460529646398827,
+        -0.0007803188674146912,
+        0,
+        0,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": false,
+      "simlevel": 2,
+      "performance": {
+        "calls": 190,
+        "triangles": 486324,
+        "geometries": 244,
+        "onscreen": 35
+      }
+    }
+  ],
+  [
+    "restore-59162",
+    {
+      "time": 59162,
+      "event": 38,
+      "chapter": "火焰穿过炮塔",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "queenmary",
+      "setting": "seydlitz",
+      "aimError": -2.4117972402486885,
+      "dir": "第五章\n16:02 — 16:33\n火焰穿过炮塔\n\n前部升起火焰，巨大的烟柱随即吞没舰体。紧跟其后的英虎号必须避开残骸。英贝蒂的六艘战列巡洋舰现在只剩四艘。\n\n事件详解",
+      "enhanced": false,
+      "shot": "queenmary",
+      "height": 78.59673634019204,
+      "station": [
+        -11931.21148651123,
+        31239.55401916504,
+        11.89335649285357,
+        2.521393394470215,
+        -0.008952411830955862,
+        0.00016562741749960824,
+        0,
+        0,
+        0,
+        [
+          "Q右炮"
+        ]
+      ],
+      "lost": false,
+      "sinking": true,
+      "simlevel": 2,
+      "performance": {
+        "calls": 105,
+        "triangles": 531037,
+        "geometries": 244,
+        "onscreen": 53
+      }
+    }
+  ],
+  [
+    "restore-66658",
+    {
+      "time": 66658,
+      "event": 66,
+      "chapter": "横在敌人前方",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "invincible",
+      "setting": null,
+      "dir": "第九章\n18:24 — 18:33\n横在敌人前方\n\n烟雾间露出英无敌号的轮廓。德国炮弹击中舰体中部，弹药库爆炸，军舰折成两段。海底很浅，舰艏和舰艉仍伸出水面。\n\n事件详解",
+      "enhanced": false,
+      "shot": "invincible",
+      "height": 61.09176668180343,
+      "station": [
+        7309.591954979578,
+        -4957.427593536844,
+        0.20901299738469742,
+        1.9850295782089233,
+        -0.0010507229046875111,
+        0.0017148460848646252,
+        48.546463552008056,
+        1.3619999328283525,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": true,
+      "simlevel": 2,
+      "performance": {
+        "calls": 141,
+        "triangles": 688279,
+        "geometries": 244,
+        "onscreen": 92
+      }
+    }
+  ],
+  [
+    "restore-57722",
+    {
+      "time": 57722,
+      "event": 32,
+      "chapter": "火焰穿过炮塔",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "indefatigable",
+      "setting": "vondertann",
+      "aimError": -2.4830054355097673,
+      "dir": "第五章\n16:02 — 16:33\n火焰穿过炮塔\n\n德冯·德·坦恩号的射击击中英军队尾。英不倦号舰艉受创，偏离航线。片刻之后，舰艏附近发生了第二次猛烈爆炸。后来的海底调查找到了分离的舰艉。\n\n事件详解",
+      "enhanced": false,
+      "shot": "indefatigable",
+      "height": 66.33556767427493,
+      "station": [
+        -20240.956654337388,
+        10520.344069635037,
+        3.7040194935607733,
+        2.9736600716908774,
+        0.002622081895819154,
+        -0.00024789285935434776,
+        0.02147612394180981,
+        0.002135631001371742,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": true,
+      "simlevel": 2,
+      "performance": {
+        "calls": 92,
+        "triangles": 449969,
+        "geometries": 244,
+        "onscreen": 37
+      }
+    }
+  ],
+  [
+    "restore-79523",
+    {
+      "time": 79523,
+      "event": 118,
+      "chapter": "暗夜交错",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "castor",
+      "targ": "hamburg",
+      "setting": "hamburg",
+      "aimError": -1.7187396461076787,
+      "dir": "第十三章\n21:58 — 02:39\n暗夜交错\n\n舰上的机动艇中弹起火。英卡斯托尔号在火光中接连被击中，传令线路也被打断。后面的驱逐舰有的被己方炮焰晃得看不见，有的仍相信打来炮弹的是友舰。\n\n事件详解",
+      "enhanced": false,
+      "shot": "castor",
+      "height": 27.094065593255547,
+      "station": [
+        -22135.618390602394,
+        81811.08089693196,
+        21.536202524981665,
+        2.8309399286905923,
+        0.00460529646398827,
+        -0.0007803188674146912,
+        0,
+        0,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": false,
+      "simlevel": 2,
+      "performance": {
+        "calls": 190,
+        "triangles": 486324,
+        "geometries": 244,
+        "onscreen": 35
+      }
+    }
+  ],
+  [
+    "restore-56884",
+    {
+      "time": 56884,
+      "event": 28,
+      "chapter": "向南奔驶",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "lion",
+      "targ": "lutzow",
+      "setting": "lutzow",
+      "aimError": 0.5684155264190167,
+      "dir": "第四章\n15:48 — 16:02\n向南奔驶\n\n德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。\n\n事件详解",
+      "enhanced": false,
+      "shot": "lion",
+      "height": 39.26388647016737,
+      "station": [
+        -23591.52453372486,
+        7144.0029840935795,
+        23.73131538848898,
+        1.8024386712482998,
+        0.0011171832575270111,
+        0.0019956054597043667,
+        0,
+        0,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": false,
+      "simlevel": 2,
+      "performance": {
+        "calls": 91,
+        "triangles": 496869,
+        "geometries": 244,
+        "onscreen": 42
+      }
+    }
+  ],
+  [
+    "scrub-night-a",
+    {
+      "time": 86100,
+      "event": 135,
+      "chapter": "暗夜交错",
+      "mode": "director",
+      "manual": true,
+      "map": true,
+      "ship": "s24",
+      "setting": null,
+      "dir": "第十三章\n21:58 — 02:39\n暗夜交错\n\n德科赫分出第十四半队向东南偏东搜索。几分钟后，本队右舷前方又出现炮火。他决定收住其余六艘艇，避免把它们送进交火双方之间。\n\n事件详解",
+      "enhanced": false,
+      "shot": "s24",
+      "height": 58.629999999999995,
+      "station": [
+        6087.359508134425,
+        130437.48095224053,
+        14.939062930843546,
+        2.6543103754520416,
+        -0.018545854588080026,
+        -0.0045057977324314494,
+        0,
+        0,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": false,
+      "simlevel": 2,
+      "performance": {
+        "calls": 111,
+        "triangles": 339726,
+        "geometries": 457,
+        "onscreen": 28
+      }
+    }
+  ],
+  [
+    "scrub-day-a",
+    {
+      "time": 56880,
+      "event": 28,
+      "chapter": "向南奔驶",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "lion",
+      "targ": "lutzow",
+      "setting": "lutzow",
+      "aimError": -2.6293032305593442,
+      "dir": "第四章\n15:48 — 16:02\n向南奔驶\n\n德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。\n\n事件详解",
+      "enhanced": false,
+      "shot": "lion",
+      "height": 42.4428865967582,
+      "station": [
+        -23639.078316179726,
+        7133.1448584298005,
+        23.680142717437278,
+        1.7896780456815446,
+        0.0019056650464924635,
+        -0.0005889490478229154,
+        0,
+        0,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": false,
+      "simlevel": 2,
+      "performance": {
+        "calls": 92,
+        "triangles": 501377,
+        "geometries": 457,
+        "onscreen": 43
+      }
+    }
+  ],
+  [
+    "scrub-night-b",
+    {
+      "time": 86100,
+      "event": 135,
+      "chapter": "暗夜交错",
+      "mode": "director",
+      "manual": true,
+      "map": true,
+      "ship": "s24",
+      "setting": null,
+      "dir": "第十三章\n21:58 — 02:39\n暗夜交错\n\n德科赫分出第十四半队向东南偏东搜索。几分钟后，本队右舷前方又出现炮火。他决定收住其余六艘艇，避免把它们送进交火双方之间。\n\n事件详解",
+      "enhanced": false,
+      "shot": "s24",
+      "height": 58.629999999999995,
+      "station": [
+        6087.359508134425,
+        130437.48095224053,
+        14.939062930843546,
+        2.6543103754520416,
+        -0.018545854588080026,
+        -0.0045057977324314494,
+        0,
+        0,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": false,
+      "simlevel": 2,
+      "performance": {
+        "calls": 111,
+        "triangles": 339726,
+        "geometries": 431,
+        "onscreen": 28
+      }
+    }
+  ],
+  [
+    "scrub-day-b",
+    {
+      "time": 56880,
+      "event": 28,
+      "chapter": "向南奔驶",
+      "mode": "director",
+      "manual": true,
+      "map": false,
+      "ship": "lion",
+      "targ": "lutzow",
+      "setting": "lutzow",
+      "aimError": -2.6293032305593442,
+      "dir": "第四章\n15:48 — 16:02\n向南奔驶\n\n德吕措夫号和英狮号领着两列战列巡洋舰向东南交火。相隔约十五公里，炮弹需要数十秒才能飞抵。炮手要从一排水柱中认出自己的弹着。\n\n事件详解",
+      "enhanced": false,
+      "shot": "lion",
+      "height": 42.4428865967582,
+      "station": [
+        -23639.078316179726,
+        7133.1448584298005,
+        23.680142717437278,
+        1.7896780456815446,
+        0.0019056650464924635,
+        -0.0005889490478229154,
+        0,
+        0,
+        0,
+        []
+      ],
+      "lost": false,
+      "sinking": false,
+      "simlevel": 2,
+      "performance": {
+        "calls": 92,
+        "triangles": 501377,
+        "geometries": 431,
+        "onscreen": 43
+      }
+    }
+  ]
+]

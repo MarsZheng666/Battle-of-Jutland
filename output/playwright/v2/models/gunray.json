@@ -1,0 +1,137 @@
+[
+ {
+  "id": "lion",
+  "count": {
+   "rest": 8,
+   "shot": 361,
+   "move": 4542
+  },
+  "hits": []
+ },
+ {
+  "id": "queenmary",
+  "count": {
+   "rest": 8,
+   "shot": 236,
+   "move": 2880
+  },
+  "hits": []
+ },
+ {
+  "id": "invincible",
+  "count": {
+   "rest": 8,
+   "shot": 70,
+   "move": 930
+  },
+  "hits": []
+ },
+ {
+  "id": "indefatigable",
+  "count": {
+   "rest": 8,
+   "shot": 55,
+   "move": 696
+  },
+  "hits": []
+ },
+ {
+  "id": "warspite",
+  "count": {
+   "rest": 8,
+   "shot": 164,
+   "move": 2052
+  },
+  "hits": []
+ },
+ {
+  "id": "ironduke",
+  "count": {
+   "rest": 10,
+   "shot": 189,
+   "move": 2514
+  },
+  "hits": []
+ },
+ {
+  "id": "derfflinger",
+  "count": {
+   "rest": 8,
+   "shot": 496,
+   "move": 6378
+  },
+  "hits": []
+ },
+ {
+  "id": "lutzow",
+  "count": {
+   "rest": 8,
+   "shot": 325,
+   "move": 4164
+  },
+  "hits": []
+ },
+ {
+  "id": "seydlitz",
+  "count": {
+   "rest": 10,
+   "shot": 543,
+   "move": 6774
+  },
+  "hits": []
+ },
+ {
+  "id": "friedrichdergrosse",
+  "count": {
+   "rest": 10,
+   "shot": 4,
+   "move": 96
+  },
+  "hits": []
+ },
+ {
+  "id": "shark",
+  "count": {
+   "rest": 3,
+   "shot": 15,
+   "move": 108
+  },
+  "hits": []
+ },
+ {
+  "id": "onslow",
+  "count": {
+   "rest": 3,
+   "shot": 80,
+   "move": 498
+  },
+  "hits": []
+ },
+ {
+  "id": "nestor",
+  "count": {
+   "rest": 3,
+   "shot": 20,
+   "move": 132
+  },
+  "hits": []
+ },
+ {
+  "id": "g41",
+  "count": {
+   "rest": 3,
+   "shot": 0,
+   "move": 0
+  },
+  "hits": []
+ },
+ {
+  "id": "defence",
+  "count": {
+   "rest": 4,
+   "shot": 25,
+   "move": 342
+  },
+  "hits": []
+ }
+]

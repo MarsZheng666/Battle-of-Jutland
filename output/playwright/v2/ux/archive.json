@@ -1,0 +1,3005 @@
+{
+  "log": [
+    {
+      "token": "load",
+      "utc": "2026-12-30T12:51:39.052Z",
+      "details": {
+        "url": "http://127.0.0.1:1922/?inspect=1",
+        "view": [
+          1600,
+          900,
+          1
+        ],
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "sea": true,
+        "mode": "director",
+        "t": 56884.245,
+        "current": "第一轮重炮齐射",
+        "chapter": "向南奔驶",
+        "focus": "lion",
+        "ms": 5781,
+        "version": "159.0.8154.113"
+      }
+    },
+    {
+      "token": "list",
+      "utc": "2026-12-30T12:51:39.923Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "dismiss",
+        "title": "舰艇档案",
+        "total": "250 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "q": "",
+          "unit": "all",
+          "outcome": "all"
+        },
+        "visible": [
+          "kinggeorgev",
+          "ajax",
+          "centurion",
+          "erin"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "catalog",
+      "utc": "2026-12-30T12:51:40.282Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "archive",
+        "popup": ""
+      }
+    },
+    {
+      "token": "coverage",
+      "utc": "2026-12-30T12:51:40.288Z",
+      "details": {
+        "total": 250,
+        "photos": 148,
+        "sister": 71,
+        "missing": 31,
+        "captains": 0,
+        "notes": 221,
+        "refs": 221,
+        "sourceCount": 618,
+        "types": [
+          "BB",
+          "BC",
+          "CA",
+          "CL",
+          "ML",
+          "DD",
+          "DL",
+          "AV",
+          "PD",
+          "TB"
+        ],
+        "damage": 161,
+        "missingID": "g39"
+      }
+    },
+    {
+      "token": "filter-FleetGB",
+      "utc": "2026-12-30T12:51:40.337Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "dismiss",
+        "title": "舰艇档案",
+        "total": "151 艘",
+        "filters": {
+          "fleet": "GB",
+          "type": "all",
+          "q": "",
+          "unit": "all",
+          "outcome": "all"
+        },
+        "visible": [
+          "kinggeorgev",
+          "ajax",
+          "centurion",
+          "erin"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "filter-FleetDE",
+      "utc": "2026-12-30T12:51:40.375Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "dismiss",
+        "title": "舰艇档案",
+        "total": "99 艘",
+        "filters": {
+          "fleet": "DE",
+          "type": "all",
+          "q": "",
+          "unit": "all",
+          "outcome": "all"
+        },
+        "visible": [
+          "konig",
+          "grosserkurfurst",
+          "markgraf",
+          "kronprinz"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "filter-TypeBC",
+      "utc": "2026-12-30T12:51:40.397Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "dismiss",
+        "title": "舰艇档案",
+        "total": "5 艘",
+        "filters": {
+          "fleet": "DE",
+          "type": "BC",
+          "q": "",
+          "unit": "all",
+          "outcome": "all"
+        },
+        "visible": [
+          "lutzow",
+          "derfflinger",
+          "seydlitz",
+          "moltke"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "filter-Outcomelost",
+      "utc": "2026-12-30T12:51:40.414Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "dismiss",
+        "title": "舰艇档案",
+        "total": "1 艘",
+        "filters": {
+          "fleet": "DE",
+          "type": "BC",
+          "q": "",
+          "unit": "all",
+          "outcome": "lost"
+        },
+        "visible": [
+          "lutzow"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "unit",
+      "utc": "2026-12-30T12:51:40.657Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "dismiss",
+        "title": "舰艇档案",
+        "total": "4 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "B2",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [
+          "orion",
+          "monarch",
+          "conqueror",
+          "thunderer"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "search-不存在的舰艇",
+      "utc": "2026-12-30T12:51:40.999Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "0 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "不存在的舰艇"
+        },
+        "visible": [],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "search-吕措夫",
+      "utc": "2026-12-30T12:51:41.106Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "1 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "吕措夫"
+        },
+        "visible": [
+          "lutzow"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "search-HMS Lion",
+      "utc": "2026-12-30T12:51:41.214Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "2 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "HMS Lion"
+        },
+        "visible": [
+          "lion",
+          "princessroyal"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "search-Chatfield",
+      "utc": "2026-12-30T12:51:41.324Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "1 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Chatfield"
+        },
+        "visible": [
+          "lion"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "search-德文波特",
+      "utc": "2026-12-30T12:51:41.434Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "9 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "德文波特"
+        },
+        "visible": [
+          "centurion",
+          "royaloak",
+          "temeraire",
+          "collingwood"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "search-König",
+      "utc": "2026-12-30T12:51:41.542Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "6 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "König"
+        },
+        "visible": [
+          "konig",
+          "grosserkurfurst",
+          "markgraf",
+          "kronprinz"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "search-Lützow",
+      "utc": "2026-12-30T12:51:41.650Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "1 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Lützow"
+        },
+        "visible": [
+          "lutzow"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "search-Lutzow",
+      "utc": "2026-12-30T12:51:41.759Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "1 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Lutzow"
+        },
+        "visible": [
+          "lutzow"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "search-Derfflinger",
+      "utc": "2026-12-30T12:51:41.870Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "1 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Derfflinger"
+        },
+        "visible": [
+          "derfflinger"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "search-Queen Mary",
+      "utc": "2026-12-30T12:51:41.978Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "1 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [
+          "queenmary"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "filtered",
+      "utc": "2026-12-30T12:51:42.303Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "archive",
+        "popup": ""
+      }
+    },
+    {
+      "token": "queenmary",
+      "utc": "2026-12-30T12:51:42.848Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "queenmary",
+        "focus": "dismiss",
+        "title": "玛丽女王号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n088°\n真航向\n25.8\n节\n56°56.2′ N 05°35.3′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第1战列巡洋舰分队\n编队指挥\nOsmond Brock\n舰长\nCecil Prowse\n服役\n1913 年\n建造与动力\n据舰表\n承造厂\n帕尔默\nPalmer\n下水\n1912-03-20\n主机\n蒸汽轮机\n表列功率\n75,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n213.4 / 27.2 / 9.9 m\n排水量\n约 27,200 公吨\n最高航速\n28 节\n主炮\n8 × 3",
+        "model": 793,
+        "photo": 900,
+        "header": "本舰 · 历史照片　\n\n《大战史》第五卷所收图像，拍摄日期未详。\n\nQueenMary.jpg　The Story of the Great War, Vol. V · Public domain",
+        "links": 28,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "archive-queen",
+      "utc": "2026-12-30T12:51:43.182Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "queen-side",
+      "utc": "2026-12-30T12:51:43.852Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "queen-top",
+      "utc": "2026-12-30T12:51:44.303Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "queen-three",
+      "utc": "2026-12-30T12:51:44.773Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "queen-rotate",
+      "utc": "2026-12-30T12:51:45.414Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "queen-reset",
+      "utc": "2026-12-30T12:51:45.745Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "queen-photo",
+      "utc": "2026-12-30T12:51:46.214Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "photo",
+        "popup": ""
+      }
+    },
+    {
+      "token": "back1",
+      "utc": "2026-12-30T12:51:46.519Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "queenmary",
+        "focus": "dismiss",
+        "title": "玛丽女王号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n088°\n真航向\n25.8\n节\n56°56.2′ N 05°35.3′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第1战列巡洋舰分队\n编队指挥\nOsmond Brock\n舰长\nCecil Prowse\n服役\n1913 年\n建造与动力\n据舰表\n承造厂\n帕尔默\nPalmer\n下水\n1912-03-20\n主机\n蒸汽轮机\n表列功率\n75,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n213.4 / 27.2 / 9.9 m\n排水量\n约 27,200 公吨\n最高航速\n28 节\n主炮\n8 × 3",
+        "model": 793,
+        "photo": 900,
+        "header": "本舰 · 历史照片　\n\n《大战史》第五卷所收图像，拍摄日期未详。\n\nQueenMary.jpg　The Story of the Great War, Vol. V · Public domain",
+        "links": 28,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "folio-current",
+      "utc": "2026-12-30T12:51:46.689Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "queenmary",
+        "focus": "BUTTON",
+        "title": "玛丽女王号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n088°\n真航向\n25.8\n节\n56°56.2′ N 05°35.3′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第1战列巡洋舰分队\n编队指挥\nOsmond Brock\n舰长\nCecil Prowse\n服役\n1913 年\n建造与动力\n据舰表\n承造厂\n帕尔默\nPalmer\n下水\n1912-03-20\n主机\n蒸汽轮机\n表列功率\n75,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n213.4 / 27.2 / 9.9 m\n排水量\n约 27,200 公吨\n最高航速\n28 节\n主炮\n8 × 3",
+        "model": 793,
+        "photo": 900,
+        "header": "本舰 · 历史照片　\n\n《大战史》第五卷所收图像，拍摄日期未详。\n\nQueenMary.jpg　The Story of the Great War, Vol. V · Public domain",
+        "links": 28,
+        "scroll": 6,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "tab-current",
+      "utc": "2026-12-30T12:51:46.970Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "folio-career",
+      "utc": "2026-12-30T12:51:47.137Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "queenmary",
+        "focus": "BUTTON",
+        "title": "玛丽女王号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "false"
+          ],
+          [
+            "career",
+            "true"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n088°\n真航向\n25.8\n节\n56°56.2′ N 05°35.3′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第1战列巡洋舰分队\n编队指挥\nOsmond Brock\n舰长\nCecil Prowse\n服役\n1913 年\n建造与动力\n据舰表\n承造厂\n帕尔默\nPalmer\n下水\n1912-03-20\n主机\n蒸汽轮机\n表列功率\n75,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n213.4 / 27.2 / 9.9 m\n排水量\n约 27,200 公吨\n最高航速\n28 节\n主炮\n8 × 3",
+        "model": 793,
+        "photo": 900,
+        "header": "本舰 · 历史照片　\n\n《大战史》第五卷所收图像，拍摄日期未详。\n\nQueenMary.jpg　The Story of the Great War, Vol. V · Public domain",
+        "links": 28,
+        "scroll": 196,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "tab-career",
+      "utc": "2026-12-30T12:51:47.430Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "folio-design",
+      "utc": "2026-12-30T12:51:47.601Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "queenmary",
+        "focus": "BUTTON",
+        "title": "玛丽女王号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "false"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "true"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n088°\n真航向\n25.8\n节\n56°56.2′ N 05°35.3′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第1战列巡洋舰分队\n编队指挥\nOsmond Brock\n舰长\nCecil Prowse\n服役\n1913 年\n建造与动力\n据舰表\n承造厂\n帕尔默\nPalmer\n下水\n1912-03-20\n主机\n蒸汽轮机\n表列功率\n75,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n213.4 / 27.2 / 9.9 m\n排水量\n约 27,200 公吨\n最高航速\n28 节\n主炮\n8 × 3",
+        "model": 793,
+        "photo": 900,
+        "header": "本舰 · 历史照片　\n\n《大战史》第五卷所收图像，拍摄日期未详。\n\nQueenMary.jpg　The Story of the Great War, Vol. V · Public domain",
+        "links": 28,
+        "scroll": 798,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "tab-design",
+      "utc": "2026-12-30T12:51:47.880Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "folio-battery",
+      "utc": "2026-12-30T12:51:48.033Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "queenmary",
+        "focus": "BUTTON",
+        "title": "玛丽女王号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "false"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "true"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n088°\n真航向\n25.8\n节\n56°56.2′ N 05°35.3′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第1战列巡洋舰分队\n编队指挥\nOsmond Brock\n舰长\nCecil Prowse\n服役\n1913 年\n建造与动力\n据舰表\n承造厂\n帕尔默\nPalmer\n下水\n1912-03-20\n主机\n蒸汽轮机\n表列功率\n75,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n213.4 / 27.2 / 9.9 m\n排水量\n约 27,200 公吨\n最高航速\n28 节\n主炮\n8 × 3",
+        "model": 793,
+        "photo": 900,
+        "header": "本舰 · 历史照片　\n\n《大战史》第五卷所收图像，拍摄日期未详。\n\nQueenMary.jpg　The Story of the Great War, Vol. V · Public domain",
+        "links": 28,
+        "scroll": 1488,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "tab-battery",
+      "utc": "2026-12-30T12:51:48.305Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "folio-service",
+      "utc": "2026-12-30T12:51:48.471Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "queenmary",
+        "focus": "BUTTON",
+        "title": "玛丽女王号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "false"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "true"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n088°\n真航向\n25.8\n节\n56°56.2′ N 05°35.3′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第1战列巡洋舰分队\n编队指挥\nOsmond Brock\n舰长\nCecil Prowse\n服役\n1913 年\n建造与动力\n据舰表\n承造厂\n帕尔默\nPalmer\n下水\n1912-03-20\n主机\n蒸汽轮机\n表列功率\n75,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n213.4 / 27.2 / 9.9 m\n排水量\n约 27,200 公吨\n最高航速\n28 节\n主炮\n8 × 3",
+        "model": 793,
+        "photo": 900,
+        "header": "本舰 · 历史照片　\n\n《大战史》第五卷所收图像，拍摄日期未详。\n\nQueenMary.jpg　The Story of the Great War, Vol. V · Public domain",
+        "links": 28,
+        "scroll": 2309,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "tab-service",
+      "utc": "2026-12-30T12:51:48.756Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "folio-bibliography",
+      "utc": "2026-12-30T12:51:48.921Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "queenmary",
+        "focus": "BUTTON",
+        "title": "玛丽女王号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "false"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "true"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n088°\n真航向\n25.8\n节\n56°56.2′ N 05°35.3′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第1战列巡洋舰分队\n编队指挥\nOsmond Brock\n舰长\nCecil Prowse\n服役\n1913 年\n建造与动力\n据舰表\n承造厂\n帕尔默\nPalmer\n下水\n1912-03-20\n主机\n蒸汽轮机\n表列功率\n75,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n213.4 / 27.2 / 9.9 m\n排水量\n约 27,200 公吨\n最高航速\n28 节\n主炮\n8 × 3",
+        "model": 793,
+        "photo": 900,
+        "header": "本舰 · 历史照片　\n\n《大战史》第五卷所收图像，拍摄日期未详。\n\nQueenMary.jpg　The Story of the Great War, Vol. V · Public domain",
+        "links": 28,
+        "scroll": 3027,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "tab-bibliography",
+      "utc": "2026-12-30T12:51:49.191Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.6788,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "back2",
+      "utc": "2026-12-30T12:51:49.359Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "dismiss",
+        "title": "舰艇档案",
+        "total": "1 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [
+          "queenmary"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 56884.6788,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "resume",
+      "utc": "2026-12-30T12:51:49.644Z",
+      "details": {
+        "active": null,
+        "pause": false,
+        "selected": null,
+        "focus": "nav-archive",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [],
+        "links": 0,
+        "simulation": 56884.9362,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "archive-lutzow",
+      "utc": "2026-12-30T12:51:50.608Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "position-lutzow",
+      "utc": "2026-12-30T12:51:51.083Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lutzow",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": ""
+      }
+    },
+    {
+      "token": "hover-map",
+      "utc": "2026-12-30T12:51:51.440Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "tactical",
+        "current": "第一轮重炮齐射",
+        "subject": "lutzow",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": ""
+      }
+    },
+    {
+      "token": "canvas-label",
+      "utc": "2026-12-30T12:51:51.779Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "lutzow",
+        "focus": "dismiss",
+        "title": "吕措夫号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n正在交战\n155°\n真航向\n21.5\n节\n57°00.7′ N 05°48.0′ E\n位置 · 推演\n交战目标\n狮号\n相对方位\n右79°　14.26 km\n飞来炮弹\n皇家公主号\n \n狮号\n本舰在空炮弹\n4 发\n依当前演示的射线与弹道推算。\n跟随此舰\n海图定位\n战斗序列\n所属\n德国公海舰队\n编队\n第1侦察集群 · 指挥舰\n编队指挥\n希佩尔\nFranz Hipper\n舰长\nVictor Harder\n服役\n1916 年\n建造与动力\n据舰表\n承造厂\n但泽 · 希肖\nSchichau Danzig\n下水\n1913-11-29\n主机\n蒸汽轮机\n表列输出\n80,988 轴马力\n德国资料所列输出可能是试航成绩，与",
+        "model": 793,
+        "photo": 454,
+        "header": "本舰 · 明信片　\n\n约 1916 年的德国明信片，烟云和轮廓有印刷处理。\n\nSMS Luetzow.jpg　佚名 · 德国明信片 · Public domain",
+        "links": 44,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "tactical",
+        "ship": "lutzow"
+      }
+    },
+    {
+      "token": "follow-lutzow",
+      "utc": "2026-12-30T12:51:52.321Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "follow",
+        "current": "第一轮重炮齐射",
+        "subject": "lutzow",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": ""
+      }
+    },
+    {
+      "token": "hover-hull",
+      "utc": "2026-12-30T12:51:52.799Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": ""
+      }
+    },
+    {
+      "token": "canvas-ship",
+      "utc": "2026-12-30T12:51:53.104Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "lion",
+        "focus": "dismiss",
+        "title": "狮号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n正在交战\n103°\n真航向\n23.7\n节\n56°56.1′ N 05°36.6′ E\n位置 · 推演\n交战目标\n吕措夫号\n相对方位\n左50°　14.26 km\n飞来炮弹\n吕措夫号\n本舰在空炮弹\n3 发\n依当前演示的射线与弹道推算。\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n战列巡洋舰队旗舰 · 指挥舰\n编队指挥\n贝蒂\nDavid Beatty\n舰长\nAlfred Ernle Montacute Chatfield\n服役\n1912 年\n建造与动力\n据舰表\n承造厂\n德文波特皇家船厂\nDevonport DY\n下水\n1910-08-06\n主机\n蒸汽轮机\n表列功率\n70,000 轴马力\n功率沿",
+        "model": 793,
+        "photo": 960,
+        "header": "本舰 · 历史照片　1915\n\n1915 年照片，可见舷侧防雷网杆。照片早于本役。\n\nHMS Lion (Lion-class battlecruiser).jpg　Unknown member of",
+        "links": 39,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "beatty",
+      "utc": "2026-12-30T12:51:53.961Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "officer",
+        "popup": ""
+      }
+    },
+    {
+      "token": "beatty-command",
+      "utc": "2026-12-30T12:51:54.441Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "command",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": true,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": ""
+      }
+    },
+    {
+      "token": "notes",
+      "utc": "2026-12-30T12:51:55.127Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "notes",
+        "popup": ""
+      }
+    },
+    {
+      "token": "notes",
+      "utc": "2026-12-30T12:51:55.130Z",
+      "details": {
+        "active": "notes",
+        "pause": true,
+        "focus": "dismiss",
+        "title": "第一轮重炮齐射",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [],
+        "links": 5,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "method",
+      "utc": "2026-12-30T12:51:55.802Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "history",
+        "popup": ""
+      }
+    },
+    {
+      "token": "history-losses",
+      "utc": "2026-12-30T12:51:56.603Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "history",
+        "popup": ""
+      }
+    },
+    {
+      "token": "history-losses",
+      "utc": "2026-12-30T12:51:56.607Z",
+      "details": {
+        "active": "history",
+        "pause": true,
+        "selected": "losses",
+        "focus": "dismiss",
+        "title": "史料考证",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [],
+        "links": 7,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "history-sources",
+      "utc": "2026-12-30T12:51:57.272Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "history",
+        "popup": ""
+      }
+    },
+    {
+      "token": "history-sources",
+      "utc": "2026-12-30T12:51:57.276Z",
+      "details": {
+        "active": "history",
+        "pause": true,
+        "selected": "sources",
+        "focus": "dismiss",
+        "title": "史料考证",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [],
+        "links": 618,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "history-data",
+      "utc": "2026-12-30T12:51:57.800Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "history",
+        "popup": ""
+      }
+    },
+    {
+      "token": "history-data",
+      "utc": "2026-12-30T12:51:57.806Z",
+      "details": {
+        "active": "history",
+        "pause": true,
+        "selected": "data",
+        "focus": "dismiss",
+        "title": "史料考证",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [],
+        "links": 17,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "download-links",
+      "utc": "2026-12-30T12:51:58.150Z",
+      "details": [
+        [
+          "http://127.0.0.1:1922/data/battle.json",
+          200,
+          668664
+        ],
+        [
+          "http://127.0.0.1:1922/data/fleet.csv",
+          200,
+          51884
+        ],
+        [
+          "http://127.0.0.1:1922/data/construction.csv",
+          200,
+          54968
+        ],
+        [
+          "http://127.0.0.1:1922/data/aftermath.csv",
+          200,
+          58122
+        ],
+        [
+          "http://127.0.0.1:1922/data/range-observations.csv",
+          200,
+          111065
+        ],
+        [
+          "http://127.0.0.1:1922/data/ammunition.csv",
+          200,
+          23264
+        ],
+        [
+          "http://127.0.0.1:1922/data/fire.csv",
+          200,
+          660234
+        ],
+        [
+          "http://127.0.0.1:1922/data/damage.csv",
+          200,
+          19607
+        ],
+        [
+          "http://127.0.0.1:1922/data/torpedoes.csv",
+          200,
+          17515
+        ],
+        [
+          "http://127.0.0.1:1922/data/searchlights.csv",
+          200,
+          4553
+        ],
+        [
+          "http://127.0.0.1:1922/data/barrier.csv",
+          200,
+          14025
+        ],
+        [
+          "http://127.0.0.1:1922/data/photos.json",
+          200,
+          64295
+        ],
+        [
+          "http://127.0.0.1:1922/data/tracks.bin",
+          200,
+          3419692
+        ],
+        [
+          "http://127.0.0.1:1922/data/trajectory.csv",
+          200,
+          10226041
+        ],
+        [
+          "http://127.0.0.1:1922/data/witnesses.csv",
+          200,
+          234130
+        ],
+        [
+          "http://127.0.0.1:1922/data/coast.json",
+          200,
+          544858
+        ],
+        [
+          "http://127.0.0.1:1922/data/intelligence.json",
+          200,
+          37869
+        ]
+      ]
+    },
+    {
+      "token": "history-method",
+      "utc": "2026-12-30T12:51:58.631Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "history",
+        "popup": ""
+      }
+    },
+    {
+      "token": "history-method",
+      "utc": "2026-12-30T12:51:58.635Z",
+      "details": {
+        "active": "history",
+        "pause": true,
+        "selected": "method",
+        "focus": "dismiss",
+        "title": "史料考证",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [],
+        "links": 12,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ranges",
+      "utc": "2026-12-30T12:51:59.116Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "ranges",
+        "popup": ""
+      }
+    },
+    {
+      "token": "range",
+      "utc": "2026-12-30T12:51:59.124Z",
+      "details": {
+        "active": "ranges",
+        "pause": true,
+        "selected": "princessroyal",
+        "focus": "dismiss",
+        "title": "炮术记录对读",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [],
+        "links": 42,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "inspect-ironduke",
+      "utc": "2026-12-30T12:52:00.229Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "ironduke",
+        "focus": "dismiss",
+        "title": "铁公爵号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n128°\n真航向\n20.3\n节\n57°33.7′ N 04°37.1′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n大舰队旗舰与第4战列舰分队 · 第3支队 · 指挥舰\n编队指挥\n杰利科\nJohn Jellicoe / Alexander Duff\n舰长\nFrederic Charles Dreyer\n服役\n1914 年\n建造与动力\n两表日期一致\n承造厂\n朴次茅斯皇家船厂\nPortsmouth DY\n下水\n1912-10-12\n主机\n蒸汽轮机\n表列功率\n29,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n纪念项目资料卡\n技术诸元\n",
+        "model": 793,
+        "photo": 781,
+        "header": "本舰 · 历史照片　1914\n\n仅作舰体识别参考，拍摄状态可能与参战时不同。\n\nHMS Iron Duke.png　Stephen Cribb (1875–1963) · Public domain",
+        "links": 42,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-ironduke",
+      "utc": "2026-12-30T12:52:00.389Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-lion",
+      "utc": "2026-12-30T12:52:01.041Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "lion",
+        "focus": "dismiss",
+        "title": "狮号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n正在交战\n103°\n真航向\n23.7\n节\n56°56.1′ N 05°36.6′ E\n位置 · 推演\n交战目标\n吕措夫号\n相对方位\n左50°　14.26 km\n飞来炮弹\n吕措夫号\n本舰在空炮弹\n3 发\n依当前演示的射线与弹道推算。\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n战列巡洋舰队旗舰 · 指挥舰\n编队指挥\n贝蒂\nDavid Beatty\n舰长\nAlfred Ernle Montacute Chatfield\n服役\n1912 年\n建造与动力\n据舰表\n承造厂\n德文波特皇家船厂\nDevonport DY\n下水\n1910-08-06\n主机\n蒸汽轮机\n表列功率\n70,000 轴马力\n功率沿",
+        "model": 793,
+        "photo": 960,
+        "header": "本舰 · 历史照片　1915\n\n1915 年照片，可见舷侧防雷网杆。照片早于本役。\n\nHMS Lion (Lion-class battlecruiser).jpg　Unknown member of",
+        "links": 39,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-lion",
+      "utc": "2026-12-30T12:52:01.204Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-queenmary",
+      "utc": "2026-12-30T12:52:01.897Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "queenmary",
+        "focus": "dismiss",
+        "title": "玛丽女王号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n088°\n真航向\n25.8\n节\n56°56.2′ N 05°35.2′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第1战列巡洋舰分队\n编队指挥\nOsmond Brock\n舰长\nCecil Prowse\n服役\n1913 年\n建造与动力\n据舰表\n承造厂\n帕尔默\nPalmer\n下水\n1912-03-20\n主机\n蒸汽轮机\n表列功率\n75,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n213.4 / 27.2 / 9.9 m\n排水量\n约 27,200 公吨\n最高航速\n28 节\n主炮\n8 × 3",
+        "model": 793,
+        "photo": 900,
+        "header": "本舰 · 历史照片　\n\n《大战史》第五卷所收图像，拍摄日期未详。\n\nQueenMary.jpg　The Story of the Great War, Vol. V · Public domain",
+        "links": 28,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-queenmary",
+      "utc": "2026-12-30T12:52:02.061Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-invincible",
+      "utc": "2026-12-30T12:52:02.739Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "invincible",
+        "focus": "dismiss",
+        "title": "无敌号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n122°\n真航向\n23.5\n节\n57°22.8′ N 05°12.7′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第3战列巡洋舰分队 · 指挥舰\n编队指挥\n胡德\nHorace Hood\n舰长\nArthur Lindesay Cay\n服役\n1909 年\n建造与动力\n据舰表\n承造厂\n阿姆斯特朗\nArmstrong\n下水\n1907-04-13\n主机\n蒸汽轮机\n表列功率\n41,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n172.8 / 23.9 / 9.1 m\n排水量\n约 17,530 公",
+        "model": 793,
+        "photo": 960,
+        "header": "本舰 · 历史照片　between circa 1907 and circa 1916\n\n仅作舰体识别参考，拍摄状态可能与参战时不同。\n\nHMS Invincible (1907) British B",
+        "links": 36,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-invincible",
+      "utc": "2026-12-30T12:52:02.901Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-indefatigable",
+      "utc": "2026-12-30T12:52:03.566Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "indefatigable",
+        "focus": "dismiss",
+        "title": "不倦号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n075°\n真航向\n24.6\n节\n56°56.0′ N 05°32.7′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第2战列巡洋舰分队\n编队指挥\nWilliam Pakenham\n舰长\nCharles Fitzgerald Sowerby\n服役\n1911 年\n建造与动力\n据舰表\n承造厂\n德文波特皇家船厂\nDevonport DY\n下水\n1909-10-28\n主机\n蒸汽轮机\n表列功率\n43,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n179.8 / 24.4 / 9.1 m\n排水量\n约",
+        "model": 793,
+        "photo": 960,
+        "header": "本舰 · 历史照片　1910s\n\n仅作舰体识别参考，拍摄状态可能与参战时不同。\n\nBattlecruiser HMS Indefatigable - IWM Q 75281.jpg　Ernest Ho",
+        "links": 31,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-indefatigable",
+      "utc": "2026-12-30T12:52:03.730Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-warspite",
+      "utc": "2026-12-30T12:52:04.437Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "warspite",
+        "focus": "dismiss",
+        "title": "厌战号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n079°\n真航向\n22.8\n节\n56°59.3′ N 05°25.2′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n英国皇家海军\n编队\n第5战列舰分队\n编队指挥\n埃文-托马斯\nHugh Evan-Thomas\n舰长\nEdward Montgomery Phillpotts\n服役\n1915 年\n建造与动力\n两表日期一致\n承造厂\n德文波特皇家船厂\nDevonport DY\n下水\n1913-11-26\n主机\n蒸汽轮机\n表列功率\n75,000 轴马力\n功率沿用分类表口径，单舰实载和试航数据可有差别。\n建造资料\n纪念项目资料卡\n技术诸元\n舰级代表值\n全长 / 宽 / 吃水\n196.2 / ",
+        "model": 793,
+        "photo": 960,
+        "header": "本舰 · 历史照片　31 May 1916\n\n1916 年 5 月 31 日，摄自勇士号。图中为厌战号和马来亚号。\n\nHMS Warspite and HMS Malaya during the ba",
+        "links": 38,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-warspite",
+      "utc": "2026-12-30T12:52:04.575Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-lutzow",
+      "utc": "2026-12-30T12:52:05.200Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "lutzow",
+        "focus": "dismiss",
+        "title": "吕措夫号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n正在交战\n155°\n真航向\n21.5\n节\n57°00.7′ N 05°48.0′ E\n位置 · 推演\n交战目标\n狮号\n相对方位\n右79°　14.26 km\n飞来炮弹\n皇家公主号\n \n狮号\n本舰在空炮弹\n4 发\n依当前演示的射线与弹道推算。\n跟随此舰\n海图定位\n战斗序列\n所属\n德国公海舰队\n编队\n第1侦察集群 · 指挥舰\n编队指挥\n希佩尔\nFranz Hipper\n舰长\nVictor Harder\n服役\n1916 年\n建造与动力\n据舰表\n承造厂\n但泽 · 希肖\nSchichau Danzig\n下水\n1913-11-29\n主机\n蒸汽轮机\n表列输出\n80,988 轴马力\n德国资料所列输出可能是试航成绩，与",
+        "model": 793,
+        "photo": 454,
+        "header": "本舰 · 明信片　\n\n约 1916 年的德国明信片，烟云和轮廓有印刷处理。\n\nSMS Luetzow.jpg　佚名 · 德国明信片 · Public domain",
+        "links": 44,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-lutzow",
+      "utc": "2026-12-30T12:52:05.346Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-derfflinger",
+      "utc": "2026-12-30T12:52:05.979Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "derfflinger",
+        "focus": "dismiss",
+        "title": "德弗林格号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n正在交战\n145°\n真航向\n21.5\n节\n57°00.9′ N 05°47.8′ E\n位置 · 推演\n交战目标\n皇家公主号\n相对方位\n右88°　14.78 km\n本舰在空炮弹\n4 发\n依当前演示的射线与弹道推算。\n跟随此舰\n海图定位\n战斗序列\n所属\n德国公海舰队\n编队\n第1侦察集群\n编队指挥\n希佩尔\nFranz Hipper\n舰长\nJohannes Hartog\n服役\n1914 年\n建造与动力\n有异文\n承造厂\n汉堡 · 布洛姆与福斯\nBlohm & Voss Hamburg\n下水\n1913-07-12\n主机\n蒸汽轮机\n表列输出\n76,634 轴马力\n德国资料所列输出可能是试航成绩，与额定功率口径不同",
+        "model": 793,
+        "photo": 742,
+        "header": "本舰 · 历史照片　1918/1919\n\n1918 至 1919 年照片，前桅已经改建。1916 年复原保留单杆桅。\n\nSMS Derfflinger.PNG　佚名 · Public domain",
+        "links": 53,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-derfflinger",
+      "utc": "2026-12-30T12:52:06.136Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-seydlitz",
+      "utc": "2026-12-30T12:52:06.800Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "seydlitz",
+        "focus": "dismiss",
+        "title": "塞德利茨号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n正在交战\n139°\n真航向\n21.3\n节\n57°01.1′ N 05°47.5′ E\n位置 · 推演\n交战目标\n玛丽女王号\n相对方位\n右95°　15.38 km\n依当前演示的射线与弹道推算。\n跟随此舰\n海图定位\n战斗序列\n所属\n德国公海舰队\n编队\n第1侦察集群\n编队指挥\n希佩尔\nFranz Hipper\n舰长\nMoritz von Egidy\n服役\n1913 年\n建造与动力\n两表日期一致\n承造厂\n汉堡 · 布洛姆与福斯\nBlohm & Voss Hamburg\n下水\n1912-03-30\n主机\n蒸汽轮机\n表列输出\n89,738 轴马力\n续航资料\n14 节时 4,200 海里\n德国资料所列输出可能是试",
+        "model": 793,
+        "photo": 960,
+        "header": "本舰 · 历史照片　between 22 May 1913 and August 1914\n\n1913 到 1914 年间，服役早期的塞德利茨号。\n\nSeydlitz underway.jpg　U.S",
+        "links": 51,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-seydlitz",
+      "utc": "2026-12-30T12:52:06.949Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-friedrichdergrosse",
+      "utc": "2026-12-30T12:52:07.628Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "friedrichdergrosse",
+        "focus": "dismiss",
+        "title": "腓特烈大帝号",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n330°\n真航向\n15.2\n节\n56°22.8′ N 06°24.6′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n德国公海舰队\n编队\n公海舰队旗舰 · 指挥舰\n编队指挥\n舍尔\nReinhard Scheer\n舰长\nTheodor Fuchs\n服役\n1912 年\n现场附录 · L 11 号飞艇\n建造与动力\n两表日期一致\n承造厂\n汉堡 · 伏尔铿\nAG Vulcan Hamburg\n下水\n1911-06-10\n主机\nAEG 蒸汽轮机\n表列输出\n42,181 轴马力\n续航资料\n12 节时 7,900 海里\n德国资料所列输出可能是试航成绩，与额定功率口径不同。续航受载重、燃料、航速和海",
+        "model": 793,
+        "photo": 744,
+        "header": "本舰 · 历史照片　\n\n仅作舰体识别参考，拍摄状态可能与参战时不同。\n\nSMS Friedrich der Grosse2.jpg　Royal Navy official photographer ·",
+        "links": 36,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-friedrichdergrosse",
+      "utc": "2026-12-30T12:52:07.789Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-fjord",
+      "utc": "2026-12-30T12:52:08.422Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "fjord",
+        "focus": "dismiss",
+        "title": "N. J. Fjord",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [],
+        "info": "5 月 31 日　15:48 GMT\n超出复原时段\n\n5 月 31 日 13:30–15:45 GMT · 现场对象，未计入 250 艘军舰。\n\n跳至现场\n海图定位\nN. J. Fjord\n中立商船\n建造\n1896 年 · 伦弗鲁 Lobnitz 船厂\n登记总吨\n1,425 GRT · 计量容积\n机力\n2,000 马力\n航速\n约 15 节\n参考尺度\n79.5 × 10.4 米\n\n从英国装煤驶往丹麦。德国鱼雷艇拦停商船查验，船上排出的白汽引起英国侦察舰注意。交火开始后，轮船脱离战场。\n\n加拉蒂亚号档案\n行动时点\n含推演\n14:18\n英舰发现白汽\n14:20\n中立船受检\n14:28\n交火与撤离\n证据与局限\n\n中立国涂装和货桅据丹麦海事博物馆侧视照片复原。船员回忆距事件已有多年",
+        "model": 793,
+        "links": 6,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-fjord",
+      "utc": "2026-12-30T12:52:08.587Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-l11",
+      "utc": "2026-12-30T12:52:09.230Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "l11",
+        "focus": "dismiss",
+        "title": "L 11 号飞艇",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [],
+        "info": "5 月 31 日　15:48 GMT\n超出复原时段\n\n6 月 1 日 03:00–04:45 GMT · 现场对象，未计入 250 艘军舰。\n\n跳至现场\n海图定位\nL 11 · LZ 41\n硬式飞艇\n海军编号\nL 11 · 厂号 LZ 41\n艇长\nSchütze · 舒策\n全长与直径\n163.5 × 18.7 米\n尾翼全宽\n约 25.8 米 · 同型参照\n气囊容积\n31,900 立方米\n动力\n4 台迈巴赫发动机\n最大空速\n约 97 千米 / 时\n接敌高度\n约 1,100 至 1,900 米\n\n艇长舒策奉命掩护公海舰队侧翼。日出时，海面低雾遮住了英国舰只，明亮的天空却映出了飞艇。舒策只看得见一群舰，其他舰只要靠炮口闪光判断。榴霰弹在艇外炸开，艇架震动，未见命中报告。\n\n腓特",
+        "model": 793,
+        "links": 18,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-l11",
+      "utc": "2026-12-30T12:52:09.391Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "inspect-short184",
+      "utc": "2026-12-30T12:52:10.044Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "short184",
+        "focus": "dismiss",
+        "title": "肖特 184 · 8359",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [],
+        "info": "5 月 31 日　15:48 GMT\n水上检修\n274°\n真航向\n64.7\n千米 / 时\n0 米\n高度 · 推演\n\n5 月 31 日 15:06–16:00 GMT · 现场对象，未计入 250 艘军舰。\n\n跟随观察\n海图定位\nShort 184 · 8359\n水上飞机\n飞行员\nF. J. Rutland · 拉特兰\n观察员\nG. S. Trewin · 特鲁因\n编号\n8359 · 双座水上侦察机\n机长与翼展\n约 12.38 × 19.36 米\n最大速度\n约 142 千米 / 时\n接敌高度\n约 305 米 · 1,000 英尺\n\n从海上起飞侦察，贴着低云辨认敌舰。高射炮在附近爆炸。报告发回母舰，但传递到狮号的尝试受阻。汽油管破裂迫使机组降落。拉特兰在水面用橡胶管修好故障，",
+        "model": 793,
+        "links": 13,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "ship-short184",
+      "utc": "2026-12-30T12:52:10.219Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "missing-photo",
+      "utc": "2026-12-30T12:52:10.682Z",
+      "details": {
+        "active": "subject",
+        "pause": true,
+        "selected": "g39",
+        "focus": "dismiss",
+        "title": "G39",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": ""
+        },
+        "visible": [],
+        "tabs": [
+          [
+            "current",
+            "true"
+          ],
+          [
+            "career",
+            "false"
+          ],
+          [
+            "design",
+            "false"
+          ],
+          [
+            "battery",
+            "false"
+          ],
+          [
+            "service",
+            "false"
+          ],
+          [
+            "bibliography",
+            "false"
+          ]
+        ],
+        "info": "战位\n舰历\n舰型\n火控\n战斗\n出处\n5 月 31 日　15:48 GMT\n航行中\n131°\n真航向\n20.8\n节\n57°00.1′ N 05°43.5′ E\n位置 · 推演\n跟随此舰\n海图定位\n战斗序列\n所属\n德国公海舰队\n编队\n第1鱼雷艇区舰队 · 第1半队 · 指挥舰\n编队指挥\nConrad Albrecht\n舰长\nFranz-Ferdinand von Loefen\n服役\n1915 年\n建造与动力\n两表日期一致\n承造厂\n基尔 · 日耳曼尼亚\nGermaniawerft Kiel\n下水\n1915-01-16\n主机\n蒸汽轮机\n表列输出\n23,516–26,300 轴马力\n功率区间涵盖同一设计系列，未确认本艇的精确试航值。\n建造资料\n纪念项目资料卡\n技术诸元\n舰级代表值\n",
+        "model": 793,
+        "links": 23,
+        "scroll": 0,
+        "simulation": 56884.245,
+        "mode": "director",
+        "ship": "lion"
+      }
+    },
+    {
+      "token": "missing-photo",
+      "utc": "2026-12-30T12:52:10.961Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 56884.245,
+        "id": 28,
+        "mode": "director",
+        "current": "第一轮重炮齐射",
+        "subject": "lion",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "search-Queen Mary",
+      "utc": "2026-12-30T12:52:12.059Z",
+      "details": {
+        "active": "archive",
+        "pause": true,
+        "focus": "INPUT",
+        "title": "舰艇档案",
+        "total": "1 艘",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [
+          "queenmary"
+        ],
+        "tabs": [],
+        "links": 0,
+        "scroll": 0,
+        "simulation": 70000,
+        "mode": "director",
+        "ship": "g41"
+      }
+    },
+    {
+      "token": "sunk-queen",
+      "utc": "2026-12-30T12:52:12.644Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 70000,
+        "id": 82,
+        "mode": "director",
+        "current": "前甲板中弹之后",
+        "subject": "g41",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "黄昏",
+        "archive": "subject",
+        "popup": ""
+      }
+    },
+    {
+      "token": "sunk-follow",
+      "utc": "2026-12-30T12:52:12.952Z",
+      "details": {
+        "active": null,
+        "pause": true,
+        "selected": null,
+        "focus": "nav-archive",
+        "filters": {
+          "fleet": "all",
+          "type": "all",
+          "unit": "all",
+          "outcome": "all",
+          "q": "Queen Mary"
+        },
+        "visible": [],
+        "tabs": [],
+        "links": 0,
+        "simulation": 59140,
+        "mode": "follow",
+        "ship": "queenmary"
+      }
+    },
+    {
+      "token": "sunk-follow",
+      "utc": "2026-12-30T12:52:13.229Z",
+      "details": {
+        "viewport": [
+          1600,
+          900
+        ],
+        "t": 59140,
+        "id": 37,
+        "mode": "follow",
+        "current": "火力汇向一艘舰",
+        "subject": "queenmary",
+        "map": false,
+        "play": false,
+        "speed": "guide",
+        "weather": "午后",
+        "archive": null,
+        "popup": ""
+      }
+    }
+  ],
+  "errors": []
+}
