@@ -51,3 +51,13 @@ writeCSV('barrier',['性质','日期','GMT_约','舰名','序号','船艉纬度_
    const [lon,lat]=unproject(q.x,q.z)
    return ['合理推演',dateString(q.time),gmt(q.time),'abdiel',q.index+1,lat.toFixed(4),lon.toFixed(4),sim.barrier.feet,db.operationM.refs.join(' '),'无逐枚布放记录，按复原航迹等距分布。与 5 月 4 日雷障分开。']
  }))
+writeCSV('construction',['舰艇代号','原名','承造厂','承造厂原文','下水','完工','动力','表列马力','计量口径','航速_节','续航_海里','资料','异文','取舍','校勘','下水日期对读','补充动力资料'],
+ sim.ships.map(s=>{
+  const b=s.build
+  return [s.id,nativeName(s),b.yardCN,b.yard,b.launched,b.finished||'',b.machinery,b.hp.join('–'),b.transcription?'hp，测量方式待核':b.unit||'',b.reach?.[1]||'',b.reach?.[0]||'',db.sources[b.source][2],b.alternate||'',b.decision||'',b.compare?db.sources[b.compare][2]:'',b.parallel||'',b.powerSource?db.sources[b.powerSource][2]:'']
+ }))
+writeCSV('aftermath',['舰艇代号','原名','中文名','本役结局','损失事件_GMT','此后舰历','考证说明','资料编号','相关来源'],
+ sim.ships.map(s=>{
+  const refs=s.later?.refs||s.loss.refs
+  return [s.id,nativeName(s),s.cn,s.loss?s.loss.desc:'本役幸存',s.loss?dateString(s.lossAt)+' '+gmt(s.lossAt):'',s.later?.note||'',s.later?.dispute||'',refs.join(' '),refs.map(k=>db.sources[k][2]).join(' ')]
+ }))

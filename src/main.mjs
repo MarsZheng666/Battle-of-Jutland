@@ -265,6 +265,14 @@ class Exhibition{
       case 'resetFilter':a.clear();break
       case 'stand':a.view(key);break
       case 'gauge':a.gauge();break
+      case 'folio':a.folio(key);break
+      case 'fullHistory':{
+        const [sheet,id]=key.split('|'),resume=a.restore
+        a.close(false)
+        this.mode('tactical',focus.id);this.draw()
+        a.show(sheet,id||undefined);a.restore=resume
+        break
+      }
       case 'omniscient':
         a.close(false)
         this.mode('tactical',this.sim.event(this.t).ship)

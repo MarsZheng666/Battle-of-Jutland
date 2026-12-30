@@ -1,0 +1,436 @@
+{
+  "base": "http://127.0.0.1:1916/",
+  "when": "2026-12-30T10:19:28.946Z",
+  "cases": [
+    {
+      "id": "hero",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "heading": -2.0701165817134153,
+      "radius": 281.6749935807862,
+      "pin": null,
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 0
+      },
+      "labelCount": 0,
+      "minFont": null,
+      "depth": 24
+    },
+    {
+      "id": "orbit",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "heading": 1.5859687254661703,
+      "radius": 281.674993580786,
+      "pin": "lion",
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 0
+      },
+      "labelCount": 0,
+      "minFont": null,
+      "depth": 24
+    },
+    {
+      "id": "orbital-zoom",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "heading": 1.5859687254661707,
+      "radius": 371.7174048725152,
+      "pin": "lion",
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 0
+      },
+      "labelCount": 0,
+      "minFont": null,
+      "depth": 24
+    },
+    {
+      "id": "restored",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "heading": -2.0701165817134153,
+      "radius": 281.6749935807862,
+      "pin": null,
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 0
+      },
+      "labelCount": 0,
+      "minFont": null,
+      "depth": 24
+    },
+    {
+      "id": "lion-file",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "heading": -2.0701165817134153,
+      "radius": 281.6749935807862,
+      "pin": null,
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 0
+      },
+      "labelCount": 0,
+      "minFont": null,
+      "depth": 24
+    },
+    {
+      "id": "leader",
+      "t": -17990,
+      "mode": "director",
+      "ship": "lion",
+      "heading": 1.2688429694455883,
+      "radius": 546.017642273763,
+      "pin": null,
+      "aim": null,
+      "plot": {
+        "fish": 0,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 0
+      },
+      "labelCount": 25,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "tags",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "heading": -2.0701165817134153,
+      "radius": 281.6749935807862,
+      "pin": null,
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 18,
+        "shellTips": 18,
+        "fishTips": 0
+      },
+      "labelCount": 11,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "salvo",
+      "t": 56891,
+      "mode": "director",
+      "ship": "lion",
+      "heading": -2.1826698222296788,
+      "radius": 318.8408301044402,
+      "pin": null,
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 23,
+        "shellTips": 23,
+        "fishTips": 0
+      },
+      "labelCount": 11,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "layers",
+      "t": 56891,
+      "mode": "director",
+      "ship": "lion",
+      "heading": -2.1826698222296788,
+      "radius": 318.8408301044402,
+      "pin": null,
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 23,
+        "shellTips": 23,
+        "fishTips": 0
+      },
+      "labelCount": 11,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "no-shell",
+      "t": 56891,
+      "mode": "director",
+      "ship": "lion",
+      "heading": -2.1826698222296788,
+      "radius": 318.8408301044402,
+      "pin": null,
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 0
+      },
+      "labelCount": 11,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "torpedo-start",
+      "t": 69920,
+      "mode": "aerial",
+      "ship": "g41",
+      "heading": -3.0196849632263185,
+      "radius": 640.2253993213817,
+      "pin": null,
+      "aim": null,
+      "plot": {
+        "fish": 4,
+        "shell": 15,
+        "shellTips": 0,
+        "fishTips": 2
+      },
+      "labelCount": 1,
+      "minFont": 17,
+      "depth": 24
+    },
+    {
+      "id": "torpedoes",
+      "t": 70016,
+      "mode": "aerial",
+      "ship": "g41",
+      "heading": -2.5512598085403453,
+      "radius": 640.2253993213818,
+      "pin": null,
+      "aim": null,
+      "plot": {
+        "fish": 9,
+        "shell": 21,
+        "shellTips": 0,
+        "fishTips": 0
+      },
+      "labelCount": 1,
+      "minFont": 17,
+      "depth": 24
+    },
+    {
+      "id": "fish-off",
+      "t": 70016,
+      "mode": "aerial",
+      "ship": "g41",
+      "heading": -2.5512598085403453,
+      "radius": 640.2253993213818,
+      "pin": null,
+      "aim": null,
+      "plot": {
+        "fish": 0,
+        "shell": 21,
+        "shellTips": 0,
+        "fishTips": 0
+      },
+      "labelCount": 1,
+      "minFont": 17,
+      "depth": 24
+    },
+    {
+      "id": "chart",
+      "t": 70016,
+      "mode": "tactical",
+      "ship": "g41",
+      "heading": -3.1335507746970555,
+      "radius": 117.42827482293787,
+      "pin": null,
+      "aim": null,
+      "plot": {
+        "fish": 9,
+        "shell": 21,
+        "shellTips": 21,
+        "fishTips": 9
+      },
+      "labelCount": 85,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "fog",
+      "t": 70016,
+      "mode": "command",
+      "ship": "ironduke",
+      "heading": 1.6080463077010978,
+      "radius": 268.52583246882017,
+      "pin": null,
+      "aim": null,
+      "plot": {
+        "fish": 0,
+        "shell": 0,
+        "shellTips": 0,
+        "fishTips": 0
+      },
+      "labelCount": 32,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "pair",
+      "t": 69850.8,
+      "mode": "director",
+      "ship": "ironduke",
+      "heading": 1.8885705443801946,
+      "radius": 291.2033050703174,
+      "pin": null,
+      "aim": "s35",
+      "plot": {
+        "fish": 2,
+        "shell": 12,
+        "shellTips": 5,
+        "fishTips": 1
+      },
+      "labelCount": 11,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "landscape",
+      "t": 69850.8,
+      "mode": "director",
+      "ship": "ironduke",
+      "heading": 1.8901868052595259,
+      "radius": 279.81590453722714,
+      "pin": null,
+      "aim": "s35",
+      "plot": {
+        "fish": 2,
+        "shell": 12,
+        "shellTips": 5,
+        "fishTips": 1
+      },
+      "labelCount": 4,
+      "minFont": 13,
+      "depth": 24
+    },
+    {
+      "id": "horizontal-menu",
+      "t": 69850.8,
+      "mode": "director",
+      "ship": "ironduke",
+      "heading": 1.8901868052595259,
+      "radius": 279.81590453722714,
+      "pin": null,
+      "aim": "s35",
+      "plot": {
+        "fish": 2,
+        "shell": 12,
+        "shellTips": 5,
+        "fishTips": 1
+      },
+      "labelCount": 4,
+      "minFont": 13,
+      "depth": 24
+    },
+    {
+      "id": "portrait",
+      "t": 69850.8,
+      "mode": "director",
+      "ship": "ironduke",
+      "heading": 1.861817371723012,
+      "radius": 908.0627495575861,
+      "pin": null,
+      "aim": "s35",
+      "plot": {
+        "fish": 2,
+        "shell": 12,
+        "shellTips": 5,
+        "fishTips": 0
+      },
+      "labelCount": 3,
+      "minFont": 13,
+      "depth": 24
+    },
+    {
+      "id": "portrait-opening",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "heading": -2.149806120685255,
+      "radius": 875.033459419621,
+      "pin": null,
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 18,
+        "shellTips": 18,
+        "fishTips": 0
+      },
+      "labelCount": 3,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "handset-menu",
+      "t": 56884.245,
+      "mode": "director",
+      "ship": "lion",
+      "heading": -2.149806120685255,
+      "radius": 875.033459419621,
+      "pin": null,
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 18,
+        "shellTips": 18,
+        "fishTips": 0
+      },
+      "labelCount": 3,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "hold",
+      "t": 56888.522199999905,
+      "mode": "director",
+      "ship": "lion",
+      "heading": 2.7683351643666296,
+      "radius": 330.93954093668333,
+      "pin": "lion",
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 18,
+        "shellTips": 18,
+        "fishTips": 0
+      },
+      "labelCount": 11,
+      "minFont": 14,
+      "depth": 24
+    },
+    {
+      "id": "automatic",
+      "t": 56892.64729999962,
+      "mode": "director",
+      "ship": "lion",
+      "heading": -2.1809731398591006,
+      "radius": 318.1442571190964,
+      "pin": null,
+      "aim": "lutzow",
+      "plot": {
+        "fish": 0,
+        "shell": 18,
+        "shellTips": 18,
+        "fishTips": 0
+      },
+      "labelCount": 11,
+      "minFont": 14,
+      "depth": 24
+    }
+  ],
+  "warnings": [],
+  "errors": [],
+  "ok": true
+}

@@ -1,0 +1,3162 @@
+{
+ "kinggeorgev": {
+  "yard": "Portsmouth DY",
+  "yardCN": "朴次茅斯皇家船厂",
+  "launched": "1911-10-09",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   27000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/king-george-v/"
+ },
+ "ajax": {
+  "yard": "Scotts",
+  "yardCN": "斯科茨",
+  "launched": "1912-03-21",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   27000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/ajax/"
+ },
+ "centurion": {
+  "yard": "Devonport DY",
+  "yardCN": "德文波特皇家船厂",
+  "launched": "1911-11-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   27000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/centurion/"
+ },
+ "erin": {
+  "yard": "Vickers",
+  "yardCN": "维克斯",
+  "launched": "1913-09-03",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   26500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/erin/"
+ },
+ "orion": {
+  "yard": "Portsmouth DY",
+  "yardCN": "朴次茅斯皇家船厂",
+  "launched": "1910-08-20",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   27000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/orion/"
+ },
+ "monarch": {
+  "yard": "Armstrong",
+  "yardCN": "阿姆斯特朗",
+  "launched": "1911-03-30",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   27000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/monarch/"
+ },
+ "conqueror": {
+  "yard": "Beardmore",
+  "yardCN": "比尔德莫尔",
+  "launched": "1911-05-01",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   27000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡列 1910 年，取当年海军学会所刊日期。",
+  "compare": "YCCONQUEROR"
+ },
+ "thunderer": {
+  "yard": "Thames IW",
+  "yardCN": "泰晤士铁工厂",
+  "launched": "1911-02-01",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   27000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/thunderer/"
+ },
+ "ironduke": {
+  "yard": "Portsmouth DY",
+  "yardCN": "朴次茅斯皇家船厂",
+  "launched": "1912-10-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   29000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/iron-duke/"
+ },
+ "royaloak": {
+  "yard": "Devonport DY",
+  "yardCN": "德文波特皇家船厂",
+  "launched": "1914-11-17",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/royal-oak/"
+ },
+ "superb": {
+  "yard": "Armstrong",
+  "yardCN": "阿姆斯特朗",
+  "launched": "1907-11-07",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/superb/"
+ },
+ "canada": {
+  "yard": "Armstrong",
+  "yardCN": "阿姆斯特朗",
+  "launched": "1913-11-27",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   37000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/canada/"
+ },
+ "benbow": {
+  "yard": "Beardmore",
+  "yardCN": "比尔德莫尔",
+  "launched": "1913-11-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   29000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/benbow/"
+ },
+ "bellerophon": {
+  "yard": "Portsmouth DY",
+  "yardCN": "朴次茅斯皇家船厂",
+  "launched": "1907-07-27",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/bellerophon/"
+ },
+ "temeraire": {
+  "yard": "Devonport DY",
+  "yardCN": "德文波特皇家船厂",
+  "launched": "1907-08-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/temeraire/"
+ },
+ "vanguard": {
+  "yard": "Vickers",
+  "yardCN": "维克斯",
+  "launched": "1909-02-22",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/vanguard/"
+ },
+ "colossus": {
+  "yard": "Scotts",
+  "yardCN": "斯科茨",
+  "launched": "1910-04-09",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/colossus/"
+ },
+ "collingwood": {
+  "yard": "Devonport DY",
+  "yardCN": "德文波特皇家船厂",
+  "launched": "1908-11-07",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/collingwood/"
+ },
+ "neptune": {
+  "yard": "Portsmouth DY",
+  "yardCN": "朴次茅斯皇家船厂",
+  "launched": "1909-09-30",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/neptune/"
+ },
+ "stvincent": {
+  "yard": "Portsmouth DY",
+  "yardCN": "朴次茅斯皇家船厂",
+  "launched": "1908-09-10",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/st-vincent/"
+ },
+ "marlborough": {
+  "yard": "Devonport DY",
+  "yardCN": "德文波特皇家船厂",
+  "launched": "1912-10-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   29000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡把 1914 年日期列入下水栏，取 1912 年同期记录。",
+  "compare": "YCMARLBOROUGH"
+ },
+ "revenge": {
+  "yard": "Vickers",
+  "yardCN": "维克斯",
+  "launched": "1915-05-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/revenge/"
+ },
+ "hercules": {
+  "yard": "Palmer",
+  "yardCN": "帕尔默",
+  "launched": "1910-05-10",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/hercules/"
+ },
+ "agincourt": {
+  "yard": "Armstrong",
+  "yardCN": "阿姆斯特朗",
+  "launched": "1913-01-22",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   34000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "lion": {
+  "yard": "Devonport DY",
+  "yardCN": "德文波特皇家船厂",
+  "launched": "1910-08-06",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   70000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "princessroyal": {
+  "yard": "Vickers",
+  "yardCN": "维克斯",
+  "launched": "1911-04-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   70000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/princess-royal/"
+ },
+ "queenmary": {
+  "yard": "Palmer",
+  "yardCN": "帕尔默",
+  "launched": "1912-03-20",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   75000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "tiger": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1913-12-15",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   85000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/tiger/"
+ },
+ "newzealand": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1911-07-01",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   43000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/new-zealand/"
+ },
+ "indefatigable": {
+  "yard": "Devonport DY",
+  "yardCN": "德文波特皇家船厂",
+  "launched": "1909-10-28",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   43000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "invincible": {
+  "yard": "Armstrong",
+  "yardCN": "阿姆斯特朗",
+  "launched": "1907-04-13",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   41000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "inflexible": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1907-06-26",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   41000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/inflexible/"
+ },
+ "indomitable": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1907-03-16",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   41000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/indomitable/"
+ },
+ "barham": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1914-12-31",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   75000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡列十月，取苏格兰档案资料及分类表共同支持的十二月。",
+  "compare": "YCBARHAM"
+ },
+ "valiant": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1914-11-04",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   75000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/valiant/"
+ },
+ "warspite": {
+  "yard": "Devonport DY",
+  "yardCN": "德文波特皇家船厂",
+  "launched": "1913-11-26",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   75000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/warspite/"
+ },
+ "malaya": {
+  "yard": "Armstrong",
+  "yardCN": "阿姆斯特朗",
+  "launched": "1915-03-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   75000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/malaya/"
+ },
+ "defence": {
+  "yard": "Pembroke DY",
+  "yardCN": "彭布罗克皇家船厂",
+  "launched": "1907-04-24",
+  "machinery": "三胀往复式蒸汽机",
+  "hp": [
+   27000
+  ],
+  "unit": "ihp",
+  "source": "YD"
+ },
+ "warrior": {
+  "yard": "Pembroke DY",
+  "yardCN": "彭布罗克皇家船厂",
+  "launched": "1905-11-25",
+  "machinery": "三胀往复式蒸汽机",
+  "hp": [
+   23000
+  ],
+  "unit": "ihp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/warrior/"
+ },
+ "dukeofedinburgh": {
+  "yard": "Pembroke DY",
+  "yardCN": "彭布罗克皇家船厂",
+  "launched": "1904-06-14",
+  "machinery": "三胀往复式蒸汽机",
+  "hp": [
+   23000
+  ],
+  "unit": "ihp",
+  "source": "YD",
+  "decision": "英舰分类表列 6 月 11 日。1904 年 7 月的同期通报记为 14 日。",
+  "compare": "YCDUKEOFEDINBURGH",
+  "alternate": "1904-06-11",
+  "parallel": "https://www.jutland1916.com/ship/duke-of-edinburgh/"
+ },
+ "blackprince": {
+  "yard": "Thames IW",
+  "yardCN": "泰晤士铁工厂",
+  "launched": "1904-11-08",
+  "machinery": "三胀往复式蒸汽机",
+  "hp": [
+   23000
+  ],
+  "unit": "ihp",
+  "source": "YD"
+ },
+ "minotaur": {
+  "yard": "Devonport DY",
+  "yardCN": "德文波特皇家船厂",
+  "launched": "1906-06-06",
+  "machinery": "三胀往复式蒸汽机",
+  "hp": [
+   27000
+  ],
+  "unit": "ihp",
+  "source": "YD"
+ },
+ "hampshire": {
+  "yard": "Armstrong",
+  "yardCN": "阿姆斯特朗",
+  "launched": "1903-09-24",
+  "machinery": "三胀往复式蒸汽机",
+  "hp": [
+   21000
+  ],
+  "unit": "ihp",
+  "source": "YD",
+  "decision": "英舰分类表列 9 月 4 日，依据调查报告校为 24 日。",
+  "compare": "YCHAMPSHIRE",
+  "alternate": "1903-09-04",
+  "parallel": "https://www.jutland1916.com/ship/hampshire/"
+ },
+ "cochrane": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1905-05-20",
+  "machinery": "三胀往复式蒸汽机",
+  "hp": [
+   23000
+  ],
+  "unit": "ihp",
+  "source": "YD",
+  "decision": "另见 28 日，分类表和两份舰史均列 20 日。",
+  "compare": "YCCOCHRANE"
+ },
+ "shannon": {
+  "yard": "Chatham DY",
+  "yardCN": "查塔姆皇家船厂",
+  "launched": "1906-09-20",
+  "machinery": "三胀往复式蒸汽机",
+  "hp": [
+   27000
+  ],
+  "unit": "ihp",
+  "source": "YD"
+ },
+ "galatea": {
+  "yard": "Beardmore",
+  "yardCN": "比尔德莫尔",
+  "launched": "1914-05-14",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/galatea/"
+ },
+ "phaeton": {
+  "yard": "Vickers",
+  "yardCN": "维克斯",
+  "launched": "1914-10-21",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "inconstant": {
+  "yard": "Beardmore",
+  "yardCN": "比尔德莫尔",
+  "launched": "1914-07-06",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "cordelia": {
+  "yard": "Pembroke DY",
+  "yardCN": "彭布罗克皇家船厂",
+  "launched": "1914-02-23",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "southampton": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1912-05-16",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/southampton/"
+ },
+ "birmingham": {
+  "yard": "Armstrong",
+  "yardCN": "阿姆斯特朗",
+  "launched": "1913-05-07",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/birmingham/"
+ },
+ "nottingham": {
+  "yard": "Pembroke DY",
+  "yardCN": "彭布罗克皇家船厂",
+  "launched": "1913-04-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡列 1912 年，早于铺设龙骨。",
+  "compare": "YCNOTTINGHAM"
+ },
+ "dublin": {
+  "yard": "Beardmore",
+  "yardCN": "比尔德莫尔",
+  "launched": "1912-04-30",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "falmouth": {
+  "yard": "Beardmore",
+  "yardCN": "比尔德莫尔",
+  "launched": "1910-09-20",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   22000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "yarmouth": {
+  "yard": "London & Glasgow",
+  "yardCN": "伦敦与格拉斯哥",
+  "launched": "1911-04-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   22000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/hms-yarmouth/"
+ },
+ "birkenhead": {
+  "yard": "Cammell Laird",
+  "yardCN": "卡梅尔·莱尔德",
+  "launched": "1915-01-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "gloucester": {
+  "yard": "Beardmore",
+  "yardCN": "比尔德莫尔",
+  "launched": "1909-10-28",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   22000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "calliope": {
+  "yard": "Chatham DY",
+  "yardCN": "查塔姆皇家船厂",
+  "launched": "1914-12-17",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/calliope/"
+ },
+ "constance": {
+  "yard": "Cammell Laird",
+  "yardCN": "卡梅尔·莱尔德",
+  "launched": "1915-09-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "comus": {
+  "yard": "Swan Hunter",
+  "yardCN": "斯旺·亨特",
+  "launched": "1914-12-16",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/comus/"
+ },
+ "caroline": {
+  "yard": "Cammell Laird",
+  "yardCN": "卡梅尔·莱尔德",
+  "launched": "1914-09-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/caroline/"
+ },
+ "royalist": {
+  "yard": "Beardmore",
+  "yardCN": "比尔德莫尔",
+  "launched": "1915-01-14",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "boadicea": {
+  "yard": "Pembroke DY",
+  "yardCN": "彭布罗克皇家船厂",
+  "launched": "1908-05-14",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   18000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/boadicea/"
+ },
+ "active": {
+  "yard": "Pembroke DY",
+  "yardCN": "彭布罗克皇家船厂",
+  "launched": "1911-03-14",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   18000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/active/"
+ },
+ "blanche": {
+  "yard": "Pembroke DY",
+  "yardCN": "彭布罗克皇家船厂",
+  "launched": "1909-11-25",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   18000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/blanche/"
+ },
+ "bellona": {
+  "yard": "Pembroke DY",
+  "yardCN": "彭布罗克皇家船厂",
+  "launched": "1909-03-20",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   18000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡年份异文。",
+  "compare": "YCBELLONA"
+ },
+ "canterbury": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1915-12-21",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/canterbury/"
+ },
+ "chester": {
+  "yard": "Cammell Laird",
+  "yardCN": "卡梅尔·莱尔德",
+  "launched": "1915-12-08",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   31000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/chester/"
+ },
+ "abdiel": {
+  "yard": "Cammell Laird",
+  "yardCN": "卡梅尔·莱尔德",
+  "launched": "1915-10-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   36000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/abdiel/"
+ },
+ "oak": {
+  "yard": "Yarrow",
+  "yardCN": "亚罗",
+  "launched": "1912-09-05",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   20000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "fearless": {
+  "yard": "Pembroke DY",
+  "yardCN": "彭布罗克皇家船厂",
+  "launched": "1912-06-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   18000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/fearless/"
+ },
+ "defender": {
+  "yard": "Denny",
+  "yardCN": "丹尼",
+  "launched": "1911-08-30",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   16000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡晚一天。",
+  "compare": "YCDEFENDER"
+ },
+ "acheron": {
+  "yard": "Thornycroft",
+  "yardCN": "桑尼克罗夫特",
+  "launched": "1911-06-27",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   16000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "ariel": {
+  "yard": "Thornycroft",
+  "yardCN": "桑尼克罗夫特",
+  "launched": "1911-09-26",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   16000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "attack": {
+  "yard": "Yarrow",
+  "yardCN": "亚罗",
+  "launched": "1911-12-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   16000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "分类表记作 21 日，另两份舰史记为 12 日，日期仍有异文。",
+  "compare": "YCATTACK",
+  "alternate": "1911-12-21"
+ },
+ "hydra": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1912-02-19",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   16000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/hydra/"
+ },
+ "badger": {
+  "yard": "Denny",
+  "yardCN": "丹尼",
+  "launched": "1911-07-11",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   16000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/badger/"
+ },
+ "lizard": {
+  "yard": "Cammell Laird",
+  "yardCN": "卡梅尔·莱尔德",
+  "launched": "1911-10-10",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   16000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/lizzard/"
+ },
+ "goshawk": {
+  "yard": "Beardmore",
+  "yardCN": "比尔德莫尔",
+  "launched": "1911-10-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   16000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/goshawk/"
+ },
+ "lapwing": {
+  "yard": "Cammell Laird",
+  "yardCN": "卡梅尔·莱尔德",
+  "launched": "1911-07-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   16000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "索引另见 9 月，据分类表及舰史并取 7 月。",
+  "compare": "YCLAPWING"
+ },
+ "tipperary": {
+  "yard": "White",
+  "yardCN": "怀特",
+  "launched": "1915-03-05",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   30000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "spitfire": {
+  "yard": "Swan Hunter",
+  "yardCN": "斯旺·亨特",
+  "launched": "1912-12-23",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/spitfire/"
+ },
+ "sparrowhawk": {
+  "yard": "Swan Hunter",
+  "yardCN": "斯旺·亨特",
+  "launched": "1912-10-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "garland": {
+  "yard": "Cammell Laird",
+  "yardCN": "卡梅尔·莱尔德",
+  "launched": "1913-04-23",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   22500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "contest": {
+  "yard": "Hawthorn Leslie",
+  "yardCN": "霍索恩·莱斯利",
+  "launched": "1913-01-07",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "broke": {
+  "yard": "White",
+  "yardCN": "怀特",
+  "launched": "1914-05-25",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   30000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/broke/"
+ },
+ "porpoise": {
+  "yard": "Thornycroft",
+  "yardCN": "桑尼克罗夫特",
+  "launched": "1913-07-21",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   22500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "unity": {
+  "yard": "Thornycroft",
+  "yardCN": "桑尼克罗夫特",
+  "launched": "1913-09-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   22500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "achates": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1912-11-14",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "ambuscade": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1913-01-25",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/ambuscade/"
+ },
+ "ardent": {
+  "yard": "Denny",
+  "yardCN": "丹尼",
+  "launched": "1913-09-08",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   22500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "fortune": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1913-03-17",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   22500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "shark": {
+  "yard": "Swan Hunter",
+  "yardCN": "斯旺·亨特",
+  "launched": "1912-07-30",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/shark/"
+ },
+ "ophelia": {
+  "yard": "Doxford",
+  "yardCN": "多克斯福德",
+  "launched": "1915-10-13",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡年份晚于海战。",
+  "compare": "YCOPHELIA"
+ },
+ "christopher": {
+  "yard": "Hawthorn Leslie",
+  "yardCN": "霍索恩·莱斯利",
+  "launched": "1912-08-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "另见 28 日。造船记录与分类表均作 29 日，11 月 20 日完工。",
+  "compare": "YCCHRISTOPHER",
+  "finished": "1912-11-20"
+ },
+ "acasta": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1912-09-10",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/acasta/"
+ },
+ "owl": {
+  "yard": "Harland & Wolff Govan",
+  "yardCN": "戈万 · 哈兰德与沃尔夫",
+  "launched": "1913-07-07",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/owl/"
+ },
+ "hardy": {
+  "yard": "Thornycroft",
+  "yardCN": "桑尼克罗夫特",
+  "launched": "1912-10-10",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   22500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/hardy/"
+ },
+ "mischief": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1915-10-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/mischief/"
+ },
+ "midge": {
+  "yard": "Harland & Wolff Govan",
+  "yardCN": "戈万 · 哈兰德与沃尔夫",
+  "launched": "1913-05-22",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "lydiard": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1914-02-26",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/lydiard/"
+ },
+ "liberty": {
+  "yard": "White",
+  "yardCN": "怀特",
+  "launched": "1913-09-15",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "landrail": {
+  "yard": "Yarrow",
+  "yardCN": "亚罗",
+  "launched": "1914-02-07",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "moorsom": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1914-12-20",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/moorsom/",
+  "powerSource": "YPM"
+ },
+ "laurel": {
+  "yard": "White",
+  "yardCN": "怀特",
+  "launched": "1913-05-06",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   24500
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "morris": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1914-11-19",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/morris/",
+  "powerSource": "YPR"
+ },
+ "castor": {
+  "yard": "Cammell Laird",
+  "yardCN": "卡梅尔·莱尔德",
+  "launched": "1915-07-28",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/castor/"
+ },
+ "ossory": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1915-10-09",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/ossory/"
+ },
+ "martial": {
+  "yard": "Swan Hunter",
+  "yardCN": "斯旺·亨特",
+  "launched": "1915-07-01",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/martial/"
+ },
+ "magic": {
+  "yard": "White",
+  "yardCN": "怀特",
+  "launched": "1915-09-10",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/magic/"
+ },
+ "minion": {
+  "yard": "Thornycroft",
+  "yardCN": "桑尼克罗夫特",
+  "launched": "1915-09-11",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "mystic": {
+  "yard": "Denny",
+  "yardCN": "丹尼",
+  "launched": "1915-06-20",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/mystic/"
+ },
+ "mons": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1915-05-01",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/mons/"
+ },
+ "mandate": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1915-04-27",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "michael": {
+  "yard": "Thornycroft",
+  "yardCN": "桑尼克罗夫特",
+  "launched": "1915-05-19",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/michael/"
+ },
+ "kempenfelt": {
+  "yard": "Cammell Laird",
+  "yardCN": "卡梅尔·莱尔德",
+  "launched": "1915-05-01",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   36000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "marne": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1915-05-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/marne/"
+ },
+ "milbrook": {
+  "yard": "Thornycroft",
+  "yardCN": "桑尼克罗夫特",
+  "launched": "1915-07-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/milbrook/"
+ },
+ "manners": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1915-06-15",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/manners/"
+ },
+ "moon": {
+  "yard": "Yarrow",
+  "yardCN": "亚罗",
+  "launched": "1915-04-23",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "mounsey": {
+  "yard": "Yarrow",
+  "yardCN": "亚罗",
+  "launched": "1915-09-11",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "morningstar": {
+  "yard": "Yarrow",
+  "yardCN": "亚罗",
+  "launched": "1915-06-26",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "faulknor": {
+  "yard": "White",
+  "yardCN": "怀特",
+  "launched": "1914-02-26",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   30000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "obedient": {
+  "yard": "Scotts",
+  "yardCN": "斯科茨",
+  "launched": "1915-11-06",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡年份晚于海战。",
+  "compare": "YCOBEDIENT"
+ },
+ "mindful": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1915-08-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "marvel": {
+  "yard": "Denny",
+  "yardCN": "丹尼",
+  "launched": "1915-10-07",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/marvel/"
+ },
+ "onslaught": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1915-12-04",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/onslaught-2/"
+ },
+ "maenad": {
+  "yard": "Denny",
+  "yardCN": "丹尼",
+  "launched": "1915-08-10",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "narwhal": {
+  "yard": "Denny",
+  "yardCN": "丹尼",
+  "launched": "1915-12-30",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/narwhal/"
+ },
+ "nessus": {
+  "yard": "Swan Hunter",
+  "yardCN": "斯旺·亨特",
+  "launched": "1915-08-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/nessus/"
+ },
+ "noble": {
+  "yard": "Stephen",
+  "yardCN": "斯蒂芬",
+  "launched": "1915-11-25",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/noble/"
+ },
+ "marksman": {
+  "yard": "Hawthorn Leslie",
+  "yardCN": "霍索恩·莱斯利",
+  "launched": "1915-04-28",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   36000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "另见 5 月 12 日。依据造船记录与分类表取 4 月 28 日。",
+  "compare": "YCMARKSMAN",
+  "finished": "1915-11-18"
+ },
+ "opal": {
+  "yard": "Doxford",
+  "yardCN": "多克斯福德",
+  "launched": "1915-09-11",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/opal/"
+ },
+ "nonsuch": {
+  "yard": "Palmer",
+  "yardCN": "帕尔默",
+  "launched": "1915-12-07",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡列 8 日，依造船记录取 7 日。",
+  "compare": "YCNONSUCH",
+  "finished": "1916-02"
+ },
+ "menace": {
+  "yard": "Swan Hunter",
+  "yardCN": "斯旺·亨特",
+  "launched": "1915-11-09",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/menace/"
+ },
+ "munster": {
+  "yard": "Thornycroft",
+  "yardCN": "桑尼克罗夫特",
+  "launched": "1915-11-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/munster/"
+ },
+ "maryrose": {
+  "yard": "Swan Hunter",
+  "yardCN": "斯旺·亨特",
+  "launched": "1915-10-08",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/mary-rose/"
+ },
+ "champion": {
+  "yard": "Hawthorn Leslie",
+  "yardCN": "霍索恩·莱斯利",
+  "launched": "1915-05-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   40000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/champion/"
+ },
+ "obdurate": {
+  "yard": "Scotts",
+  "yardCN": "斯科茨",
+  "launched": "1916-01-21",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡日期晚于海战。",
+  "compare": "YCOBDURATE"
+ },
+ "nerissa": {
+  "yard": "Yarrow",
+  "yardCN": "亚罗",
+  "launched": "1916-02-09",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "termagant": {
+  "yard": "Hawthorn Leslie",
+  "yardCN": "霍索恩·莱斯利",
+  "launched": "1915-08-26",
+  "machinery": "3 台帕森斯型蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "powerSource": "YPT"
+ },
+ "moresby": {
+  "yard": "White",
+  "yardCN": "怀特",
+  "launched": "1915-11-20",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "nestor": {
+  "yard": "Swan Hunter",
+  "yardCN": "斯旺·亨特",
+  "launched": "1915-12-22",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "纪念卡日期存在错植，以船厂资料为准。",
+  "compare": "YCNESTOR",
+  "finished": "1916-04-29"
+ },
+ "nomad": {
+  "yard": "Stephen",
+  "yardCN": "斯蒂芬",
+  "launched": "1916-02-07",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "nicator": {
+  "yard": "Denny",
+  "yardCN": "丹尼",
+  "launched": "1916-02-03",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/nicator/"
+ },
+ "onslow": {
+  "yard": "Fairfield",
+  "yardCN": "费尔菲尔德",
+  "launched": "1916-02-15",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/onslow/"
+ },
+ "narborough": {
+  "yard": "John Brown",
+  "yardCN": "约翰·布朗",
+  "launched": "1916-03-02",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "decision": "分类表拼作 Narbrough，同厂、同舰级及同名登记可互证。纪念卡晚十天。",
+  "compare": "YCNARBOROUGH"
+ },
+ "pelican": {
+  "yard": "Beardmore",
+  "yardCN": "比尔德莫尔",
+  "launched": "1916-03-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD"
+ },
+ "petard": {
+  "yard": "Denny",
+  "yardCN": "丹尼",
+  "launched": "1916-03-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/petard/"
+ },
+ "turbulent": {
+  "yard": "Hawthorn Leslie",
+  "yardCN": "霍索恩·莱斯利",
+  "launched": "1916-01-05",
+  "machinery": "3 台帕森斯型蒸汽轮机",
+  "hp": [
+   25000
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "parallel": "https://www.jutland1916.com/ship/turbulent/",
+  "powerSource": "YPU"
+ },
+ "engadine": {
+  "yard": "Denny",
+  "yardCN": "丹尼",
+  "launched": "1911-09-23",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   13800
+  ],
+  "unit": "shp",
+  "source": "YD",
+  "powerSource": "YPE"
+ },
+ "konig": {
+  "yard": "Kaiserliche Werft Wilhelmshaven",
+  "yardCN": "威廉港帝国船厂",
+  "launched": "1913-03-01",
+  "machinery": "帕森斯蒸汽轮机",
+  "hp": [
+   43300
+  ],
+  "unit": "shp",
+  "source": "YGKONIG",
+  "parallel": "https://www.jutland1916.com/ship/konig/",
+  "reach": [
+   8000,
+   12
+  ]
+ },
+ "grosserkurfurst": {
+  "yard": "AG Vulcan Hamburg",
+  "yardCN": "汉堡 · 伏尔铿",
+  "launched": "1913-05-05",
+  "machinery": "帕森斯蒸汽轮机",
+  "hp": [
+   45100
+  ],
+  "unit": "shp",
+  "source": "YGGROSSERKURFURST",
+  "parallel": "https://www.jutland1916.com/ship/grosse-kurfurst/",
+  "reach": [
+   8000,
+   12
+  ]
+ },
+ "markgraf": {
+  "yard": "AG Weser Bremen",
+  "yardCN": "不来梅 · 威悉",
+  "launched": "1913-06-04",
+  "machinery": "帕森斯蒸汽轮机",
+  "hp": [
+   41400
+  ],
+  "unit": "shp",
+  "source": "YGMARKGRAF",
+  "parallel": "https://www.jutland1916.com/ship/markgraf/",
+  "reach": [
+   8000,
+   12
+  ]
+ },
+ "kronprinz": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1914-02-21",
+  "machinery": "帕森斯蒸汽轮机",
+  "hp": [
+   46000
+  ],
+  "unit": "shp",
+  "source": "YGKRONPRINZ",
+  "parallel": "https://www.jutland1916.com/ship/kronprinz/",
+  "reach": [
+   8000,
+   12
+  ]
+ },
+ "kaiser": {
+  "yard": "Kaiserliche Werft Kiel",
+  "yardCN": "基尔帝国船厂",
+  "launched": "1911-03-22",
+  "machinery": "帕森斯蒸汽轮机",
+  "hp": [
+   55187
+  ],
+  "unit": "shp",
+  "source": "YGKAISER",
+  "parallel": "https://www.jutland1916.com/ship/kaiser/",
+  "reach": [
+   7900,
+   12
+  ]
+ },
+ "prinzregentluitpold": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1912-02-17",
+  "machinery": "帕森斯蒸汽轮机",
+  "hp": [
+   38751
+  ],
+  "unit": "shp",
+  "source": "YGPRINZREGENTLUITPOLD",
+  "decision": "德国舰表所列 1911 年 3 月 23 日与汉堡馆藏冲突，采用馆藏下水日期。",
+  "compare": "YCPRINZREGENTLUITPOLD",
+  "alternate": "1911-03-23",
+  "parallel": "https://www.jutland1916.com/ship/prinzregent-luitpold/",
+  "reach": [
+   7900,
+   12
+  ]
+ },
+ "kaiserin": {
+  "yard": "Howaldtswerke Kiel",
+  "yardCN": "基尔 · 霍瓦尔特",
+  "launched": "1911-11-11",
+  "machinery": "帕森斯蒸汽轮机",
+  "hp": [
+   41533
+  ],
+  "unit": "shp",
+  "source": "YGKAISERIN",
+  "decision": "纪念卡年份异文。",
+  "compare": "YCKAISERIN",
+  "reach": [
+   7900,
+   12
+  ]
+ },
+ "friedrichdergrosse": {
+  "yard": "AG Vulcan Hamburg",
+  "yardCN": "汉堡 · 伏尔铿",
+  "launched": "1911-06-10",
+  "machinery": "AEG 蒸汽轮机",
+  "hp": [
+   42181
+  ],
+  "unit": "shp",
+  "source": "YGFRIEDRICHDERGROSSE",
+  "parallel": "https://www.jutland1916.com/ship/friedrich-der-grose/",
+  "reach": [
+   7900,
+   12
+  ]
+ },
+ "ostfriesland": {
+  "yard": "Kaiserliche Werft Wilhelmshaven",
+  "yardCN": "威廉港帝国船厂",
+  "launched": "1909-09-30",
+  "machinery": "4 缸往复式蒸汽机",
+  "hp": [
+   35500
+  ],
+  "unit": "shp",
+  "source": "YGOSTFRIESLAND",
+  "decision": "舰表列 9 月 25 日，另据德国海军史料中的下水记载校至 30 日。",
+  "compare": "YCOSTFRIESLAND",
+  "alternate": "1909-09-25",
+  "transcription": true,
+  "reach": [
+   5500,
+   10
+  ]
+ },
+ "thuringen": {
+  "yard": "AG Weser Bremen",
+  "yardCN": "不来梅 · 威悉",
+  "launched": "1909-11-27",
+  "machinery": "4 缸往复式蒸汽机",
+  "hp": [
+   34944
+  ],
+  "unit": "shp",
+  "source": "YGTHURINGEN",
+  "transcription": true,
+  "reach": [
+   5500,
+   10
+  ]
+ },
+ "helgoland": {
+  "yard": "Howaldtswerke Kiel",
+  "yardCN": "基尔 · 霍瓦尔特",
+  "launched": "1909-09-25",
+  "machinery": "4 缸往复式蒸汽机",
+  "hp": [
+   31258
+  ],
+  "unit": "shp",
+  "source": "YGHELGOLAND",
+  "decision": "纪念卡晚三年，取舰表日期。",
+  "compare": "YCHELGOLAND",
+  "transcription": true,
+  "reach": [
+   5500,
+   10
+  ]
+ },
+ "oldenburg": {
+  "yard": "Schichau Danzig",
+  "yardCN": "但泽 · 希肖",
+  "launched": "1910-06-30",
+  "machinery": "4 缸往复式蒸汽机",
+  "hp": [
+   34394
+  ],
+  "unit": "shp",
+  "source": "YGOLDENBURG",
+  "parallel": "https://www.jutland1916.com/ship/oldenburg/",
+  "transcription": true,
+  "reach": [
+   5500,
+   10
+  ]
+ },
+ "posen": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1908-12-12",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   28117
+  ],
+  "unit": "shp",
+  "source": "YGPOSEN",
+  "decision": "纪念卡晚一天。",
+  "compare": "YCPOSEN",
+  "transcription": true,
+  "reach": [
+   9400,
+   10
+  ]
+ },
+ "rheinland": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1908-09-26",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   27117
+  ],
+  "unit": "shp",
+  "source": "YGRHEINLAND",
+  "parallel": "https://www.jutland1916.com/ship/rheinland/",
+  "transcription": true,
+  "reach": [
+   9400,
+   10
+  ]
+ },
+ "nassau": {
+  "yard": "Howaldtswerke Kiel",
+  "yardCN": "基尔 · 霍瓦尔特",
+  "launched": "1908-03-07",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   26244
+  ],
+  "unit": "shp",
+  "source": "YGNASSAU",
+  "parallel": "https://www.jutland1916.com/ship/nassau/",
+  "transcription": true,
+  "reach": [
+   9400,
+   10
+  ]
+ },
+ "westfalen": {
+  "yard": "AG Weser Bremen",
+  "yardCN": "不来梅 · 威悉",
+  "launched": "1908-07-01",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   26792
+  ],
+  "unit": "shp",
+  "source": "YGWESTFALEN",
+  "parallel": "https://www.jutland1916.com/ship/westfalen/",
+  "transcription": true,
+  "reach": [
+   9400,
+   10
+  ]
+ },
+ "deutschland": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1904-11-19",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   16990
+  ],
+  "unit": "shp",
+  "source": "YGDEUTSCHLAND",
+  "decision": "另一份德舰资料作 20 日。纪念卡年份不符，取舰表及下水记录。",
+  "compare": "YCDEUTSCHLAND",
+  "transcription": true
+ },
+ "hessen": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1903-09-18",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   16486
+  ],
+  "unit": "shp",
+  "source": "YGHESSEN",
+  "transcription": true
+ },
+ "pommern": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1905-12-02",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   17696
+  ],
+  "unit": "shp",
+  "source": "YGPOMMERN",
+  "parallel": "https://www.jutland1916.com/ship/pommern/",
+  "transcription": true
+ },
+ "hannover": {
+  "yard": "Kaiserliche Werft Wilhelmshaven",
+  "yardCN": "威廉港帝国船厂",
+  "launched": "1905-09-29",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   17768
+  ],
+  "unit": "shp",
+  "source": "YGHANNOVER",
+  "decision": "部分索引列 5 月，按照下水仪式资料取 9 月。",
+  "compare": "YCHANNOVER",
+  "parallel": "https://www.jutland1916.com/ship/hannover/",
+  "transcription": true
+ },
+ "schlesien": {
+  "yard": "Schichau Danzig",
+  "yardCN": "但泽 · 希肖",
+  "launched": "1906-05-28",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   18923
+  ],
+  "unit": "shp",
+  "source": "YGSCHLESIEN",
+  "parallel": "https://www.jutland1916.com/ship/schlesien/",
+  "transcription": true
+ },
+ "schleswigholstein": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1906-12-17",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   19330
+  ],
+  "unit": "shp",
+  "source": "YGSCHLESWIGHOLSTEIN",
+  "decision": "舰表列 12 月 7 日，依舰史改为 17 日。",
+  "compare": "YCSCHLESWIGHOLSTEIN",
+  "alternate": "1906-12-07",
+  "parallel": "https://www.jutland1916.com/ship/schleswig-holstein/",
+  "transcription": true
+ },
+ "lutzow": {
+  "yard": "Schichau Danzig",
+  "yardCN": "但泽 · 希肖",
+  "launched": "1913-11-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   80988
+  ],
+  "unit": "shp",
+  "source": "YGLUTZOW"
+ },
+ "derfflinger": {
+  "yard": "Blohm & Voss Hamburg",
+  "yardCN": "汉堡 · 布洛姆与福斯",
+  "launched": "1913-07-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   76634
+  ],
+  "unit": "shp",
+  "source": "YGDERFFLINGER",
+  "decision": "初次尝试下水曾中止。此处记舰体真正下水的日期。",
+  "compare": "YCDERFFLINGER"
+ },
+ "seydlitz": {
+  "yard": "Blohm & Voss Hamburg",
+  "yardCN": "汉堡 · 布洛姆与福斯",
+  "launched": "1912-03-30",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   89738
+  ],
+  "unit": "shp",
+  "source": "YGSEYDLITZ",
+  "parallel": "https://www.jutland1916.com/ship/seydlitz/",
+  "reach": [
+   4200,
+   14
+  ]
+ },
+ "moltke": {
+  "yard": "Blohm & Voss Hamburg",
+  "yardCN": "汉堡 · 布洛姆与福斯",
+  "launched": "1910-04-07",
+  "machinery": "帕森斯蒸汽轮机",
+  "hp": [
+   85782
+  ],
+  "unit": "shp",
+  "source": "YGMOLTKE",
+  "parallel": "https://www.jutland1916.com/ship/moltke/",
+  "reach": [
+   4120,
+   14
+  ]
+ },
+ "vondertann": {
+  "yard": "Blohm & Voss Hamburg",
+  "yardCN": "汉堡 · 布洛姆与福斯",
+  "launched": "1909-03-20",
+  "machinery": "帕森斯蒸汽轮机",
+  "hp": [
+   79007
+  ],
+  "unit": "shp",
+  "source": "YGVONDERTANN",
+  "decision": "舰表列 9 月，按馆藏档案取 3 月。",
+  "compare": "YCVONDERTANN",
+  "alternate": "1909-09-20",
+  "parallel": "https://www.jutland1916.com/ship/von-der-tann/",
+  "reach": [
+   4400,
+   14
+  ]
+ },
+ "frankfurt": {
+  "yard": "Kaiserliche Werft Kiel",
+  "yardCN": "基尔帝国船厂",
+  "launched": "1915-03-20",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   31000
+  ],
+  "unit": "shp",
+  "source": "YGFRANKFURT"
+ },
+ "elbing": {
+  "yard": "Schichau Danzig",
+  "yardCN": "但泽 · 希肖",
+  "launched": "1914-11-21",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   30000
+  ],
+  "unit": "shp",
+  "source": "YGELBING"
+ },
+ "pillau": {
+  "yard": "Schichau Danzig",
+  "yardCN": "但泽 · 希肖",
+  "launched": "1914-04-11",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   30000
+  ],
+  "unit": "shp",
+  "source": "YGPILLAU"
+ },
+ "wiesbaden": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1915-01-30",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   31000
+  ],
+  "unit": "shp",
+  "source": "YGWIESBADEN",
+  "decision": "纪念卡日期存在错植。",
+  "compare": "YCWIESBADEN"
+ },
+ "stettin": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1907-03-07",
+  "machinery": "帕森斯蒸汽轮机",
+  "hp": [
+   21670
+  ],
+  "unit": "shp",
+  "source": "YGSTETTIN"
+ },
+ "munchen": {
+  "yard": "AG Weser Bremen",
+  "yardCN": "不来梅 · 威悉",
+  "launched": "1904-04-30",
+  "machinery": "4 缸往复式蒸汽机",
+  "hp": [
+   12205
+  ],
+  "unit": "shp",
+  "source": "YGMUNCHEN",
+  "transcription": true
+ },
+ "frauenlob": {
+  "yard": "AG Weser Bremen",
+  "yardCN": "不来梅 · 威悉",
+  "launched": "1902-03-22",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   8623
+  ],
+  "unit": "shp",
+  "source": "YGFRAUENLOB",
+  "parallel": "https://www.jutland1916.com/ship/frauenlob/",
+  "transcription": true
+ },
+ "stuttgart": {
+  "yard": "Kaiserliche Werft Danzig",
+  "yardCN": "但泽帝国船厂",
+  "launched": "1906-09-22",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   13146
+  ],
+  "unit": "shp",
+  "source": "YGSTUTTGART",
+  "transcription": true
+ },
+ "hamburg": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1903-07-25",
+  "machinery": "3 缸往复式蒸汽机",
+  "hp": [
+   11582
+  ],
+  "unit": "shp",
+  "source": "YGHAMBURG",
+  "transcription": true
+ },
+ "rostock": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1912-11-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   43628
+  ],
+  "unit": "shp",
+  "source": "YGROSTOCK",
+  "parallel": "https://www.jutland1916.com/ship/rostock/"
+ },
+ "regensburg": {
+  "yard": "AG Weser Bremen",
+  "yardCN": "不来梅 · 威悉",
+  "launched": "1914-04-25",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   26000
+  ],
+  "unit": "shp",
+  "source": "YGREGENSBURG"
+ },
+ "g39": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1915-01-16",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/g-39/"
+ },
+ "g40": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1915-02-27",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/g-40/"
+ },
+ "g38": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1914-12-23",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/g-38/"
+ },
+ "s32": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1914-02-28",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/s-32/"
+ },
+ "b98": {
+  "yard": "Blohm & Voss Hamburg",
+  "yardCN": "汉堡 · 布洛姆与福斯",
+  "launched": "1915-01-02",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   36727,
+   42104
+  ],
+  "unit": "shp",
+  "source": "YGTORPEDOBOOTZERSTORER",
+  "parallel": "https://www.jutland1916.com/ship/b-98/"
+ },
+ "g101": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1914-08-12",
+  "machinery": "日耳曼尼亚蒸汽轮机",
+  "hp": [
+   28000
+  ],
+  "unit": "hp",
+  "source": "YGA",
+  "parallel": "https://www.jutland1916.com/ship/g-101/",
+  "reach": [
+   2420,
+   20
+  ]
+ },
+ "g102": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1914-09-16",
+  "machinery": "日耳曼尼亚蒸汽轮机",
+  "hp": [
+   28000
+  ],
+  "unit": "hp",
+  "source": "YGA",
+  "parallel": "https://www.jutland1916.com/ship/g-102/",
+  "reach": [
+   2420,
+   20
+  ]
+ },
+ "b112": {
+  "yard": "Blohm & Voss Hamburg",
+  "yardCN": "汉堡 · 布洛姆与福斯",
+  "launched": "1915-06-17",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   36727,
+   42104
+  ],
+  "unit": "shp",
+  "source": "YGTORPEDOBOOTZERSTORER",
+  "parallel": "https://www.jutland1916.com/ship/b-112/"
+ },
+ "b97": {
+  "yard": "Blohm & Voss Hamburg",
+  "yardCN": "汉堡 · 布洛姆与福斯",
+  "launched": "1914-12-15",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   36727,
+   42104
+  ],
+  "unit": "shp",
+  "source": "YGTORPEDOBOOTZERSTORER",
+  "parallel": "https://www.jutland1916.com/ship/b-97/"
+ },
+ "b109": {
+  "yard": "Blohm & Voss Hamburg",
+  "yardCN": "汉堡 · 布洛姆与福斯",
+  "launched": "1915-03-11",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   36727,
+   42104
+  ],
+  "unit": "shp",
+  "source": "YGTORPEDOBOOTZERSTORER"
+ },
+ "b110": {
+  "yard": "Blohm & Voss Hamburg",
+  "yardCN": "汉堡 · 布洛姆与福斯",
+  "launched": "1915-03-31",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   36727,
+   42104
+  ],
+  "unit": "shp",
+  "source": "YGTORPEDOBOOTZERSTORER",
+  "parallel": "https://www.jutland1916.com/ship/b-110/"
+ },
+ "b111": {
+  "yard": "Blohm & Voss Hamburg",
+  "yardCN": "汉堡 · 布洛姆与福斯",
+  "launched": "1915-06-08",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   36727,
+   42104
+  ],
+  "unit": "shp",
+  "source": "YGTORPEDOBOOTZERSTORER",
+  "parallel": "https://www.jutland1916.com/ship/b-111/"
+ },
+ "g103": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1914-11-14",
+  "machinery": "日耳曼尼亚蒸汽轮机",
+  "hp": [
+   28000
+  ],
+  "unit": "hp",
+  "source": "YGA",
+  "reach": [
+   2420,
+   20
+  ]
+ },
+ "g104": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1914-11-28",
+  "machinery": "日耳曼尼亚蒸汽轮机",
+  "hp": [
+   28000
+  ],
+  "unit": "hp",
+  "source": "YGA",
+  "parallel": "https://www.jutland1916.com/ship/g-104/",
+  "reach": [
+   2420,
+   20
+  ]
+ },
+ "s53": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1915-09-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913"
+ },
+ "v71": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1915-09-01",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/v-71/"
+ },
+ "v73": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1915-09-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913"
+ },
+ "g88": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1915-10-16",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913"
+ },
+ "v48": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1915-08-06",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913"
+ },
+ "s54": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1915-10-11",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/s-54/"
+ },
+ "g42": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1915-05-20",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/g-42/"
+ },
+ "g11": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1912-04-23",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/g-11/"
+ },
+ "v2": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1911-10-14",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/v-2/"
+ },
+ "v4": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1911-12-23",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911"
+ },
+ "v6": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1913-02-28",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911"
+ },
+ "v1": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1911-09-11",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/v-1/"
+ },
+ "v3": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1911-11-15",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "decision": "英文索引另见 14 日，德舰表和型号表均列 15 日。",
+  "compare": "YCV3",
+  "parallel": "https://www.jutland1916.com/ship/v-3/"
+ },
+ "g8": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1911-12-21",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/g-8/"
+ },
+ "v5": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1913-04-25",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "decision": "纪念卡早一天。",
+  "compare": "YCV5"
+ },
+ "g7": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1911-11-07",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/g-7/"
+ },
+ "g9": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1912-01-31",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/g-9/"
+ },
+ "g10": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1912-03-15",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/g-10/"
+ },
+ "g41": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1915-04-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/g-41/"
+ },
+ "v44": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1915-02-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/v-44/"
+ },
+ "g87": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1915-09-22",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/g-87/"
+ },
+ "g86": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1915-08-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/g-86/"
+ },
+ "v69": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1915-08-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/v-69/"
+ },
+ "v45": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1915-03-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/v-45/"
+ },
+ "v46": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1914-12-23",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/v-46/"
+ },
+ "s50": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1915-04-24",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "decision": "另见 23 日，采用澳大利亚海军史资料与德国舰表一致的 24 日。",
+  "compare": "YCS50"
+ },
+ "g37": {
+  "yard": "Germaniawerft Kiel",
+  "yardCN": "基尔 · 日耳曼尼亚",
+  "launched": "1914-12-17",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/g-37/"
+ },
+ "s24": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1913-06-28",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/s-24/"
+ },
+ "s15": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1912-03-23",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/s-15/"
+ },
+ "s17": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1912-06-22",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/s-17/"
+ },
+ "s20": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1912-12-04",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/s-20/"
+ },
+ "s16": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1912-04-20",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "decision": "英文索引另见 23 日，德舰表和型号表均列 20 日。",
+  "compare": "YCS16",
+  "parallel": "https://www.jutland1916.com/ship/s-16/"
+ },
+ "s18": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1912-08-10",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/s-18/"
+ },
+ "s19": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1912-10-17",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/s-19/"
+ },
+ "s23": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1913-03-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   15986,
+   17109
+  ],
+  "unit": "shp",
+  "source": "YGGTB1911",
+  "parallel": "https://www.jutland1916.com/ship/s-23/"
+ },
+ "v189": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1911-03-14",
+  "machinery": "2 台 AEG–伏尔铿蒸汽轮机",
+  "hp": [
+   18000
+  ],
+  "unit": "hp",
+  "source": "YGV189",
+  "reach": [
+   1170,
+   17
+  ]
+ },
+ "v28": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1914-05-09",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/v-28/"
+ },
+ "v27": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1914-03-26",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/v-27/"
+ },
+ "v26": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1914-02-21",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/v-26/"
+ },
+ "s36": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1914-10-17",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "decision": "纪念卡早十天。",
+  "compare": "YCS36"
+ },
+ "s51": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1915-04-29",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913"
+ },
+ "s52": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1915-06-12",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "decision": "纪念卡列 14 日，另两份表均列 12 日。",
+  "compare": "YCS52"
+ },
+ "v30": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1914-09-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/v-30/"
+ },
+ "s34": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1914-06-13",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/s-34/"
+ },
+ "s33": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1914-04-04",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/s-33/"
+ },
+ "v29": {
+  "yard": "AG Vulcan Stettin",
+  "yardCN": "斯德丁 · 伏尔铿",
+  "launched": "1914-08-18",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/v-29/"
+ },
+ "s35": {
+  "yard": "Schichau Elbing",
+  "yardCN": "埃尔宾 · 希肖",
+  "launched": "1914-08-30",
+  "machinery": "蒸汽轮机",
+  "hp": [
+   23516,
+   26300
+  ],
+  "unit": "shp",
+  "source": "YGGTB1913",
+  "parallel": "https://www.jutland1916.com/ship/s-35/"
+ }
+}

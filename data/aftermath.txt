@@ -1,0 +1,114 @@
+# 后续舰历 · 年份可能指军方移交、出售或打捞。自沉日与后来打捞分别说明。
+# 结构为分组舰名 | 后续记录 | 资料键。未另注时见本舰建造分类表。
+# 本役损失 25 艘详见 incidents.txt。材料无法支持日级精度时不补日月。
+dukeofedinburgh minotaur active|1920 年出售。|YD
+bellerophon temeraire stvincent hercules indomitable galatea birkenhead gloucester blanche bellona chester oak fearless defender acheron hydra badger lizard goshawk lapwing spitfire garland achates ambuscade ophelia acasta owl hardy mischief lydiard liberty landrail moorsom laurel morris ossory martial magic minion mystic mons mandate michael kempenfelt marne milbrook manners moon mounsey morningstar obedient mindful marvel onslaught maenad noble marksman nonsuch menace munster obdurate nerissa termagant moresby nicator onslow pelican petard|1921 年出售。|YD
+erin orion conqueror superb collingwood neptune agincourt newzealand shannon inconstant royalist unity|1922 年出售。|YD
+phaeton cordelia|1923 年出售。|YD
+kinggeorgev ajax thunderer southampton dublin boadicea|1926 年出售。|YD
+colossus|1928 年出售。|YD
+yarmouth|1929 年出售。|YD
+benbow birmingham calliope|1931 年出售。|YD
+marlborough|1932 年出售。|YD
+comus canterbury champion|1934 年出售。|YD
+constance abdiel castor|1936 年出售。|YD
+centurion|改为靶舰，二战时伪装成安森号。1944 年 6 月 9 日在诺曼底阿罗芒凿沉，充当人工港的防波屏障。|YD
+monarch|改作靶舰，1925 年 1 月在锡利群岛外被击沉。|YD
+ironduke|1931 年转作炮术训练舰，1939 年作基地供应舰。1946 年出售，后在罗塞斯拆解。|YD
+royaloak|1939 年 10 月 14 日在斯卡帕湾遭德国潜艇 U47 雷击沉没。|YD
+canada|1920 年售回智利，恢复舰名 Almirante Latorre。1959 年离开塔尔卡瓦诺，拖往日本拆解。|YD FLC
+vanguard|1917 年 7 月 9 日在斯卡帕湾因舰内爆炸沉没。|YD
+revenge|1948 年 9 月抵达因弗基辛拆船厂。|YD
+lion|1924 年 1 月售予贾罗的 Hughes Bolckow 拆船厂。|YD
+princessroyal|1922 年 12 月出售，交罗塞斯拆船公司。|YD
+tiger|1932 年出售拆解。|YD
+inflexible|舰表记 1921 年 12 月售出，转卖后在德国拆解。|YD
+barham|1941 年 11 月 25 日在地中海中部被德国潜艇 U331 击沉。|YD
+warspite|二战后售出拆解，1947 年 4 月在拖航途中搁浅于康沃尔郡芒茨湾，残骸后来另行出售。|YD
+valiant|1948 年出售拆解，送至凯恩赖恩。|YD
+malaya|1948 年出售，交法斯兰拆船厂。|YD
+hampshire|日德兰海战后仅数日，1916 年 6 月 5 日在奥克尼群岛外触雷沉没。|YD
+cochrane|1918 年 11 月 14 日搁浅在默西河，舰体损失。|YD
+nottingham|1916 年 8 月 19 日在北海被德国潜艇 U52 击沉。|YD
+falmouth|1916 年 8 月 19 日在北海遇袭，20 日再次遭雷击，驶向亨伯河口时沉没。|FLF YD|舰表将损失记在首次遇袭日。沉没日期依 Historic England 调查。
+caroline|1924 年转为海军志愿预备役训练舰，后在北爱尔兰贝尔法斯特保存为博物馆舰。|YD FLB
+ariel|1918 年 8 月 2 日在北海触雷沉没。|YD
+attack|1917 年 12 月 30 日在亚历山大港外遭德国潜艇 UC34 袭击沉没。|FLR YD|分类表记为触雷，损失专表列明潜艇。这里按专表写明攻击者，不进一步推定致沉机制。
+contest|1917 年 9 月 18 日在英吉利海峡被潜艇击沉。|YD
+broke|1920 年出售至智利，更名 Almirante Uribe，1933 年除籍。|YD FLJ
+faulknor|1920 年出售至智利，更名 Almirante Riveros，1933 年除籍。|YD FLJ
+porpoise|1920 年出售，经转手归巴西海军，更名 Maranhão，1946 年退役。|YD FLP
+christopher|1921 年出售，1923 年再度转售。|YD
+midge|按舰表，1921 年 11 月出售给格兰顿拆船公司。|YD
+narwhal|因碰撞受损，1920 年在德文波特船厂拆解。|YD
+nessus|1918 年 9 月在北海与安菲特里忒号相撞后沉没。|YD
+opal narborough|1918 年 1 月 12 日在奥克尼海域遭遇暴风雪，Opal 与 Narborough 两舰均触礁损失。|FLO YD|舰表中的 Opal 失事日期前后颠倒，依英国海军纪念资料。
+maryrose|1917 年 10 月 17 日护航时在北海被德国巡洋舰 Brummer 与 Bremse 击沉。|YD
+engadine|1919 年交还民用。后改名 Corregidor，1941 年 12 月载客撤离马尼拉时在湾口触雷沉没。|YD FLE
+# 德国舰艇。星号表示以本艇建造卡所链接的德舰表为据。
+s53 v45 s50 s52 g38|1919 年 6 月 21 日在斯卡帕湾自沉，1924 年打捞出水。|FLOK FLOH|按调查报告附表所列打捞年，不作拆解日期。
+s36 s32 g39 g86 g40 g103 b110|1919 年 6 月 21 日在斯卡帕湾自沉，1925 年打捞出水。|FLOK FLOH
+b112 b109 b111 g101 g104|1919 年 6 月 21 日在斯卡帕湾自沉，1926 年打捞出水。|FLOK FLOH
+moltke|1919 年 6 月 21 日在斯卡帕湾自沉，1927 年打捞出水。|FLOK FLOH
+seydlitz|1919 年 6 月 21 日在斯卡帕湾自沉，1928 年打捞出水。|FLOK FLOH
+kaiser|1919 年 6 月 21 日在斯卡帕湾自沉，1929 年打捞出水。|FLOK FLOH
+vondertann|1919 年 6 月 21 日在斯卡帕湾自沉，1930 年打捞出水。|FLOK FLOH
+prinzregentluitpold|1919 年 6 月 21 日在斯卡帕湾自沉，1931 年打捞出水。|FLOK FLOH
+kaiserin|1919 年 6 月 21 日在斯卡帕湾自沉，1936 年打捞出水。|FLOK FLOH
+friedrichdergrosse|1919 年 6 月 21 日在斯卡帕湾自沉，1937 年打捞出水。|FLOK FLOH
+grosserkurfurst|1919 年 6 月 21 日在斯卡帕湾自沉，1938 年打捞出水。|FLOK FLOH|旧舰表列 1936 年。按遗址调查附表采用 1938 年。
+derfflinger|1919 年 6 月 21 日在斯卡帕湾自沉，1939 年打捞出水。|FLOK FLOH|所列为打捞年份，拆解延至第二次世界大战之后。
+konig markgraf|1919 年 6 月 21 日在斯卡帕湾自沉。舰体留在海底，遗址列入苏格兰海洋保护区。|FLOK FLOH
+kronprinz|后改称 Kronprinz Wilhelm。1919 年 6 月 21 日在斯卡帕湾自沉，遗址列入苏格兰海洋保护区。|FLOK FLOH
+ostfriesland|移交美国。1921 年 7 月 21 日作为靶舰在轰炸试验中沉没。|FLD
+frankfurt|移交美国。1921 年 7 月 18 日在轰炸试验中被击沉。|FLD|舰表作 7 月 28 日，依美国陆海军联合委员会第 5 段试验结果表。
+g102|1919 年 6 月 21 日斯卡帕湾自沉时被拖滩，后归美国。1921 年 7 月 13 日被用作轰炸靶舰击沉。|FLOK FLD
+thuringen|1920 年移交法国，充当靶舰。1923 年出售，在加夫尔一带拆解。|FLQ
+helgoland westfalen|战后移交协约国，1924 年拆解。|*
+oldenburg|战后移交，1921 年拆解。|*
+posen|战后移交，1922 年拆解。|*
+rheinland|战后移交，约 1920 至 1921 年拆解。|*
+nassau|战后作为赔偿舰处置，1920 年售拆。|*
+deutschland|战后除籍，1920 至 1922 年间在威廉港拆解。|*
+hessen|改作无线电遥控靶舰，第二次世界大战后归苏联，1950 年代拆解。|* FLK
+hannover|二战末期至战后在不来梅港拆解。|*
+schlesien|1945 年 5 月在斯维讷明德附近受创，舰体随后被炸毁。|*
+schleswigholstein|1944 年末在格丁尼亚遭空袭重创。1946 年被打捞，1947 年拖至爱沙尼亚奥斯穆斯岛附近供苏联空军打靶。|FLS
+pillau|1920 年转入意大利海军，改称 Bari。1943 年 6 月在利沃诺遇空袭沉没。|FLU *|遇袭时日依意方资料，德国分类表列 9 月 9 日。
+stettin|1920 年移交英国，1921 至 1923 年在哥本哈根拆解。|* FLST
+munchen|1916 年 10 月遭潜艇雷击，战后移交英国，1921 年在福斯湾作鱼雷靶舰时沉没。|FLM|德舰表简记拆解，沉船遗迹和潜水调查支持在英国沉没。
+stuttgart|一战末期改作水上飞机母舰。1920 年交给英国，后拆解。|* FLSU
+hamburg|1944 年在汉堡遭空袭沉没。|*
+regensburg|战后移交法国，更名 Strasbourg，后来在洛里昂自沉。|* FLRG
+v1 v2 v3 v5 v6|战后留在德国国家海军，1929 年退役拆解。|*
+g7|战后留用并改作训练艇，编号改为 T107。二战后归苏联，后来拆解。|* FLK
+g8|战后留用并改作训练艇。1946 年交给英国，后拆解。|* FLK
+g9|1918 年 5 月 3 日在北海触雷沉没。|*
+g10|改作训练艇，1945 年 5 月 5 日自沉。|* FLK
+g11|改作训练艇，1945 年 4 月 3 日遭轰炸沉没。|*
+s15|1917 年 8 月触雷受损，随后除籍拆解。|*
+s16|1918 年 1 月 20 日在北海触雷沉没。|*
+s17|1917 年 5 月 16 日在北海触雷沉没。|*
+s18 s19|战后留在德国国家海军，1935 年拆解。|*
+s20|1917 年 6 月 5 日被英舰击沉。|*
+s23|改为靶舰黑森号的遥控艇 Komet，二战后归苏联海军。|* FLK
+s24|战后交出。1920 年 12 月与 T189 同被拖向拆船厂，途中在英格兰南海岸普雷斯顿沙滩搁浅。|FLV *
+v189|后改号 T189。1920 年 12 月与 S24 同被拖向拆船厂，途中在英格兰南海岸搁浅。|FLV *
+v26 v28|一战后交给英国，1922 年拆解。|*
+v30|1918 年 11 月 20 日前往斯卡帕湾接受收容途中触雷沉没。|*
+s33|1918 年 10 月 3 日被英国潜艇 L10 击沉。|*
+s34|1918 年 10 月 3 日在北海触雷沉没。|*
+g37|1917 年 11 月 4 日在北海触雷沉没。|*
+g41|1918 年 10 月在布鲁日退出作战序列。|*
+g42|1917 年 4 月 21 日在多佛海峡与英国驱逐舰领舰 Swift、Broke 交战，被 Broke 撞沉。|* FL42
+v44|1919 年 6 月 21 日斯卡帕湾自沉时被拖滩。1920 年在朴次茅斯参加靶射试验，后被部分拆解。|FLOK FLT|德舰表称自沉后于 1925 年打捞。英方试验记录和遗址调查显示该艇早已在朴次茅斯。
+v46|1919 年 6 月斯卡帕湾自沉时被拖滩。1920 年移交法国，后来拆解。|FLOK *
+s51|斯卡帕湾自沉时被拖滩。分给英国，运往罗塞斯，1922 年拆解。|FLOK FLT
+s54|斯卡帕湾自沉时被拖滩，随后试图拖往拆船厂，途中沉没。|FLOK FLY|以苏格兰沿海遗址调查为据，未将拖滩和后来沉没合并为同一事件。
+v69|1918 年 11 月 2 日在比利时根特自沉。|FLN *
+v71|战后分给英国，1921 年拆解。|FLN *
+v73|斯卡帕湾自沉时被拖滩。分给英国，运往格兰杰默斯，1922 年拆解。|FLOK FLT
+g87|1917 年 3 月 30 日在北海触雷沉没。|*
+g88|1917 年 4 月 8 至 9 日夜在泽布吕赫外遭英军雷击沉没。|FLZ *
+b97|1920 年移交意大利，改名 Cesare Rossariol，1939 年除籍。|FLI
+b98|曾为被收容的公海舰队送递邮件，后来在奥克尼桑迪岛洛普内斯湾搁浅，残骸散布于滩地。|FLA

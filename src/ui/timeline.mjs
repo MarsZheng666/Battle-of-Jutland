@@ -96,7 +96,7 @@ export class Timeline{
    let t=xToTime(f)
    if(ev&&(!drag||Math.abs(drag.x-e.clientX)<4||closest<1.15))t=ev.time
    else ev=this.app.sim.event(t)
-   this.tip.innerHTML=`<small>${days(t)}　${gmt(t)}　GMT</small><strong>${esc(ev.title)}</strong>`
+   this.tip.innerHTML=`<small>${days(t)}　${gmt(t)}　GMT</small><strong>${this.app.command?'指挥官视角 · 仅显示时间':esc(ev.title)}</strong>`
    this.tip.style.left=clamp(x,94-r.left,r.width+innerWidth-r.right-94)+'px'
    this.tip.classList.add('on')
    if(drag)this.app.seek(t,!dropped)
@@ -108,7 +108,7 @@ export class Timeline{
     if(Math.floor(t)!==this.handled){
       this.handled=Math.floor(t)
       this.rail.setAttribute('aria-valuenow',Math.floor(t))
-      this.rail.setAttribute('aria-valuetext',days(t)+' '+gmt(t)+' GMT，'+e.title)
+      this.rail.setAttribute('aria-valuetext',days(t)+' '+gmt(t)+' GMT'+(this.app.command?'':'，'+e.title))
       $('hour').textContent=gmt(t)
       $('day').textContent=dateString(t)
       $('previous').disabled=t<=this.app.sim.db.start

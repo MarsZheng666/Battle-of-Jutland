@@ -12,6 +12,7 @@ export const time=(s)=>{
   const [h,m,sec=0]=hh.split(':').map(Number)
   return (dt=='30'?-86400:dt=='01'||(!s.includes('/')&&h<12)?86400:0)+h*3600+m*60+sec
 }
+const shipyards=json('shipyards')
 const sources=json('sources'), classes={},byID={},units={},ships=[],roster=json('roster')
 const names=Object.fromEntries(table('names',' ').map(([k,...v])=>[k,v]))
 const dates={v71:1916,v73:1916,v69:1916,g88:1916,g86:1916,g87:1916}
@@ -28,8 +29,10 @@ for(const [unit,title,command,route,list] of table('formations')){
  list.split(' ').forEach((tag,i)=>{
    const id=ids[i], record=roster[id]
    assert(record&&byID[id],id)
+   const build=shipyards[id]
+   assert(build&&build.hp.length&&(!build.powerSource||sources[build.powerSource])&&sources[build.source]&&(!build.compare||sources[build.compare])&&build.launched<'1916-05-31',id+' construction')
    if(dates[id])record.completed=dates[id]
-   ships.push({...record,id,cn:names[unit]?.[i]||record.name,flag:tag[0]=='*',fleet,unit,order:i,class:byID[id]})
+   ships.push({...record,build,id,cn:names[unit]?.[i]||record.name,flag:tag[0]=='*',fleet,unit,order:i,class:byID[id]})
  })
 }
 assert.equal(new Set(ships.map(s=>s.id)).size,250)
@@ -74,6 +77,14 @@ const torpedoes=table('torpedoes').map(([from,to,s,speed,range,result,src,note,b
 })
 const loss=damage.filter(d=>d.kind=='lost')
 assert.equal(loss.length,25);assert.equal(loss.filter(d=>ships.find(s=>s.id==d.ship).fleet==='GB').length,14)
+for(const [ids,note,refs,dispute] of table('aftermath')){
+ for(const id of ids.split(' ')){
+   const s=ships.find(s=>s.id===id)
+   assert(s&&!s.later&&note&&refs,id+' after the battle')
+   s.later={note,refs:refset(refs.replace('*',s.build.source)),dispute}
+ }
+}
+for(const s of ships)assert.equal(Boolean(s.later),!loss.some(d=>d.ship===s.id),s.id+' has either loss or later history')
 import {operationM}from '../data/barrier.mjs'
 const db={operationM,version:'1916.2',ranges:ranges(read('ranges.txt'),byID,sources),contacts,assists,transfers,start:chron[0].time,end:chron.at(-1).time,chapters,chron,ships,classes,units,damage,gunfire,torpedoes,sources}
 fs.mkdirSync('public/data',{recursive:true})
