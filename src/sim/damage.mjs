@@ -1,12 +1,17 @@
 // The ends of Invincible stayed above the surface beyond its loss.
 export const stillVisible=(ship,t)=>!ship.loss||ship.loss.style==='adrift'||t<ship.lossAt+(ship.loss.style==='split'?3400:ship.loss.duration)
 import {clamp,lastWhere,smooth}from './geo.mjs'
+import {contacts}from '../../data/contacts.mjs'
+const heel=new Map(contacts.filter(c=>c.heel).map(c=>[c.a,c]))
 import {emitsHeat,secondBlast}from './destruction.mjs'
 export function damageState(s,t,q={}){
  const i=lastWhere(s.damage,'time',t),d=s.damage[i],loss=s.loss
  q.adrift=false;q.blast=0;q.foregone=0;q.stern=0;q.water=0;q.deadMachinery=false
  q.disabled=[];q.damage=d;q.fires=[];q.sinking=false;q.lost=false;q.visible=true;q.charred=0
  q.trim=0;q.list=0;q.sink=0;q.sections=null;q.split=0;q.fracture=0;q.gap=0;q.severity=0;q.cap=0
+ // GE172 reports a brief 5–10 degree starboard list during contact.
+ const ram=heel.get(s.id)
+ if(ram)q.list+=ram.heel*smooth(-9,-1,t-ram.time)*(1-smooth(1,11,t-ram.time))
  for(let j=0;j<=i;j++){
     const a=s.damage[j],age=t-a.time,k=smooth(0,a.duration,age)
     if(!a.recover||t<a.recover)q.disabled.push(...a.disabled)

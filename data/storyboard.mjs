@@ -11,6 +11,8 @@ export const shots={
  nearAA:[-79,1.79,.402,38,.124,.018,21,.094],
  rope:[107,1.77,.65,34,.185,.041,-6,.095],
  merchant:[-81,1.45,.22,36,.135,.042,19,-.138],
+ oncoming:[142,1.64,.22,37,.11,.131,-36,.263],
+ glancing:[78,1.94,.426,32,.089,.011,28,-.37],
  opening:[-45,1.165,.133,36,.082,.105,9,.089],
  opening2:[-33,1.31,.102,34,.072,.06,-13,-.13],
  profile:[-76,1.7,.257,34,.092,.04,-10,-.16],
@@ -62,6 +64,7 @@ export const cues={
  69420:['rise','chart','overhead'],69600:['attack','surface'],69780:['chart','column','salvo'],69900:['salvo','surface'],70032:['rise','attack'],70182:['loss','debris'],70500:['profile','horizon'],
  71700:['twilight','column'],72420:['twilight','surface','escape'],73140:['light','twilight','salvo'],74100:['twilight','escape'],
  75600:['chart','light'],80580:['loss','wideLoss','light'],86400:['horizon','light','reverse'],89555:['salvo@broke','light@g88'],90540:['ferry','profile','overhead'],91080:['rise','chase@s54'],91200:['ferry','overhead','reverse'],92700:['loss','wideLoss'],
+ 85020:['glancing','passage','reverse'],
  94860:['column','chart'],96300:['ferry@marlborough','profile@fearless','chart'],97800:['ferry','column@revenge','escape'],
  97200:['dirigible@l11','cables@l11'],98040:['chase','ventral@l11'],98220:['gunnery','dirigible@l11','chase@tiger'],
  99297:['salvo','ventral@l11'],99600:['cables@l11','chart'],99900:['gunnery','dirigible@l11'],100320:['salvo','ventral@l11'],
@@ -74,7 +77,8 @@ export const cues={
 export const cutaways=[
  {start:59290,end:59305,id:'newzealand',name:'salvo'},
  {start:59305,end:59321,id:'newzealand',name:'passing'},
- {start:69780,end:69800,id:'ironduke',name:'chart'}
+ {start:69780,end:69800,id:'ironduke',name:'chart'},
+ {start:85006,end:85020,id:'spitfire',name:'oncoming'}
 ]
 export const opening=56884.245
 export const viewOptions=[

@@ -134,7 +134,10 @@ function hullShell(y,p){
        if(p.key==='Abdiel'&&h< -12.8)continue
        const nearby=(u,d)=>u>=l-d&&u<h+d
        if(deckGuns(p)&&p.second.some(x=>nearby(x,p.med?3.66:1.37))||p.banks.some(g=>nearby(g.x,3.98))||p.tors.some(g=>g.z*s>0&&nearby(g.x,p.large?6.779:p.med?4.66:1.9)))continue
-       y.rail([edge[j],edge[j+1]],p.key==='Nassau'&&h>32?.382:p.large?1.07:.921,2.31,y.level?.073:.041)
+       // Fit folded guard wires where the forward 28 cm guns could
+       // sweep low over the forecastle (reconstructed action stations).
+       const folded=p.key==='Nassau'&&h>32
+       y.rail([edge[j],edge[j+1]],folded?(h>47&&l<58?.127:.382):p.large?1.07:.921,2.31,y.level?.073:.041)
     }
  }
 }

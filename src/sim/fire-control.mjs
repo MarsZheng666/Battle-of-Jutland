@@ -42,6 +42,10 @@ function segment(g,a,b){
 // Training and elevation are bounded independently. No extra historical
 // shots or artificial jumps are introduced by the intermediate attitudes.
 function over(gun,a,b){
+ if(a.lower!==b.lower&&(a.lower||b.lower)){
+    const key=a.lower?a:b
+    return [{angle:key.angle,tilt:1.6*DEG}]
+ }
  if(!gun.overWing)return []
  const broad=gun.overWing!=='Invincible'
  const u=broad?(gun.part.z<0?[-248,-191]:[-72,-14]):gun.part.z<0?[-265,-214]:[-85,-34]
@@ -52,11 +56,11 @@ function over(gun,a,b){
 }
 function required(g,a,b,gun){
  let cost=0,p=a
- if(gun.overWing)for(const q of over(gun,a,b)){cost+=segment(g,p,q);p=q}
+ if(gun.overWing||a.lower||b.lower)for(const q of over(gun,a,b)){cost+=segment(g,p,q);p=q}
  return cost+segment(g,p,b)
 }
 function insertClearance(g,gun){
- if(!gun.overWing)return
+ if(!gun.overWing&&!gun.shots.some(s=>s.lower))return
  const route=gun.axis,points=[route[0]]
  for(let i=1;i<route.length;i++){
     const a=route[i-1],b=route[i],via=over(gun,a,b)
@@ -164,7 +168,7 @@ export function align(s,gun,star,window,blocked){
  }
  if(!trainLimits(g,s.plan,yaw).fire||tilt<-.0874||tilt>arm.max*DEG+.002)return null
  const angle=gun.around+arc(yaw-gun.around)
- const key={time:t,angle,tilt,windowEnd:window.end,side:star.side}
+ const key={time:t,angle,tilt,windowEnd:window.end,side:star.side,lower:window.aim==='screens'}
  if(!canMove(s,gun,key)||!clearToTrain(gun,key))return null
  const length=d/(dt*arm.velocity)
  const speed=arm.velocity*Math.cos(pitch)

@@ -120,8 +120,8 @@ s32|31/23:31:37|disable|主蒸汽管破坏，在燃烧的英国军舰附近停�
 rostock|31/23:32|disable|左舷中雷，进水并损伤主电台，动力时断时续|DD C S G35 GE173 GE198 SG1|0.12|0.66|torpedo|180|
 elbing|31/23:33|collision|波森号撞入右后舷，机舱进水，失去动力|C DD S H15|-0.52|0.57|waterline|840|
 posen|31/23:33|collision|规避中舰艏撞上埃尔宾号|C S DD|0.95|0.08|contact|22|
-spitfire|31/23:37|collision|与拿骚号左舷擦撞，舰艏开裂，炮口气浪摧毁舰桥及首座烟囱|C DD|0.67|0.64|blast|360|
-nassau|31/23:37|collision|左舷舰艏撞上喷火号，损失外板|C DD|0.57|0.29|contact|98|
+spitfire|31/23:37|collision|与拿骚号左舷擦撞，舰艏开裂，舰桥及首座烟囱被毁|D329 D330 GE172 C DD|0.47|0.64|blast|360|
+nassau|31/23:37|collision|左舷舰艏撞上喷火号，损失外板|D329 GE172 C DD|0.57|0.29|contact|98|
 broke|31/23:40|collision|中弹后舵机失灵，撞上雀鹰号，脱开后仅能航行十节。此后再接敌时只有左舷后炮能及时还击|C DD D323 D324|0.92|0.48|fire|390|A P Q R S
 sparrowhawk|31/23:40|collision|遭布罗克号撞击，舰桥前方受创|C DD|0.51|0.56|contact|1800|
 sparrowhawk|31/23:41|collision|竞逐号削去约五英尺舰艉，舵被卡住|C DD|-0.98|0.33|cut|144|

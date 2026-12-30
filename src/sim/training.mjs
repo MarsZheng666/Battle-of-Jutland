@@ -39,6 +39,10 @@ function blocked(g,a,b){
 export function clearToTrain(g,key){
  if(obstructed(g.mask,key.angle,key.tilt))return false
  const prev=g.shots.at(-1),rest={angle:g.home,tilt:1.6*DEG}
+ if(key.lower){
+    const high={...key,tilt:rest.tilt}
+    return !blocked(g,rest,high)&&!blocked(g,high,key)&&(!prev||key.time-prev.time>90)
+ }
  if(blocked(g,rest,key)){
     // A centred turret between two stacks can be laid out to the engaged
     // beam in advance. After the first shot, its neutral must stay fixed.

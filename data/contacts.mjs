@@ -11,7 +11,7 @@ import {hermite}from '../src/sim/tracks.mjs'
 const P=84780,N=85020,B=85200
 export const contacts=[
  {a:'posen',b:'elbing',time:P,until:P+6,refs:['C','DD','S'],station:-.52,side:1},
- {a:'nassau',b:'spitfire',time:N,until:N+7,refs:['C','DD'],station:.57,side:-1},
+ {a:'nassau',b:'spitfire',time:N,until:N+7,refs:['C','DD','D329','GE172'],station:.57,side:-1,heel:.096},
  {a:'broke',b:'sparrowhawk',time:B,until:B+96,refs:['C','DD'],station:.51,side:1},
  {a:'contest',b:'sparrowhawk',time:B+60,until:B+65,refs:['C','DD'],station:-.97,side:-1}
 ]

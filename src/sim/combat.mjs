@@ -29,6 +29,18 @@ function bindHit(f,d,ships){
  return {start,f,d}
 }
 import {passingShips}from './crossing.mjs'
+// GE172 and D330 describe a non-detonating shell through the destroyer's
+// bridge screens. Extend the turret-to-screen ray to the water outside
+// both hulls. The bearing compensates for one tube's offset from the
+// turret centre. The shell is never bound to an explosive impact.
+function throughScreen(a,b,g,to,side){
+ const forward=(p,x)=>({x:p.x+Math.sin(p.bearing)*x,z:p.z-Math.cos(p.bearing)*x})
+ const axis=forward(a,g.x),point=forward(b,to.plan.bridge)
+ point.x+=Math.cos(b.bearing)*to.plan.w*.787
+ point.z+=Math.sin(b.bearing)*to.plan.w*.787
+ const az=bearing(axis,point)-Math.asin(side*g.separation/range(axis,point))
+ return {x:axis.x+Math.sin(az)*1520,z:axis.z-Math.cos(az)*1520,y:0}
+}
 function cluster(v,screen){
  const {time:t,from,to,window}=v
  const arm=window.secondary?from.sideGun:from.gun
@@ -55,7 +67,8 @@ function cluster(v,screen){
  if(dist>arm.range+from.plan.h||(!h&&t+dt>to.lossAt))return null
  const limit=window.salvo?.[v.ordinal]??Infinity
  const farPoint=d=>({x:a.x+Math.sin(hdg)*d,z:a.z-Math.cos(hdg)*d})
- const blocked=screen(a,air?farPoint(arm.range):b,t,air?flight(arm,arm.range):dt,from,to)
+ const close=window.aim==='screens'
+ const blocked=close?null:screen(a,air?farPoint(arm.range):b,t,air?flight(arm,arm.range):dt,from,to)
  for(const [j,gun]of from.mounts.entries()){
     if(stars.length>=limit)break
     if(!!gun.arm!==!!window.secondary)continue
@@ -81,7 +94,12 @@ function cluster(v,screen){
        proposal.x=a.x+Math.sin(hdg+error)*distance
        proposal.z=a.z-Math.cos(hdg+error)*distance
     }
-    const star=align(from,gun,proposal,window,blocked)
+    if(close){
+       proposal.side=1
+       Object.assign(proposal,throughScreen(a,sample(to.track,t),gun.part,to,proposal.side))
+       dt=flight(arm,range(a,proposal))
+    }
+    const star=align(from,gun,proposal,window,close?screen(a,proposal,t,dt,from,to):blocked)
     if(star)stars.push(star)
  }
  if(!stars.length)return null
@@ -100,6 +118,7 @@ function cluster(v,screen){
  return {...v,time,a,b,arm,calibre,dt,stars,hdg}
 }
 function firingTimes(f,special,from){
+ if(f.aim==='screens')return [{time:f.start}]
  // Twin mounts fire one gun per half-salvo. Bound the shorter interval
  // only when a dispatch supplies the number of salvoes (e.g. D101).
  const half=f.count&&!f.secondary&&from.plan.tors.every(t=>t.barrels===2)

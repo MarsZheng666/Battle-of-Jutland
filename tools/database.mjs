@@ -91,7 +91,7 @@ const gunfire=table('fire').map(([a,b,from,to,km,src,note,count,mount,waves,stat
  assert(!mount||secondary||paired)
  const salvo=(waves||undefined)?.split(' ').map(Number)
  if(salvo)assert.equal(salvo.length,+count)
- assert(!aim||aim==='short')
+ assert(!aim||aim==='short'||aim==='screens'&&station==='A'&&+count===1&&waves==='1')
  const stations=(station||undefined)?.split(' ')
  return {from,to,start,end,secondary,paired,stations,aim:aim||undefined,salvo,count:count?+count:undefined,reportedKm:+km||null,refs:refset(src),note}
 })

@@ -264,7 +264,8 @@
 23:30|23:34|tipperary|westfalen||C DD G35|近距离反击
 23:30|23:32|spitfire|rostock||C DD G35|驱逐舰群火力分配推演
 23:30:28|23:32:16|garland|s32||D314 GE173 GE198 DD|两发德方记录，无法逐艇归因。花环号仅作为近处的第四区舰队驱逐舰代表，交火时刻推演|7
-23:31|23:37|nassau|spitfire||C DD G35|照射、命中与近距离炮口气浪
+23:31|23:35|nassau|spitfire||C DD G35 GE171|照射英驱逐舰。具体分配火力的方式不明
+23:36:59.45|23:37:01|nassau|spitfire||D330 GE172 DD|前炮近射。舰桥围屏中弹未爆。穿透角、时间与后续落水点推演|1||1|A|screens
 23:38|23:41|westfalen|broke||C DD G35|第二批驱逐舰接敌，目标归属推演
 23:55|00:00|westfalen|fortune||C DD G35|英驱逐舰群遭集中射击
 00:04:40|00:07:36|thuringen|blackprince|1|GE176 GE177 C G35|图林根号主炮十发。德方声称齐中，无法复核，演示不逐枚认定|4||3 3 2 2

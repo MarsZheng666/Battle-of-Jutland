@@ -238,7 +238,8 @@ function mast(y,p,mp,idx){
        return a
     }
     const shortLead=p.key==='Colossus'&&main||p.key==='Faulknor'&&!main
-    const spacing=shortLead?p.key==='Colossus'?.91:.22:p.h*.044
+    // The aft K-class launcher must clear both the chainplate and stay.
+    const spacing=shortLead?p.key==='Colossus'?.91:.22:p.key==='Acasta'&&!main?.492:p.h*.044
     const anchor=pin(x,.649),back=pin(x+(main?-1:1)*spacing,.513)
     y.cable([x,top-.16*k,.22*s],anchor,y.wire*.87)
     y.cable([x,top-.39*k,.21*s],back,y.wire*.74)

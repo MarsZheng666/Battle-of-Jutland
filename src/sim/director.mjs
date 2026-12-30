@@ -147,9 +147,12 @@ export class Director{
    if(mode==='free'&&prev!=='free')this.detach()
    if(mode!=='free'&&(prev!==mode||id!==before)){
      Object.assign(this.manual,{angle:-58*DEG,dist:1.42,alt:.168,zoom:1,bearing:0,elevation:-.022})
+     // Start on the clear side when a much larger vessel comes alongside.
+     // This initial choice leaves manual orbit completely unconstrained.
      if(mode==='bridge'&&this.sim.byId[id]?.airship)this.manual.elevation=-.266
      if(mode==='aerial')Object.assign(this.manual,{angle:-.43,dist:4.63,alt:6.24})
      if(mode==='sea')Object.assign(this.manual,{angle:-42*DEG,dist:1.46,alt:.033})
+     if(id==='spitfire'&&(mode==='sea'||mode==='follow'))this.manual.angle*=-1
    }
    this.keys.clear()
  }
