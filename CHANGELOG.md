@@ -2,7 +2,16 @@
 
 ## 开发中
 
-尚未签发第二轮审查版。可在 [提交历史](https://github.com/MarsZheng666/Battle-of-Jutland/commits/main/) 定位一个具体快照。以下记录按功能归组，完整校勘过程见 [制作日志](docs/制作日志.md)。
+可在 [提交历史](https://github.com/MarsZheng666/Battle-of-Jutland/commits/main/) 定位一个具体快照。以下记录按功能归组，完整校勘过程见 [制作日志](docs/制作日志.md)。
+
+## v1.0.0-alpha.2
+
+[固定源码 4fa76f4](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.2) 对应 250 艘军舰、3 个附录对象、221 个叙事节点、309 个炮战时段、94 条鱼雷轨迹和 24 段照明推演。68 项自动化测试通过。这是独立审查的取样版本。
+
+- [4fa76f4](https://github.com/MarsZheng666/Battle-of-Jutland/commit/4fa76f4) 夜间照射、识别灯、分舰档案跳转、遮挡和可重复性能检查。
+- [c71cca4](https://github.com/MarsZheng666/Battle-of-Jutland/commit/c71cca4) 根据汉诺威号目击复原波美拉尼亚号前部沉没和舰艉翻覆。
+- [610250e](https://github.com/MarsZheng666/Battle-of-Jutland/commit/610250e) 德国六艘前无畏舰、夜战队位与驱逐舰行动。
+- [30b81e1](https://github.com/MarsZheng666/Battle-of-Jutland/commit/30b81e1) 黎明的 L 11 号飞艇、接报时差和防空炮火。
 
 - 补充 64 艘主力舰的用弹对照、英方四级早期无畏舰的结构与射界、吕措夫号战损和原始炮表校勘。修复同一帧跳时开档读到旧状态的问题。
 - [69c6969](https://github.com/MarsZheng666/Battle-of-Jutland/commit/69c6969) 扩充 250 艘的建造、动力、同级舰与战斗记录。分开编列本役损失和幸存舰的战后经历。

@@ -4,7 +4,7 @@
 
 ![狮号在向南奔驶阶段开火，网页实机截图](docs/screenshots/hero.jpg)
 
-**开发中**　`main` 保存已提交的开发进度。[首轮审查版](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.1)对应 `68d202b`。各轮评审针对固定版本，当前仍在逐项校核。截图取自浏览器实测，展览没有把截图放进战场代替动画。
+**开发中**　`main` 保存已提交的开发进度。[第二轮审查版](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.2) 对应 `4fa76f4`，可[对照第一轮审查版](https://github.com/MarsZheng666/Battle-of-Jutland/compare/v1.0.0-alpha.1...v1.0.0-alpha.2)。各轮评审针对固定版本，当前仍在逐项校核。截图取自浏览器实测，展览没有把截图放进战场代替动画。
 
 ## 本地运行
 
@@ -62,7 +62,7 @@ npm start
 | 战场数据 | [航迹约束](data/stations.mjs) · [炮战](data/fire.txt) · [用弹对照](public/data/ammunition.csv) · [鱼雷](data/torpedoes.txt) · [战损](data/incidents.txt) |
 | 运行资源 | [参数化舰体与构件](src/models/) · [场景与水面](src/scene/) · [声音](src/audio/) · [静态素材](public/) |
 | 交互与仿真 | [入口](src/main.mjs) · [战役状态](src/sim/) · [界面](src/ui/) |
-| 验证及修订 | [测试](tests/) · [实测数据](output/verification/) · [独立审查](reviews/v1/) · [制作日志](docs/制作日志.md) · [版本记录](CHANGELOG.md) |
+| 验证及修订 | [测试](tests/) · [实测数据](output/verification/) · [独立审查](reviews/) · [制作日志](docs/制作日志.md) · [版本记录](CHANGELOG.md) |
 | 素材与方法 | [影像出处和许可](docs/影像许可.md) · [复现与版本管理](docs/开发与复现.md) |
 
 ## 素材范围

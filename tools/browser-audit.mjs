@@ -49,7 +49,7 @@ const snap=async name=>{
 }
 const state=()=>page.evaluate(()=>{
  const a=window.jutland
- return {mode:a.director.mode,clock:a.t,running:a.running,cue:a.director.cue(a.t).name,ship:a.focus.id,stage:a.sim.now.id,chart:a.mapping,
+ return {mode:a.director.mode,clock:a.t,running:a.running,cue:a.director.cue(a.t).name,ship:a.focus.id,stage:a.sim.now.id,eventAt:a.sim.now.time,eventTitle:a.sim.now.title,chart:a.mapping,
     panel:a.archive.type,popup:a.control,speed:a.speed,period:a.sim.weather.period,gl:a.sea?.stat,
     sink:a.focus.state.sink,loses:a.sim.ships.filter(s=>s.state.lost).length,command:a.command?.name,enhanced:a.enhanced}
 })
@@ -73,7 +73,7 @@ try{
    return {agent:navigator.userAgent,renderer:ext&&gl.getParameter(ext.UNMASKED_RENDERER_WEBGL),voices:speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith('zh')).map(v=>v.name),time:performance.now(),game:!!a.sea}
  })
  await check('Initial North Sea and working graphics',async()=>{
-    const s=await state();assert.equal(s.ship,'lion');assert.equal(s.stage,16);assert.ok(s.gl.triangles>50000)
+    const s=await state();assert.equal(s.ship,'lion');assert.equal(s.eventAt,56880);assert.equal(s.eventTitle,'第一轮重炮齐射');assert.ok(s.gl.triangles>50000)
     await snap('01-initial')
  })
  await check('Playback, pause, audio unlocked and native context',async()=>{
@@ -91,7 +91,13 @@ try{
    await snap('02-sound');await action('mute');await key('Escape')
  })
  await check('Next and previous event, ±15, play rate, reverse scrub',async()=>{
-   await action('home');await click('#next');assert.equal((await state()).stage,17)
+   await action('home')
+   const start=await state()
+   await click('#next')
+   const next=await state()
+   assert.equal(next.stage,start.stage+1)
+   assert.equal(next.clock,57120)
+   assert.equal(next.eventTitle,'跨射')
    await click('#previous');assert.equal((await state()).clock,56880)
    await click('#back');assert.equal((await state()).clock,56865)
    await click('#forward');assert.equal((await state()).clock,56880)
