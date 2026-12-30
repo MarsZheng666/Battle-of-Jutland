@@ -42,3 +42,22 @@ test('搜索转向的队形与舰距，D26–27，R1163、1344、1469',()=>{
  const report=at('ironduke',103500)
  assert.ok(Math.hypot(report.x/NM-1.12,report.z/NM-91)<1.3)
 })
+
+test('D5–6 出港、前卫间隔与会合。第五战列舰分队稍后出发',()=>{
+ for(const [id,m]of [['ironduke',-150],['lion',-120],['kinggeorgev',-120],['barham',-80]]){
+   assert.ok(at(id,(m-3)*60).speed<.5,id)
+   assert.ok(at(id,(m+8)*60).speed>3,id)
+ }
+ const p=at('minotaur',21600),g=at('ironduke',21600),h=at('hampshire',21600)
+ assert.ok(Math.abs(range(p,g)/NM-10)<1.5)
+ assert.ok(Math.abs(range(p,h)/NM-5)<.6)
+ const c=at('ironduke',40500)
+ assert.ok(Math.hypot(c.x/NM+105.9,c.z/NM+73.6)<2.3)
+})
+test('GE165–167 两次接近与英方的 16 点回转',()=>{
+ const m=(a,b,t,d)=>assert.ok(Math.abs(range(at(a,t),at(b,t))-d)<450,[a,b,t])
+ m('garland','s24',79080,1040)
+ m('castor','frankfurt',79260,1000)
+ m('castor','elbing',79500,1700)
+ assert.ok(Math.abs(arc(at('garland',79260).bearing-at('garland',79080).bearing))>2.58)
+})

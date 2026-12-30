@@ -18,7 +18,8 @@ function bindHit(f,d,ships){
  for(let j=0;j<4;j++)start=d.time-flight(f.secondary?a.sideGun:a.gun,range(sample(a.track,start),sample(target.track,d.time)))
  return {start,f,d}
 }
-function cluster(v){
+import {passingShips}from './crossing.mjs'
+function cluster(v,screen){
  const {time:t,from,to,window}=v
  const arm=window.secondary?from.sideGun:from.gun
  const [a,b,dt]=findPair(from,to,t,arm)
@@ -28,6 +29,7 @@ function cluster(v){
  const dist=range(a,b)
  if(dist>arm.range+from.plan.h||(!h&&t+dt>to.lossAt))return null
  const limit=window.salvo?.[v.ordinal]??Infinity
+ const blocked=screen(a,b,t,dt,from,to)
  for(const [j,gun]of from.mounts.entries()){
     if(stars.length>=limit)break
     if(!!gun.arm!==!!window.secondary)continue
@@ -44,7 +46,7 @@ function cluster(v){
     const y=hit&&damage.style==='barbette'?to.plan.side+.305:part?part.rim+(part.secondary?0:.827)*part.h:hit?damage.style==='waterline'?0:to.plan.side:0
     const proposal={x:b.x+u*longAxisX-w*longAxisZ,z:b.z+u*longAxisZ+w*longAxisX,y,time:hit?h.time:t+dt,start,hit,id:j,
       side:gun.part.barrels===1?0:(v.ordinal+j)%2?1:-1}
-    const star=align(from,gun,proposal,window)
+    const star=align(from,gun,proposal,window,blocked)
     if(star)stars.push(star)
  }
  if(!stars.length)return null
@@ -137,8 +139,9 @@ export class Combat{
       }
    }
    pending.sort((a,b)=>a.time-b.time)
+   const screen=passingShips(Object.values(ships))
    for(const [id,v]of pending.entries()){
-      const shot=cluster({...v,id})
+      const shot=cluster({...v,id},screen)
       if(!shot)continue
       this.salvos.push(shot);shot.from.salvos.push(shot)
    }

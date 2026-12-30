@@ -37,6 +37,9 @@ export function curve(knots){
 }
 const segment=(k,v)=>k==='grand'?[...v.filter(m=>m[0]<2200),...newCourse]:k==='beatty'?[...approach(k,v).filter(m=>m[0]<2550),...pursuit]:k==='galatea'?[...v.filter(a=>a[0]<1200),...firstContacts,...v.filter(a=>a[0]>2020)]:approach(k,v)
 const routes=Object.fromEntries(Object.entries(marks).map(([k,v])=>[k,curve(segment(k,v))]))
+import {boedicker,madlung,michelsen,wintour,koch,hindmost}from './pickets.mjs'
+const fourthScreen=curve(wintour),seventhScreen=curve(koch),lastScouts=curve(hindmost)
+const secondScreen=curve(boedicker),damagedScout=curve(madlung),michelsenRoute=curve(michelsen)
 const {grand,scheer,beatty,hipper,evan,hood,galatea,scouts,night,mauve}=routes
 // Separate movements. H.I, H.V–VIII, X, XII, XIV, XV, XVIII; G.2, G.5–15, G.24, G.35–36.
 const cromarty=curve([[-2145,-316.4,40.9],[-2220,-315.6,40.9],[-2300,-307,43],[100,-274,51],[400,-223,60],[700,-173,69],[1000,-126,72],[1200,-99,69]])
@@ -105,7 +108,12 @@ const scott=curve([[2150,-11.44,-39.5],[2206,-11.24,-43.92],[2213,-10.75,-45.86]
 const firstDivision=curve([[1922,4,-3.5],[1930,4.6,-4.95],[1935,4.98,-6.03],[1939,4.97,-7.11],
  [1942,4.69,-7.56],[1944,4.05,-7.56],[1947,3.18,-7.31],[1949,2.59,-7.51],
  [1951,2.35,-8.27],[1957,2.02,-11.31],[2004,1.78,-14.7],[2010,1,-16.34]])
-const getBase=(s,t)=>{
+import {nightSearch}from './night-search.mjs'
+const missions=nightSearch({add,curve,insert,patch,minute,smoothAt,night})
+import {cruiserScreen}from './van.mjs'
+const van=cruiserScreen({curve,add,grand,cromarty,minute,patch,port})
+const getBase=(s,t)=>missions(s,t,van(s,t,regularStation(s,t)))
+const regularStation=(s,t)=>{
  const {unit,order:o,id}=s
  const [a,b]=fleetOffset(o)
  const q=t-o*.874, k=t-o*.646
@@ -210,6 +218,12 @@ const getBase=(s,t)=>{
  case 'D4':{
     p=add(grand(k-6.3),-3.82,1.21)
     p=insert(t,p,add(battle4(t-o*.387-((id==='garland'||id==='contest')?4.5*smoothAt(2332,2341,t)*(1-smoothAt(2355,2425,t)):0)),a*.35,b*.3),1955,2130,2650,2800)
+    if(t>=minute(2010)&&t<minute(2310)){
+       const order=[0,1,2,3,4,5,10,11,6,7,8,9][o], flank=order>4?1:0
+       const single=smoothAt(2222,2250,t),slot=order-flank*5*(1-single)
+       const d=fourthScreen(t-slot*.56)
+       p=insert(t,p,add(d,flank*(1-single)*.617,0),2010,2116,2250,2310)
+    }
     if(id==='tipperary')p=add(p,-.31*smoothAt(2310,2327,t),.60*smoothAt(2310,2327,t))
 
     return p
@@ -259,10 +273,21 @@ const getBase=(s,t)=>{
     const slot=o-smoothAt(1840,1855,t)
     const org=hipper(t-slot*1.047)
     p=t<=minute(1536)||t>=minute(2116)?org:insert(t,org,lagged(hipper,t,slot,500),1536,1546,2051,2116)
+    if((id==='derfflinger'||id==='vondertann')&&t>=minute(2104)){
+       const fourth=id==='vondertann'?1:0
+       const slow=patch(t,lastScouts(t-fourth*1.47),night(t-(22+fourth)*1.12),2200,2222)
+       p=patch(t,p,slow,2104,2124)
+    }
+    if(id==='seydlitz'&&t>=minute(2140)){
+       const trailing=add(helmMoltke(t-1.19),-.257,-.036)
+       p=patch(t,p,trailing,2140,2208)
+    }
     return id==='seydlitz'&&t>minute(1650)&&t<minute(1708)?insert(t,p,avoid(t),1650,1653,1702,1708):p
  }
  case 'R2':{
    p=scouts(q)
+   if(id==='frankfurt'||id==='pillau')p=insert(t,p,secondScreen(t-o*.461),2116,2143,2249,2317)
+   if(id==='elbing')p=insert(t,p,damagedScout(t),2116,2148,2250,2318)
    if(id==='elbing')p=insert(t,p,elbingFirst(t),1200,1315,1501,1518)
    if(id==='wiesbaden')p=add(p,-1.9*smoothAt(1740,1756,t),.135*smoothAt(1740,1756,t))
    return p
@@ -273,7 +298,10 @@ const getBase=(s,t)=>{
  }
  case 'T0':{
    p=o===0?add(lineG(t,6),-1.4,1.2):add(hipper(t-4),-1.42,-1)
-   if(!o)p=insert(t,p,add(lineG(t+6,15),-.9,-.26),2200,2325,2345,2420)
+   if(!o){
+      p=insert(t,p,add(lineG(t+6,15),-.9,-.26),2200,2325,2345,2420)
+      p=insert(t,p,michelsenRoute(t),2048,2105,2249,2318)
+   }
    else {
      p=insert(t,p,add(shark(t),-2.32,-.94),1745,1802,1806,1830)
      // A continuous turning circle as the cruisers approach the screen.
@@ -316,7 +344,11 @@ const getBase=(s,t)=>{
    if(o>=4)return insert(t,p,add(crippled(t),.95+(o-5)*.31,.61-(o-5)*.31),1848,1903,1941,2013)
    return insert(t,p,add(ambush(t+2.73-o*.39),a*.4-.16,b*.52+1.56),1847,1916,1927,1959)
  }
- case 'T7':return add(lineG(k,13),1.84+a,1.56+b)
+ case 'T7':{
+    const order=[0,3,4,5,1,2,6,7,8][o]
+    const line=seventhScreen(t-order*.289)
+    return insert(t,add(lineG(k,13),1.84+a,1.56+b),line,2050,2126,2211,2315)
+ }
  case 'T9':{
    p=add(hipper(k-1.8),-1.87+a,-1.52+b)
    p=insert(t,p,add(screen(t-(o-4)*.408),a*.52,b*.56),1510,1553,1659,1716)
@@ -326,29 +358,31 @@ const getBase=(s,t)=>{
  default:throw Error(unit)
  }
 }
-// Compact mooring lattices; individual moorings and the outbound fairways are illustrative.
+import {channels,port,jadeLane}from './departure.mjs'
+const departure=channels(curve)
+// Individual moorings and the outbound fairways are illustrative.
 const ports={
- forth:[-307.1,-57.53,10,-2120,-2300], scapa:[-289.6,113.4,10,-2210,-2340],
- cromarty:[-315.83,40.82,5,-2145,-2300], elbe:[93,-183.4,5,256,452],
+ elbe:[93,-183.4,5,256,452],
  jade:[72.2,-185.33,10,227,425], jadeFirst:[72.1,-183.2,9,55,250]
 }
-function origin({unit,fleet}){
+function origin(s){
+ const {unit,fleet}=s
  if(fleet==='DE'){
   if(unit==='G2')return 'elbe'
   return ['R1','R2','T1','T2','T6','T9'].includes(unit)?'jadeFirst':'jade'
  }
- if(unit==='B1'||unit==='B2')return 'cromarty'
- return ['BC0','BC1','BC2','BS5','L1','L2','L3','D1','D9','D13','AV'].includes(unit)?'forth':'scapa'
+ return port(s)
 }
 export function createPaths(db){
  const portsUsed={},drift=['wiesbaden','rostock','nestor','nomad','shark','v27','v48','tipperary']
  return db.ships.map((s,serial)=>{
   const key=s.id==="regensburg"?"jadeFirst":origin(s)
-  const [x,y,width,dep,off]=ports[key],i=portsUsed[key]??0
+  const [x,y,width,dep,off]=ports[key]||[0,0,1,0,0],i=portsUsed[key]??0
   portsUsed[key]=i+1
   const px=(i%width-width*.5)*.216,py=(Math.floor(i/width)-2)*.239
-  const moor=[x+px-.24*py,y+py+px*.14]
-  const castOff=minute(dep)+(i%7)*1.08
+  const pilot=s.fleet==='GB'?departure(s,key,i):null
+  const moor=pilot?.home||[x+px-.24*py,y+py+px*.14]
+  const castOff=pilot?.castOff??minute(dep)+(i%7)*1.08
   const fail=db.damage.find(d=>d.ship===s.id&&d.kind==='disable'&&drift.includes(s.id))
   const sink=db.damage.find(d=>d.ship===s.id&&d.kind==='lost')
   const failAt=(fail?.time??Infinity)/60
@@ -364,9 +398,14 @@ export function createPaths(db){
     if(t<=castOff)return moor
     if(t>=dying)return after(Math.min(t,lostAt+1))
     let p=getBase(s,t)
-    if(t<minute(off))p=blend(moor,p,smooth(castOff,minute(off),t))
+    if(pilot){
+       if(t<pilot.resume)p=blend(pilot.fairway(t),p,smooth(pilot.merge,pilot.resume,t))
+    }else{
+       if(t<minute(off))p=blend(moor,p,smooth(castOff,minute(off),t))
+       p=jadeLane(p,t)
+    }
     if(t>dying-.55)p=blend(p,originAt,smooth(dying-.55,dying+.06,t))
-    if(s.fleet==='DE'&&!sink&&t>minute(3230)){
+    if(s.fleet==='DE'&&s.unit!=='T2'&&!sink&&t>minute(3230)){
       const j=serial%99
       const home=[72.51+(j%10-4.5)*.24,-185.14+(Math.floor(j/10)-4)*.255]
       p=patch(t,p,home,3300,3555)

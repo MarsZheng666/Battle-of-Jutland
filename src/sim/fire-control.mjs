@@ -137,7 +137,7 @@ function prepare(s,t){
 }
 // Solve for one physical tube. Every origin includes the turret's azimuth,
 // the rotating trunnion, separation of paired tubes and the ship's attitude.
-export function align(s,gun,star,window){
+export function align(s,gun,star,window,blocked){
  const g=gun.part,arm=gun.arm||s.gun,t=star.start
  if(t>=gun.halt||t>=window.end+.01||gun.repairs.some(d=>t>=d.time&&t<d.recover))return null
  const q=prepare(s,t)
@@ -172,6 +172,7 @@ export function align(s,gun,star,window){
  // splash, target effect and delayed stereo propagation.
  Object.assign(star,{mount:g.name,index:gun.index,muzzle:{x:B.x,y:B.y,z:B.z},time:t+dt,azimuth,pitch,drag,
    arc:(1+drag)*d*Math.tan(pitch)-(star.y-B.y),angle,tilt})
+ if(blocked(star))return null
  gun.shots.push(key)
  return star
 }
