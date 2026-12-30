@@ -1,5 +1,6 @@
 import {earlyWorksDeck}from './early-works.mjs'
 import {seabridge}from './seabridge.mjs'
+import {leaders,leaderDeck}from './leaders.mjs'
 import {poleGear,aerialHeight}from '../../data/high-seas.mjs'
 import {pole}from './poles.mjs'
 import {watch}from './watch.mjs'
@@ -258,6 +259,7 @@ function boat(y,x,v,z,size,c,covered=false){
  }
 }
 function utilityDeck(y,p){
+ if(leaders(p))return leaderDeck(y,p,boat)
  const k=unit(p),l=y.level,c=skin(p)
  let x1=p.stacksPlan[0][0]+p.stacksPlan[0][1]*.63,x2=p.stacksPlan.at(-1)[0]-p.stacksPlan.at(-1)[1]*.69
  const small=p.type==='torpedo',w=p.w,wing=p.tors.some(t=>t.z!==0&&p.large)

@@ -5,7 +5,7 @@
 import {sample}from './tracks.mjs'
 export const secondBlast=46
 export const ruptures=new Set(['double','forward','split','chain','magazine'])
-const quiet=new Set(['rescue','adrift','flood','foregone','contact','cut','helm','steam','fan','jam'])
+const quiet=new Set(['rescue','adrift','flood','foregone','contact','cut','helm','shoal','steam','fan','jam'])
 const flame=new Set(['fire','flash','gunfire','forward','chain','split','double','magazine'])
 export function leavesFlame(d){
  return d.kind!=='repair'&&flame.has(d.style)

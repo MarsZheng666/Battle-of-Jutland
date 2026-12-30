@@ -1,4 +1,5 @@
 import {witnessesFor,witnessState,witnessStatus}from './witnesses.mjs'
+import {computeBarrier}from './barrier.mjs'
 import {damageState}from './damage.mjs'
 export {damageState}
 import {readTracks,sample}from './tracks.mjs'
@@ -20,6 +21,9 @@ export class Campaign{
       this.byId[rec.id]=ship
       return ship
    })
+   this.barrier=computeBarrier(this.byId[data.operationM.ship],data.operationM)
+   const time=this.byId.ostfriesland.damage.find(d=>d.kind==='flood').time
+   this.oldMine=this.at('ostfriesland',time,{time})
    this.combat=new Combat(data,this.byId)
    this.visitors=witnessesFor(this)
    this.actors=this.ships.concat(this.visitors)
@@ -52,6 +56,7 @@ export class Campaign{
       this.weather.visibility=mix(this.weather.visibility,mix(rangeKm,16,breakInMist)*1000,high)
       this.weather.scud=high*(1-breakInMist*.66)
     }
+    this.laid=1+lastWhere(this.barrier.drops,'time',this.time)
     this.active=this.combat.active(this.time)
     this.torpedoes=this.combat.torpedoes.filter(a=>this.time>=a.start&&this.time<=a.finish)
     return this
@@ -62,6 +67,11 @@ export class Campaign{
     if(q.lost)return '已沉没'
     if(q.adrift)return '已弃舰'
     if(q.sinking)return '正在沉没'
+    if(s.id===this.db.operationM.ship){
+       const {start,end,count}=this.db.operationM
+       if(this.time>=start&&this.time<=end)return '布雷中 · '+this.laid+' / '+count+' 枚'
+       if(this.time>end)return '已布雷 '+count+' 枚 · 返航'
+    }
     if(q.damage){
        const stop=s.damage.filter(d=>d.recover&&d.time<=this.time)
        if(stop.length){

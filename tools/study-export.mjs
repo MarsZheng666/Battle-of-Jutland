@@ -46,3 +46,8 @@ for(const s of sim.visitors)for(let t=s.from;t<=s.to;t+=10){
  theatre.push(['合理推演',dateString(t),gmt(t),s.id,s.name,compass(p.bearing),p.speed.toFixed(2),lat.toFixed(5),lon.toFixed(5),s.air?flightHeight(t).toFixed(1):'',s.refs.join(' ')])
 }
 writeCSV('witnesses',['性质','日期','GMT','代号','名称','真航向','航速_节','纬度_推演','经度_推演','离水高度_m','背景资料'],theatre)
+writeCSV('barrier',['性质','日期','GMT_约','舰名','序号','船艉纬度_推演','船艉经度_推演','低潮下深度_英尺','来源','注'],
+ sim.barrier.drops.map(q=>{
+   const [lon,lat]=unproject(q.x,q.z)
+   return ['合理推演',dateString(q.time),gmt(q.time),'abdiel',q.index+1,lat.toFixed(4),lon.toFixed(4),sim.barrier.feet,db.operationM.refs.join(' '),'无逐枚布放记录，按复原航迹等距分布。与 5 月 4 日雷障分开。']
+ }))

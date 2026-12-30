@@ -210,6 +210,10 @@ export class Director{
       const bob=1.-smooth(.06,.24,h)
       f.set(s.x+sn*r*L,Math.max(2.38,h*L)+bob*.31*Math.sin(t*.586),s.z-cos*r*L)
       o.set(s.x+cos*side,L*v+Math.min(0,-s.sink)*.034,s.z+sn*side)
+      if(aut&&(cue.name==='mineRun'||cue.name==='mineWake')){
+        const r=cue.name==='mineWake'?.458:.387
+        o.x=s.x-L*r*Math.sin(b);o.z=s.z+L*r*Math.cos(b)
+      }
       if(subject.air){
         f.y+=s.heave+1.782;o.y+=s.heave
         q.roll=s.roll*.245

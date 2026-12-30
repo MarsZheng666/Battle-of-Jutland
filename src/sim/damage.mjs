@@ -51,7 +51,13 @@ export function damageState(s,t,q={}){
     }
     if(a.ship==='seydlitz'&&a.kind==='flood'){
        const seq=smooth(0,13*3600,age)
-       q.trim-=seq*.026;q.sink+=seq*1.38
+       // GE209, approx. 13 m forward vs 9.3 m nominal draught.
+       // This models trim relative to a level waterline, not displaced tonnes.
+       q.trim-=seq*.009;q.sink+=seq*.661
+       q.list-=seq*.067
+    }
+    if(a.style==='ballast'){
+       q.trim+=.0084*k;q.sink+=.304*k
     }
     if(a.kind==='steer')q.list+=Math.sin(age*.0228)*.064*(1-smooth(0,590,age))
     if(['fire','turret','lost'].includes(a.kind))q.charred=Math.max(q.charred,a.power*smooth(0,4,age))

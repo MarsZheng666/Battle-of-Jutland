@@ -145,5 +145,11 @@ export function germanDeployment(scheer,elbe,night,t,i,mauve){
    }
    p=blend(p,ordered,phase(1920,1958,t))
  }
+ // H2001, 03:08 GMT. For the common change of course apply the
+ // same displacement to all divisions, not the time lag of the file.
+ if(t>=at(2708)){
+   const h=phase(2708,2716,t)*(1-phase(2731,2848,t))
+   p=add(p,-.72*h,-.998*h)
+ }
  return p
 }

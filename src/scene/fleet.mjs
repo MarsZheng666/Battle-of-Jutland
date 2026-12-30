@@ -60,7 +60,7 @@ export function rig(geometry,mat,s){
       U.hullInverse.value.copy(root.matrix).invert()
    }
    for(const [i,k]of ['scar','scar2'].entries()){
-     const hit=display?null:s.damage.filter(d=>d.time<=t&&d.kind!=='repair'&&d.kind!=='abandon'&&d.kind!=='engine'&&d.style!=='adrift').at(-1-i)
+     const hit=display?null:s.damage.filter(d=>d.time<=t&&d.kind!=='repair'&&d.kind!=='abandon'&&d.kind!=='engine'&&d.kind!=='ground'&&d.style!=='adrift').at(-1-i)
      const sc=U[k].value
      if(hit){
        const local=localPoint(s,base,hit.at*s.plan.h,s.plan.top,0,vec)

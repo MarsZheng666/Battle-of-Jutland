@@ -3,6 +3,7 @@ import {height as flightHeight}from '../sim/witnesses.mjs'
 import {activeLantern}from '../models/illumination.mjs'
 import * as T from 'three'
 import {Particles}from './particles.mjs'
+import {Laying}from './laying.mjs'
 import {Hawsers}from './assistance.mjs'
 import {hullPoint}from '../models/hull.mjs'
 import {bursts,emission,ruptures,leavesFlame}from '../sim/destruction.mjs'
@@ -44,6 +45,7 @@ export class Effects{
  constructor(U){
     this.scene=new T.Scene();this.p=new Particles(U)
     this.wake=new WakeField(U)
+    this.laying=new Laying(U);this.scene.add(this.laying.mesh)
     this.hawsers=new Hawsers()
     this.scene.add(this.p.mesh,this.wake.mesh,this.hawsers.mesh)
     this.lights=Array.from({length:8},()=>searchlight(U))
@@ -432,6 +434,7 @@ export class Effects{
    this.p.begin(sea.camera)
    this.wake.update(sim,sea)
    this.hawsers.update(sim,sea)
+   this.laying.update(sim,sea,this.p)
    this.seaplane(sim.byId.short184)
    for(const c of sim.db.contacts)if(this.time>=c.time&&this.time<c.time+12)this.contact(sim,c)
    for(let h of sim.active)this.shot(h)

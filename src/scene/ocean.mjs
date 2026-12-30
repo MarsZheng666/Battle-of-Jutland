@@ -17,7 +17,8 @@ export const shadowGLSL=/*glsl*/`
       float z=textureLod(uShade,q.xy+offset/uMapSize,0.).r;
       sun+=step(q.z-bias,z);
    }
-   return sun*.25;
+   float direct=max(uShowroom,smoothstep(-.012,.19,uDirection.y)*(1.-uCover*.17));
+   return mix(1.,sun*.25,direct);
  }
 `
 const waterVert=/*glsl*/`

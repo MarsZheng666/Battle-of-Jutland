@@ -112,11 +112,15 @@ import {nightSearch}from './night-search.mjs'
 const missions=nightSearch({add,curve,insert,patch,minute,smoothAt,night})
 import {cruiserScreen}from './van.mjs'
 const van=cruiserScreen({curve,add,grand,cromarty,minute,patch,port})
+import {passageRoutes}from './shoals.mjs'
 import {rescueRoutes}from './rescue.mjs'
 import {escapeRoutes}from './escape.mjs'
 const escape=escapeRoutes({curve,add,patch,minute,smoothAt})
 const rescue=rescueRoutes({curve,add,patch,minute,smoothAt})
-const getBase=(s,t)=>rescue(s,t,escape(s,t,missions(s,t,van(s,t,regularStation(s,t)))))
+const passages=passageRoutes({curve,patch,insert,minute,smoothAt,add,night,lineB})
+import {minelayerRoute}from './barrier.mjs'
+const abdiel=minelayerRoute({call,lineB,curve,patch,smoothAt,add,minute})
+const getBase=(s,t)=>rescue(s,t,escape(s,t,passages(s,t,missions(s,t,van(s,t,regularStation(s,t))))))
 const regularStation=(s,t)=>{
  const {unit,order:o,id}=s
  const [a,b]=fleetOffset(o)
@@ -210,7 +214,10 @@ const regularStation=(s,t)=>{
  }
  case 'LS':return add(grand(t-3.4-o*4),-2.25,1.28)
  case 'LH':return id==='chester'?insert(t,add(hood(q),-.72,.43),hoodScreen(t),1610,1700,1800,1840):add(hood(q),.62,-1.21)
- case 'DS':return add(grand(q-7),-1.7,.14+o*.09)
+ case 'DS':{
+    const normal=add(grand(q-7),-1.7,.14+o*.09)
+    return id==='abdiel'?abdiel(t,normal):normal
+ }
  case 'AV':return engadine(t)
  case 'D1':{
     p=add(beatty(k+1.7),-1.22,.18)
@@ -409,7 +416,7 @@ export function createPaths(db){
        p=jadeLane(p,t)
     }
     if(t>dying-.55)p=blend(p,originAt,smooth(dying-.55,dying+.06,t))
-    if(s.fleet==='DE'&&s.unit!=='T2'&&!escape.late.has(s.id)&&!rescue.late.includes(s.id)&&!sink&&t>minute(3230)){
+    if(s.fleet==='DE'&&s.unit!=='T2'&&!['seydlitz','pillau'].includes(s.id)&&!escape.late.has(s.id)&&!rescue.late.includes(s.id)&&!sink&&t>minute(3230)){
       const j=serial%99
       const home=[72.51+(j%10-4.5)*.24,-185.14+(Math.floor(j/10)-4)*.255]
       p=patch(t,p,home,3300,3555)

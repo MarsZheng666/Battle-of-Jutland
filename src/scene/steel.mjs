@@ -219,6 +219,10 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
    vec3 indirect=uAmbient*(.37+.71*vert);
    float front=sat(.55+.44*dot(N,normalize(vec3(-.32,.21,.61))));
    indirect*=.827+front*.27;
+   // Broad horizon fill keeps silhouettes legible in dark-adapted views.
+   float night=(1.-smoothstep(-.139,.043,uDirection.y));
+   indirect+=vec3(.026,.037,.054)*night*(.38+.79*vert+.54*(1.-facing));
+   incidence*=1.-night;
    vec3 col=paint*ao*(indirect+uDaylight*(.21+incidence*1.23)*(.54+.46*shadow));
    float glow=glazing?.32:deck?.065:.72;
    col+=uDaylight*fresnel*lobe*glow*shadow;

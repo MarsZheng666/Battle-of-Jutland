@@ -11,6 +11,10 @@ const crops=[
  ['cromarty',-326,35,35,16,30,-2*3600,0,'orion ajax monarch kinggeorgev',2],
  ['jade',51,-190,50,33,20,0,5*3600,'g41 derfflinger koenig g39 v30 konig',2],
  ['skagen',95,-50,100,110,8,28*3600,35*3600,'b98',5],
+ ['horn',22,-112,56,52,16,26*3600,30*3600,'westfalen moltke seydlitz pillau s24 s19 friedrichdergrosse',2],
+ ['amrum',43,-163,44,52,19,29*3600,36*3600,'ostfriesland seydlitz pillau g40 g39 v73 g38',2],
+ ['voyage',-3,-130,78,83,11,22*3600,30*3600,'seydlitz abdiel westfalen ostfriesland frankfurt s24 moltke',5],
+ ['field',30,-122,38,38,21,24.39*3600,30.8*3600,'abdiel westfalen moltke ostfriesland pillau',5],
  ['reef',31,-120,32,32,27,26*3600,32*3600,'westfalen pillau seydlitz v4 g40 friedrichdergrosse',2]
 ]
 for(const [id,e,n,w,h,k,t1,t2,ships,step]of crops){

@@ -3,7 +3,7 @@
  */
 import fs from 'node:fs'
 import {execFileSync}from 'node:child_process'
-import {Campaign}from '../src/sim/campaign.mjs'
+import {readTracks,sample as positionAt}from '../src/sim/tracks.mjs'
 import {compareObservation}from '../src/sim/observations.mjs'
 import {gmt}from '../src/sim/geo.mjs'
 const db=JSON.parse(fs.readFileSync('public/data/battle.json'))
@@ -19,8 +19,12 @@ function describe(series){
  }
  return {count:abs.length,mean:round(abs.reduce((a,b)=>a+b)/abs.length),median:q(.5),p90:q(.9),max:q(1),over2km:abs.filter(x=>x>2000).length}
 }
-function study(file){
- const sim=new Campaign(db,file.buffer.slice(file.byteOffset,file.byteOffset+file.byteLength))
+function study(file,ships=db.ships){
+ // Replaying present-day torpedo and gun windows against former positions
+ // would both bias the comparison and reject legitimate old track files.
+ const track=readTracks(file.buffer.slice(file.byteOffset,file.byteOffset+file.byteLength),ships)
+ const sim={at(id,time){if(!track[id])throw new Error('Missing comparative track for '+id)
+   return positionAt(track[id],time)}}
  const series=observations.map(r=>compareObservation(sim,r))
  const sample=(a,b)=>series.filter(r=>r.time>=a&&r.time<b&&['tiger','newzealand','princessroyal'].includes(r.ship))
  const result={all:describe(series),runs:describe(sample(0,times[3]))}
@@ -31,7 +35,8 @@ function study(file){
 const file='public/data/tracks.bin'
 const version=process.argv[2]
 const current=study(fs.readFileSync(file))
-const before=version?study(execFileSync('git',['show',version+':'+file],{maxBuffer:16777216})):null
+const historic=path=>execFileSync('git',['show',version+':'+path],{maxBuffer:16777216})
+const before=version?study(historic(file),JSON.parse(historic('public/data/battle.json')).ships):null
 console.table(Object.fromEntries(Object.keys(current).filter(k=>current[k]).map(k=>[k,{...current[k],priorMean:before?.[k]?.mean}])))
 fs.writeFileSync('output/verification/record-residuals.json',JSON.stringify({
   unit:'m',method:'Absolute differences between fitted centre ranges and printed yard values for the selected comparison ships. Some of these observations contributed to the reconstruction. Not an independent verification of accuracy.',

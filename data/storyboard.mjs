@@ -31,6 +31,8 @@ export const shots={
  escape:[-145,2.67,.48,32,.098,.04,-13,.37],
  twilight:[26,1.51,.062,33,.09,.095,12,-.075],
  light:[-129,1.79,.117,38,.084,.07,12,.15],
+ mineRun:[172,.927,.181,31,.032,.006,-8,-.068],
+ mineWake:[-163,.794,.079,29,.031,.016,-5,.039],
  closing:[127,2.46,.214,29,.11,.069,7,.33]
 }
 export const direction={
@@ -41,6 +43,7 @@ export const direction={
  impact:['rise','light','passage'],turn:['rise','overhead','chase','column'],night:['light','passage','horizon'],end:['closing']
 }
 export const cues={
+ 91440:['mineRun','chart','mineWake','light'],93840:['chart','chase'],96000:['profile','chart','light'],
  [-22800]:['chart'],[-18000]:['chart','horizon'],[-5400]:['column','chart','light'],3600:['light','surface','chart'],9000:['chart','column','chase'],
  50400:['chart','recon'],51600:['merchant@fjord','van@b109','chart'],52080:['opening2','rise'],52560:['reverse@galatea','profile'],
  54360:['rope@short184','passage'],54480:['launch@short184','bank@short184'],55200:['lowFly@short184','recon@frankfurt'],

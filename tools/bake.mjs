@@ -257,6 +257,13 @@ for(const p of paths){
        (time[i]>112240&&['marksman'].includes(p.s.id)))
     const use=guide?locked?1:guide.w**2*clamp((1.85-speed)/1.34):0
     let wish=use?target+arc(guide.heading-target)*use:target
+    // GE209. Hold the bow on its original bearing as the screws
+    // reverse to unseat the grounded ship. Do not swing through the shoal.
+    if(p.s.id==='seydlitz'){
+       const T=time[i]
+       if(T>=95940&&T<=97692)wish=160*DEG
+       if(T>=118650&&T<=121310)wish=174*DEG
+    }
     const tied=db.transfers.find(q=>(p.s.id===q.b||p.s.id===q.a)&&time[i]>=q.time-160&&time[i]<=q.end+160)
     if(tied){
        const snap=tied.snap??(tied.ease?Math.min(140,.8*tied.ease):160)

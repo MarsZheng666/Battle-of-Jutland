@@ -115,13 +115,17 @@
 1916.06.01,02:10:00,pommern,lost,鱼雷引爆弹药，舰体断裂,,,DD C A GB,magazine,58
 1916.06.01,02:15:00,v4,lost,舰艏爆炸后弃艇，原因有争议,,,A C,bow,270
 1916.06.01,02:37:00,turbulent,lost,黎明前与德舰接触后失踪,,,C DD H15,gunfire,80
+1916.06.01,02:40:00,seydlitz,ground,错过霍恩礁灯船，在浅滩搁浅,,,GE209 SDC G35,shoal,660
+1916.06.01,02:51:00,seydlitz,repair,倒车脱浅，舰艏仍在进水,,,GE209 SDC,shoal,1110
 1916.06.01,03:32:00,g40,hit,后轮机附近中弹，蒸汽泄漏，约十分钟后失去动力。拖航中缆绳屡断,,,GE199 GE200 D225,machinery,204
 1916.06.01,03:42:00,g40,disable,因漏汽停车，由 G37 拖带，参见信号 2062。系缆时间与换缆过程未明,,,GE200 GE209 SG1,waterline,120
 1916.06.01,04:03:00,rostock,abandon,撤到随行艇上。撤员先后顺序推演,,,GE200 SG1,rescue,938
 1916.06.01,04:25:00,rostock,lost,无法拖回，撤员后由 V71 与 V73 加速沉没,,,GE200 GE211 SG1 C GB G36,scuttle,222
-1916.06.01,05:20:00,ostfriesland,flood,返航途中触雷，带伤返港,,,C S G36,torpedo,120
+1916.06.01,05:20:00,ostfriesland,flood,右舷触雷，四个舱室进水，仍能跟上舰队,,,GE208 GE209 SG1 C S G36,torpedo,120
 1916.06.01,06:05:00,sparrowhawk,structure,碰撞受创的前段从断口脱落,,,D A2,foregone,128
 1916.06.01,07:45:00,warrior,abandon,失去浮力，恩加丁号靠帮撤人,,,A2 D C,rescue,1800
 1916.06.01,08:15:00,warrior,lost,人员撤离后弃舰漂流，沉没时刻不详,,,A2 C D,adrift,17280
 1916.06.01,08:40:00,s32,disable,再也不能靠自身动力航行，在林维灯塔附近抛锚，等待拖带,,,GE209 SG1,steam,50
+1916.06.01,09:00:00,seydlitz,ground,在赫尔努姆对面再度搁浅,,,GE209 SDW,shoal,1260
 1916.06.01,09:10:00,sparrowhawk,lost,拖缆断裂，神射手号救人后将其击沉,,,A2 D321 H18,gunfire,208
+1916.06.01,09:21:00,seydlitz,repair,后部舱室注水平衡船体，逐渐脱浅,,,GE209 SDW,ballast,1260

@@ -150,7 +150,7 @@ const stacks={
   Weymouth:[10.6,2.7,-5.8,-13.1],Bristol:[12,4.1,-3.8,-11.7],Boadicea:[9.2,-5.7],Blonde:[10.1,-6.4],Active:[9.6,-6.8],
   Wiesbaden:[10.3,1.3,-9.7],Pillau:[11.8,2.1,-9.3],Graudenz:[10.3,1,-9.9],Karlsruhe:[12,4,-10],
   Konigsberg:[11.4,2,-11.4],Bremen:[9.9,-.5,-10.8],Gazelle:[7.2,-6.92],Engadine:[11.7,3.36],
-  Faulknor:[13,4.5,-6.3,-13.4],Marksman:[13.9,6.6,-4.6,-12.8],Abdiel:[13.9,6.6,-4.6,-12.8],
+  Faulknor:[13,4.5,-6.3,-13.4],Marksman:[18.2,10.5,4.01,-3.88],Abdiel:[13.56,5.68,-1.15,-9.03],
   Acasta:[13.95,4.1,-8.2],Acheron:[11.8,-1.9],Laforey:[11.91,-1.2],Talisman:[13.5,5.6,-7.2],M:[13.12,3.7,-7.72],Yarrow:[12.5,-2.2],
   V1:[12.71,-4.31],G7:[13.36,-3.72],S13:[12.24,-3.66],V189:[10.6,-6.8],V25:[13.48,-3.63],
   S31:[13.1,-3.4],G37:[12.7,-3.67],V43:[12.63,-3.21],S49:[12.6,-3.41],V67:[12.61,-3.76],G85:[12.24,-4.82],
@@ -164,6 +164,18 @@ function lightPlan(c,s){
  const M=[[L*(cr?.186:c.type==='TB'?.254:.201),L*(cr?.275:.256),arm?3:1,L*(cr?.178:.178),-1],[-L*(cr?.21:.239),L*(cr?.26:.178),1,L*.157,1]]
  const first=L*(c.type==='TB'?.34:.333),last=-L*.342
  let stations=[first,last]
+ // Parkes pp.135–136. The two central 4-inch pieces sit on the
+ // centreline. Abdiel lost both after guns to make room for her mine deck.
+ if(c.key==='Abdiel'||c.key==='Marksman'){
+    const mine=c.key==='Abdiel'
+    for(const [i,stack]of S.entries()){
+       stack[1]=2.28;stack[2]=2.19;stack[3]=!mine&&!i?14.52:11.33
+    }
+    const gun=i=>.5*(S[i][0]+S[i+1][0])-.22
+    return [[mine?31.74:35.91,[gun(0),0,1],...(mine?[]:[[gun(2),0,1],-36.52])],S,
+       mine?[[16.12,33.1,1,18.47,-1],[-32.73,19.25,1,12,1]]:[[21.17,27.6,1,17.3,-1],[-28.03,16.5,1,11.09,1]],
+       mine?22.21:26.06,mine?15.13:20.64,2.69,2.14,[]]
+ }
  if(c.layout==='AC6')stations=[first,[L*.128,w*.358],[L*.128,-w*.358],[-L*.12,w*.358],[-L*.12,-w*.358],last]
  if(c.layout==='AC4')stations=[first,[L*.071,w*.355],[L*.071,-w*.355],last]
  if(c.layout==='C1')stations=[[-L*.253,0,1],last]

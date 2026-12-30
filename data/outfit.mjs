@@ -33,6 +33,8 @@ export function tubeLayout(c,s){
     rack(large?.166:.172,1,-.738,-.27,true)
     rack(large?-.153:c.count===2?-.136:-.087,pair?2:1)
     rack(large?-.265:-.252,pair?2:1)
+ }else if(c.key==='Marksman'){
+    rack(-.126,2);rack(-.21,2)
  }else if(c.type==='DL'||c.type==='DD'){
     const large=c.type==='DL',mult=c.secondary.includes('2 ×')?1:2
     const short=c.stacks===2
@@ -169,10 +171,10 @@ export const sourceKeys={
   "NBF"
  ],
  "Marksman": [
-  "NBMA"
+  "NBMA","PK135","PK136","R59701"
  ],
  "Abdiel": [
-  "NBMA"
+  "NBMA","PK135","PK136","R48468","D298"
  ],
  "Talisman": [
   "NBT"

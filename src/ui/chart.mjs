@@ -1,6 +1,7 @@
 import {NM,DEG,TAU,bearing,range,compass,mix,clamp,positionText,project,unproject,gmt,days,lastWhere}from '../sim/geo.mjs'
 import {torpedoAt}from '../sim/combat.mjs'
 import {titleOf,roles}from '../sim/campaign.mjs'
+import {hornBank,lightvessel}from '../sim/barrier.mjs'
 import {dir}from './shared.mjs'
 import {reports,commanders}from '../../data/commands.mjs'
 
@@ -8,7 +9,8 @@ export const layerTypes=[
  ['name','舰艇名称',1],['country','舰艇国籍',0],['unit','舰级与编队',0],['track','历史航迹',1],
  ['heading','当前航向',0],['speed','当前航速',0],['aim','射击目标',1],['distance','交战距离',1],
  ['reach','主炮射程',0],['fish','鱼雷航迹',1],['sight','能见度范围',0],['wind','风向与风速',1],
- ['grid','经纬网格',1],['rose','指北针与比例尺',1],['orders','战术命令',0],['event','关键事件',0]
+ ['grid','经纬网格',1],['rose','指北针与比例尺',1],['orders','战术命令',0],['event','关键事件',0],
+ ['mine','布雷与触雷',1],['shoal','霍恩礁水道',1]
 ]
 export const defaultLayers=()=>Object.fromEntries(layerTypes.map(([id,,flag])=>[id,!!flag]))
 const sites=[
@@ -95,6 +97,10 @@ export class Chart{
          const mid=(p,q)=>({x:(p.x+q.x)*.5,z:(p.z+q.z)*.5})
          if(k>=64560&&k<72420){
             centre=mid(b,d);span=Math.max(44700,range(b,d)*2.16)
+         }else if(focus.id==='abdiel'&&t>=90000){
+            centre=mid(focus.state,sim.barrier.drops[0]);span=Math.max(40400,range(focus.state,sim.barrier.drops[0])*1.68)
+         }else if(focus.id==='seydlitz'&&t>=95120){
+            centre=focus.state;span=41300
          }else if(k>=72420&&k<99000){
             centre=mid(d,b);span=Math.max(62000,range(d,b)*1.44)
          }else{
@@ -387,6 +393,9 @@ export class Chart{
       this.points.set(s.id,this.screen(p.x,p.z,sea?(s.air?p.heave:0)+s.plan.top+Math.min(13,s.plan.h*.08):0))
       if(!coarse||s.flag||s===focus)this.trail(g,s,focus)
    }
+   if(!sea&&layers.shoal)this.shallows(g)
+   if(!side&&layers.mine)this.barrier(g,focus)
+   if(!sea)for(const {x,y,visible}of this.points.values())if(visible)this.typography.push({l:x-3,t:y-4,r:x+3,b:y+4})
    if(layers.sight)this.ring(g,q,sim.weather.visibility,'#94ccdfb3','能见度示意  '+(sim.weather.visibility/1000).toFixed(1)+' km')
    if(layers.reach&&focus.gun.range)this.ring(g,q,focus.gun.range,'#efc47eb3','主炮约 '+(focus.gun.range/1000).toFixed(1)+' km',[2,5])
    if(!side){
@@ -405,6 +414,76 @@ export class Chart{
       this.label(g,s,focus,hover)
    }
    if(layers.rose&&!sea)this.scale(g,clean)
+ }
+ pilotNote(g,p,str,col){
+   if(!p.visible)return
+   g.save();g.font=mapFont(12);g.textAlign='left'
+   const n=Math.ceil(g.measureText(str).width)
+   const spots=[[20,-14],[20,25],[-20-n,-14],[-20-n,25],[20,47],[20,-43]]
+   for(let dx of [54,87,126,170])spots.push([dx,-19],[-dx-n,-19],[dx,26],[-dx-n,26])
+   for(const [x,y]of spots){
+     const a=p.x+x,b=p.y+y
+     if(!this.sea&&[...this.points.values()].some(q=>q.x>=a-8&&q.x<a+n+8&&q.y>=b-18&&q.y<b+8))continue
+     if(!this.reserve(a-4,b-15,n+8,19))continue
+     line(g,p.x,p.y,x>0?a-5:a+n+5,b-4,col+'90')
+     g.fillStyle='#0e202bd4';g.fillRect(a-4,b-14,n+8,19)
+     ink(g,str,a,b,col,0);break
+   }
+   g.restore()
+ }
+ shallows(g){
+    if(this.z<.0017)return
+    const ps=hornBank.map(a=>this.screen(...a))
+    const h=this.screen(lightvessel.x,lightvessel.z)
+    const [e,n]=project(...this.sim.db.operationM.vyl)
+    const v=this.screen(e,n)
+    g.save()
+    g.lineWidth=1.18;g.setLineDash([3,3]);g.strokeStyle='#89bbbbad'
+    this.curve(g,ps.length-1,i=>ps[i])
+    g.fillStyle='#92c8bb1c';g.fill();g.setLineDash([])
+    for(const [p,name] of [[h,'霍恩礁'],[v,'Vyl']]){
+       if(!p.visible)continue
+       dot(g,p.x,p.y,4.11,'#163947','#b5d8ce')
+       line(g,p.x,p.y-7,p.x,p.y+7,'#b5d8ce')
+       line(g,p.x-7,p.y,p.x+7,p.y,'#b5d8ce')
+       this.pilotNote(g,p,name+' 灯船 · 约位','#c2d9cf')
+    }
+    if(this.z>.003)this.pilotNote(g,ps[28],'10 m 浅滩轮廓 · 德图 35','#9fc9be')
+    g.restore()
+ }
+ barrier(g,focus){
+    const {sim,sea,z}=this,n=sim.laid,{drops}=sim.barrier
+    if(!n||sea&&focus.id!=='abdiel'&&focus.id!=='ostfriesland')return
+    g.save()
+    const ps=drops.slice(0,n).map(d=>this.screen(d.x,d.z,.12))
+    const gold='#ebcb8e',detailed=sea||z>.037
+    g.strokeStyle='#efc37f97';g.lineWidth=1.1
+    if(!sea)this.curve(g,n-1,i=>ps[i])
+    let last
+    for(let i=0;i<ps.length;i++){
+      const p=ps[i]
+      if(!p.visible||last&&Math.hypot(last.x-p.x,last.y-p.y)<(detailed?5.5:3.6))continue
+      last=p
+      dot(g,p.x,p.y,detailed?2.54:1.325,detailed?'#282c2e':gold,gold)
+      if(detailed){
+        line(g,p.x,p.y-4.7,p.x,p.y-1.3,gold)
+        line(g,p.x-3.9,p.y+2.25,p.x-1.1,p.y+.72,gold)
+        line(g,p.x+3.9,p.y+2.25,p.x+1.1,p.y+.72,gold)
+      }
+    }
+    if(!sea&&last&&(z>.002||focus.id==='abdiel')){
+       const note='6 月 1 日布雷区 · '+n+' 枚  推演'
+       this.pilotNote(g,ps[0].visible?ps[0]:ps.find(p=>p.visible),note,gold)
+    }
+    if(sim.time>=sim.oldMine.time){
+       const p=this.screen(sim.oldMine.x,sim.oldMine.z,.11)
+       if(p.visible){
+         dot(g,p.x,p.y,5.3,'#573835','#f4ad99')
+         for(let k of [-1,1])line(g,p.x-4,p.y+k*4,p.x+4,p.y-k*4,'#f4ad99')
+         if(!sea&&z>.00164)this.pilotNote(g,p,'触雷处 · 5 月 4 日旧雷障（约）','#f4b69d')
+       }
+    }
+    g.restore()
  }
  worldGrid(g,sea){
    const p=sea.base.clone().add(sea.camera.position)

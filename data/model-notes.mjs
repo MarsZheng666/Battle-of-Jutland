@@ -1,6 +1,8 @@
 // Interpretation notes are attached to the represented configuration, not
 // to a peacetime or post-refit historical photograph in the gallery.
 export const evidenceNotes={
+ Abdiel:'据照片和帕克斯第 135 至 136 页恢复四根等高烟囱，在前两根之间保留一门炮。去掉后两门炮和鱼雷管。帆布屏取自照片，帆布内的轨道和机械为艺术复原。布雷数按舰长报告。格林尼治馆藏 NPA4510 有 1926 年修订，未据此补装后期武备。',
+ Marksman:'四门 102 毫米炮沿中线，两门位于烟囱间。神射手号与肯彭费尔特号均按照片加高首座烟囱。细部站位为推演。',
  Lion:'据 NPB5846、5847 定位主炮弹药筒。第三座为 Q 炮塔，在第二、第三烟囱之间。参照格林尼治馆藏 116756、116801，舷侧保留收起的防雷网和斜撑。',
  QueenMary:'按玛丽女王号防护图复原炮位。前甲板室各舷四门 4 英寸炮。防雷网、舷梯和通风口的位置参照近似舰推演。',
  Tiger:'Q 炮塔在第三烟囱之后。按 NPC3383 与虎号战报识别炮位，烟囱间设短吊杆支柱。未采用战后改装的高主桅。',

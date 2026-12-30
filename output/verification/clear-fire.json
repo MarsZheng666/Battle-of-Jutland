@@ -1,5 +1,5 @@
 {
- "shots": 11424,
+ "shots": 11422,
  "records": [
   {
    "key": "nicator→v29 via s33",
@@ -914,7 +914,7 @@
    "key": "birmingham→hamburg via elbing",
    "time": 80649.42502871732,
    "when": "22:24:09",
-   "level": 10.31,
+   "level": 10.3,
    "mount": "T",
    "hit": false,
    "id": 3269
@@ -941,7 +941,7 @@
    "key": "birmingham→hamburg via elbing",
    "time": 80669.30307654646,
    "when": "22:24:29",
-   "level": 10.56,
+   "level": 10.53,
    "mount": "V",
    "hit": false,
    "id": 3280
@@ -959,7 +959,7 @@
    "key": "hamburg→dublin via elbing",
    "time": 80673.78959058049,
    "when": "22:24:34",
-   "level": 5.28,
+   "level": 5.27,
    "mount": "R",
    "hit": false,
    "id": 3282
@@ -968,7 +968,7 @@
    "key": "hamburg→dublin via elbing",
    "time": 80673.96159058048,
    "when": "22:24:34",
-   "level": 6.15,
+   "level": 6.14,
    "mount": "T",
    "hit": false,
    "id": 3282
@@ -977,7 +977,7 @@
    "key": "hamburg→dublin via elbing",
    "time": 80684.15269439705,
    "when": "22:24:44",
-   "level": 7.66,
+   "level": 7.65,
    "mount": "P",
    "hit": false,
    "id": 3288
@@ -986,7 +986,7 @@
    "key": "hamburg→dublin via frauenlob",
    "time": 80684.15269439705,
    "when": "22:24:44",
-   "level": 6.16,
+   "level": 6.15,
    "mount": "P",
    "hit": false,
    "id": 3288
@@ -995,7 +995,7 @@
    "key": "hamburg→dublin via frauenlob",
    "time": 80684.32469439706,
    "when": "22:24:44",
-   "level": 4.04,
+   "level": 4.03,
    "mount": "R",
    "hit": false,
    "id": 3288
@@ -1004,7 +1004,7 @@
    "key": "hamburg→dublin via frauenlob",
    "time": 80684.49669439705,
    "when": "22:24:44",
-   "level": 3.78,
+   "level": 3.77,
    "mount": "T",
    "hit": false,
    "id": 3288
@@ -1013,7 +1013,7 @@
    "key": "hamburg→dublin via frauenlob",
    "time": 80684.84069439706,
    "when": "22:24:45",
-   "level": 3.46,
+   "level": 3.43,
    "mount": "X",
    "hit": false,
    "id": 3288
@@ -1022,7 +1022,7 @@
    "key": "hamburg→dublin via elbing",
    "time": 80697.90911636915,
    "when": "22:24:58",
-   "level": 7.86,
+   "level": 7.85,
    "mount": "P",
    "hit": false,
    "id": 3295
