@@ -55,16 +55,17 @@ export function lightStations(p){
      // incorporated into the same platform as the chart house.
      const w=Math.min(p.w*1.76,16.11*k)
      const rise=p.large||p.med?7.33:p.type==='torpedo'?4.15:6.29
-     post(p.bridge-1.79*k,v+(rise+.14)*k-.086,s*w*.461,s*1.04,k*.67,null,false)
+     post(p.battery?p.masts[0][0]-.69:p.bridge-1.79*k,p.battery?v+7.137:v+(rise+.14)*k-.086,s*w*.461,s*1.04,k*.67,null,false)
      if(!p.large)continue
      if(p.key==='QE'){
-       post(e[0]-3.23,e[3]-7.53,s*3.69,s*1.98,1,[e[0]-.86,s*1.29])
+       post(e[0]-3.51,e[3]-7.356,s*3.77,s*1.98,1,[e[0]-.86,s*1.29])
        post(e[0]+2.85,e[3]-7.53,s*3.88,s*1.16,1,[e[0]+.87,s*1.39])
+       if(p.id==='barham')post(p.masts[0][0]-.266,v+15.17,2.36*s,s*.849,.878,[p.masts[0][0],s*.347])
        post(a-1.61,aft+6.23,3.71*s,s*2.31,.923,[a,1.41*s])
      }else if(p.key==='IronDuke'){
        post(e[0]+4.19,e[3]-6.85,s*2.81,s*1.67,1,[e[0]+2.13,s])
-       post(a-2.27,aft+6.8,s*4.1,s*2.38,.914,[a,s])
-     }else post(a-.33,aft+6.26,s*3.52,s*2.19,.936,[a,s])
+       post(a-2.27,v+3.91,s*4.1,s*2.38,.914,[a,s])
+     }else post(a-.33,p.battery?v+3.86:aft+6.26,s*3.52,s*2.19,.936,[a,s])
    }
  }
  index.set(p,out)
@@ -89,6 +90,11 @@ export function lightGear(y,p){
      const spanX=Math.abs(x-a),spanZ=Math.abs(z-b)
      const shape=oval(x,v,z,r*1.26,r,10)
      y.block(u,v-.275,w,spanX+2.29*k,spanZ+1.78*k,.244,colour,.53,1,col.dark)
+     if(p.key==='QE'&&x<4&&x>-11&&v>p.top+8){
+       // RMG 35192, enclosed look-out at the stern side of the funnels.
+       y.drum(x,v-2.358,z,r*1.087,2.342,colour,12,r*1.13,col.gun)
+       if(!y.level)for(const e of [-1,1])y.tube([x+.47*e,v-1.054,z+s*1.139],[x+.461*e,v-1.054,z+s*1.42],.183,col.glass,8)
+     }
      y.band(shape,oval(x,v+.18,z,1.32*r,r*1.06,10),col.plate)
      y.close(oval(x,v+.18,z,1.32*r,r*1.06,10),col.ring)
      if(!y.level){

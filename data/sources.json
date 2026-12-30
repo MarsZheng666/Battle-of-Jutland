@@ -105,7 +105,7 @@
     "格林尼治皇家博物馆 RMG",
     "铁公爵号艏楼甲板竣工图 · 馆藏 58653",
     "https://www.rmg.co.uk/collections/objects/rmgc-object-58653",
-    "图纸目录与结构参照。没有取得所有肋位、线型和各舰完整的竣工图。"
+    "用于 A、B、Q、X、Y 炮座、两条烟道和炮廓沿纵轴的相对安排。 英国馆藏编号 NPB4696。"
   ],
   "P2": [
     "格林尼治皇家博物馆 RMG",
@@ -803,12 +803,6 @@
     "https://www.rmg.co.uk/collections/objects/rmgc-object-58599",
     "1909 年完工状态并记录修订至 1914 年。图示 P、Q 座的左右及艏艉关系。"
   ],
-  "NPB4696": [
-    "皇家格林尼治博物馆",
-    "铁公爵号艏楼甲板竣工图",
-    "https://www.rmg.co.uk/collections/objects/rmgc-object-58653",
-    "用于 A、B、Q、X、Y 炮座、两条烟道和炮廓沿纵轴的相对安排。"
-  ],
   "NPA6505": [
     "皇家格林尼治博物馆",
     "伊丽莎白女王级防护与总体布置图",
@@ -958,5 +952,65 @@
     "虎号舰长报告 · 最后几轮交锋",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=205",
     "20 时 21 分报告见到可能是三烟囱的战列舰并交火，20 时 29 分敌舰转向。目标舰名未确定。"
+  ],
+  "WA6": [
+    "英国皇家格林尼治博物馆",
+    "厌战号艏楼甲板的六英寸炮盾",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-35173",
+    "罗塞斯干船坞所摄。5 月 31 日战斗中，右舷第二烟囱后的甲板炮盾被弹片击毁。证明该舰当日仍有上层炮。"
+  ],
+  "WA6B": [
+    "英国皇家格林尼治博物馆",
+    "厌战号右舷炮位下方破损",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-35196",
+    "另一张现场照片。弹片破坏木甲板，在炮盾内侧留下凹坑。参照结构位置，未实测其破口大小。"
+  ],
+  "QEG": [
+    "NavWeaps · Tony DiGiulian",
+    "英国 6 英寸 Mk XII 舰炮与甲板炮架",
+    "https://www.navweaps.com/Weapons/WNBR_6-45_mk12.php",
+    "引馆藏 N16489 厌战号战后照片，指出外露炮位在 1916 年入厂改装时拆除。不能仅凭年份断定交战时已拆。"
+  ],
+  "QEB": [
+    "《Queen Elizabeth Class Battleships》出版商试读",
+    "伊丽莎白女王级 · 六英寸炮的重新安置",
+    "https://api.pageplace.de/preview/DT0400.9781783465606_A26651854/preview-9781783465606_A26651854.pdf#page=6",
+    "主桅前两门露背式炮盾，计十四门。群舰改装月份依据不足，巴勒姆、马来亚及英勇的上层炮位参照厌战号推演。"
+  ],
+  "QEV": [
+    "Navypedia · 舰型年表",
+    "伊丽莎白女王级 · 建成状态及变动",
+    "https://navypedia.org/ships/uk/brit_bb1_queen_elizabeth.htm",
+    "末四舰完成时的布置，1916 年移除上层炮、增装高射炮。未注具体月份。"
+  ],
+  "PK18": [
+    "奥斯卡·帕克斯 · 1922 年 · 第 18 页",
+    "英国皇家海军舰艇 · 铁公爵级",
+    "https://upload.wikimedia.org/wikipedia/commons/c/ce/Ships_of_the_Royal_Navy_%28IA_shipsofroyalnavy00park%29.pdf#page=22",
+    "说明艉部炮位因风浪妨碍操作移至前部遮蔽甲板。书中地中海时期的短主桅不用于本战。"
+  ],
+  "PK22": [
+    "奥斯卡·帕克斯 · 1922 年 · 第 22 至 25 页",
+    "英国皇家海军舰艇 · 伊丽莎白女王级",
+    "https://upload.wikimedia.org/wikipedia/commons/c/ce/Ships_of_the_Royal_Navy_%28IA_shipsofroyalnavy00park%29.pdf#page=26",
+    "描述从十六门到十四门、再到十二门的演变，前段舷侧炮廓错列、前桅及巴勒姆号的识别特点。书中标称火力属战后。"
+  ],
+  "RV6": [
+    "Navypedia · 舰型年表",
+    "复仇级 · 中部炮廓与射界",
+    "https://www.navypedia.org/ships/uk/brit_bb1_royal_sovereign.htm",
+    "副炮较前级后移，后两门可朝向舰艉方向。主炮跨射范围仍以遮蔽测试约束。"
+  ],
+  "RVW": [
+    "英国皇家格林尼治博物馆",
+    "复仇级舷侧画稿",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-116851",
+    "馆方推测为 1916 至 1917 年的复仇号，题注中的皇家橡树号与索具不符。前桅横桁的间距只作参考。"
+  ],
+  "RVL": [
+    "Naval Encyclopedia",
+    "复仇级 · 竣工布局与改装",
+    "https://naval-encyclopedia.com/ww2/uk/revenge-class-battleships.php",
+    "副炮分为十二门舷侧炮和两门有炮盾的甲板炮。无战后飞机平台。"
   ]
 }

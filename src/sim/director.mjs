@@ -1,5 +1,7 @@
 import {secondBlast,slowCues}from './destruction.mjs'
-import {Vector3}from 'three'
+import {Vector3,Euler}from 'three'
+import {watch}from '../models/watch.mjs'
+const bridgeAttitude=new Euler()
 import {DEG,TAU,arc,mix,smooth,clamp,lastWhere}from './geo.mjs'
 import {cues,direction,shots}from '../../data/storyboard.mjs'
 export const mapModes=new Set(['strategy','tactical','command'])
@@ -171,13 +173,12 @@ export class Director{
       f.set(o.x+Math.sin(a)*r,Math.max(2.05,o.y+Math.sin(this.freeHeight)*this.freeDistance),o.z-Math.cos(a)*r)
       q.fov=36*this.manual.zoom;q.near=Math.min(1,.07+.001*this.freeDistance)
     }else if(this.mode==='bridge'){
-      const p=subject.plan,k=p.large?1:p.med?.855:p.type==='torpedo'?.509:.712
-      const high=['Lion','Tiger','QueenMary'].includes(p.key)
-      const offset=p.bridge+(high?3.048:5.12)*k
-      const h=Math.max(2.31,p.top+(high?13.633:p.large||p.med?11.31:p.type==='cruiser'?9.86:7.14)*k+s.heave-s.sink+offset*(s.pitch+s.trim))
-      f.set(s.x+Math.sin(b)*offset,h,s.z-Math.cos(b)*offset)
-      o.set(f.x+Math.sin(b+m.bearing)*135,f.y+Math.tan(m.elevation+s.pitch)*135,f.z-Math.cos(b+m.bearing)*135)
-      q.fov=54*m.zoom;q.roll=s.roll*.59;q.near=.076
+      const v=subject.watch??=watch(subject.plan)
+      const qPitch=s.pitch+s.trim,qRoll=s.roll+s.list
+      f.fromArray(v).applyEuler(bridgeAttitude.set(qRoll,Math.PI*.5-b,qPitch,'YZX'))
+      f.x+=s.x;f.z+=s.z;f.y=Math.max(1.61,f.y+s.heave-s.sink)
+      o.set(f.x+Math.sin(b+m.bearing)*135,f.y+Math.tan(m.elevation+qPitch*Math.cos(m.bearing)-qRoll*Math.sin(m.bearing))*135,f.z-Math.cos(b+m.bearing)*135)
+      q.fov=54*m.zoom;q.roll=(qRoll*Math.cos(m.bearing)+qPitch*Math.sin(m.bearing))*.9;q.near=.076
     }else{
       let a,r,h,v,off=0
       if(aut){

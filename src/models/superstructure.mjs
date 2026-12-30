@@ -1,3 +1,5 @@
+import {watch}from './watch.mjs'
+import {dreadnought}from './dreadnought-works.mjs'
 import {cats,battlecruiser}from './battlecruisers.mjs'
 import {lightGear}from './illumination.mjs'
 import {ranks,atlasUV,clothStation}from '../../data/colours.mjs'
@@ -90,7 +92,7 @@ function bridge(y,p){
     for(let i=0;i<3;i++)y.tube([x+.95*k,wh+2.46*k,(i-1)*1.84*k],[x+.95*k,wh+3.79*k,(i-1)*1.84*k],.067*k,col.plate,5)
  }
  if(p.large||p.med)finder(y,p,x-.69*k,wh+2.67*k,0,.93*k,p.german?5.78:3.94)
- return [x+towerDepth*.577,wh+2.41*k,0]
+ return watch(p)
 }
 function funnel(y,p,fp,i){
  const [x,d,w,h]=fp,l=y.level,k=unit(p),g=p.german
@@ -171,7 +173,7 @@ function mast(y,p,mp,idx){
     const f=main&&p.mod.includes('foreStruts')?.76:1
     const dz=p.key==='Invincible'&&!main?4.03:p.med?4.76:6.61
     y.tube([x+sign*6.44*k,v,k*dz*s],[x,top,0],.521*k*f,col.plate,l?5:9,.39*k*f)
-    if(l<2)y.cable([x+sign*3.19*k,(v+top)*.48,s*3.38*k],[x,(v+top)*.48,0],.149*k,c)
+    if(l<2)y.cable([x+sign*3.22*k,(v+top)*.5,s*dz*k*.5],[x,(v+top)*.5,0],.149*k,c)
    }
  }
  if(main||legs===3||p.german&&p.large){
@@ -190,26 +192,43 @@ function mast(y,p,mp,idx){
     if(!l){const edge=oval(x,top+.44*k,0,1.89*k,1.89*k,10);y.rail([...edge,edge[0]],.8*k)}
  }
  if(l>2)return
+ // Tie the halyards to a pin rail on the mast, the cap shrouds to
+ // an existing yard, and the standing rigging to actual chainplates.
+ const footing=v+(main?5.494:3.939)*k
+ const fixed=Math.min(k*2.911,p.w*.372)
+ if(!l){
+    y.tube([x,footing,-fixed],[x,footing,fixed],.071*k,col.bolt,5)
+    for(const s of sides)y.tube([x,footing-1.583*k,0],[x,footing,s*fixed],.073*k,col.plate,5)
+ }
  const levels=main?[top-2.66*k,top+(h-top)*.451,flagPole]:[top-.58*k,top+(h-top)*.571,flagPole]
  for(let [i,yy]of levels.entries()){
    if(main&&i===0&&p.id==='warspite')continue
+   if(main&&i===1&&p.id==='royaloak')continue
    const wd=(main?[1.04,.732,.437]:[.716,.627,.394])[i]*p.w
    y.tube([x,yy,-wd],[x,yy,wd],(l===2?.16:.09)*k,col.cable,l?4:6)
    if(l<2)for(let s of sides){
      const A=[x,yy,wd*s]
      y.cable(A,[x,Math.min(h,yy+wd*.61),0],y.wire*.81)
      y.cable(A,[x,yy-wd*.24,0],y.wire*.78)
-     if(!l)for(let m of [1,2,3,4]){
-       y.cable([x,yy,s*wd*(.31+.137*m)],[x+(main?1.4:-1.4),v+6.31*k,s*wingsWidth(p)*.55],.021,col.cable,.47)
+     if(!l&&(i===0||i===1&&main&&p.id==='warspite'))for(let m of [0,1,2,3,4]){
+       y.cable([x,yy,s*wd*(.38+.137*m)],[x,footing,s*fixed*(.52+m*.113)],.026*k,col.cable,.263*k)
      }
    }
  }
  if(l<2){
    const flank=p.tors.some(t=>t.z&&Math.abs(t.x-x)<16*k)
    for(let s of sides){
-    y.cable([x,h-.34*k,0],[x,top-6.83*k,p.w*.42*s],y.wire*.599)
-    y.cable([x,top-.16*k,.22*s],[x,p.top+1.63*k,p.w*(flank?.066:.87)*s],y.wire*.87)
-    y.cable([x,top-.39*k,.21*s],[x+(main?-1:1)*p.h*.044,v+.94*k,(flank?.042:.641)*p.w*s],y.wire*.74)
+    const pin=(u,r)=>{
+       const a=[u,deck(p,u)+.042,s*p.w*(flank?.083:r)]
+       if(!l)y.block(u,a[1]-.094,a[2],.52*k,.252*k,.298*k,col.plate,.266)
+       return a
+    }
+    const shortLead=p.key==='Colossus'&&main||p.key==='Faulknor'&&!main
+    const spacing=shortLead?p.key==='Colossus'?.91:.22:p.h*.044
+    const anchor=pin(x,.649),back=pin(x+(main?-1:1)*spacing,.513)
+    y.cable([x,top-.16*k,.22*s],anchor,y.wire*.87)
+    y.cable([x,top-.39*k,.21*s],back,y.wire*.74)
+    if(!l&&main)y.cable([x,h-.34*k,0],[x,flagPole,s*p.w*.419],.031*k,col.cable)
    }
    if(!main){
      y.tube([x,top-4*k,0],[x-p.h*.163,top+2.5*k,0],.146*k,col.plate,6,.084*k)
@@ -218,7 +237,6 @@ function mast(y,p,mp,idx){
    if(!l&&main)ladder(y,x+.69*k,v,0,top-.16*k,-1,.044*k)
  }
 }
-function wingsWidth(p){return Math.min(p.w*1.36,13.46*unit(p))}
 function boat(y,x,v,z,size,c,covered=false){
  const strip=(h,w,ratio)=>[[-.51,0],[-.45,-.69],[-.28,-.98],[.278,-1],[.405,-.71],[.53,0],[.406,.71],[.276,1],[-.28,.98],[-.45,.69]].map(([a,b])=>[x+size*ratio*a,v+size*(h+.033*a*a*4),z+w*size*b])
  const keel=strip(-.016,.026,.72),belt=strip(.076,.111,.96),rim=strip(.124,.124,1)
@@ -353,8 +371,9 @@ function colours(y,p){
 }
 export function superstructure(y,p){
  y.part('bridge')
- const bridgePoint=cats(p)?battlecruiser(y,p,{windows,ladder,finder,boat}):bridge(y,p)
- if(!cats(p)){
+ const tools={windows,ladder,finder,boat}
+ const bridgePoint=p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
+ if(!cats(p)&&!p.battery){
    y.part('utility')
    utilityDeck(y,p)
  }
@@ -370,8 +389,9 @@ export function superstructure(y,p){
         const z=p.w*u*(.256+j*.082)
         y.cable([x1,h1*.935,z],[x2,h2*.893,z*.83],y.wire*.888,col.cable,2.41+j*.32)
       }
-      y.cable([x1,h1*.91,0],[p.h*.917,p.top+4.06,u*.5],y.wire*.682,col.cable,.57)
-      y.cable([x2,h2*.931,0],[-p.h*.923,p.side+4.57,u*.5],y.wire*.68,col.cable,.17)
+      const stem=p.h*.963,stern=-p.h*.951,k=p.large?1:p.type==='torpedo'?.53:.76
+      y.cable([x1,h1*.91,0],[stem+.57*k,deck(p,stem)+3.91*k,u*.064*k],y.wire*.682,col.cable,.57)
+      y.cable([x2,h2*.931,0],[stern-.377*k,deck(p,stern)+4.551*k,u*.064*k],y.wire*.68,col.cable,.17)
     }
     colours(y,p)
  }

@@ -1,0 +1,2192 @@
+[
+ {
+  "key": "kinggeorgev@0",
+  "ships": [
+   "kinggeorgev"
+  ],
+  "eye": [
+   31.64698,
+   17.552,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "KGV@0",
+  "ships": [
+   "ajax",
+   "centurion"
+  ],
+  "eye": [
+   31.64698,
+   17.552,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Erin@0",
+  "ships": [
+   "erin"
+  ],
+  "eye": [
+   29.99698,
+   17.562,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 42.84,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "orion@0",
+  "ships": [
+   "orion"
+  ],
+  "eye": [
+   31.04698,
+   17.362000000000002,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 42.55,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "Orion@0",
+  "ships": [
+   "monarch",
+   "conqueror",
+   "thunderer"
+  ],
+  "eye": [
+   31.04698,
+   17.362000000000002,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 42.55,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "ironduke@0",
+  "ships": [
+   "ironduke"
+  ],
+  "eye": [
+   24.83818,
+   23.207,
+   0.57
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Revenge@0",
+  "ships": [
+   "royaloak",
+   "revenge"
+  ],
+  "eye": [
+   22.698420000000002,
+   21.887,
+   0.57
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "superb@0",
+  "ships": [
+   "superb"
+  ],
+  "eye": [
+   35.656980000000004,
+   17.072000000000003,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Canada@0",
+  "ships": [
+   "canada"
+  ],
+  "eye": [
+   37.22698,
+   18.042,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "benbow@0",
+  "ships": [
+   "benbow"
+  ],
+  "eye": [
+   24.83818,
+   23.207,
+   0.57
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Bellerophon@0",
+  "ships": [
+   "bellerophon",
+   "temeraire"
+  ],
+  "eye": [
+   35.656980000000004,
+   17.072000000000003,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "StVincent@0",
+  "ships": [
+   "vanguard",
+   "collingwood",
+   "stvincent"
+  ],
+  "eye": [
+   36.36698,
+   17.172,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 36.71,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "colossus@0",
+  "ships": [
+   "colossus"
+  ],
+  "eye": [
+   30.35698,
+   16.682000000000002,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 38.04,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "Neptune@0",
+  "ships": [
+   "neptune"
+  ],
+  "eye": [
+   30.92698,
+   16.792,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 37.8,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "marlborough@0",
+  "ships": [
+   "marlborough"
+  ],
+  "eye": [
+   24.83818,
+   23.207,
+   0.57
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Colossus@0",
+  "ships": [
+   "hercules"
+  ],
+  "eye": [
+   30.35698,
+   16.682000000000002,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 38.04,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "Agincourt@0",
+  "ships": [
+   "agincourt"
+  ],
+  "eye": [
+   42.826980000000006,
+   17.362000000000002,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 45.29,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "lion@0",
+  "ships": [
+   "lion"
+  ],
+  "eye": [
+   33.874,
+   21.947,
+   0.52
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "princessroyal@0",
+  "ships": [
+   "princessroyal"
+  ],
+  "eye": [
+   33.874,
+   21.947,
+   0.52
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "QueenMary@0",
+  "ships": [
+   "queenmary"
+  ],
+  "eye": [
+   34.634,
+   21.837,
+   0.52
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Tiger@0",
+  "ships": [
+   "tiger"
+  ],
+  "eye": [
+   34.344,
+   21.907,
+   0.52
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "newzealand@0",
+  "ships": [
+   "newzealand"
+  ],
+  "eye": [
+   41.34698,
+   17.592,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 37.6,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "indefatigable@0",
+  "ships": [
+   "indefatigable"
+  ],
+  "eye": [
+   41.34698,
+   17.592,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 37.6,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "invincible@0",
+  "ships": [
+   "invincible"
+  ],
+  "eye": [
+   37.21698000000001,
+   17.602,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 38.06,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "inflexible@0",
+  "ships": [
+   "inflexible"
+  ],
+  "eye": [
+   37.21698000000001,
+   17.602,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 38.06,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "indomitable@0",
+  "ships": [
+   "indomitable"
+  ],
+  "eye": [
+   37.21698000000001,
+   17.602,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 38.06,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "barham@0",
+  "ships": [
+   "barham"
+  ],
+  "eye": [
+   25.48153,
+   22.797000000000004,
+   0.57
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "valiant@0",
+  "ships": [
+   "valiant"
+  ],
+  "eye": [
+   25.48153,
+   22.797000000000004,
+   0.57
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "warspite@0",
+  "ships": [
+   "warspite"
+  ],
+  "eye": [
+   25.48153,
+   22.797000000000004,
+   0.57
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "malaya@0",
+  "ships": [
+   "malaya"
+  ],
+  "eye": [
+   25.48153,
+   22.797000000000004,
+   0.57
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "defence@0",
+  "ships": [
+   "defence"
+  ],
+  "eye": [
+   39.4442679,
+   15.78885,
+   0.6155999999999999
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Warrior@0",
+  "ships": [
+   "warrior",
+   "cochrane"
+  ],
+  "eye": [
+   38.4866679,
+   15.78885,
+   0.6155999999999999
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Edinburgh@0",
+  "ships": [
+   "dukeofedinburgh",
+   "blackprince"
+  ],
+  "eye": [
+   38.4866679,
+   15.78885,
+   0.6155999999999999
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "minotaur@0",
+  "ships": [
+   "minotaur"
+  ],
+  "eye": [
+   39.4442679,
+   15.78885,
+   0.6155999999999999
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Devonshire@0",
+  "ships": [
+   "hampshire"
+  ],
+  "eye": [
+   36.2750679,
+   15.78885,
+   0.6155999999999999
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 24.76,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "Minotaur@0",
+  "ships": [
+   "shannon"
+  ],
+  "eye": [
+   39.4442679,
+   15.78885,
+   0.6155999999999999
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "galatea@0",
+  "ships": [
+   "galatea"
+  ],
+  "eye": [
+   34.70624976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 24.96,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "Arethusa@0",
+  "ships": [
+   "phaeton",
+   "inconstant",
+   "royalist"
+  ],
+  "eye": [
+   34.70624976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 24.96,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "Caroline@0",
+  "ships": [
+   "cordelia",
+   "comus",
+   "caroline"
+  ],
+  "eye": [
+   35.45024976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 24.98,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "southampton@0",
+  "ships": [
+   "southampton"
+  ],
+  "eye": [
+   36.19424976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 25.75,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Birmingham@0",
+  "ships": [
+   "birmingham",
+   "nottingham"
+  ],
+  "eye": [
+   36.24224976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 25.8,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Chatham@0",
+  "ships": [
+   "dublin"
+  ],
+  "eye": [
+   36.19424976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 25.75,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "falmouth@0",
+  "ships": [
+   "falmouth"
+  ],
+  "eye": [
+   35.954249759999996,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 25.5,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Weymouth@0",
+  "ships": [
+   "yarmouth"
+  ],
+  "eye": [
+   35.954249759999996,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 25.5,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Birkenhead@0",
+  "ships": [
+   "birkenhead",
+   "chester"
+  ],
+  "eye": [
+   36.19424976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 25.75,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Bristol@0",
+  "ships": [
+   "gloucester"
+  ],
+  "eye": [
+   35.954249759999996,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 25.5,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "calliope@0",
+  "ships": [
+   "calliope"
+  ],
+  "eye": [
+   35.42624976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 24.95,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Cambrian@0",
+  "ships": [
+   "constance",
+   "canterbury"
+  ],
+  "eye": [
+   35.42624976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 24.95,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Boadicea@0",
+  "ships": [
+   "boadicea",
+   "bellona"
+  ],
+  "eye": [
+   32.42624976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 21.67,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "Active@0",
+  "ships": [
+   "active"
+  ],
+  "eye": [
+   32.42624976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 21.67,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "Blonde@0",
+  "ships": [
+   "blanche"
+  ],
+  "eye": [
+   32.42624976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 21.67,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "Abdiel@0",
+  "ships": [
+   "abdiel"
+  ],
+  "eye": [
+   25.769012819999997,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 19.39,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Acheron@0",
+  "ships": [
+   "oak",
+   "defender",
+   "acheron",
+   "ariel",
+   "attack",
+   "hydra",
+   "badger",
+   "lizard",
+   "goshawk",
+   "lapwing"
+  ],
+  "eye": [
+   20.00901282,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 13.19,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "fearless@0",
+  "ships": [
+   "fearless"
+  ],
+  "eye": [
+   32.42624976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 21.67,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "tipperary@0",
+  "ships": [
+   "tipperary"
+  ],
+  "eye": [
+   26.241812819999996,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 19.87,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "Acasta@0",
+  "ships": [
+   "spitfire",
+   "sparrowhawk",
+   "garland",
+   "contest",
+   "porpoise",
+   "unity",
+   "achates",
+   "ambuscade",
+   "ardent",
+   "fortune",
+   "shark",
+   "christopher",
+   "acasta",
+   "owl",
+   "hardy",
+   "midge"
+  ],
+  "eye": [
+   21.569012819999998,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 14.94,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "broke@0",
+  "ships": [
+   "broke"
+  ],
+  "eye": [
+   26.241812819999996,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 19.87,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "M@0",
+  "ships": [
+   "ophelia",
+   "mischief",
+   "moorsom",
+   "morris",
+   "ossory",
+   "martial",
+   "magic",
+   "minion",
+   "mystic",
+   "mons",
+   "mandate",
+   "michael",
+   "marne",
+   "milbrook",
+   "manners",
+   "obedient",
+   "mindful",
+   "marvel",
+   "onslaught",
+   "maenad",
+   "narwhal",
+   "nessus",
+   "noble",
+   "opal",
+   "nonsuch",
+   "menace",
+   "munster",
+   "maryrose",
+   "obdurate",
+   "moresby",
+   "nestor",
+   "nomad",
+   "nicator",
+   "onslow",
+   "narborough",
+   "pelican",
+   "petard"
+  ],
+  "eye": [
+   22.001012819999996,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 15.39,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "lydiard@0",
+  "ships": [
+   "lydiard"
+  ],
+  "eye": [
+   21.66501282,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 15.04,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "Laforey@0",
+  "ships": [
+   "liberty",
+   "landrail",
+   "laurel"
+  ],
+  "eye": [
+   21.66501282,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 15.04,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "castor@0",
+  "ships": [
+   "castor"
+  ],
+  "eye": [
+   35.42624976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 24.95,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "kempenfelt@0",
+  "ships": [
+   "kempenfelt"
+  ],
+  "eye": [
+   25.769012819999997,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 19.39,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Yarrow@0",
+  "ships": [
+   "moon",
+   "mounsey",
+   "morningstar",
+   "nerissa"
+  ],
+  "eye": [
+   21.86901282,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 15.25,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "faulknor@0",
+  "ships": [
+   "faulknor"
+  ],
+  "eye": [
+   26.241812819999996,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 19.87,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "marksman@0",
+  "ships": [
+   "marksman"
+  ],
+  "eye": [
+   25.769012819999997,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 19.39,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "champion@0",
+  "ships": [
+   "champion"
+  ],
+  "eye": [
+   35.42624976,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 24.95,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Talisman@0",
+  "ships": [
+   "termagant",
+   "turbulent"
+  ],
+  "eye": [
+   24.68901282,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 18.29,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Engadine@0",
+  "ships": [
+   "engadine"
+  ],
+  "eye": [
+   26.450249760000002,
+   12.440159999999997,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 17.18,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "konig@0",
+  "ships": [
+   "konig"
+  ],
+  "eye": [
+   24.09579,
+   17.092000000000002,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Konig@0",
+  "ships": [
+   "grosserkurfurst",
+   "kronprinz",
+   "markgraf"
+  ],
+  "eye": [
+   24.09579,
+   17.092000000000002,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "kaiser@0",
+  "ships": [
+   "kaiser"
+  ],
+  "eye": [
+   35.87888,
+   17.242,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 38.72,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "prinzregentluitpold@0",
+  "ships": [
+   "prinzregentluitpold"
+  ],
+  "eye": [
+   35.87888,
+   17.242,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 38.72,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "kaiserin@0",
+  "ships": [
+   "kaiserin"
+  ],
+  "eye": [
+   35.87888,
+   17.242,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 38.72,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "friedrichdergrosse@0",
+  "ships": [
+   "friedrichdergrosse"
+  ],
+  "eye": [
+   35.87888,
+   17.242,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 38.72,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "ostfriesland@0",
+  "ships": [
+   "ostfriesland"
+  ],
+  "eye": [
+   36.03888,
+   16.702,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 36.93,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "Helgoland@0",
+  "ships": [
+   "thuringen",
+   "helgoland",
+   "oldenburg"
+  ],
+  "eye": [
+   36.03888,
+   16.702,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 36.93,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "posen@0",
+  "ships": [
+   "posen"
+  ],
+  "eye": [
+   30.94888,
+   16.292,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Nassau@0",
+  "ships": [
+   "rheinland",
+   "nassau",
+   "westfalen"
+  ],
+  "eye": [
+   30.94888,
+   16.292,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "deutschland@0",
+  "ships": [
+   "deutschland"
+  ],
+  "eye": [
+   27.90888,
+   16.512,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Braunschweig@0",
+  "ships": [
+   "hessen"
+  ],
+  "eye": [
+   27.90888,
+   16.502000000000002,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Deutschland@0",
+  "ships": [
+   "pommern",
+   "schlesien",
+   "schleswigholstein"
+  ],
+  "eye": [
+   27.90888,
+   16.512,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "hannover@0",
+  "ships": [
+   "hannover"
+  ],
+  "eye": [
+   27.90888,
+   16.512,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "lutzow@0",
+  "ships": [
+   "lutzow"
+  ],
+  "eye": [
+   31.79579,
+   15.384369033480743,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Derfflinger@0",
+  "ships": [
+   "derfflinger"
+  ],
+  "eye": [
+   32.20579,
+   15.32055716253798,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Seydlitz@0",
+  "ships": [
+   "seydlitz"
+  ],
+  "eye": [
+   40.56579,
+   17.222,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 0,
+  "near": 0,
+  "closest": 99,
+  "angles": {}
+ },
+ {
+  "key": "Moltke@0",
+  "ships": [
+   "moltke"
+  ],
+  "eye": [
+   37.59579,
+   17.262,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 43.36,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "VonDerTann@0",
+  "ships": [
+   "vondertann"
+  ],
+  "eye": [
+   36.38579,
+   17.092000000000002,
+   0.72
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 38.22,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "frankfurt@0",
+  "ships": [
+   "frankfurt"
+  ],
+  "eye": [
+   37.60396256000001,
+   11.75016,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 27.8,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "Pillau@0",
+  "ships": [
+   "elbing",
+   "pillau"
+  ],
+  "eye": [
+   33.019162560000005,
+   11.75016,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 27.37,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "Wiesbaden@0",
+  "ships": [
+   "wiesbaden"
+  ],
+  "eye": [
+   37.60396256000001,
+   11.75016,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 27.8,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "stettin@0",
+  "ships": [
+   "stettin"
+  ],
+  "eye": [
+   31.03576256,
+   11.75016,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 20.09,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Bremen@0",
+  "ships": [
+   "munchen",
+   "hamburg"
+  ],
+  "eye": [
+   32.21616256,
+   11.75016,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 17.3,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "Gazelle@0",
+  "ships": [
+   "frauenlob"
+  ],
+  "eye": [
+   27.95636256,
+   11.75016,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 18.18,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "Konigsberg@0",
+  "ships": [
+   "stuttgart"
+  ],
+  "eye": [
+   31.03576256,
+   11.75016,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 20.09,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "rostock@0",
+  "ships": [
+   "rostock"
+  ],
+  "eye": [
+   39.839962560000004,
+   11.75016,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 25.23,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "regensburg@0",
+  "ships": [
+   "regensburg"
+  ],
+  "eye": [
+   36.546662559999994,
+   11.75016,
+   0.51264
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 27.53,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "g39@0",
+  "ships": [
+   "g39"
+  ],
+  "eye": [
+   23.766799920000004,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 12.38,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "G37@0",
+  "ships": [
+   "g40",
+   "g38",
+   "g37"
+  ],
+  "eye": [
+   23.766799920000004,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 12.38,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "S31@0",
+  "ships": [
+   "s32",
+   "s36",
+   "s34",
+   "s33",
+   "s35"
+  ],
+  "eye": [
+   23.79449992,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 12.4,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "b98@0",
+  "ships": [
+   "b98"
+  ],
+  "eye": [
+   28.89129992,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 17.35,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "G101@0",
+  "ships": [
+   "g101",
+   "g102",
+   "g103",
+   "g104"
+  ],
+  "eye": [
+   28.143399920000004,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 15.79,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "B97@0",
+  "ships": [
+   "b112",
+   "b97",
+   "b109",
+   "b110",
+   "b111"
+  ],
+  "eye": [
+   28.89129992,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 1,
+  "near": 0,
+  "closest": 17.35,
+  "angles": {
+   "rig": 1
+  }
+ },
+ {
+  "key": "s53@0",
+  "ships": [
+   "s53"
+  ],
+  "eye": [
+   23.79449992,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 12.4,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "V67@0",
+  "ships": [
+   "v71",
+   "v73",
+   "v69"
+  ],
+  "eye": [
+   24.459299920000003,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 12.92,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "G85@0",
+  "ships": [
+   "g88",
+   "g87",
+   "g86"
+  ],
+  "eye": [
+   24.597799920000003,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 13.03,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "V48@0",
+  "ships": [
+   "v48"
+  ],
+  "eye": [
+   24.76399992,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 2,
+  "near": 0,
+  "closest": 13.16,
+  "angles": {
+   "rig": 2
+  }
+ },
+ {
+  "key": "S49@0",
+  "ships": [
+   "s54",
+   "s50",
+   "s51",
+   "s52"
+  ],
+  "eye": [
+   23.79449992,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 12.4,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "G41@0",
+  "ships": [
+   "g42"
+  ],
+  "eye": [
+   24.736299920000004,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 13.14,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "g11@0",
+  "ships": [
+   "g11"
+  ],
+  "eye": [
+   21.550799920000003,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 10.57,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "V1@0",
+  "ships": [
+   "v2",
+   "v4",
+   "v6",
+   "v1",
+   "v3",
+   "v5"
+  ],
+  "eye": [
+   21.43999992,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 10.48,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "G7@0",
+  "ships": [
+   "g8",
+   "g7",
+   "g9",
+   "g10"
+  ],
+  "eye": [
+   21.550799920000003,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 10.57,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "g41@0",
+  "ships": [
+   "g41"
+  ],
+  "eye": [
+   24.736299920000004,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 13.14,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "V43@0",
+  "ships": [
+   "v44",
+   "v45",
+   "v46"
+  ],
+  "eye": [
+   23.79449992,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 12.4,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "s24@0",
+  "ships": [
+   "s24"
+  ],
+  "eye": [
+   21.550799920000003,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 10.57,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "S13@0",
+  "ships": [
+   "s15",
+   "s17",
+   "s20",
+   "s16",
+   "s18",
+   "s19",
+   "s23"
+  ],
+  "eye": [
+   21.550799920000003,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 10.57,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "V189@0",
+  "ships": [
+   "v189"
+  ],
+  "eye": [
+   22.215599920000002,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 5,
+  "near": 0,
+  "closest": 11.1,
+  "angles": {
+   "rig": 5
+  }
+ },
+ {
+  "key": "v28@0",
+  "ships": [
+   "v28"
+  ],
+  "eye": [
+   23.489799920000003,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 12.16,
+  "angles": {
+   "rig": 3
+  }
+ },
+ {
+  "key": "V25@0",
+  "ships": [
+   "v27",
+   "v26",
+   "v30",
+   "v29"
+  ],
+  "eye": [
+   23.489799920000003,
+   7.79561,
+   0.36648
+  ],
+  "rays": 87,
+  "blocked": 3,
+  "near": 0,
+  "closest": 12.16,
+  "angles": {
+   "rig": 3
+  }
+ }
+]

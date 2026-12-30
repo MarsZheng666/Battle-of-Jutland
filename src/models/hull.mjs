@@ -1,3 +1,4 @@
+import {armourWidth}from '../../data/dreadnoughts.mjs'
 import {propulsion}from './propulsion.mjs'
 import {oval,chamfer,col,tint,WOOD,GLASS,IRON,NET,WATER} from './yard.mjs'
 import {mix,clamp,smooth,seed,TAU} from '../sim/geo.mjs'
@@ -27,7 +28,8 @@ export function deck(p,x){
 }
 export function hullPoint(p,x,y,s){
  const t=x/p.h,b=width(p,x)
- return [x,y,b*s*(1+(.08*smooth(.35,1,t)-.015)*smooth(.5,p.top,y))]
+ const z=b*(1+(.08*smooth(.35,1,t)-.015)*smooth(.5,p.top,y))
+ return [x,y,s*(p.recess&&y>p.side+.083?armourWidth(p.recess,x,z):z)]
 }
 function hullShell(y,p){
  const low=y.level>1,far=y.level>2,w=p.w,tall=p.draught
@@ -36,6 +38,7 @@ function hullShell(y,p){
  const farBlue=dark?blue:p.german?0x646e72:0x495660
  const base=low?farBlue:blue,bl=tint(base,.87)
  const list=far?[-1,-.947,-.8,-.56,-.24,0,.35,.61,.79,1]:y.level===2?[...stations]:stations.flatMap((t,i)=>i?[mix(stations[i-1],t,.5),t]:[t])
+ if(!low&&p.recess)for(const [x]of p.recess)list.push(x/p.h)
  if(p.poop)for(const x of p.poop)list.push(2*x-.00012,2*x+.00012)
  if(p.raise&&Math.abs(p.step)<p.h){list.push(p.step/p.h-.00012,p.step/p.h+.00012);list.sort((a,b)=>a-b)}
  const forms=list.map(t=>{
@@ -58,6 +61,13 @@ function hullShell(y,p){
       [mix(upperwl,x,.34),h*.344,b*1.0015,tint(bl,1.12)],
       [mix(upperwl,x,.74),h*.76,mix(b,upper,.59),base],[x,h-.22,upper*.997,tint(base,1.05)],
       [x,h-.09,upper+.037,bl],[x,h,upper+.042,tint(base,1.22)]]
+    if(p.recess&&!low){
+       // The full beam carries the armour belt. Above its shelf the hull
+       // itself steps in around the gun ports. A standing ledge remains.
+       const sill=Math.min(h-.513,p.side)
+       sections.splice(10,1,[x,sill-.107,b,base],[x,sill,b*1.002,col.plate],
+          [x,sill+.006,upper,col.gun],[x,sill+.196,upper,bl])
+    }
     return {x,h,b,upper,sections}
  })
  // Continuous loft with hard chines at changes of plate or paint. Separate rings
@@ -114,6 +124,7 @@ function sideDetail(y,p){
      const h=deck(p,x)-1.25-row*2.55
      if(h<1.8||Math.abs(x)<.21*p.h&&row||row&&j%3===0||!row&&j%11===0)continue
      if(row===0&&p.second.some(d=>Math.abs(d-x)<2.4)&&p.calibre>230)continue
+     if(row===0&&p.recess&&x<=p.battery.ends[0]&&x>=p.battery.ends[1])continue
      const a=hullPoint(p,x,h,s)
      const at=w=>[a[0],a[1],a[2]+s*w]
      if(!y.level)y.tube(at(-.09),at(.085),radius*1.26,col.edge,8)
@@ -202,13 +213,13 @@ function deckGear(y,p){
     y.drum(x,v+.6*s,z,r*1.23,.13*s,col.plate,10)
    }
    for(let u of [.856,.793,.725,.6,.31,-.43,-.61,-.721,-.796]){
-     const [x,v,z]=at(u,width(p,u*h)*.79)
+     const [x,v,z]=at(u,armourWidth(p.recess,u*h,width(p,u*h))*.79)
      if(lane(x)||p.tors.some(t=>Math.hypot(t.x-x,t.z-z)<(p.large?7:p.med?4.5:1.97))||p.banks.some(g=>Math.hypot(g.x-x,g.z-z)<4.3))continue
      y.block(x,v-.16,z,1.53*s,.71*s,.17*s,col.plate)
      for(let k of [-1,1])y.drum(x+k*.37*s,v-.02,z,.18*s,.54*s,col.ring,7,.22*s)
    }
    if(!y.level)for(let i=0;i<16;i++){
-     const x=(-.65+i*.08)*h,w=width(p,x)
+     const x=(-.65+i*.08)*h,w=armourWidth(p.recess,x,width(p,x))
      if(p.tors.some(t=>Math.abs(x-t.x)<5&&t.z*a>0))continue
      const v=deck(p,x),z=w*a*.78
      if(lane(x)||p.banks.some(g=>Math.hypot(g.x-x,g.z-z)<4.91))continue

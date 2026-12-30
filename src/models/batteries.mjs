@@ -1,3 +1,4 @@
+import {sixBattery}from './six-inch.mjs'
 import {col,tint,IRON,oval}from './yard.mjs'
 import {deck,hullPoint}from './hull.mjs'
 // Casemates have a sill, a continuous armoured side return, cheeks,
@@ -60,6 +61,7 @@ function breech(y,x,z,base,p,s,inside){
 }
 export function secondary(y,p){
  if(y.level>2||p.key==='Lion'||p.key==='QueenMary')return
+ if(p.battery)return sixBattery(y,p)
  const below=p.large&&p.german||recessed.has(p.key)
  for(const s of [-1,1]){
    let prev

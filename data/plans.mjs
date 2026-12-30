@@ -1,3 +1,4 @@
+import {sixInch,returns}from './dreadnoughts.mjs'
 import {cruiser,cruisers}from './german-cruisers.mjs'
 import {propellerCount,tubeLayout}from './outfit.mjs'
 /**
@@ -39,16 +40,16 @@ export const capitalPlans={
    [[31,52.23,3,31.42,-1],[-45.65,48.92,3,29.91,1]],37.4,18.2,5.64,2.82,[46,40.7,35.4,30.2,-27.6,-32.9,-38.2,-43.5]
  ],
  QE:[
-   [52.6,[36.45,0,1],[-46.11,0,1],-61.85],[[11.2,6.64,6.31,26.67],[-1.46,6.74,6.25,26.18]],
-   [[19.48,48.16,3,33.9,-1],[-27.94,45.2,1,27.9]],23.37,-32.4,5.77,2.72,[44.1,38.1,31.7,24.2,16.5,9.1]
+   [52.41,[37.68,0,1],[-46.57,0,1],-61.22],[[11.2,6.64,6.31,26.67],[-1.46,6.74,6.25,26.18]],
+   [[20.28,46.68,3,32.14,-1],[-27.94,45.53,1,29.47]],23.72,-32.4,5.77,2.72,[]
  ],
  Revenge:[
-   [60.72,[42.7,0,1],[-40.4,0,1],-58.33],[[9.58,10.62,6.82,27.67]],
-   [[21.43,51,3,33,-1],[-24.24,42.2,1,26.1]],27.78,-21.1,5.64,2.77,[49.8,42.8,35.8,28.8,21.8,14.8,7.8]
+   [49.39,[35.56,0,1],[-40.4,0,1],-54.82],[[9.58,10.62,6.82,27.67]],
+   [[17.98,46.46,3,32.2,-1],[-23.41,43.76,1,28.16]],21.19,-21.1,5.64,2.77,[]
  ],
  IronDuke:[
    [49.55,[35.61,0,1],-14.81,[-46.2,0,1],-60.3],[[12.26,5.09,5.44,25.63],[-2.799,5.08,5.28,25.58]],
-   [[19.95,51.1,3,32.13,-1],[-32.13,17.62,0,14.81]],23.57,-31.61,5.72,2.82,[46.02,38.23,31.24,24.33,17.88,12.86]
+   [[19.95,51.1,3,32.13,-1],[-32.13,17.62,0,14.81]],23.57,-31.61,5.72,2.82,[]
  ],
  KGV:[
    [57.04,[41.14,0,1],-5.3,[-40.11,0,1],-56.22],[[14.95,6.92,6.23,25.77],[6.33,5.7,5.56,25]],
@@ -237,6 +238,8 @@ export function planFor(c,s){
    friedrichdergrosse:['flagship','platform'],lutzow:['flagship','tallCowl'],derfflinger:['singleMast'],
    seydlitz:['deepCowl'],tiger:['poleTop'],konig:['flagship'],marlborough:['flagship']
  }
- return {...c,tors,poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,second,german,large,med,type,
+ const battery=sixInch(c.key)
+ return {...c,tors,poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
+   battery,recess:battery?returns(battery):null,second:battery?[...battery.ports.map(v=>v[0]),battery.deck[0]]:second,german,large,med,type,
    h:c.length*.5,w:c.beam*.5,top:side+raise,flag:s.flag,mod:mods[s.id]||[],id:s.id}
 }

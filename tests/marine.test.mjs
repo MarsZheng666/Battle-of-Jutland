@@ -41,3 +41,18 @@ test('无敌级翼炮塔和德舰剪影的识别点',()=>{
     if(wing.length)assert.ok(wing[0].x>p.stacksPlan[1][0]&&p.stacksPlan[1][0]>wing[1].x)
   }
 })
+
+
+test('第五战列舰分队与两级无畏舰的炮廓和露天炮位',()=>{
+  for(const [id,n,x]of [['ironduke',5,16.53],['revenge',6,6.97],['warspite',6,-14.47]]){
+    const p=plan(id)
+    assert.equal(p.battery.ports.length,n)
+    assert.equal(p.battery.deck[0],x)
+    assert.equal(p.second.length,n+1)
+    assert.equal(parseInt(db.classes[p.key].secondary),p.second.length*2)
+    assert.ok(p.recess.slice(1).every(([a],i)=>a<p.recess[i][0]))
+  }
+  const beam=id=>lightStations(plan(id)).length
+  assert.equal(beam('barham'),beam('warspite')+2)
+  assert.equal(beam('valiant'),beam('malaya'))
+})

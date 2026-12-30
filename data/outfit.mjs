@@ -218,10 +218,20 @@ export const sourceKeys={
   "IND16"
  ],
  "IronDuke": [
-  "NPB4696"
+  "P",
+  "ID",
+  "PK18"
  ],
  "QE": [
-  "NPA6505"
+  "NPA6505",
+  "WA6",
+  "WA6B",
+  "WHS",
+  "WMS",
+  "QEG",
+  "QEB",
+  "QEV",
+  "PK22"
  ],
  "QueenMary": [
   "RQM",
@@ -263,5 +273,11 @@ export const sourceKeys={
  ],
  "Derfflinger": [
   "GNE"
+ ],
+ "Revenge": [
+  "RV6",
+  "RVW",
+  "RVL",
+  "PK22"
  ]
 }
