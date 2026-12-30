@@ -98,3 +98,11 @@ select,input[type="time"],#dateForm button{border:1px solid var(--wire);backgrou
 .eventsList h2{margin:6px 0 0;font:600 25px/1.23 var(--serif);letter-spacing:.12em}
 .eventsList time{font-size:13px;color:var(--brass)}
 .eventsList button{padding:10px 6px;gap:14px;font-size:13px}
+
+.gridCheck.motionKeys {margin:13px 0 2px;padding:4px 0 9px;border-bottom:1px solid var(--wire)}
+.gridCheck.infoKeys {margin:6px 0}
+.motionKeys label{color:var(--paper)}
+.motionKeys label i{position:relative;width:26px;height:1px;border-top:1px solid #ffe2a6}
+.motionKeys label i.fishKey{border-top:2px dashed #a2e1d0}
+.motionKeys label i:after{content:'';position:absolute;right:-1px;top:-3px;width:5px;height:5px;background:#ffe2a6;border-radius:50%}
+.motionKeys label i.fishKey:after{background:#a2e1d0}

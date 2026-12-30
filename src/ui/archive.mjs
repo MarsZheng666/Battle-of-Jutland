@@ -1,3 +1,5 @@
+import {people}from '../../data/people.mjs'
+import {annotated}from './mentions.mjs'
 import {rangeBook,rangeLink}from './range-book.mjs'
 import {sightSources,sightNote}from '../../data/optics.mjs'
 import {silhouette}from '../../data/model-notes.mjs'
@@ -93,6 +95,7 @@ export class Archive{
     if(type==='archive')this.list()
     else if(type==='subject')this.inspect(this.sim.byId[id])
     else if(type==='notes')this.notes()
+    else if(type==='officer')this.officer(id)
     else if(type==='command')this.intelligence()
     else if(type==='ranges')rangeBook(this,id)
     else if(type==='history')this.history(id||'method')
@@ -290,6 +293,21 @@ export class Archive{
    this.view(this.stand.flatMode?this.stand.mode:'side')
    this.gaugeClick=false
  }
+ officer(key){
+   const [side,name,role,unit,platform,refs,view]=people[key]
+   const list=this.db.chron.filter(e=>e.detail.includes(key)||e.title.includes(key))
+   const s=this.sim.byId[platform],u=this.db.units[unit]
+   const ships=[s,...(key==='伯尼'?['fearless','revenge']:key==='希佩尔'?['g39','moltke']:[]).map(id=>this.sim.byId[id])].filter(Boolean)
+   const links=ships.map(s=>idButton('inspect',flag(s.fleet)+titleOf(s)+'　'+nativeName(s)+ic('ChevronRight',14),s.id,'shipLink')).join('')
+   this.frame(flag(side)+' '+esc(key),esc(name),`<div class="inside">
+     <section><p class="lead">${role}</p>
+     <p>${nations[side]}　·　${u.title}</p>
+     ${links}
+     ${view?idButton('pointOfView',ic('Compass',16)+' 以当时掌握的情报观察',view,'secondary'):''}</section>
+     <section><h3>解说中的记录</h3>${list.map(e=>eventButton(e,(e.time>=86400?'6 月 1 日　':e.time<0?'5 月 30 日　':'')+e.title)).join('')}</section>
+     <section><h3>资料依据</h3>${refList(this.db,refs.split(' '))}</section>
+   </div>`)
+ }
  notes(){
    const sim=this.sim,c=sim.chapter,e=sim.now,next=sim.db.chron[e.id+1],s=sim.byId[e.ship]
    const snap=sim.at(e.ship,e.time),other=s.windows.find(w=>e.time>=w.start&&e.time<w.end)
@@ -297,8 +315,8 @@ export class Archive{
    const when=(e.approx?'约 ':'')+days(e.time)+' '+gmt(e.time,false)+' GMT'
    this.frame(e.title,chapterNo(c.id)+'　/　'+c.title,`<div class="inside">
     <div class="ticker">${ic('Clock3',15)} ${when}${next?'　 ·　下个时点前 '+duration(next.time-e.time):''}</div>
-    <section><p class="lead">${e.detail}</p></section>
-    <section><h3>当时的局势</h3><p>${c.summary}</p>
+    <section><p class="lead">${annotated(sim,e.detail)}</p></section>
+    <section><h3>当时的局势</h3><p>${annotated(sim,c.summary)}</p>
     ${idButton('inspect',flag(s.fleet)+titleOf(s)+'　'+nativeName(s)+ic('ChevronRight',14),s.id,'shipLink')}
     ${sim.visitors.filter(v=>v.related===s.id&&e.time>=v.from&&e.time<=v.to).map(v=>idButton('inspect',flag(v.fleet)+'现场附录 · '+v.cn+ic('ChevronRight',14),v.id,'shipLink')).join('')}
     <p class="muted">${titleOf(s)}在这一时点的复原位置<br><span class="mono">${positionText(snap.x,snap.z)}　${dir(snap.bearing)}　${snap.speed.toFixed(1)} kn</span></p>
@@ -390,8 +408,8 @@ export class Archive{
    this.frame('观展指南','Viewing guide',`<div class="inside">
     <section><p class="lead">初次进入时，战场停在两列战列巡洋舰开始交火的一刻。选择「从序章播放」可从战前部署开始。</p>
       ${idButton('begin',ic('CirclePlay',17)+' 从序章播放 · 约 '+Math.round(this.app.director.tour.duration/60)+' 分钟','','primary')}</section>
-    <section><h3>控制镜头</h3><p>拖动旋转，滚轮或双指缩放。拖动电影画面即接管镜头。自由观察时，按住右键拖动或使用 W A S D 平移，Q E 上下移动，Shift 加速。回到导演模式按 D。</p>
-    <p>点击舰艇或海图标记查看详细资料。海图可拖动和缩放，用定位键重新跟随焦点。指挥官模式以虚线区域显示有限的敌情报告。</p></section>
+    <section><h3>控制镜头</h3><p>拖动旋转，滚轮或双指缩放。电影导演中拖动会环绕画面中的舰艇，暂停时保留角度，播放时松手约三秒后逐渐恢复。自由观察时，按住右键拖动或使用 W A S D 平移，Q E 上下移动，Shift 加速。回到导演模式按 D。</p>
+    <p>点击舰艇或舰名标签查看详细资料。战术图层中可分别开关炮弹轨迹和鱼雷轨迹。海图可拖动和缩放，用定位键重新跟随焦点。指挥官模式以虚线区域显示有限的敌情报告。</p></section>
     <section><h3>快捷键</h3><dl class="shortcuts">${keys.map(([k,desc])=>`<div><dt><kbd>${k}</kbd></dt><dd>${desc}</dd></div>`).join('')}</dl></section>
     <section><h3>播放与声音</h3><p>「导览」随事件自动变速。选择 1× 可按实时时间观察，关闭「手动倍率下慢放沉没过程」可保持恒定速度。点击时钟可以输入日期与秒数。设备朗读需要系统安装普通话声音。</p></section>
    </div>`)

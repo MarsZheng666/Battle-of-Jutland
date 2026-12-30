@@ -1,9 +1,10 @@
+import {bearingOfFire}from './firing-view.mjs'
 import {secondBlast,slowCues}from './destruction.mjs'
 import {Vector3,Euler}from 'three'
 import {watch}from '../models/watch.mjs'
 const bridgeAttitude=new Euler()
 import {DEG,TAU,arc,mix,smooth,clamp,lastWhere}from './geo.mjs'
-import {cues,direction,shots}from '../../data/storyboard.mjs'
+import {cues,direction,shots,cutaways}from '../../data/storyboard.mjs'
 export const mapModes=new Set(['strategy','tactical','command'])
 export class Tour{
  constructor(db){
@@ -79,11 +80,13 @@ export class Director{
    this.manual={angle:-54*DEG,dist:1.34,alt:.153,zoom:1,bearing:0,elevation:0}
    this.freeTarget=zero()
    this.freeDistance=200;this.freeAzimuth=1;this.freeHeight=.25
-   this.transition=null
+   this.handle=null
  }
  aspect(w,h){this.width=w;this.height=h}
  factor(){return clamp(1.69*this.height/this.width,.92,3.1)}
  cue(t){
+   const pre=cutaways.find(m=>t>=m.start&&t<m.end)
+   if(pre)return {id:pre.id,name:pre.name,key:'pre'+pre.start,k:smooth(pre.start,pre.end,t)}
    const ev=this.sim.event(t),e=this.cues[ev.id]
    const m=lastWhere(this.cutaways,'time',t+13),loss=this.cutaways[m]
    if(loss){
@@ -93,7 +96,7 @@ export class Director{
      if(age<len&&(ev.ship===loss.ship||ev.time<loss.time)){
        const ship=this.sim.byId[loss.ship]
        const range=important?age>19?'wideLoss':'loss':age>29?'rise':'hit'
-       return {id:loss.ship,name:range,k:smooth(-13,len,age),key:'loss'+loss.ship+range,loss}
+       return {id:loss.ship,name:range,k:smooth(-13,len,age),key:'loss'+loss.ship+range,loss,in:loss.time-13,out:loss.time}
      }
    }
    if(t>=97730&&t<97837)return {id:'revenge',name:'ferry',key:'shift',k:smooth(97730,97837,t)}
@@ -112,12 +115,13 @@ export class Director{
    const ix=Math.min(num-1,Math.floor(phase*num))
    const [name,subject]=(gone?'escape':e.seq[ix]).split('@')
    if(subject)id=subject
-   return {id,name,key:ev.id+':'+ix+':'+id,k:phase*num-ix}
+   return {id,name,key:ev.id+':'+ix+':'+id,k:phase*num-ix,
+     in:this.tour.time(mix(a,b,ix/num)),out:this.tour.time(mix(a,b,(ix+1)/num))}
  }
  set(mode,id=this.focus){
    const prev=this.mode
    const before=this.mode==='director'?this.shot.id:this.focus
-   this.mode=mode;this.focus=id
+   this.mode=mode;this.focus=id;this.handle=null
    if(mode==='free'&&prev!=='free')this.detach()
    if(mode!=='free'&&(prev!==mode||id!==before)){
      Object.assign(this.manual,{angle:-58*DEG,dist:1.42,alt:.168,zoom:1,bearing:0,elevation:-.022})
@@ -125,6 +129,68 @@ export class Director{
      if(mode==='sea')Object.assign(this.manual,{angle:-42*DEG,dist:1.46,alt:.033})
    }
    this.keys.clear()
+ }
+ // Orbit is a temporary adjustment inside the director view. Store the
+ // current camera on a sphere in the subject frame, never as a free eye.
+ // This also works when the film is paused and during an automatic cut.
+ grab(){
+   if(this.mode!=='director')return false
+   if(this.handle&&this.handle.clock<2.9){
+     this.handle.clock=0
+     return false
+   }
+   const q=this.shot,ship=this.sim.byId[q.id]
+   if(!ship)return false
+   const s=ship.state,L=ship.air?ship.spec.beam:ship.spec.length
+   const dx=q.position.x-s.x,dz=q.position.z-s.z,h=q.position.y-(ship.air?s.heave:0)
+   const radius=Math.hypot(dx,dz,h)
+   const phi=Math.atan2(dx,-dz),t=this.sim.time
+   const o=q.look
+   this.handle={id:q.id,key:this.currentCut,clock:0,angle:arc(phi-s.bearing),
+      rad:radius/L,pitch:Math.atan2(h,Math.hypot(dx,dz)),lens:q.fov,
+      side:((o.x-s.x)*Math.cos(phi)+(o.z-s.z)*Math.sin(phi))/L,
+      along:((o.x-s.x)*Math.sin(phi)-(o.z-s.z)*Math.cos(phi))/L,
+      up:(o.y-(ship.air?s.heave:0))/L,roll:q.roll,L,at:t}
+   return true
+ }
+ release(now,held){
+   const m=this.handle
+   if(!m)return false
+   if(held)m.clock=0
+   else m.clock+=now
+   if(m.clock<4.8)return false
+   this.handle=null
+   return true
+ }
+ pinned(cue,t){
+   const m=this.handle
+   if(!m||this.mode!=='director')return cue
+   const s=this.sim.byId[m.id]
+   if(s.visitor&&(t<s.from||t>s.to)||t>=s.lossAt+(s.loss?.duration||0)){
+     this.handle=null
+     return cue
+   }
+   if(cue.id===m.id&&cue.name!=='chart')return cue
+   // No interpolated flight between ships kilometres apart. Remain on the
+   // pinned subject until director control resumes with a normal film cut.
+   return {id:m.id,key:m.key,name:'held',k:0}
+ }
+ adjust(q,cue,ship){
+   const m=this.handle
+   if(!m)return
+   const s=ship.state,L=m.L,base=ship.air?s.heave:0
+   const w=cue.name==='held'?1:1-smooth(2.9,4.8,m.clock)
+   const f=q.position,o=q.look,az=Math.atan2(f.x-s.x,s.z-f.z)
+   const a=s.bearing+m.angle,alpha=az+arc(a-az)*w
+   const r=m.rad*L
+   const d=mix(Math.hypot(f.x-s.x,f.z-s.z),r*Math.cos(m.pitch),w)
+   f.set(s.x+Math.sin(alpha)*d,Math.max(2.38,mix(f.y,base+Math.sin(m.pitch)*r,w)),s.z-Math.cos(alpha)*d)
+   o.x=mix(o.x,s.x+L*(Math.cos(a)*m.side+Math.sin(a)*m.along),w)
+   o.z=mix(o.z,s.z+L*(Math.sin(a)*m.side-Math.cos(a)*m.along),w)
+   o.y=mix(o.y,base+L*m.up,w)
+   q.roll=mix(q.roll,m.roll,w)
+   q.fov=mix(q.fov,m.lens,w)
+   q.near=clamp(d*.00181,.153,4)
  }
  detach(){
    const q=this.shot
@@ -136,7 +202,14 @@ export class Director{
  }
  orbit(dx,dy,pan=false){
    const m=this.manual
-   if(this.mode==='bridge'){
+   if(this.mode==='director'&&this.handle){
+     const a=this.handle
+     a.angle=arc(a.angle-dx*.0063)
+     a.pitch=clamp(a.pitch+dy*.0042,.009,1.552)
+     const weight=Math.exp(-Math.hypot(dx,dy)*.008)
+     a.side*=weight;a.along*=weight
+     a.up=mix(.069,a.up,weight)
+   }else if(this.mode==='bridge'){
      m.bearing-=dx*.0047;m.elevation=clamp(m.elevation+dy*.004,-.68,.77)
    }else if(this.mode==='free'){
      if(pan)this.pan(-dx,dy)
@@ -153,7 +226,9 @@ export class Director{
  }
  wheel(d){
    const m=this.manual,k=Math.exp(clamp(d,-230,230)*.00134)
-   if(this.mode==='free')this.freeDistance=clamp(this.freeDistance*k,7.5,29000)
+   if(this.mode==='director'&&this.handle){
+     this.handle.rad=clamp(this.handle.rad*k,.697,99)
+   }else if(this.mode==='free')this.freeDistance=clamp(this.freeDistance*k,7.5,29000)
    else if(this.mode==='bridge')m.zoom=clamp(m.zoom*k,.23,1.48)
    else{
     const n=clamp(m.dist*k,.69,99)
@@ -173,7 +248,7 @@ export class Director{
     const subject=this.sim.byId[q.id]
     const s=subject.state,b=s.bearing,L=subject.air?subject.spec.beam:subject.spec.length,aspect=this.factor()
     const f=q.position,o=q.look
-    q.fov=36;q.roll=0;q.near=.37
+    q.fov=36;q.roll=0;q.near=.37;q.aim=null
     if(this.mode==='free'){
       const a=this.freeAzimuth,r=this.freeDistance*Math.cos(this.freeHeight)
       o.copy(this.freeTarget)
@@ -200,6 +275,22 @@ export class Director{
         if(cue.name==='wideLoss')v-=.124*p
         if(cue.name==='hit'&&cue.loss){h+=.146;v+=.117;r+=.53}
         q.fov=lens
+        const fire=bearingOfFire(subject,t,cue)
+        if(fire){
+          q.aim=fire.shot.to.id
+          // Keep the aim above the deck, with the target on the horizon.
+          // Height is limited by the vertical angle of view, not range.
+          if(cue.name==='opening'){
+            r=(1.376-.079*p)*aspect;h=.199-.024*p
+            v=.107;off=clean?.056:.154
+          }
+          a=fire.heading+Math.PI+Math.atan2(off,r)+(p-.5)*(fire.pair?.029:.089)
+          h=Math.min(h,v+.146*r)
+          if(!cue.loss)h=Math.max(h,.142)
+          const dual=cue.in>=69780&&cue.in<69900&&subject.id==='ironduke'
+          const minLens=dual?2*Math.atan(.201*this.height/this.width)/DEG:32
+          q.fov=Math.max(lens,32,minLens)
+        }
       }else{
         a=b+m.angle;r=m.dist*aspect;h=m.alt;v=.065;off=.051
         if(this.mode==='aerial'){q.fov=41;h*=Math.sqrt(aspect)}
@@ -219,6 +310,10 @@ export class Director{
         q.roll=s.roll*.245
       }
       q.near=clamp(r*L*.00181,.24,4)
+    }
+    if(aut){
+      this.currentCut=cue.key
+      this.adjust(q,cue,subject)
     }
     return q
  }

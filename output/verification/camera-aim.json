@@ -1,0 +1,67 @@
+{
+  "all": 4016,
+  "misses": [],
+  "exceptions": [],
+  "screens": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "subjects": 25,
+      "onMap": 0,
+      "focusFrames": 754,
+      "medianAngle": 1.691,
+      "p95": 2.47,
+      "maxAngle": 8.36,
+      "maxX": 0.28849239492881823,
+      "maxY": 0.4910743569042865
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "subjects": 25,
+      "onMap": 0,
+      "focusFrames": 754,
+      "medianAngle": 1.691,
+      "p95": 2.47,
+      "maxAngle": 8.36,
+      "maxX": 0.288354497178822,
+      "maxY": 0.4910813944578507
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "subjects": 25,
+      "onMap": 0,
+      "focusFrames": 754,
+      "medianAngle": 1.522,
+      "p95": 2.356,
+      "maxAngle": 8.019,
+      "maxX": 0.7009565920055194,
+      "maxY": 0.28699805817591834
+    },
+    {
+      "width": 320,
+      "height": 884,
+      "subjects": 25,
+      "onMap": 0,
+      "focusFrames": 754,
+      "medianAngle": 1.522,
+      "p95": 2.356,
+      "maxAngle": 8.019,
+      "maxX": 0.7009565920055195,
+      "maxY": 0.28699805817591834
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "subjects": 25,
+      "onMap": 0,
+      "focusFrames": 754,
+      "medianAngle": 1.691,
+      "p95": 2.47,
+      "maxAngle": 8.36,
+      "maxX": 0.28835118925659936,
+      "maxY": 0.4910815632760798
+    }
+  ]
+}

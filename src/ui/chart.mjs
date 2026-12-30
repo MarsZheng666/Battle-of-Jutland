@@ -1,14 +1,14 @@
 import {NM,DEG,TAU,bearing,range,compass,mix,clamp,positionText,project,unproject,gmt,days,lastWhere}from '../sim/geo.mjs'
-import {torpedoAt}from '../sim/combat.mjs'
+import {drawPaths}from './paths.mjs'
 import {titleOf,roles}from '../sim/campaign.mjs'
 import {hornBank,lightvessel}from '../sim/barrier.mjs'
 import {dir}from './shared.mjs'
 import {reports,commanders}from '../../data/commands.mjs'
 
 export const layerTypes=[
- ['name','舰艇名称',1],['country','舰艇国籍',0],['unit','舰级与编队',0],['track','历史航迹',1],
+ ['name','舰艇名称',1],['dense','展开远舰名',0],['country','舰艇国籍',0],['unit','舰级与编队',0],['track','历史航迹',1],
  ['heading','当前航向',0],['speed','当前航速',0],['aim','射击目标',1],['distance','交战距离',1],
- ['reach','主炮射程',0],['fish','鱼雷航迹',1],['sight','能见度范围',0],['wind','风向与风速',1],
+ ['reach','主炮射程',0],['shell','炮弹轨迹',1],['fish','鱼雷轨迹',1],['sight','能见度范围',0],['wind','风向与风速',1],
  ['grid','经纬网格',1],['rose','指北针与比例尺',1],['orders','战术命令',0],['event','关键事件',0],
  ['mine','布雷与触雷',1],['shoal','霍恩礁水道',1]
 ]
@@ -41,6 +41,15 @@ export function getCommand(sim,key){
  return {...data,id,history,contacts,s,latest:all[i],fleet:s.fleet}
 }
 
+export function labelSize({w,sea,z},s,focus=false,hot=false){
+ const base=w<700?13:w>=2160?16:14
+ if(focus)return base+3
+ if(hot)return base+2
+ if(!sea)return base+Math.round(2*clamp((z-.022)*2))
+ const cam=sea.camera.position,q=s.state
+ const range=Math.hypot(q.x-sea.base.x-cam.x,cam.y,q.z-sea.base.z-cam.z)
+ return base+Math.round(2*clamp((5200-range)/4800))
+}
 export class Chart{
  constructor(canvas,sim,coast){
    this.canvas=canvas;this.g=canvas.getContext('2d',{alpha:true})
@@ -54,7 +63,7 @@ export class Chart{
    this.base=document.createElement('canvas')
    this.w=1;this.h=1;this.z=.02;this.x=0;this.y=0
    this.manual=false;this.zoomed=false
-   this.taps=[];this.typography=[]
+   this.taps=[];this.typography=[];this.labels=[];this.plotted={fish:0,shell:0}
    this.points=new Map()
    this.groups=Object.values(sim.db.units)
    this.priority=[...sim.actors].sort((a,b)=>(b.spec.length-a.spec.length)+(b.flag-a.flag)*95)
@@ -118,6 +127,7 @@ export class Chart{
  }
  world(x,y){return {x:(x-this.ax)/this.z+this.x,z:(y-this.ay)/this.z+this.y}}
  pick(x,y){
+   for(const a of this.labels)if(x>=a.x&&x<=a.x+a.w&&y>=a.y&&y<=a.y+a.h)return a.id
    let best=null,d=Infinity
    for(const [p,q,r,id]of this.taps){
       const n=Math.hypot(p-x,q-y)
@@ -183,7 +193,7 @@ export class Chart{
     }
     g.strokeStyle='#b5c5c8';g.lineWidth=.75;g.strokeRect(x,y,L,3)
  }
- clear(){this.g.clearRect(0,0,this.w,this.h);this.taps.length=0}
+ clear(){this.g.clearRect(0,0,this.w,this.h);this.taps.length=0;this.labels.length=0;this.plotted.fishTips=this.plotted.shellTips=this.plotted.fish=this.plotted.shell=0}
 
  reserve(x,y,w,h){
    const r={l:x,r:x+w,t:y,b:y+h}
@@ -225,7 +235,7 @@ export class Chart{
       const len=Math.min(time-(s.from??db.start),scale<.003?14400:scale<.012?3900:scale<.12?1120:sea?167:390)
       const n=major?108:37
       g.lineWidth=major?2:1
-      g.strokeStyle=c+(major?'cc':sea?'a0':scale<.012?'4b':'72')
+      g.strokeStyle=c+(major?'b4':sea?l.dense?'9c':'4c':scale<.012?'4b':'72')
       this.curve(g,n,i=>{
         const a=this.sim.at(s.id,time-len+len*i/n,this.probe)
         return this.screen(a.x,a.z,.38)
@@ -260,7 +270,7 @@ export class Chart{
          }
        }
     }
-    if(l.distance){
+    if(l.distance&&(!sea||s!==focus)){
        const p=this.screen(mix(q.x,o.x,.46),mix(q.z,o.z,.46),8)
        const str=(range(q,o)/1000).toFixed(1)+' km'
        if(p.visible&&(hero||this.z>.023)&&this.reserve(p.x-39,p.y-12,78,22)){
@@ -279,6 +289,10 @@ export class Chart{
    const len=Math.max(primary?17:s.plan.large?10.5:s.spec.length>112?8.2:6.25,s.spec.length*z)
    const wid=Math.max(primary?6.8:s.plan.large?4.6:3.75,s.spec.beam*z)
    const x=p.x,y=p.y
+   if(this.sea&&this.layers.name&&!this.layers.dense&&!primary){
+     dot(g,x,y,1.61,c+'a5','#132638a1')
+     this.taps.push([x,y,7,id])
+   }
    if(!this.sea){
      g.save();g.translate(x,y);g.rotate(q.bearing)
      if(primary){
@@ -322,9 +336,18 @@ export class Chart{
    const lines=[title,more.join('   ')].filter(Boolean)
    if(!lines.length)return
    const x=p.x,y=p.y
-   const font=mapFont(main||high?14:12)
+   // Font sizes are in CSS pixels and are independent of the WebGL
+   // rendering scale. Distance changes the label size only within bounds.
+   const priority=s===focus.state.target
+   const size=labelSize(this,s,main,high||priority)
+   const font=mapFont(size)
    g.font=font;g.textAlign='left'
-   const w=Math.max(...lines.map(v=>g.measureText(v).width))+17,h=lines.length*18+7
+   const subSize=Math.max(12,size-2.5)
+   const rowHeight=Math.ceil(size+5)
+   const w=Math.ceil(Math.max(...lines.map((v,i)=>{
+     g.font=mapFont(i?subSize:size)
+     return g.measureText(v).width
+   })))+18,h=lines.length*rowHeight+7
    const d=sea?main?29:14:main?18:10
    const offsets=sea?[[0,-d-h],[0,-d-h-43],[0,-d-h-83],[0,-d-h-121],[0,25]]:
     [[d+w/2,-h*.5],[-d-w/2,-h*.51],[0,-d-h],[0,d],[d+w/2,-h-27],[-d-w/2,31],[d+w/2,29],[-d-w/2,-h-29],[d+w/2,-h-69],[-d-w/2,72]]
@@ -341,10 +364,10 @@ export class Chart{
           dot(g,x,y,2.17,c,'#14202a')
        }
        for(let i=0;i<lines.length;i++){
-          if(i)g.font=mapFont(11.5)
-          ink(g,lines[i],a+8,b+17+i*17,i?'#d7deda':c,0)
+          g.font=mapFont(i?subSize:size)
+          ink(g,lines[i],a+9,b+rowHeight+1+i*rowHeight,i?'#d7deda':c,0)
        }
-       this.taps.push([a+w*.5,b+h*.5,Math.min(35,w*.5),s.id])
+       this.labels.push({x:a,y:b,w,h,id:s.id,size})
        break
    }
  }
@@ -378,8 +401,17 @@ export class Chart{
    const side=command?.fleet
    const keep=list.filter(s=>s.state.visible&&!s.state.lost&&(!side||s.fleet===side))
    const coarse=!sea&&this.z<.0045
+   if(sea&&!layers.dense){
+      const order=s=>{
+        const d=range(s.state,focus.state)
+        return (d<3400?225:0)+(s.state.target===focus?218:0)+Number(!!s.flag)*45+s.spec.length-d*.008
+      }
+      keep.sort((a,b)=>order(b)-order(a))
+   }
    const taking=this.sim.byId[hover]
    if(taking&&keep.includes(taking)){keep.splice(keep.indexOf(taking),1);keep.unshift(taking)}
+   const target=focus.state.target
+   if(!side&&target&&keep.includes(target)){keep.splice(keep.indexOf(target),1);keep.unshift(target)}
    if(keep.includes(focus)){keep.splice(keep.indexOf(focus),1);keep.unshift(focus)}
    if(!clean){
       const bot=h-(h<670?81:104)
@@ -400,16 +432,13 @@ export class Chart{
    if(layers.reach&&focus.gun.range)this.ring(g,q,focus.gun.range,'#efc47eb3','主炮约 '+(focus.gun.range/1000).toFixed(1)+' km',[2,5])
    if(!side){
       for(const s of keep)if(s===focus||!coarse)this.gunline(g,s,focus)
-      if(layers.fish)for(const a of sim.torpedoes){
-        g.strokeStyle='#f1e1bd';g.lineWidth=1.76;g.setLineDash([3,3])
-        this.curve(g,34,i=>{const p=torpedoAt(a,mix(a.start,t,i/34));return this.screen(p.x,p.z,1)})
-        const u=torpedoAt(a,t),p=this.screen(u.x,u.z,1)
-        g.setLineDash([]);g.lineWidth=1;if(p.visible)dot(g,p.x,p.y,2.8,'#fbdfa9','#0f1c27')
-      }
+      drawPaths(this,g,focus)
    }
    for(let i=keep.length-1;i>=0;i--)this.boat(g,keep[i],focus)
    if(command)this.contacts(g,command)
+   const capacity=sea&&!layers.dense?clamp(Math.floor(w/148),3,16):Infinity
    for(const s of keep){
+      if(this.labels.length>=capacity)break
       if(coarse&&s!==focus&&s.id!==hover&&!s.flag)continue
       this.label(g,s,focus,hover)
    }

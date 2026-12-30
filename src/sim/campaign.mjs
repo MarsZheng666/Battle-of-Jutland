@@ -45,6 +45,10 @@ export class Campaign{
       damageState(ship,t,q)
       q.salvo=q.visible&&!q.sinking&&!q.adrift?this.combat.target(ship,t):null
       q.window=q.sinking||q.adrift||q.lost?null:ship.windows.find(w=>w.start<=t&&w.end>=t)
+      // Two batteries can engage different targets. Show the target of
+      // the actual volley, including the moments after a discharge.
+      const gun=q.salvo?.window
+      if(q.window&&gun&&gun.start<=t&&gun.end>=t)q.window=gun
       q.target=q.window?this.byId[q.window.to]:null
     }
     for(const a of this.visitors)witnessState(a,this.time,this.weather)

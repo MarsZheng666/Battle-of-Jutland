@@ -53,16 +53,20 @@ export const cues={
  60900:['overhead','reverse'],61020:['passage','profile'],62400:['reverse','horizon'],
  64800:['chart','column','rise'],65700:['column','chart','rise'],65940:['recon','rise'],66240:['opening2','profile'],
  66540:['gunnery','column'],66780:['rise','chart','column'],68040:['reverse','hit'],68100:['overhead','column','chart'],
- 69420:['rise','chart','overhead'],69600:['attack','surface'],69780:['column','chart','hit@derfflinger'],69900:['salvo','surface'],70032:['rise','attack'],70182:['loss','wideLoss'],70500:['profile','horizon'],
+ 69420:['rise','chart','overhead'],69600:['attack','surface'],69780:['column','salvo'],69900:['salvo','surface'],70032:['rise','attack'],70182:['loss','wideLoss'],70500:['profile','horizon'],
  71700:['twilight','column'],72420:['twilight','surface','escape'],73140:['light','twilight','salvo'],74100:['twilight','escape'],
  75600:['chart','light'],80580:['loss','wideLoss','light'],86400:['horizon','light','reverse'],89555:['salvo@broke','light@g88'],90540:['ferry','profile','overhead'],91080:['rise','chase@s54'],91200:['ferry','overhead','reverse'],92700:['loss','wideLoss'],
  94860:['column','chart'],96300:['ferry@marlborough','profile@fearless','chart'],97800:['ferry','column@revenge','escape'],
  99840:['rise','column'],100500:['chart','bridge'],106800:['chart','van'],124260:['profile','column'],
  94200:['wideLoss','loss'],95940:['rise','chart','profile'],99000:['chart','horizon'],99020:['launch','salvo@champion'],99120:['hit','horizon@champion','surface@champion'],101400:['light','ferry@rostock','chase'],117300:['rise','chase@g40'],122400:['closing','escape'],129600:['closing']
 }
+// Early chart cutaway, before the gunnery abreast the fleet's turn.
+export const cutaways=[
+ {start:69780,end:69800,id:'ironduke',name:'chart'}
+]
 export const opening=56884.245
 export const viewOptions=[
- ['director','电影导演','Clapperboard','按事件自动取景'],
+ ['director','电影导演','Clapperboard','自动取景，拖动可环舰观察'],
  ['strategy','战略全局','Globe2','北海水域与两军部署'],
  ['tactical','战术海图','Map','编队、射线及历史航迹'],
  ['aerial','战术俯瞰','Scan','俯视三维舰队'],

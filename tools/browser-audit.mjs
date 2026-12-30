@@ -179,7 +179,7 @@ try{
     }
     await click('#nav-film');await wait(150)
  })
- await check('Tactical augmentation, all 16 layers, quality, commentary and clean view',async()=>{
+ await check('Tactical augmentation, all chart layers, quality, commentary and clean view',async()=>{
     await action('home');await click('#enhance');await snap('16-enhanced');await click('#layers')
     await snap('17-layers')
     for(const [k]of layerTypes){
@@ -213,7 +213,8 @@ try{
     await snap('21-lion-file')
     await key('Escape');await page.mouse.move(910,424)
     await page.mouse.down();await page.mouse.move(1180,580,{steps:10});await page.mouse.up()
-    assert.equal((await state()).mode,'free')
+    assert.equal((await state()).mode,'director')
+    assert.equal(await page.evaluate(()=>jutland.director.handle?.id),'lion')
     await key('d');assert.equal((await state()).mode,'director')
  })
  await check('Time restoration, narrative sequence and diverse effects',async()=>{

@@ -130,3 +130,14 @@ nav button.active:after{content:"";position:absolute;height:2px;bottom:-1px;left
 #message.show{transform:translate(-50%,0);opacity:1}
 #popover{padding:9px 13px;color:#f6f0de}
 #popover span{display:block;color:var(--faint);font-size:11px;margin-top:4px}
+
+/* Inline identification in narrative text. Keep the side and the name
+   together even when a narrow phone causes the line to wrap. */
+.mention {display:inline;white-space:nowrap;color:inherit;font:inherit;letter-spacing:inherit;line-height:inherit;margin:0;padding:0;border-radius:1px;text-shadow:inherit;vertical-align:baseline}
+.mention .sideTag {display:inline-flex;vertical-align:.114em;align-items:center;justify-content:center;font:550 .785em/1.28 var(--sans);height:1.335em;min-width:1.385em;border:1px solid currentColor;letter-spacing:0;margin:0 .27em 0 .12em;border-radius:2px;text-shadow:none;background:#0d2035b5}
+.mention .GB {color:#bbddee}
+.mention .DE {color:#fbba9d;background:#332021b8}
+.mention .DK {color:#ffe1ad;background:#2a251db8}
+#headline .mention .sideTag {font-size:.421em;vertical-align:.385em;letter-spacing:0;font-family:var(--sans)}
+#copy:has(.mention) {text-align:left;text-wrap:pretty}
+button.mention:hover {text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.28em}

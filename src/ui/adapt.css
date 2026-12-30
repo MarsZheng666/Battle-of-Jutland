@@ -252,3 +252,15 @@
 @media(max-height:590px) and (min-width:600px){
  body:not(.command) #orders:not([hidden]) {bottom:calc(var(--dock) + 48px);left:var(--side);width:auto;max-width:50vw;font-size:10px;top:initial;display:block}
 }
+
+@media(max-width:375px){
+ .motionKeys label i{display:none}
+}
+@media(max-height:590px) and (min-width:600px){
+ #popup.layers{max-height:calc(100dvh - 22px);width:min(604px,100vw - 26px);padding:12px 16px}
+ .layers .gridCheck.infoKeys{grid-template-columns:repeat(4,1fr);column-gap:10px}
+ .layers .gridCheck.motionKeys{grid-template-columns:1fr 1fr;margin:4px 0 2px;padding:0 0 5px}
+ .layers .gridCheck label{min-height:28px;padding:3px 0;font-size:12px;gap:7px}
+ #popup.layers p{margin:5px 0;max-width:100%}
+ #popup.layers h3{margin:0;padding-bottom:4px;font-size:16px}
+}

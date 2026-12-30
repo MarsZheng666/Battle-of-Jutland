@@ -1,3 +1,4 @@
+import {annotated}from './mentions.mjs'
 import {$,ic,flag,idButton,iButton,profile,makeRose,chapterNo,dir,esc}from './shared.mjs'
 import {transport,speeds,rateName}from './timeline.mjs'
 import {viewOptions}from '../../data/storyboard.mjs'
@@ -68,7 +69,7 @@ export function controls(app){
  $('mapModes').hidden=!app.mapping
  $('chartTools').hidden=!app.mapping
  for(const b of $('mapModes').children)b.setAttribute('aria-pressed',b.dataset.key===mode)
- $('recover').hidden=mode==='director'||app.mapping||!app.sea
+ $('recover').hidden=mode==='director'&&!app.director.handle||app.mapping||!app.sea
  $('nav-film').classList.toggle('active',mode==='director'||!app.mapping)
  $('nav-map').classList.toggle('active',app.mapping&&mode!=='director')
  $('nav-film').disabled=!app.sea
@@ -103,11 +104,11 @@ export function information(app,subject,shot){
    $('number').textContent=label
    $('interval').textContent=command?gmt(command.latest.t,false)+' GMT':gmt(c.time,false)+(goal?' — '+gmt(goal.time,false):' GMT')
    const name=command?command.name:c.title
-   $('headline').textContent=name
+   $('headline').innerHTML=annotated(sim,name,false)
    $('headline').classList.toggle('long',name.length>6)
-   $('copy').textContent=command?command.latest.content:e.detail
+   $('copy').innerHTML=annotated(sim,command?command.latest.content:e.detail,!command)
    $('notes').querySelector('span').textContent=command?'情报记录':e.chapter===15?'战役总结':'事件详解'
-   $('subtitle').textContent=commentary==='subtitle'&&!command?e.detail:''
+   $('subtitle').innerHTML=commentary==='subtitle'&&!command?annotated(sim,e.detail,false):''
    $('narrative').hidden=commentary!=='panel'&&!command
    $('subtitle').hidden=commentary!=='subtitle'||!!command
    app.audio.setScript(command?command.latest.content:e.detail)
@@ -141,16 +142,19 @@ export function information(app,subject,shot){
     const order=command?command.latest:orders[Math.max(0,lastWhere(orders,'t',t))]
     if(app.lastOrder!==order||app.orderMode!==!!command){
       app.lastOrder=order;app.orderMode=!!command
-      sign.innerHTML=command?'友舰位置为推演 · 敌情按报告更新':`<b>${ic('Flag',13)}${gmt(order.t,false)}　${commanders[order.key].name} · ${order.origin}</b><span>${order.content}</span>`
+      sign.innerHTML=command?'友舰位置为推演 · 敌情按报告更新':`<b>${ic('Flag',13)}${gmt(order.t,false)}　${annotated(sim,commanders[order.key].name+' · '+order.origin,false)}</b><span>${annotated(sim,order.content,false)}</span>`
     }
  }
 }
 const choose=(action,txt,k,active)=>`<button data-act="${action}" data-key="${k}" aria-pressed="${active}">${txt}</button>`
 export function layerMenu(app){
+ const paths=['shell','fish']
+ const box=([id,label])=>`<label><input type="checkbox" data-layer="${id}" ${app.layers[id]?'checked':''}><b>${ic('Check',13)}</b>${label}${paths.includes(id)?'<i class="'+id+'Key"></i>':''}</label>`
  return `<h3>战术图层 ${idButton('defaults','恢复默认')}</h3>
- <p>${app.mapping?'以同一组航迹绘制，舰位及射线为推演。':app.enhanced?'射程、航迹与能见度为推演。':'调整战术标识将开启战术增强。'}</p>
- <div class="gridCheck">${layerTypes.map(([id,label])=>`<label><input type="checkbox" data-layer="${id}" ${app.layers[id]?'checked':''}><b>${ic('Check',13)}</b>${label}</label>`).join('')}</div>
- <p>${app.command?'指挥官模式隐藏敌舰实时坐标、鱼雷及射线。':'历史航迹以舰形大小和当前图幅选取长度。'}</p>`
+ <p>${app.mapping?'以同一组航迹绘制，舰位及射线为推演。':app.enhanced?'弹道与雷迹按已行进的距离绘制。':'调整战术标识将开启战术增强。'}</p>
+ <div class="gridCheck motionKeys">${layerTypes.filter(r=>paths.includes(r[0])).map(box).join('')}</div>
+ <div class="gridCheck infoKeys">${layerTypes.filter(r=>!paths.includes(r[0])).map(box).join('')}</div>
+ <p>${app.command?'指挥官模式隐藏敌舰实时坐标、鱼雷及射线。':'炮弹实线，鱼雷虚线。关闭标线仍保留水花和尾流。'}</p>`
 }
 export function cameras(app){
  return `<h3>观察视角<kbd>V</kbd></h3>`+viewOptions.map(([key,title,symbol,detail])=>

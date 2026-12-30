@@ -116,6 +116,7 @@ class Exhibition{
  seek(t,scrub=false){
     if(!Number.isFinite(t))return
     this.conclusion=null
+    if(this.director.handle){this.director.handle=null;this.controlDirty=true}
     this.t=clamp(t,this.db.start,this.db.end)
     this.cut=true
     this.audio.reset()
@@ -245,6 +246,14 @@ class Exhibition{
       case 'historyTab':a.id=key;a.history(key);break
       case 'subject':a.show('subject',focus.id);break
       case 'inspect':a.show('subject',key);break
+      case 'officer':a.show('officer',key);break
+      case 'pointOfView':{
+         const resume=a.restore
+         a.close(false)
+         this.commander=key;this.mode('command')
+         if(resume)this.play(true)
+         break
+      }
       case 'photo':a.show('photo',key);break
       case 'notes':
          if(this.command)a.show('command')
@@ -423,10 +432,7 @@ class Exhibition{
     this.sleeping=setTimeout(()=>document.body.classList.remove('awake'),2600)
  }
  take(){
-    if(this.director.mode==='director'){
-       this.mode('free',this.focus.id)
-       if(!this.clean)this.notify('自由观察　·　按 D 恢复电影导演',2050)
-    }
+    if(this.director.grab())this.controlDirty=true
  }
  zoom(distance,x,y){
    if(this.mapping)this.chart.zoom(distance,x,y)
@@ -524,7 +530,7 @@ class Exhibition{
  }
  draw(){
     const sim=this.sim,d=this.director,t=this.t,mode=d.mode
-    const cue=d.cue(t),aut=mode==='director'
+    const cue=d.pinned(d.cue(t),t),aut=mode==='director'
     const cmd=mode==='command'
     if(cmd){
        const group=commanders[this.commander]
@@ -559,7 +565,7 @@ class Exhibition{
     if(this.controlDirty){controls(this);this.controlDirty=false}
     if(!map)this.sea.draw(sim,shot)
     if(map||this.enhanced&&!this.clean){
-       const layer=map&&this.clean?{name:true,track:true,aim:true,fish:true,rose:true}:this.layers
+       const layer=map&&this.clean?{name:true,track:true,aim:this.layers.aim,shell:this.layers.shell,fish:this.layers.fish,rose:true}:this.layers
        $('chart').hidden=false
        this.chart.draw({mode,focus:this.focus,layers:layer,hover:this.hover,sea:map?null:this.sea,
           command:this.command,clean:this.clean,readout:this.commentary==='panel'||cmd})
@@ -609,7 +615,10 @@ class Exhibition{
    const dt=clamp(elapsed*.001,0,.23)
    if(!this.archive.type&&(this.running||this.frameWanted||this.director.keys.size)){
       this.evaluate(now,elapsed)
-      if(this.running)this.step(dt)
+      if(this.running){
+         this.step(dt)
+         if(this.director.release(dt,this.pointers.size>0))this.controlDirty=true
+      }
       if(this.director.keys.size)this.director.move(dt)
       try{this.draw()}
       catch(err){
