@@ -360,6 +360,7 @@ function colours(y,p){
  const {x,y:v,k,w,staff}=clothStation(p)
  const cloth=(row,x,h,z,wide,hi)=>{
     y.part('ensign',{row})
+    const start=y.tag.length
     const strips=y.level?7:17
     for(let i=0;i<strips;i++){
        const pt=(j,b)=>{
@@ -370,8 +371,13 @@ function colours(y,p){
        const a=pt(i,0),b=pt(i+1,0),c=pt(i+1,1),d=pt(i,1)
        y.index.push(a,b,c,a,c,d)
     }
+    y.attach(start,row<2?staff?x:p.masts[1][0]:p.masts[0][0])
  }
- if(!staff)y.cable([x,v,0],[x,v-.63*w-.38*k,0],.031*k,col.bolt)
+ if(!staff){
+    const start=y.tag.length
+    y.cable([x,v,0],[x,v-.63*w-.38*k,0],.031*k,col.bolt)
+    y.attach(start,p.masts[1][0])
+ }
  cloth(p.german?1:0,x,v,0,w,p.german?w*.6:w*.5)
  const [a,h]=p.masts[0]
  const rank=ranks[p.id]
@@ -387,7 +393,12 @@ export function superstructure(y,p){
    utilityDeck(y,p)
  }
  p.stacksPlan.forEach((s,i)=>{y.part('funnel',{i});funnel(y,p,s,i)})
- p.masts.forEach((s,i)=>{y.part('mast',{i});mast(y,p,s,i)})
+ p.masts.forEach((s,i)=>{
+   y.part('mast',{i})
+   const start=y.tag.length
+   mast(y,p,s,i)
+   y.attach(start,s[0])
+ })
  lightGear(y,p)
  y.part('rig')
  if(y.level<2&&p.masts[1][2]===0){colours(y,p)}

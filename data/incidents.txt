@@ -18,7 +18,7 @@ vondertann|31/16:20|turret|前炮塔座圈受损，停用|JCVT HVT NEVT RUVT|0.5
 nomad|31/16:22|disable|机舱受损，滞留战区|C H5 G6|0.03|0.52|machinery|2300|
 barham|31/16:23|hit|重弹在主甲板阅览室爆炸|D193 D199 BAR|0.43|0.25|minor|115|
 vondertann|31/16:23|turret|后部中弹，艉炮塔无法旋转|JCVT HVT RUVT|-0.636|0.57|flash|95|Y|31/20:00
-queenmary|31/16:26|lost|舰体前部剧烈爆炸，迅速沉没|C D A M|0.5|1|forward|62|
+queenmary|31/16:26|lost|舰体前部爆炸下沉，舰艉短暂露出水面|C D150 D155 D160 GE64 A M|0.5|1|forward|182|
 newzealand|31/16:26|hit|X 炮塔左侧座圈中弹，甲板受损，仍能继续射击|D160 D162 NZB NZH JCVT|-0.6385|0.34|barbette|23|
 v29|31/16:26:32|lost|鱼雷命中后沉没，命中分秒据发射记录推算|C DD H5 G6|-0.18|0.6|torpedo|285|
 lion|31/16:28|fire|中部炮位药包燃烧，弹药库隔离|C D|-0.09|0.68|flash|215|Q

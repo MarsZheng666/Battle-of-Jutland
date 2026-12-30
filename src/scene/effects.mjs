@@ -263,7 +263,7 @@ export class Effects{
    if(!leavesFlame(h)&&h.style!=='machinery'&&(h.style!=='minor'||h.kind==='repair'))return
    const current=localPoint(s,base,extent,s.plan.top,0,temp)
    const q0=s.state
-   const detached=h.ship==='pommern'&&h.kind==='lost'
+   const mary=h.style==='forward',detached=(h.ship==='pommern'||mary)&&h.kind==='lost'
    if(detached&&e>2&&e<58){
       // A short shower of splinters is followed by jets at the rupture,
       // then water washing over the capsizing stern and the rudder.
@@ -275,6 +275,18 @@ export class Effects{
         const aft=i<8?roll(w)*6:i<25?-s.plan.h*(.12+.806*seed(w+4)):-s.plan.h*(.8+.31*seed(w+4))
         const side=i<8?roll(w+3)*5:(i%2?1:-1)*(s.plan.w*.65+2*roll(w))
         this.splash(q0.x-base.x+aft*sn+side*cs,q0.z-base.z-aft*cs+side*sn,u,.016,w,q0.bearing)
+      }
+   }
+   if(mary&&e>28&&e<h.duration){
+      // Foaming alongside the exposed stern, then the surge as it drops.
+      const cs=Math.cos(q0.bearing),sn=Math.sin(q0.bearing)
+      for(let i=0;i<18;i++){
+         const w=seed(i*5+32.11),a=e-2.1*i
+         if(a<0)continue
+         const k=Math.floor(a/9.69),u=a-9.69*k
+         if(u>7.9)continue
+         const x=-s.plan.h*(.341+.583*seed(k*3.52+i*.91)),z=(w-.5)*s.plan.w*1.68
+         this.splash(q0.x-base.x+x*sn+z*cs,q0.z-base.z-x*cs+z*sn,u,.003+.014*smooth(131,149,e),i*31+k,q0.bearing)
       }
    }
    const aft=h.style==='double'||detached

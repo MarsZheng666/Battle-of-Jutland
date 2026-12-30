@@ -151,7 +151,17 @@ const regularStation=(s,t)=>{
    const file=unit==='BC2'?.72*smoothAt(1541,1553,t)*(1-smoothAt(1603,1639,t)):0
    const aft=id==='indefatigable'?smoothAt(1559,1603,t):0
    const delay=file+1.93*aft+(id==='newzealand'?1.19*smoothAt(1615,1643,t)*(1-smoothAt(1715,1800,t)):0)
-   p=add(beatty(t-back*.938-delay),-.135*aft,.02*aft)
+   // D155, GE64–65, C diagram 25. Tiger closes the gap ahead, then
+   // sheers to port through the smoke. New Zealand goes to starboard.
+   const tiger=id==='tiger',zealand=id==='newzealand'
+   const gain=smoothAt(1606,1625,t)*(1-smoothAt(1628,1645,t))
+   const close=tiger?.296*gain:zealand?.934*gain:0
+   p=add(beatty(t-back*.938-delay+close),-.135*aft,.02*aft)
+   if(tiger||zealand){
+     const pass=tiger?.044*smoothAt(1626,1626.79,t)*(1-smoothAt(1627.21,1629.19,t))
+              :-.087*smoothAt(1626,1627.25,t)*(1-smoothAt(1628.24,1630.16,t))
+     p=add(p,pass*.794,pass*.608)
+   }
    if(t>minute(1930)&&t<minute(2320))p=insert(t,p,lagged(beatty,t,back,532),1930,2002,2220,2320)
    if(unit==='BC2'&&t<minute(1551)){
        const step=smoothAt(1330,1355,t),j=o*.99

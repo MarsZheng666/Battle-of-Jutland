@@ -705,7 +705,7 @@
     "英国海军部 · 1920 · 第 155 页",
     "虎号舰长报告 · 接敌之初",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=203",
-    "15 时 46 分曾将领舰疑认为兴登堡号。与德方战斗序列比照，反映识别中的误差。"
+    "15 时 45 分曾将领舰疑认为兴登堡号，46 分分配目标。与德方战斗序列比照，反映识别中的误差。"
   ],
   "D267": [
     "英国海军部 · 1920 · 第 267 页",
@@ -3406,5 +3406,17 @@
     "英舰反击灯位，拿骚号与喷火号近距离相遇",
     "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=188",
     "美国海军情报局 1926 年增刊，1931 年重印。前后灯组受损的记载，不足以还原每个照射方位。"
+  ],
+  "GE64": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 64 页",
+    "玛丽女王号爆炸后两舰分绕",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=80",
+    "美国海军情报局 1926 年增刊，1931 年重印。虎号向左避让，新西兰号向右。据德方战史的编述，前者距前舰约 450 米，后者通过舰艉时约相距 150 米。D155 另一种目击时刻和距离也保留。"
+  ],
+  "GE65": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 65 页",
+    "英舰救援与战列巡洋舰再度跟进",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=81",
+    "美国海军情报局 1926 年增刊，1931 年重印。月桂号和爆破筒号参与救助，德方 V28 也救起两人。战史同时提到两艘战列巡洋舰加速赶队。"
   ]
 }

@@ -3,6 +3,7 @@ import {strict as assert}from 'node:assert'
 import fs from 'node:fs'
 import {Campaign}from '../src/sim/campaign.mjs'
 import {Director}from '../src/sim/director.mjs'
+import {bearingOfFire}from '../src/sim/firing-view.mjs'
 import {Hawsers}from '../src/scene/assistance.mjs'
 import {bursts,emission,secondBlast,slowCues}from '../src/sim/destruction.mjs'
 import {acousticEvents,propagation}from '../src/audio/sound.mjs'
@@ -141,4 +142,65 @@ test('GE191 汉诺威号目击的波美拉尼亚号断裂、首沉、翻艉与�
  assert.equal(state(p.id,94259).visible,false)
  assert.equal(state(p.id,94100).sections,null)
  assert.deepEqual(state(p.id,94233).sections,q)
+})
+
+import {clearance,world,hull}from '../tools/contact-audit.mjs'
+import {shipGeometry,disposePlan}from '../src/models/build.mjs'
+
+test('GE64–65、D155、D160，虎号向左避让，新西兰号向右绕过舰艉',()=>{
+ const D=new Director(sim),p=sim.byId.queenmary,pt=hull(p.plan),t0=p.lossAt
+ assert.equal(D.cue(59220).id,'tiger')
+ assert.equal(D.cue(59312).id,'newzealand')
+ assert.equal(D.cue(59312).name,'passing')
+ const shot=sim.byId.newzealand.salvos.find(f=>f.time>59293&&f.time<59305)
+ assert.ok(shot)
+ sim.seek(shot.time)
+ const cue=D.cue(shot.time)
+ assert.equal(cue.id,'newzealand')
+ assert.equal(bearingOfFire(sim.byId[cue.id],shot.time,cue).shot.to.id,shot.to.id)
+ assert.ok(sim.byId.queenmary.loss.duration>=155)
+ assert.ok(state(p.id,59312).visible)
+ assert.ok(state(p.id,59312).sections.bow<state(p.id,59312).sections.stern)
+ const distance=range(sim.at(p.id,t0),sim.at('tiger',t0))
+ assert.ok(distance>339&&distance<490)
+ for(const [id,side]of [['tiger',-1],['newzealand',1]]){
+    const b=hull(sim.byId[id].plan)
+    let close=Infinity,at,signed,min=Infinity
+    for(let t=t0;t<=t0+p.loss.duration;t+=.25){
+       const a=sim.at(p.id,t),z=sim.at(id,t),d=range(a,z)
+       if(d<close){
+          close=d;at=t;signed=Math.sin(arc(bearing(a,z)-a.bearing))*d
+       }
+       if(d<320)min=Math.min(min,clearance(world(pt,a),world(b,z)))
+    }
+    assert.ok(signed*side>42&&signed*side<190,id+' beam crossing '+signed)
+    assert.ok(min>10&&min<149,id+' hull clearance '+min)
+    console.log(id,'seconds after blast',at-t0,'closest distance m',+close.toFixed(2),'hull gap m',+min.toFixed(2))
+ }
+})
+test('不倦号后桅上的军旗和支桁不会随沉没的尾段分离',()=>{
+ const s=sim.byId.indefatigable
+ for(const level of [0,1]){
+    const g=shipGeometry(s.spec,s,level)
+    const {position,attachment}=g.body.attributes
+    const link=s.plan.masts[1][0],station=state(s.id,s.lossAt+5).fracture*s.plan.h
+    const flag=g.body.userData.parts.find(v=>v.kind==='ensign'&&v.row===0)
+    assert.ok(link>station&&flag)
+    for(let j=flag.start;j<flag.start+flag.count;j++){
+       const i=g.body.index.getX(j)
+       assert.ok(position.getX(i)<station)
+       assert.ok(Math.abs(attachment.getX(i)-link)<.01)
+    }
+    disposePlan(g)
+ }
+})
+test('章节索引与事件日期沿统一时间轴单调递进',()=>{
+ let chapter=0
+ for(const e of db.chron){
+    assert.ok(e.chapter>=chapter&&e.chapter<=chapter+1)
+    const {time}=db.chapters[e.chapter]
+    assert.ok(time<=e.time&&(db.chapters[e.chapter+1]?.time??Infinity)>e.time)
+    chapter=e.chapter
+ }
+ assert.equal(chapter,15)
 })

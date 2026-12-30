@@ -98,9 +98,21 @@ export function damageState(s,t,q={}){
        q.sink+=3.9*smooth(0,secondBlast,age)+7.4*smooth(secondBlast,87,age)+smooth(.435,1,u)*89
        break
     case 'forward':
-       q.fracture=.345;q.split=.611*smooth(.084,.61,u);q.gap=9*smooth(.071,.83,u)
-       q.trim-=.487*smooth(.035,.92,u);q.list-=.64*smooth(.05,.9,u)
-       q.sink+=v*22+smooth(.521,.97,u)*H*.51
+       // GE64, D150, D155, C diagram 25. From New Zealand's side of
+       // the smoke the stern is still visible and the screws are turning.
+       // The moments and attitude of each motion are a reconstruction.
+       q.fracture=.106
+       q.split=-.581*smooth(.93,22,age)
+       q.gap=4.93*smooth(1.31,19,age)
+       {
+          const rise=smooth(2.13,34,age)
+          const pitch=-.196*rise-.10*smooth(.76,.99,u)
+          q.sections={
+             bow:-H*.172*Math.sin(-q.split)-54*smooth(1.5,32,age),
+             pitch,roll:.251*rise+.24*smooth(.4,.91,u),
+             stern:-H*.252*Math.sin(-pitch)-2.5*rise-3.27*smooth(.38,.886,u)-64*smooth(.844,1,u)
+          }
+       }
        break
     case 'magazine':
        if(s.id==='pommern'){

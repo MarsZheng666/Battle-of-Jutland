@@ -73,7 +73,11 @@ for(const q of chron){
     if(id)assert(byID[id]||id==='l11'||id==='short184'||id==='fjord',id)
  }
 }
-for(let k=1;k<chron.length;k++)assert(chron[k-1].time<chron[k].time,chron[k].title)
+for(let k=1;k<chron.length;k++){
+ const a=chron[k-1],b=chron[k]
+ assert(a.time<b.time,b.title)
+ assert(a.chapter<=b.chapter&&b.chapter<=a.chapter+1,'Chapter sequence at '+b.title)
+}
 const chapters=json('chapters').map(([title,en,_,summary],i)=>({id:i,title,en,summary,time:chron.find(e=>e.chapter===i).time}))
 const damage=table('incidents').map(([ship,s,kind,desc,src,at,power,style,duration,disabled,recovery,shooter,manual])=>{
  assert(byID[ship]&&duration&&(!shooter||byID[shooter]),ship)

@@ -126,6 +126,8 @@ for(const p of paths){
 }
 const bucket=new Int32Array(1<<20).fill(-1),keys=new Int32Array(K),next=new Int32Array(K)
 const mask=bucket.length-1,pairs=new Int32Array(K*K)
+const mary=paths.findIndex(o=>o.s.id==='queenmary')
+const followers=new Set(paths.filter(o=>o.s.id==='tiger'||o.s.id==='newzealand').map(p=>p.index))
 // Segment to segment closest point at the SAME time. The hash uses segment midpoints.
 function nearPairs(margin=0){
  const events=[]
@@ -144,7 +146,12 @@ function nearPairs(margin=0){
          if(Math.abs(dx)>1300||Math.abs(dz)>1300)continue
          const vx=x[l-1]-x[j-1]-dx,vz=z[l-1]-z[j-1]-dz
          const f=clamp(-(dx*vx+dz*vz)/(vx*vx+vz*vz||1))
-         const px=dx+vx*f,pz=dz+vz*f,rr=A.near+B.near+margin,ds=px*px+pz*pz
+         const px=dx+vx*f,pz=dz+vz*f,ds=px*px+pz*pz
+         // GE64, D155: a following ship passing the broadside of a
+         // wreck needs a transverse clearance, not two full half-lengths.
+         // An independent continuous hull test covers the entire encounter.
+         const pass=t>=59160&&t<=59360&&(a===mary&&followers.has(b)||b===mary&&followers.has(a))
+         const rr=(pass?66:A.near+B.near)+margin
          if(ds>=rr*rr)continue
          const key=a*K+b,at=t-dt*f,dist=Math.sqrt(ds)
          if(acceptedContact(A.s.id,B.s.id,at))continue

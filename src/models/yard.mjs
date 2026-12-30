@@ -33,7 +33,7 @@ export function chamfer(x,y,z,w,d,bevel=.16){
 }
 export class Yard{
  constructor(level=0){
-  this.level=level;this.pos=[];this.rgb=[];this.index=[];this.tag=[];this.uv=[];this.parts=[]
+  this.level=level;this.pos=[];this.rgb=[];this.index=[];this.tag=[];this.uv=[];this.parts=[];this.joints=[]
   this.wire=level===0?.053:level===1?.087:.15
  }
  // Semantic index spans keep the batched mesh at one draw call. Used by
@@ -128,10 +128,17 @@ export class Yard{
      this.cable(A,B,r,beige?col.boat:col.bolt)
    }
  }
+ // Attached rigging stays on the side of the break that supports it.
+ attach(first,station){
+   if(first<this.tag.length)this.joints.push([first,this.tag.length,station])
+ }
  geo(){
    const geo=new BufferGeometry()
    const put=(name,data,n)=>geo.setAttribute(name,new BufferAttribute(new Float32Array(data),n))
    put('position',this.pos,3);put('color',this.rgb,3);put('surface',this.tag,1);put('uv',this.uv,2)
+   const attachment=new Float32Array(this.tag.length)
+   for(const [a,b,x]of this.joints)attachment.fill(x||1e-5,a,b)
+   geo.setAttribute('attachment',new BufferAttribute(attachment,1))
    geo.userData.parts=this.parts.map((p,i)=>({...p,count:(this.parts[i+1]?.start??this.index.length)-p.start})).filter(p=>p.count>0)
    geo.setIndex(this.index);geo.computeVertexNormals();geo.computeBoundingSphere()
    return geo

@@ -28,6 +28,7 @@ export const shots={
  surface:[-59,1.27,.038,38,.052,.071,23,-.21],
  attack:[-29,1.8,.15,36,.078,.06,-23,-.25],
  hit:[112,1.63,.204,34,.12,.06,8,-.17],
+ passing:[-116,2.621,.438,33,.068,.02,19,-.24],
  upturned:[143,1.367,.203,31,.052,.004,-21,-.26],
  loss:[-61,2.57,.369,36,.273,.037,-8,.18],
  wideLoss:[-81,3.76,.39,33,.392,.034,4,.12],
@@ -53,7 +54,7 @@ export const cues={
  54360:['rope@short184','passage'],54480:['launch@short184','bank@short184'],55200:['lowFly@short184','recon@frankfurt'],
  55488:['nearAA@short184','bank@short184'],55800:['lowFly@short184','column@frankfurt'],56760:['bank@short184','lowFly@short184'],
  56700:['column','profile'],56880:['opening','salvo','column','passage'],57120:['reverse','profile','van'],
- 57600:['gunnery','profile'],58500:['attack','recon'],58860:['reverse','column'],59400:['recon','chase'],60000:['rise','overhead','chase'],
+ 57600:['gunnery','profile'],58500:['attack','recon'],58860:['reverse','column'],59209:['passage','chase','profile@newzealand'],59400:['recon','chase'],60000:['rise','overhead','chase'],
  60900:['overhead','reverse'],61020:['passage','profile'],62400:['reverse','horizon'],
  64800:['chart','column','rise'],65700:['column','chart','rise'],65940:['recon','rise'],66240:['opening2','profile'],
  66540:['gunnery','column'],66780:['rise','chart','column'],68040:['reverse','hit'],68100:['overhead','column','chart'],
@@ -70,6 +71,8 @@ export const cues={
 }
 // Early chart cutaway, before the gunnery abreast the fleet's turn.
 export const cutaways=[
+ {start:59290,end:59305,id:'newzealand',name:'salvo'},
+ {start:59305,end:59321,id:'newzealand',name:'passing'},
  {start:69780,end:69800,id:'ironduke',name:'chart'}
 ]
 export const opening=56884.245

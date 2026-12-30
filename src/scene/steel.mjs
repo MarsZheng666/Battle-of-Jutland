@@ -3,7 +3,7 @@ import {uniform,baseGLSL,tone} from './atmosphere.mjs'
 import {shadowGLSL}from './ocean.mjs'
 /** The same fracture transform is applied to the hull, turrets, rails and shadow pass. */
 const vertex=/*glsl*/`
- attribute float surface;
+ attribute float surface,attachment;
  varying float kind;
  varying vec3 vLocal,vWorld,vColor,wNormal,localN;
  varying vec2 vUV;
@@ -86,17 +86,18 @@ const vertex=/*glsl*/`
    }
    if(abs(fracture.x)>.0001){
      float x=vStation.x-fracture.y;
-     vStation.w=step(.0,x);
+     float station=attachment==0.?x:attachment-fracture.y;
+     vStation.w=step(.0,station);
      float h=p.y-centre.y;
-     float k=sign(x);
+     float k=station<0.?-1.:1.;
      bool aftOnly=fracture.w>.5;
-     float angle=aftOnly?(x<0.?fracture.x:0.):k*fracture.x;
+     float angle=aftOnly?(k<0.?fracture.x:0.):k*fracture.x;
      float plunge=0.;
      if(sectionMotion.w<0.){
        // Roll the stern rigidly about its own axis, independently of
        // the pitch of the bow. Both sections keep their deck details.
-       plunge=x<0.?sectionMotion.z:sectionMotion.w;
-       if(x<0.){
+       plunge=k<0.?sectionMotion.z:sectionMotion.w;
+       if(k<0.){
           angle=sectionMotion.y;
           vec2 side=vec2(-fore.y,fore.x);
           float b=dot(p.xz-centre.xz,side),nb=dot(n.xz,side);
@@ -112,7 +113,7 @@ const vertex=/*glsl*/`
      float fold=x*c-h*s+k*fracture.z;
      p.xz+=fore*(fold-x);
      p.y+=x*s+h*(c-1.)+plunge;
-     if(aftOnly&&x<0.){
+     if(aftOnly&&k<0.){
        p.y-=fracture.x*27.;
        p.xz-=fore*(fracture.x*42.);
      }

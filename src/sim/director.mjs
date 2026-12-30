@@ -86,7 +86,7 @@ export class Director{
  factor(){return clamp(1.69*this.height/this.width,.92,3.1)}
  cue(t){
    const pre=cutaways.find(m=>t>=m.start&&t<m.end)
-   if(pre)return {id:pre.id,name:pre.name,key:'pre'+pre.start,k:smooth(pre.start,pre.end,t)}
+   if(pre)return {id:pre.id,name:pre.name,key:'pre'+pre.start,k:smooth(pre.start,pre.end,t),in:pre.start,out:pre.end}
    const ev=this.sim.event(t),e=this.cues[ev.id]
    const m=lastWhere(this.cutaways,'time',t+13),loss=this.cutaways[m]
    if(loss){
@@ -314,6 +314,11 @@ export class Director{
       const bob=1.-smooth(.06,.24,h)
       f.set(s.x+sn*r*L,Math.max(2.38,h*L)+bob*.31*Math.sin(t*.586),s.z-cos*r*L)
       o.set(s.x+cos*side,L*v+Math.min(0,-s.sink)*.034,s.z+sn*side)
+      if(aut&&cue.name==='passing'&&!q.aim){
+        const wreck=this.sim.byId.queenmary.state
+        const x=wreck.x-63*Math.sin(wreck.bearing),z=wreck.z+63*Math.cos(wreck.bearing)
+        o.x=mix(s.x,x,.58);o.z=mix(s.z,z,.58)
+      }
       if(aut&&cue.name==='upturned'){
         const stern=L*(.19+.142*smooth(15,31,t-cue.loss.time))
         o.x-=stern*Math.sin(b);o.z+=stern*Math.cos(b)
