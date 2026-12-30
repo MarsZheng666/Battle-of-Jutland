@@ -709,9 +709,9 @@
   ],
   "D267": [
     "英国海军部 · 1920 · 第 267 页",
-    "恩加丁号水上飞机观察员报告",
+    "观察员特鲁因 · 无线电信号逐次记录",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=345",
-    "副页记有烟囱涂红和所视舰型。报告对无人直接测定的舰名与尺度有所保留。"
+    "15 时 48 分末报因迫降中断。水面旗语和接回，另载德舰后烟囱的辨认线索。"
   ],
   "WHS": [
     "皇家格林尼治博物馆",
@@ -1294,5 +1294,101 @@
     "皇家公主号 · 前传令站钟点表",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=500",
     "按时间、距离与舷角逐行摘录。上承 387 页，续见 389 页更正函。舷角以左负右正入库。"
+  ],
+  "FJD": [
+    "Søren Nørby · 丹麦国防学院",
+    "丹麦轮船 N. J. Fjord 与海战的开始",
+    "https://marinehist.dk/MHT/2016-4-MHT.pdf#page=29",
+    "《海军历史杂志》2016 年第 4 期，印刷页 28 至 35。载船厂、尺度、航速、航程及船员回忆辨析。登记总吨是容量指标。"
+  ],
+  "FJP": [
+    "丹麦海事博物馆 · 载于 Nørby 文",
+    "N. J. Fjord · 中立国涂装照片",
+    "https://marinehist.dk/MHT/2016-4-MHT.pdf#page=30",
+    "第 29 页，侧视参考。中部船名、丹麦标识、烟囱、两根货桅与艉艇平台据此推定。"
+  ],
+  "RNAS": [
+    "英国皇家海军",
+    "日德兰上空 · 舰队航空兵博物馆展览",
+    "https://www.royalnavy.mod.uk/news/2016/april/13/160413-wings-of-jutland",
+    "拉特兰飞行员和特鲁因观察员、低空接近、1,000 英尺和约一英里半的距离。"
+  ],
+  "S184": [
+    "British Aircraft",
+    "肖特 184 型 · 基本尺度与现存部件",
+    "https://www.britishaircraft.co.uk/aircraft/short/short-184/577/",
+    "翼展 63 英尺 6.25 英寸，长 40 英尺 7.5 英寸。8359 号的前机身留存于英国舰队航空兵博物馆。"
+  ],
+  "S18P": [
+    "Naval Air History",
+    "海军航空兵在日德兰海战中的行动",
+    "https://navalairhistory.com/2016/05/31/naval-aviation-in-the-battle-of-jutland/",
+    "照片、现存机身、吊放过程、信号接力失败与油管断裂。"
+  ],
+  "D131": [
+    "英国海军部 · 1920 · 第 131 页",
+    "贝蒂 · 侦察幕与水上飞机出动",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=165",
+    "附巡航阵位草图。贝蒂在 14 时 45 分前后下令侦察，首报在 15 时 30 分左右由母舰收到。"
+  ],
+  "D132": [
+    "英国海军部 · 1920 · 第 132 页",
+    "贝蒂 · 低云中的侦察和战巡初战",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=166",
+    "记飞行低至 900 英尺，距离 3,000 码以内。18,500 码开火距离与德方记录有出入。"
+  ],
+  "D172": [
+    "英国海军部 · 1920 · 第 172 页",
+    "第一轻巡洋舰分队 · 接触与开火",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=224",
+    "亚历山大-辛克莱记约 14 时 18 分注意到排汽的船，28 分与法厄同号开火，32 分敌巡洋舰在 15,000 码开火，弹未爆。"
+  ],
+  "D173": [
+    "英国海军部 · 1920 · 第 173 页",
+    "加拉蒂亚号 · 后续追踪与风机故障",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=225",
+    "向东南追踪，17 时后改向西北。18 时 07 分左舷后部送风机出故障，暂减速至约十八节，由无常号领队，次日 02 时 35 分重新归队。"
+  ],
+  "D236": [
+    "英国海军部 · 1920 · 第 236 页",
+    "昂斯洛号 · 保护水上飞机母舰",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=308",
+    "与莫尔兹比号一起掩护，约 15 时 45 分见飞机回收。与飞行员报告有差异，见第 266 页。"
+  ],
+  "D263": [
+    "英国海军部 · 1920 · 第 263 页",
+    "恩加丁号舰长 · 8359 号水上飞机",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=341",
+    "阵位受巡洋舰影响，吊放有所延误。记 15 时 07 分吊出，列飞行员与观察员。"
+  ],
+  "D264": [
+    "英国海军部 · 1920 · 第 264 页",
+    "恩加丁号舰长 · 来讯、传递与接回",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=342",
+    "15 时 30、33、45 分的报告，第四份未收全，向狮号和巴勒姆号转报未果。舰长记 47 分返航，16 时 12 分护航舰离开。"
+  ],
+  "D265": [
+    "英国海军部 · 1920 · 第 265 页",
+    "飞行员拉特兰 · 起飞、识别敌舰与迫降",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=343",
+    "自报 15 时 07 分吊出，08 分起飞，约十分钟后见敌。约 15 时 45 分油管断裂，转速由 1,200 降至 800。"
+  ],
+  "D266": [
+    "英国海军部 · 1920 · 第 266 页",
+    "飞行员与观察员 · 回收与空中能见度",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=344",
+    "飞行员称修好故障后约 16 时才吊回。观察员约 15 时 20 分发现敌舰，15 时 30 分左右目睹转向。"
+  ],
+  "D174": [
+    "英国海军部 · 1920 · 第 174 页",
+    "第一轻巡洋舰分队与无常号舰长报告",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=226",
+    "18 时 27 分起由无常号率队绕到战列舰队外围，另载次日观察无敌号残骸。"
+  ],
+  "D175": [
+    "英国海军部 · 1920 · 第 175 页",
+    "无常号舰长报告续",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=227",
+    "约 20 时 29 分的潜艇警报、通过战巡外舷、转入第三轻巡洋舰分队后及次晨命令。"
   ]
 }

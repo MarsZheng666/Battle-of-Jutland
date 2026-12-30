@@ -4,13 +4,13 @@
     "ship": "petard",
     "target": "v29",
     "release": "16:24:56",
-    "distance": 1904,
+    "distance": 1906,
     "angle": -50,
-    "length": 2153,
+    "length": 2154,
     "arrival": "16:26:32",
     "side": 1,
     "contacts": [],
-    "nearest": "v29 16:26:30 35.5"
+    "nearest": "v29 16:26:30 36.4"
   },
   {
     "id": 1,
@@ -23,7 +23,7 @@
     "arrival": "16:36:46",
     "side": 0,
     "contacts": [],
-    "nearest": "lutzow 16:32:00 90.8"
+    "nearest": "nicator 16:26:22 88.1"
   },
   {
     "id": 2,
@@ -36,20 +36,20 @@
     "arrival": "16:36:59",
     "side": 0,
     "contacts": [],
-    "nearest": "nicator 16:26:31 26.7"
+    "nearest": "nicator 16:26:31 25.3"
   },
   {
     "id": 3,
     "ship": "nicator",
     "target": "derfflinger",
     "release": "16:26:35",
-    "distance": 5572,
+    "distance": 5575,
     "angle": -99,
     "length": 9800,
     "arrival": "16:37:31",
     "side": 0,
     "contacts": [],
-    "nearest": "seydlitz 16:31:47 116.6"
+    "nearest": "seydlitz 16:31:47 118.8"
   },
   {
     "id": 4,
@@ -75,7 +75,7 @@
     "arrival": "16:41:32",
     "side": 0,
     "contacts": [],
-    "nearest": "nicator 16:35:28 13.3"
+    "nearest": "nicator 16:35:27 15.7"
   },
   {
     "id": 6,
@@ -88,14 +88,14 @@
     "arrival": "16:37:01",
     "side": 0,
     "contacts": [],
-    "nearest": "nicator 16:34:37 150.8"
+    "nearest": "nicator 16:34:36 138.4"
   },
   {
     "id": 7,
     "ship": "nicator",
     "target": "moltke",
     "release": "16:34:30",
-    "distance": 3570,
+    "distance": 3581,
     "angle": -109,
     "length": 3840,
     "arrival": "16:37:19",

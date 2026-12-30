@@ -5,7 +5,7 @@
 import {sample}from './tracks.mjs'
 export const secondBlast=46
 export const ruptures=new Set(['double','forward','split','chain','magazine'])
-const quiet=new Set(['rescue','adrift','flood','foregone','contact','cut','helm','steam'])
+const quiet=new Set(['rescue','adrift','flood','foregone','contact','cut','helm','steam','fan'])
 const flame=new Set(['fire','flash','gunfire','forward','chain','split','double','magazine'])
 export function leavesFlame(d){
  return d.kind!=='repair'&&flame.has(d.style)
@@ -18,6 +18,7 @@ export function bursts(d){
  if(d.kind==='collision'&&d.style!=='blast')return []
  const burst=(delay,at,gain,kind='blast')=>({delay,at,gain,kind})
  switch(d.style){
+   case 'dud':return [burst(0,d.at,.38,'strike')]
    case 'double':return [burst(0,d.at,.56),burst(secondBlast,.57,1.03)]
    case 'forward':return [burst(0,d.at,1),burst(1.85,.1,.69)]
    case 'chain':return [burst(0,d.at,.85),burst(1.83,.37,.91)]

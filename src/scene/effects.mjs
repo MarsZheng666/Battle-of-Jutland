@@ -208,6 +208,19 @@ export class Effects{
    const q=emission(s,h,stage,this.q),hd=Math.sin(q.bearing),cd=Math.cos(q.bearing)
    const x=q.x-base.x,z=q.z-base.z
    const y=s.plan.top-1
+   if(h.style==='dud'){
+     // D172. A cold strike with no shell detonation and no sustained flame.
+     if(e>=2)return
+     for(let i=0;i<18;i++){
+       const j=i*19.74+s.serial,f=e-seed(j)*.094
+       if(f<0)continue
+       const yp=y+f*(seed(j+4)*6.14-4.905*f)
+       if(yp<0)continue
+       const r=.05+.12*seed(j+2)
+       p.add(x+cd*3+roll(j+5)*f*7,yp,z+hd*3+roll(j+7)*f*7,r,r*2.7,.92,7,f,j%117,.86*roll(j-3),.62*(1-smooth(0,.74,f)))
+     }
+     return
+   }
    if(e<9&&['waterline','torpedo','scuttle','capsize','bow'].includes(h.style))this.splash(x,z,e,k*1.53,s.serial)
    const major=ruptures.has(h.style)
    const water=['scuttle','waterline','torpedo','capsize','bow'].includes(h.style)
