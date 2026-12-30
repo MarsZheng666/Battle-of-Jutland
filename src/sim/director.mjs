@@ -29,7 +29,9 @@ export class Tour{
         dwell(3.25,6.5)
         dwell(13,7)
         dwell(Math.min(death.duration-16,102),11.5)
-      }else if(a===54480)dwell(17,8)
+       }else if(a===96300)dwell(155,8.7)
+      else if(a===97800)dwell(37,7.4)
+      else if(a===54480)dwell(17,8)
       else if(a===55488)dwell(25,10)
       else if(event.shot==='impact'){
         dwell(7,8)
@@ -39,19 +41,20 @@ export class Tour{
       else if(event.shot==='attack'||event.shot==='night')dwell(21,6)
       else if(event.shot==='turn')dwell(120,9.5)
       const next=db.chron[i+1]
-      const before=next.shot==='loss'||next.shot==='hit'||next.shot==='impact'?Math.min(14,(b-t)*.37):0
+      const before=next.time===97800?70:next.shot==='loss'||next.shot==='hit'||next.shot==='impact'?Math.min(14,(b-t)*.37):0
       if(t<b-before){
          let duration=clamp(12+Math.log2(L/65)*1.37,11,25)
          if(t>a)duration=death?6:Math.max(7,duration-4)
          append(t,b-before,duration)
       }
-      if(before)append(b-before,b,next.shot==='impact'?7.5:4.5)
+      if(before)append(b-before,b,next.time===97800?7:next.shot==='impact'?7.5:4.5)
    }
    this.duration=clock
  }
  current(t){return this.parts[Math.max(0,lastWhere(this.parts,'start',t))]}
  fromTime(t){const e=this.current(t);return e.unit+clamp((t-e.start)/e.speed,0,e.duration)}
  time(clock){
+    if(clock>=this.duration)return this.parts.at(-1).end
     const e=this.parts[Math.max(0,lastWhere(this.parts,'unit',clock))]
     return e.start+clamp(clock-e.unit,0,e.duration)*e.speed
  }
@@ -93,6 +96,7 @@ export class Director{
        return {id:loss.ship,name:range,k:smooth(-13,len,age),key:'loss'+loss.ship+range,loss}
      }
    }
+   if(t>=97730&&t<97837)return {id:'revenge',name:'ferry',key:'shift',k:smooth(97730,97837,t)}
    const i=this.cues.indexOf(e)
    let id=e.id
    const anchor=this.sim.byId[id]

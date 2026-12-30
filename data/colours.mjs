@@ -5,7 +5,7 @@ export const atlasRows=9
 // in commands.mjs. No assumed admiral flag aboard the transfer boat.
 export const ranks={
  ironduke:3,
- lion:4,kinggeorgev:4,benbow:4,marlborough:4,
+ lion:4,kinggeorgev:4,benbow:4,marlborough:4,revenge:4,
  barham:5,invincible:5,newzealand:5,princessroyal:5,defence:5,minotaur:5,
  orion:5,superb:5,colossus:5,
  friedrichdergrosse:6,lutzow:6,moltke:6,ostfriesland:6,
@@ -13,6 +13,8 @@ export const ranks={
  deutschland:8,hannover:8
 }
 export function commandFlag(id,t){
+ if(id==='marlborough')return t<96480
+ if(id==='revenge')return t>=97800
  if(id==='lutzow'||id==='moltke'){
    const selected=commanders.hipper.platforms.findLast(a=>t>=a[0])
    return selected?.[1]===id

@@ -57,7 +57,7 @@
     "target": "vondertann",
     "release": "16:27:00",
     "distance": 10029,
-    "angle": -54,
+    "angle": -55,
     "length": 9800,
     "arrival": "16:37:56",
     "side": 0,
@@ -192,7 +192,7 @@
     "arrival": "19:32:05",
     "side": 0,
     "contacts": [],
-    "nearest": "g87 19:20:39 111.0"
+    "nearest": "g87 19:20:39 111.8"
   },
   {
     "id": 15,
@@ -205,14 +205,14 @@
     "arrival": "19:32:10",
     "side": 0,
     "contacts": [],
-    "nearest": "g87 19:20:44 120.3"
+    "nearest": "g87 19:20:44 120.4"
   },
   {
     "id": 16,
     "ship": "g87",
     "target": "royaloak",
     "release": "19:21:00",
-    "distance": 6587,
+    "distance": 6586,
     "angle": -83,
     "length": 10000,
     "arrival": "19:32:34",
@@ -303,8 +303,8 @@
     "ship": "s51",
     "target": "benbow",
     "release": "19:23:10",
-    "distance": 6833,
-    "angle": -91,
+    "distance": 6834,
+    "angle": -90,
     "length": 10000,
     "arrival": "19:34:44",
     "side": 0,
@@ -342,13 +342,13 @@
     "ship": "southampton",
     "target": "frauenlob",
     "release": "22:21:31",
-    "distance": 1814,
-    "angle": 133,
-    "length": 1602,
+    "distance": 1831,
+    "angle": 135,
+    "length": 1600,
     "arrival": "22:23:00",
     "side": -1,
     "contacts": [],
-    "nearest": "frauenlob 22:22:58 32.8"
+    "nearest": "frauenlob 22:22:58 33.4"
   },
   {
     "id": 27,
@@ -504,7 +504,7 @@
     "arrival": "02:11:20",
     "side": 0,
     "contacts": [],
-    "nearest": "pommern 02:09:46 166.4"
+    "nearest": "pommern 02:09:47 171.7"
   },
   {
     "id": 39,
@@ -517,7 +517,7 @@
     "arrival": "02:11:28",
     "side": 0,
     "contacts": [],
-    "nearest": "pommern 02:09:48 18.2"
+    "nearest": "pommern 02:09:48 22.0"
   },
   {
     "id": 40,
@@ -556,6 +556,6 @@
     "arrival": "20:59:58",
     "side": 0,
     "contacts": [],
-    "nearest": null
+    "nearest": "s24 20:50:38 19.5"
   }
 ]

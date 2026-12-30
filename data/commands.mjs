@@ -33,7 +33,15 @@ const data={
   ['0.21.27','驱逐舰部署','驱逐舰赴战列舰队后方五海里，守住夜间警戒线。','1011 C'],
   ['0.22.23','海军部转报','收到敌队尾在 21 时南行的情报。报告已过一个多小时，位置不能当成现况。','1055 C'],
   ['0.23.05','海军部转报','敌人可能以 16 节向东南偏南返航。索引列在 22 时 41 分，旗舰约此时收到。','1082 C J'],
+  ['1.02.22','转向预告','给战列巡洋舰、各巡洋舰分队和驱逐舰长发出报位及折返预告。','1163 SG1'],
+  ['1.02.30','再等一分钟','乔治五世号问能否继续。指令为稍候。','1178 SG1'],
+  ['1.02.35','准许领转','等队形理顺就继续。','1188 SG1'],
   ['1.02.39','黎明前的搜索','主力折返北方。驱逐舰夜间见到的全部情况并未送到旗舰。','C D H17'],
+  ['1.03.42','向西查探','命各支队分别依次转向西。西面传来炮声。','1299 D27 C SG1'],
+  ['1.03.55','海军部转报','报告来自 03 时 29 分。德国主力 02 时 30 分的位置在霍恩礁以西，航速十六节。','1279 C SG1'],
+  ['1.04.13','巡航队形','各支队成单纵队并排展开。','1344 D27 SG1'],
+  ['1.04.40','搜索命令','请贝蒂寻找吕措夫号。','1395 SG1'],
+  ['1.06.03','掉头扫海','各支队先导舰率先向东南转，后舰跟进。','1538 SG1'],
   ['1.07.00','搜索海面','能见度很差。搜寻失散舰只、敌舰和幸存者，未再见到公海舰队。','C J H18']
  ],
  beatty:[
@@ -117,7 +125,7 @@ const data={
 }
 export const reports=Object.fromEntries(Object.entries(data).map(([key,entries])=>[key,entries.map(([time,origin,content,src,where,label,ttl=15,seen=time])=>{
  const tokens=src.split(' '),signals=tokens.filter(k=>/^\d+$/.test(k)).map(Number)
- const refs=Array.from(new Set([...tokens.filter(k=>!signals.includes(+k)),...(signals.length?['SG31']:[])]))
+ const refs=Array.from(new Set([...tokens.filter(k=>!signals.includes(+k)),...(signals.length?[parse(time)>=86400?'SG1':'SG31']:[])]))
  return {t:parse(time),origin,content,refs,signals,where,label,ttl,seen:parse(seen)}
 })]))
 export const orders=Object.entries(reports).flatMap(([key,rows])=>rows.filter(r=>r.signals.length||/命令|部署|规避|回转|搜索|航行|返航|计划|方案/.test(r.origin)).map(r=>({...r,key}))).sort((a,b)=>a.t-b.t)

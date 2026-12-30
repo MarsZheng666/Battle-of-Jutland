@@ -311,7 +311,7 @@ export class Archive{
  }
  intelligence(){
    const cmd=this.app.command
-   const keys=new Set(['SIG','SG31'])
+   const keys=new Set(['SIG','SG31','SG1'])
    const log=cmd.history.slice().reverse().map(row=>{
      row.refs.forEach(k=>keys.add(k))
      return `<article class="intel">${chapterTag(row.t)}<h4>${row.origin}</h4><p>${row.content}</p>
@@ -352,7 +352,7 @@ export class Archive{
    <h4>波美拉尼亚号的最后一刻</h4><p>当时的钟时、后来的纪念时间表和驱逐舰战斗记录并不完全相同。展览取 6 月 1 日约 02 时 10 分。确定是鱼雷造成损失，发射艇身份保留争议。</p>
    ${eventButton(this.db.chron.find(e=>e.time===94200))}
    </section>
-   <section><h3>主要依据</h3>${refList(this.db,['C','D','S','J','G','H','A','DD','SG31'])}</section>`
+   <section><h3>主要依据</h3>${refList(this.db,['C','D','S','J','G','H','A','DD','SG31','SG1','GE145','GE150'])}</section>`
    if(key==='losses')body=`<section><h3>二十五艘军舰，八千六百四十五人</h3>
      <p>两军宣布的战果和当夜各舰自行估计的数字出入很大。这里列出确认的舰艇损失。人员统计采用德国联邦国防军军事史与社会科学中心列出的阵亡数，因计入伤重后亡人员等口径不同，另有不同统计。</p>
      <div class="lossTable"><div><span></span><span>参战舰艇</span><span>损失舰艇</span><span>阵亡人数</span></div>

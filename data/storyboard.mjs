@@ -1,6 +1,7 @@
 // Each cue describes starting camera height and standoff in ship lengths.
 // Port angles are negative, 0 is dead ahead. A film cut never changes a ship's position.
 export const shots={
+ ferry:[-47,1.53,.588,35,.068,.014,14,-.22],
  launch:[48,1.48,.34,37,.17,.012,-16,-.154],
  lowFly:[-67,1.38,.292,37,.147,.0,19,-.118],
  bank:[-148,1.51,.481,35,.09,.017,12,-.11],
@@ -51,6 +52,8 @@ export const cues={
  69420:['rise','chart','overhead'],69600:['attack','surface'],69780:['column','chart'],70500:['profile','horizon'],
  71700:['twilight','column'],72420:['twilight','surface','escape'],73140:['light','twilight','salvo'],74100:['twilight','escape'],
  75600:['chart','light'],80580:['loss','wideLoss','light'],86400:['horizon','light','reverse'],92700:['profile','horizon'],
+ 94860:['column','chart'],96300:['ferry@marlborough','profile@fearless','chart'],97800:['ferry','column@revenge','escape'],
+ 99840:['rise','column'],100500:['chart','bridge'],106800:['chart','van'],124260:['profile','column'],
  94200:['wideLoss','loss'],95940:['rise','chart','profile'],99000:['chart','horizon'],122400:['closing','escape'],129600:['closing']
 }
 export const opening=56884.245

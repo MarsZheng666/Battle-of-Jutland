@@ -50,7 +50,7 @@ export function rig(geometry,mat,s){
    if(display){root.position.set(0,0,0);root.rotation.set(0,0,0)}
    else shipTransform(root,s,base)
    if(prop)prop.rotation.x=display?.731:q.prop
-   U.flagState.value.set(display?8:q.speed*.514444,commandFlag(s.id,display?0:t)?1:0)
+   U.flagState.value.set(display?8:q.speed*.514444,display||commandFlag(s.id,t)?1:0)
    U.centre.value.copy(root.position);U.fore.value.set(Math.sin(q.bearing),-Math.cos(q.bearing))
    U.fracture.value.set(display?0:q.split,display?0:q.fracture*s.plan.h,display?0:q.gap,display||s.loss?.style!=='double'?0:1)
    U.damageMask.value.set(display?0:q.blast,display?0:q.foregone,display?0:q.stern,0)

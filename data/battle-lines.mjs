@@ -1,3 +1,4 @@
+import {turnNorth}from './daybreak.mjs'
 // Distances in sea miles, time in minutes. The reference charts C 31–33,
 // 35–39 and 43 are RELATIVE diagrams. British orders from SG31 use magnetic
 // courses, corrected here by ~13°15′ W. Source, phase and offset are editable.
@@ -55,7 +56,7 @@ export function britishDeployment(grand,cromarty,t,i){
  }
  let ship=blend(bent,column,form)
  // Keep the three columns until the search turn next morning.
- if(t>=at(2630))ship=blend(ship,add(grand(depart-(d%2)*3.71),-ab[0],-ab[1]+(d===5?-2.3:0)),phase(2639,2703,depart))
+ if(t>=at(2630)&&d<5)return turnNorth(grand,t,d,slot,ship)
  return blend(day,ship,smooth(-.3,2.1,lag))
 }
 export function fifthAtNight(grand,t,o,old){
@@ -66,8 +67,8 @@ export function fifthAtNight(grand,t,o,old){
  const lag=9.5+3.3*phase(2200,2250,local)
  const head=grand(local-lag)
  const late=add(head,...off)
- const search=phase(2159,2204,local)*(1-phase(2206,2224,local))
- const goal=add(late,search*.39,search*1.64)
+ const search=phase(2156,2205,local)*(1-phase(2206,2224,local))
+ const goal=add(late,search*.76,search*1.43)
  return blend(old,goal,progress(local-at(2100),64,3.5)*(1-phase(2618,2704,local)))
 }
 // Constant-arclength offsets for the R1 and pre-deployment German battle line.
@@ -132,6 +133,17 @@ export function germanDeployment(scheer,elbe,night,t,i,mauve){
    p=blend(p,blend(trail,late,phase(2000,2019,t)),phase(1919,1934,t))
    p=blend(p,night(t-k*1.12),phase(2121,2210,t))
    p=add(p,-.271*phase(2131,2147,t)*(1-phase(2152,2207,t)),.227*phase(2137,2153,t)*(1-phase(2155,2210,t)))
- }else if(t>=at(1919))p=blend(p,night(t-k*(1.12-.193*(1-phase(1944,1959,t)))),phase(1920,1958,t))
+ }else if(t>=at(1919)){
+   let ordered=night(t-k*(1.12-.193*(1-phase(1944,1959,t))))
+   // GE148. As the van checked, the ships astern closed up behind it.
+   // Keep separation even at the slowest point. A time offset alone
+   // would cause each following ship to run into the one ahead.
+   if(t>at(1950)&&t<at(2157)){
+      const pitch=473-73*phase(1954,2025,t)+147*phase(2034,2115,t)
+      const follow=lagged(night,t,k,pitch)
+      ordered=blend(ordered,follow,phase(1950,2015,t)*(1-phase(2118,2157,t)))
+   }
+   p=blend(p,ordered,phase(1920,1958,t))
+ }
  return p
 }

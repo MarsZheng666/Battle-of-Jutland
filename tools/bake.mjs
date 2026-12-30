@@ -15,7 +15,7 @@ const paths=createPaths(db)
 const timeGrid=[]
 for(let t=db.start;t<=db.end;){
  timeGrid.push(t)
- t+=t<13*3600?30:t<21*3600?10:t<28*3600?nightStep(t):30
+ t+=t<13*3600?30:t<21*3600?10:t<28*3600?nightStep(t):t>=109440&&t<110400?10:30
 }
 const time=Float64Array.from(timeGrid),N=time.length,K=paths.length
 const indices=new Map(time.map?Array.from(time,(t,i)=>[t,i]):[])
@@ -220,7 +220,7 @@ for(const p of paths){
 for(const q of db.transfers){
  const a=paths.find(p=>p.s.id===q.a).index*N,b=paths.find(p=>p.s.id===q.b).index*N
  for(let i=0;i<N;i++){
-    const t=time[i],f=smooth(q.time-408,q.time,t)*(1-smooth(q.end,q.end+395,t))
+    const t=time[i],f=smooth(q.time-(q.ease??408),q.time,t)*(1-smooth(q.end,q.end+(q.ease??395),t))
     if(!f)continue
     const r=q.azimuth*DEG
     x[b+i]+=f*(x[a+i]+q.side*q.offset*Math.cos(r)+(q.fore||0)*Math.sin(r)-x[b+i])
@@ -241,6 +241,7 @@ for(const p of paths){
  }
  const initial=ux.findIndex((u,i)=>Math.hypot(u,uz[i])>1.2)
  let angle=Math.atan2(ux[initial],-uz[initial])
+ const rawAngle=new Float64Array(N)
  for(let i=0;i<N;i++){
     const speed=Math.hypot(ux[i],uz[i]),target=Math.atan2(ux[i],-uz[i])
     const guide=p.constraint?.at(time[i])
@@ -248,18 +249,29 @@ for(const p of paths){
        (time[i]>84720&&time[i]<85450&&['sparrowhawk','broke','nassau','spitfire','posen','elbing'].includes(p.s.id))||
        (time[i]>110800&&['engadine','warrior','sparrowhawk'].includes(p.s.id))||
        (time[i]>112240&&['marksman'].includes(p.s.id)))
-    const use=guide?locked?1:guide.w**2*clamp((2.2-speed)/1.4):0
+    const use=guide?locked?1:guide.w**2*clamp((1.85-speed)/1.34):0
     let wish=use?target+arc(guide.heading-target)*use:target
     const tied=db.transfers.find(q=>(p.s.id===q.b||p.s.id===q.a)&&time[i]>=q.time-160&&time[i]<=q.end+160)
     if(tied){
-       const fade=tied.b==='g38'?smooth(tied.end+34,tied.end+119,time[i]):smooth(tied.end+34,tied.end+160,time[i])
-       const w=smooth(tied.time-160,tied.time-35,time[i])*(1-fade)
+       const snap=tied.ease?Math.min(140,.8*tied.ease):160
+       const fade=tied.b==='g38'?smooth(tied.end+34,tied.end+119,time[i]):smooth(tied.end+14,tied.end+snap,time[i])
+       const w=smooth(tied.time-snap,tied.time-Math.min(35,snap*.23),time[i])*(1-fade)
        wish+=w*arc(tied.azimuth*DEG-wish)
     }
     const jammed=p.s.id==='warspite'&&time[i]>65890&&time[i]<66780
     const turn=(i?time[i]-time[i-1]:30)*(jammed?.029:p.len>150?.016:p.len>105?.024:.042)
     if(speed>.3||guide?.pin||tied)angle+=clamp(arc(wish-angle),-turn,turn)
-    azimuth[i]=arc(angle)
+    azimuth[i]=arc(angle);rawAngle[i]=wish
+ }
+ // Steer into a very tight tender turn progressively. Symmetric heading
+ // rate limits keep heading error on each side of the turn small.
+ if(p.s.id==='fearless'){
+    let back=azimuth[N-1]
+    for(let i=N-2;i>0;i--){
+       const d=(time[i+1]-time[i])*.024
+       back+=clamp(arc(rawAngle[i]-back),-d,d)
+       if(time[i]>97320&&time[i]<97740)azimuth[i]=arc(azimuth[i]+arc(back-azimuth[i])*.5)
+    }
  }
  const knots=[0],q={}
  function fit(a,b){

@@ -20,6 +20,7 @@ export function acceptedContact(a,b,t){
      ((a===c.a&&b===c.b)||(a===c.b&&b===c.a)))
 }
 export function nightStep(t){
+ if(t>=97380&&t<98040)return 3
  if((t>=84690&&t<84855)||(t>=84945&&t<85095)||(t>=85125&&t<85335))return 1
  return t>=84450&&t<85530?5:15
 }
@@ -140,6 +141,8 @@ export const contactPin=(id,t)=>!!rules[id]?.at(t)?.pin
 // Longitude of Warrior at abandonment is disputed. Use a slower inferred
 // tow. Preserve the eyewitness sequence and the scale of the hulls.
 export const transfers=[
+ {a:'marlborough',b:'fearless',time:96300,end:96480,side:-1,azimuth:340,offset:24.46,ease:162,refs:['SG1','D68','D243']},
+ {a:'revenge',b:'fearless',time:97740,end:97800,side:-1,azimuth:340,offset:24.3,ease:119,refs:['D26','D68','D243']},
  {a:'lutzow',b:'g39',time:68280,end:68460,side:1,azimuth:250,offset:20.56,refs:['C','SG31','LZ']},
  {a:'moltke',b:'g39',time:78900,end:79020,side:-1,azimuth:155,offset:20.63,refs:['C','SG31']},
  // Crew transfer is documented by Scheer. Sides, exact times and order

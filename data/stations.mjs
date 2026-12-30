@@ -5,6 +5,8 @@
  */
 import {britishDeployment,germanDeployment,fifthAtNight,lagged}from './battle-lines.mjs'
 import {inspection,elbingPatrol,firstContacts,inconstantPatrol,slowGalatea,thirdCruisers,goodenoughDay,tender,tenderEscort}from './scouting.mjs'
+import {newCourse,stragglers,fastWing,pursuit}from './daybreak.mjs'
+import {dusk}from './light-action.mjs'
 import {approach,joinBC2,evasiveHelm}from './approach.mjs'
 import {marks} from './tracks.mjs'
 import {mix,smooth,clamp,DEG} from '../src/sim/geo.mjs'
@@ -33,7 +35,7 @@ export function curve(knots){
   return [channel(1),channel(2)]
  }
 }
-const segment=(k,v)=>k==='galatea'?[...v.filter(a=>a[0]<1200),...firstContacts,...v.filter(a=>a[0]>2020)]:approach(k,v)
+const segment=(k,v)=>k==='grand'?[...v.filter(m=>m[0]<2200),...newCourse]:k==='beatty'?[...approach(k,v).filter(m=>m[0]<2550),...pursuit]:k==='galatea'?[...v.filter(a=>a[0]<1200),...firstContacts,...v.filter(a=>a[0]>2020)]:approach(k,v)
 const routes=Object.fromEntries(Object.entries(marks).map(([k,v])=>[k,curve(segment(k,v))]))
 const {grand,scheer,beatty,hipper,evan,hood,galatea,scouts,night,mauve}=routes
 // Separate movements. H.I, H.V–VIII, X, XII, XIV, XV, XVIII; G.2, G.5–15, G.24, G.35–36.
@@ -79,9 +81,11 @@ const s54=curve([[1830,-5,-9],[1854,-1.3,-2.38],[1902,1,-2.35],[1910,-1.59,-5.37
 const battle4=curve([[2110,-2.66,-28.4],[2130,-2.72,-33.1],[2200,-3.9,-40.3],[2235,-4.43,-50.14],[2300,-4.45,-57.19],[2330,-3.8,-63.65],[2336,-2.72,-65.1],[2348,-.02,-68],[2400,2.63,-69.68],[2424,6.84,-73.14],[2442,8.37,-77.66],[2530,8.45,-90.42],[2630,10.43,-107.46],[2700,10.61,-108],[2800,4.22,-87.6]])
 const battle12=curve([[2110,1.3,-29.33],[2130,2.02,-32.3],[2200,3.34,-40.8],[2300,5.44,-57.58],[2400,9.42,-73.31],[2430,14.2,-74.3],[2500,16.92,-76.69],[2530,20.88,-80.16],[2543,22.76,-82.9],[2554,25.84,-85.16],[2558,27.1,-86.5],[2600,27.34,-87.28],[2601,27.07,-87.47],[2602,26.54,-87.19],[2605,25.13,-85.99],[2609,23.52,-84.6],[2612,22.36,-83.52],[2615,22.67,-82.68],[2620,23.71,-84.36],[2640,22.87,-94.61],[2700,16.94,-99.34],[2800,8.34,-90.25]])
 const battle13=curve([[2025,-9.43,-20.13],[2051,-10.73,-26.45],[2100,-9.23,-28.38],[2130,-3.98,-34.74],[2200,-2.23,-42.63],[2300,1.21,-59.69],[2400,4.67,-75.32],[2500,12.3,-81.01],[2600,24.74,-89.92],[2637,29.6,-90.74],[2653,26.56,-95.32],[2725,14.92,-103.44],[2800,6.51,-93.78]])
-const castor=curve([[2124,-6.23,-35.26],[2148,-10.8,-40.54],[2204,-12.75,-44.72],[2220,-8.21,-48.67],[2300,-2.86,-59.3],[2400,1.55,-73.54],[2630,9.91,-109.3],[2700,8.81,-113.3],[2800,5.11,-96.2]])
+const {call,caroline,comus,castor,kempenfelt,fifth}=dusk(curve)
 const black=curve([[1810,-7.16,1.59],[1820,-5.72,-.84],[1845,-6.67,-6.16],[1930,-11.5,-17.41],[2030,-12.23,-29.15],[2155,-10.25,-44.2],[2255,-6.2,-57],[2345,-.23,-66.1],[2409,2.72,-68.33],[2415,3.19,-69.5]])
 const fleetOffset=(s,phase=0)=>{const a=(s%2-.5)*.3;return [(s%4)*.223-.3+a,(Math.floor(s/4)-1)*.266+phase+a*.35]}
+const laggards=stragglers(curve,grand)
+const sunrise=curve(fastWing)
 const lineB=(t,i)=>britishDeployment(grand,cromarty,t,i)
 const lineG=(t,i)=>germanDeployment(scheer,elbe,night,t,i,mauve)
 // Faulknor and the 1st Division, D pp.332 & 339. Single V-class boat
@@ -110,7 +114,7 @@ const getBase=(s,t)=>{
  case 'B1':case 'B2':case 'B3':case 'B4':case 'B5':case 'B6':{
    const i=(+unit[1]-1)*4+o
    p=lineB(t,i)
-   if(id==='marlborough')p=patch(t,p,add([-4.9,-100.3],-Math.max(0,t-minute(2735))*.176,Math.max(0,t-minute(2735))*.103),2603,2800)
+   if(unit==='B6')return laggards(s,t,p)
    return p
  }
  case 'BC0':case 'BC1':case 'BC2':{
@@ -148,6 +152,7 @@ const getBase=(s,t)=>{
  }
  case 'BS5':{
    p=fifthAtNight(grand,t,o,evan(t-o*.995))
+   p=patch(t,p,sunrise(t-(o===3?2:o)*1.07),2555,2622)
    if(id==='warspite'){
      // C 29–31 and Molteno's account. Starboard wheel jam, two
      // involuntary turns at about 17–21 kn. The centre itself moves.
@@ -182,13 +187,22 @@ const getBase=(s,t)=>{
    return insert(t,p,goodenough(t-o*.742),2130,2205,2240,2320)
  }
  case 'L3':return insert(t,add(beatty(q+.17),-1.7+o*.08,3.3-o*.47),l3(q),800,1100,1830,1900)
- case 'L4':return add(grand(q+6),2.72-4.55*smoothAt(1845,1918,t)*(1-smoothAt(1928,1950,t)),1.32)
+ case 'L4':{
+   const spread=1-smoothAt(1745,1810,t)
+   const main=id==='royalist'||id==='caroline'?caroline:id==='comus'?comus:call
+   const early=add(call(t),-o*.419,-o*.622)
+   const base=add(grand(q+6),2.72,1.32)
+   const slot=t-o*1.15
+   p=blend(patch(t,main(slot),call(slot),2131,2200),early,spread)
+   return insert(t,base,p,1250,1545,2656,2755)
+ }
  case 'LS':return add(grand(t-3.4-o*4),-2.25,1.28)
  case 'LH':return id==='chester'?insert(t,add(hood(q),-.72,.43),hoodScreen(t),1610,1700,1800,1840):add(hood(q),.62,-1.21)
  case 'DS':return add(grand(q-7),-1.7,.14+o*.09)
  case 'AV':return engadine(t)
  case 'D1':{
     p=add(beatty(k+1.7),-1.22,.18)
+    if(id==='fearless')return laggards(s,t,p)
     if(id==='defender')p=patch(t,p,defender(t),1725,1858)
     return p
  }
@@ -202,7 +216,14 @@ const getBase=(s,t)=>{
  }
  case 'D4G':return add(grand(k-15),-2.31,-2.16)
  case 'D4H':return insert(t,add(hood(k),.94,-.67),shark(k),1652,1745,1830,1900)
- case 'D11':return insert(t,add(grand(k+7),2.71+a,-.46+b),add(castor(k),a*.45,b*.35),2000,2148,2630,2800)
+ case 'D11':{
+   const order=[0,3,4,1,5,6,7,8,9,10,2,11,12,13,14,15][o]
+   const leader=t<minute(2620)?lagged(castor,t,order,349):lagged(castor,t,order,349+44*smoothAt(2620,2640,t))
+   const flank=lagged(kempenfelt,t,order-9,346)
+   const old=add(grand(t-order*.682+7),2.71+a,-.46+b)
+   p=order>=9?insert(t,add(leader,a*.45*(1-smoothAt(2412,2535,t)),b*.35*(1-smoothAt(2412,2535,t))),flank,1912,1956,2218,2308):leader
+   return insert(t,old,p,1817,1945,2732,2859)
+ }
  case 'D12':{
     p=insert(t,add(grand(k-2),.56+a,3.66+b),add(battle12(k),a*.37,b*.46),1950,2130,2645,2759)
     if(t>minute(2535)&&t<minute(2640)){
@@ -284,7 +305,7 @@ const getBase=(s,t)=>{
    if(id==='s54')p=insert(t,p,s54(t),1820,1853,1902,1928)
    return p
  }
- case 'T5':return add(lineG(k,7),-2.41+a,-1.19+b)
+ case 'T5':return insert(t,add(lineG(k,7),-2.41+a,-1.19+b),lagged(fifth,t,o,326),1910,1957,2057,2140)
  case 'T6':{
    p=add(hipper(k+1.66),1.51+a,-1.92+b)
    if(id==='v45'||id==='g37'){
