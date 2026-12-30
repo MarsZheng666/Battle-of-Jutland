@@ -1,3 +1,4 @@
+import {commandFlag}from '../../data/colours.mjs'
 import {bearingOfBank}from '../../data/outfit.mjs'
 import * as T from 'three'
 import {hullMaterial} from './steel.mjs'
@@ -46,6 +47,7 @@ export function rig(geometry,mat,s){
    const q=s.state
    if(display){root.position.set(0,0,0);root.rotation.set(0,0,0)}
    else shipTransform(root,s,base)
+   U.flagState.value.set(display?8:q.speed*.514444,commandFlag(s.id,display?0:t)?1:0)
    U.centre.value.copy(root.position);U.fore.value.set(Math.sin(q.bearing),-Math.cos(q.bearing))
    U.fracture.value.set(display?0:q.split,display?0:q.fracture*s.plan.h,display?0:q.gap,display||s.loss?.style!=='double'?0:1)
    U.damageMask.value.set(display?0:q.blast,display?0:q.foregone,display?0:q.stern,0)

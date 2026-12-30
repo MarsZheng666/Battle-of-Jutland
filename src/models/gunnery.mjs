@@ -4,7 +4,8 @@ import {DEG,TAU,arc,clamp,mix}from '../sim/geo.mjs'
 export function emplacement(p,t){
  const big=p.large||p.med
  const bore=.001*p.calibre,k=p.large?Math.sqrt(bore/.343):p.med?(p.key==='Minotaur'?.74:.59):bore>.12?.386:.305
- const w=big?10*k:7.1*k,d=big?10.45*k:6.8*k,h=(big?3.59:5.3)*k
+ const early=p.key==='Invincible'||p.key==='Indefatigable'
+ const w=big?(early?9.24:10)*k:7.1*k,d=big?(early?9.73:10.45)*k:6.8*k,h=(big?early?3.37:3.59:5.3)*k
  const foot=deck(p,t.x)-.02
  const rim=foot+(big?.13:.362)+(big?.953:.17)*k+t.lvl*(big?4.48:p.type==='torpedo'?1.99:3.5)*k**.6
  // Bore length includes the section inside the gunhouse. The visible
@@ -16,11 +17,21 @@ export function emplacement(p,t){
 export function trainLimits(t,p,desired){
  const a=arc(desired),dir=Math.sign(t.z),ab=Math.abs(a)
  if(dir){
+   if(p.poop&&Math.abs(t.x)>p.length*.25){
+     const mid=t.x<0?Math.PI:0
+     const off=dir*(t.x<0?-1:1)*arc(a-mid)
+     return {yaw:a,fire:off>=-6*DEG&&off<138*DEG}
+   }
    const cross=dir*a<0
    const wing=p.key==='Indefatigable'||p.key==='Invincible'
    const span=p.key==='Indefatigable'?21:p.key==='Invincible'?9:
         p.key==='VonDerTann'?16:p.layout==='AEFXY'?14:0
-   if(cross&&span&&Math.abs(ab-Math.PI/2)<span*DEG)return {yaw:a,fire:true}
+   if(cross&&span&&Math.abs(ab-Math.PI/2)<span*DEG){
+      // The two Invincible barbettes are offset by less than eight metres.
+      // The muzzle alongside the neighbour loses part of the cross-deck arc.
+      if(p.key==='Invincible'&&(t.name==='P'?ab>94*DEG:ab<86*DEG))return {yaw:a,fire:false}
+      return {yaw:a,fire:true}
+   }
    const lo=(wing?t.name==='P'?58:39:p.layout==='HEX'?41:p.large?48:31)*DEG
    const hi=(wing?t.name==='P'?143:128:p.layout==='HEX'?139:p.large?137:151)*DEG
    return {yaw:dir*clamp(dir*a,lo,hi),fire:dir*a>=lo&&dir*a<=hi}

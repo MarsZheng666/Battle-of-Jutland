@@ -5,12 +5,13 @@ export const uniform=value=>({value})
 export async function loadTextures(progress=()=>{}){
  const manager=new T.LoadingManager(),loader=new T.TextureLoader(manager),textures={}
  manager.onProgress=(_,a,b)=>progress(a/b)
- const names={sky:'dusk.webp',morning:'morning.webp',cloud:'cloud.webp',hull:'hull.webp',deck:'deck.webp',ironN:'iron-normal.webp',deckN:'deck-normal.webp',waves:'breakers.png',noise:'turbulence.webp'}
+ const names={flags:'colours.png',sky:'dusk.webp',morning:'morning.webp',cloud:'cloud.webp',hull:'hull.webp',deck:'deck.webp',ironN:'iron-normal.webp',deckN:'deck-normal.webp',waves:'breakers.png',noise:'turbulence.webp'}
  await Promise.all(Object.entries(names).map(async([key,file])=>{
    const t=await loader.loadAsync('./textures/'+file)
-   t.wrapS=T.RepeatWrapping
-   t.wrapT=['sky','morning','cloud'].includes(key)?T.ClampToEdgeWrapping:T.RepeatWrapping
+   t.wrapS=key==='flags'?T.ClampToEdgeWrapping:T.RepeatWrapping
+   t.wrapT=['sky','morning','cloud','flags'].includes(key)?T.ClampToEdgeWrapping:T.RepeatWrapping
    if(key==='deck'||key==='hull'||key==='waves')t.anisotropy=4
+   if(key==='flags'){t.flipY=false;t.anisotropy=4}
    textures[key]=t
  }))
  return textures

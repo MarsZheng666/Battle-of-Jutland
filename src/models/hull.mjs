@@ -21,17 +21,22 @@ export function sheer(p,t){
  const levelDeck=p.raise===0
  return up*(Math.pow(clamp((t-.57)/.43),2.1)+(levelDeck?.99*smooth(-.35,1,t):.29*smooth(-.67,-1,t)))
 }
-export function deck(p,x){return p.side+(x>=p.step?p.raise:0)+sheer(p,x/p.h)}
+export function deck(p,x){
+ const poop=p.poop&&x>=p.length*p.poop[0]&&x<=p.length*p.poop[1]
+ return p.side+(x>=p.step?p.raise:poop?1.87:0)+sheer(p,x/p.h)
+}
 export function hullPoint(p,x,y,s){
  const t=x/p.h,b=width(p,x)
  return [x,y,b*s*(1+(.08*smooth(.35,1,t)-.015)*smooth(.5,p.top,y))]
 }
 function hullShell(y,p){
  const low=y.level>1,far=y.level>2,w=p.w,tall=p.draught
- const blue=p.german?0x6c787d:0x5a686f
- const farBlue=p.german?0x646e72:0x495660
+ const dark=p.type==='torpedo'&&p.german
+ const blue=dark?(['V1','G7','S13','V189'].includes(p.key)?0x273238:0x404d55):p.german?0x6c787d:0x5a686f
+ const farBlue=dark?blue:p.german?0x646e72:0x495660
  const base=low?farBlue:blue,bl=tint(base,.87)
  const list=far?[-1,-.947,-.8,-.56,-.24,0,.35,.61,.79,1]:y.level===2?[...stations]:stations.flatMap((t,i)=>i?[mix(stations[i-1],t,.5),t]:[t])
+ if(p.poop)for(const x of p.poop)list.push(2*x-.00012,2*x+.00012)
  if(p.raise&&Math.abs(p.step)<p.h){list.push(p.step/p.h-.00012,p.step/p.h+.00012);list.sort((a,b)=>a-b)}
  const forms=list.map(t=>{
     const x=t*p.h,h=deck(p,x),b=width(p,x),f=smooth(.66,1,t),a=smooth(-.55,-1,t)
@@ -75,7 +80,7 @@ function hullShell(y,p){
     const a=forms[i-1],b=forms[i]
     const inner=(f,u)=>[f.x,f.h+(1-u)*.108,s*f.upper*u]
     y.face(inner(a,1),inner(b,1),inner(b,.938),inner(a,.938),tint(base,.83),0,s<0)
-    y.face(inner(a,.938),inner(b,.938),inner(b,0),inner(a,0),p.german?0x897760:0x91806b,WOOD,s<0)
+    y.face(inner(a,.938),inner(b,.938),inner(b,0),inner(a,0),p.german?0x81786b:0x83796c,WOOD,s<0)
     if(!low&&s===1){
       const [x,h,w]=a.sections[0],[u,v,r]=b.sections[0]
       y.face([x,h,-w],[u,v,-r],[u,v,r],[x,h,w],col.copper)
@@ -92,12 +97,11 @@ function hullShell(y,p){
     const edge=forms.filter(f=>Math.abs(f.x/p.h)<.99).map(f=>[f.x,f.h+.03,s*f.upper])
     // Gaps for gun sponsons and trainable above-water torpedo batteries.
     y.part('rails')
-    if(p.large||p.med)y.rail(edge,1.07,2.42,y.level?.086:.046)
-    else for(let j=0;j<edge.length-1;j++){
+    for(let j=0;j<edge.length-1;j++){
        const l=edge[j][0],h=edge[j+1][0]
        const nearby=(u,d)=>u>=l-d&&u<h+d
-       if(p.banks.some(g=>nearby(g.x,1.8))||p.tors.some(g=>g.z*s>0&&nearby(g.x,1.62)))continue
-       y.rail([edge[j],edge[j+1]],.921,2.31,y.level?.073:.039)
+       if(p.banks.some(g=>nearby(g.x,3.98))||p.tors.some(g=>g.z*s>0&&nearby(g.x,p.large?6.779:p.med?4.66:1.9)))continue
+       y.rail([edge[j],edge[j+1]],p.large?1.07:.921,2.31,y.level?.073:.041)
     }
  }
 }
@@ -151,6 +155,7 @@ function deckGear(y,p){
  for(let a of [-1,1]){
    // Capstans, mooring bitts and chain runs. Proportions vary with bow fullness.
    const at=(u,k=0)=>[u*h,deck(p,u*h)+.17,k*a]
+   const lane=x=>p.key==='Invincible'&&(a>0?x<4&&x>-25:x>-4&&x<18)
    let last=at(.755,.14*b)
    for(let j=0;j<=7;j++){
      const u=.755+.016*j
@@ -171,6 +176,7 @@ function deckGear(y,p){
    }
    for(let u of [.856,.793,.725,.6,.31,-.43,-.61,-.721,-.796]){
      const [x,v,z]=at(u,width(p,u*h)*.79)
+     if(lane(x)||p.tors.some(t=>Math.hypot(t.x-x,t.z-z)<(p.large?7:p.med?4.5:1.97))||p.banks.some(g=>Math.hypot(g.x-x,g.z-z)<4.3))continue
      y.block(x,v-.16,z,1.53*s,.71*s,.17*s,col.plate)
      for(let k of [-1,1])y.drum(x+k*.37*s,v-.02,z,.18*s,.54*s,col.ring,7,.22*s)
    }
@@ -178,6 +184,7 @@ function deckGear(y,p){
      const x=(-.65+i*.08)*h,w=width(p,x)
      if(p.tors.some(t=>Math.abs(x-t.x)<5&&t.z*a>0))continue
      const v=deck(p,x),z=w*a*.78
+     if(lane(x)||p.banks.some(g=>Math.hypot(g.x-x,g.z-z)<4.91))continue
      if(i%3===2)y.block(x,v,z,2.4*s,1.12*s,.44*s,col.ring,.36,1,col.plate)
      else{
        y.drum(x,v,z,.43*s,.65*s,col.plate,8)

@@ -16,7 +16,7 @@ export function propellerCount(c,s){
 }
 const openBanks={
  Arethusa:[-.102,2],Caroline:[-.097,2],Calliope:[-.098,2],Cambrian:[-.094,2],
- Pillau:[-.012,1],Wiesbaden:[-.105,1]
+ Pillau:[-.004,1],Wiesbaden:[.021,1]
 }
 export function tubeLayout(c,s){
  const L=c.length,w=c.beam/2,items=[]
@@ -31,7 +31,7 @@ export function tubeLayout(c,s){
     const large=['B97','G101'].includes(c.key)
     rack(large?.166:.172,1, .738, .27,true)
     rack(large?.166:.172,1,-.738,-.27,true)
-    rack(large?-.153:-.108,pair?2:1)
+    rack(large?-.153:c.count===2?-.136:-.087,pair?2:1)
     rack(large?-.265:-.252,pair?2:1)
  }else if(c.type==='DL'||c.type==='DD'){
     const large=c.type==='DL',mult=c.secondary.includes('2 ×')?1:2
@@ -69,7 +69,8 @@ export function bearingOfBank(ship,bank,t){
 export const sourceKeys={
  "G37": [
   "ND37",
-  "NVD"
+  "NVD",
+  "RGP"
  ],
  "G41": [
   "ND37",
@@ -115,22 +116,31 @@ export const sourceKeys={
   "NDD"
  ],
  "Seydlitz": [
-  "NDS"
+  "NDS",
+  "GNE",
+  "SP16"
  ],
  "Wiesbaden": [
-  "NDW"
+  "NDW",
+  "GC",
+  "RWS"
  ],
  "Pillau": [
-  "NDP"
+  "NDP",
+  "GC"
  ],
  "Graudenz": [
-  "NDGR"
+  "NDGR",
+  "RG17",
+  "GC"
  ],
  "Konigsberg": [
-  "NDST"
+  "NDST",
+  "GC"
  ],
  "Bremen": [
-  "NDB"
+  "NDB",
+  "GC"
  ],
  "Minotaur": [
   "NBM"
@@ -200,5 +210,46 @@ export const sourceKeys={
  ],
  "V67": [
   "NVD"
+ ],
+ "Invincible": [
+  "NPB4633",
+  "NPB4636",
+  "NPB4642",
+  "IND16"
+ ],
+ "IronDuke": [
+  "NPB4696"
+ ],
+ "QE": [
+  "NPA6505"
+ ],
+ "QueenMary": [
+  "RQM"
+ ],
+ "Tiger": [
+  "NPC3383"
+ ],
+ "Lion": [
+  "PRC",
+  "PRA"
+ ],
+ "Karlsruhe": [
+  "RKS",
+  "GC"
+ ],
+ "Gazelle": [
+  "GC"
+ ],
+ "Moltke": [
+  "GNE"
+ ],
+ "VonDerTann": [
+  "GNE"
+ ],
+ "Lutzow": [
+  "GNE"
+ ],
+ "Derfflinger": [
+  "GNE"
  ]
 }

@@ -3,8 +3,23 @@ import sharp from 'sharp'
 const inDir='output/research/',outDir='public/history/'
 const licences=JSON.parse(fs.readFileSync(inDir+'licenses.json','utf8'))
 const db=JSON.parse(fs.readFileSync('public/data/battle.json','utf8'))
-const selected=new Set(('abdiel acasta achates active agincourt ajax ambuscade ardent barham bellerophon bellona benbow blackprince blanche boadicea calliope canterbury caroline castor centurion champion chester cochrane collingwood colossus comus conqueror constance contest cordelia defence derfflinger deutschland dublin dukeofedinburgh engadine erin fortune frauenlob friedrichdergrosse galatea hampshire helgoland hercules hessen inconstant indefatigable indomitable inflexible invincible ironduke kaiser kempenfelt kinggeorgev konig kronprinz lion lutzow malaya marksman midge minion minotaur moltke monarch neptune newzealand oak opal orion ostfriesland phaeton pommern porpoise posen princessroyal prinzregentluitpold queenmary revenge rheinland rostock royalist royaloak schlesien schleswigholstein seydlitz shannon shark southampton sparrowhawk spitfire stettin stvincent superb temeraire thunderer thuringen tiger tipperary turbulent unity valiant vanguard vondertann warrior warspite westfalen').split(' '))
+const selected=new Set(('abdiel acasta achates acheron active agincourt ajax ambuscade ardent ariel attack b97 b98 badger barham bellerophon bellona benbow birkenhead birmingham blackprince blanche boadicea broke calliope canada canterbury caroline castor centurion champion chester cochrane collingwood colossus comus conqueror constance contest cordelia defence defender derfflinger deutschland dublin dukeofedinburgh engadine erin falmouth fearless fortune frankfurt frauenlob friedrichdergrosse g102 g7 galatea gloucester goshawk hamburg hampshire helgoland hercules hessen hydra inconstant indefatigable indomitable inflexible invincible ironduke kaiser kempenfelt kinggeorgev konig kronprinz landrail lapwing laurel liberty lion lizard lutzow lydiard malaya marksman marlborough midge minion minotaur moltke monarch mounsey munchen neptune newzealand oak opal orion ostfriesland phaeton pillau pommern porpoise posen princessroyal prinzregentluitpold queenmary regensburg revenge rheinland rostock royalist royaloak s17 s18 s19 schlesien schleswigholstein seydlitz shannon shark southampton sparrowhawk spitfire stettin stvincent superb temeraire thunderer thuringen tiger tipperary turbulent unity v189 v2 v3 v5 v6 valiant vanguard vondertann warrior warspite westfalen wiesbaden yarmouth').split(' '))
 const notes={
+ wiesbaden:'登记年份 1915，彩色明信片的题字提到日德兰战损。着色不能作为涂装依据。',
+ pillau:'移交意大利后改名巴里，泊于威尼斯。已改装的舾装不能代表 1916 年。',
+ mounsey:'美国海军博物馆藏。原图标为第一次世界大战时期，登记页所列 2015 年为数字条目时间。',
+ g102:'一战后由美方接管，照片左数第二艘为 G102。舰艏号码不据此反推到 1916 年。',
+ broke:'1916 年 6 月在泰恩河畔船坞里，从右舷看日德兰碰撞造成的舰艏损伤。',
+ b98:'德国联邦档案馆藏，摄影于 1917 年 10 月 17 日。档案说明与后人考证对艇号有不同标注，按地点及下水日期暂归 B98。此为利鲍触雷后的损伤，与日德兰无关。',
+ canada:'1921 年移交智利后，已恢复阿尔米兰特·拉托雷之名。不能据此推定 1916 年的舾装。',
+ frankfurt:'第一次世界大战结束后移交美国的法兰克福号，时间约为 1920 至 1921 年。',
+ v5:'1920 年代改装后的状态，不能据此复原本役时的装备。',
+ s18:'登记注明经 1916 至 1917 年改装，不能据此反推参战时的外观。',
+ g7:'基尔的明信片，原始拍摄时间未定，可能经过修版。',
+ attack:'1915 年多格尔沙洲海战，贝蒂将将旗移至本舰。此为另一战役。',
+ munchen:'一战以前的慕尼黑号。供舰影对照。',
+ gloucester:'1918 年摄于布林迪西。涂装可能已改。',
+ valiant:'20 世纪 30 年代舰影，双烟囱已经合并。参战时为双烟囱。',
  warspite:'1916 年 5 月 31 日，摄自勇士号。图中为厌战号和马来亚号。',
  lion:'1915 年照片，可见舷侧防雷网杆。照片早于本役。',
  derfflinger:'1918 至 1919 年照片，前桅已经改建。1916 年复原保留单杆桅。',
@@ -28,8 +43,8 @@ for(const k of [...selected].sort()){
  if(!v?.licence||!fs.existsSync(src))throw Error('Unlicensed or missing '+k)
  const {format,width,height}=await sharp(src).metadata()
  const path=k+'.'+(format==='jpeg'?'jpg':format)
- const type=k==='konig'?'识别画':['lutzow','dublin'].includes(k)?'明信片':'历史照片'
- const date=v.date.replace(/Unknown date.*/,'').slice(0,60)
+ const type=k==='konig'?'识别画':['lutzow','dublin','g7','wiesbaden'].includes(k)?'明信片':'历史照片'
+ const date=k==='mounsey'?'1914–1918':v.date.replace(/Unknown date.*/,'').slice(0,60)
  const post=/^(192|193|194|World War II|early 193|May 1919|March 1919)/.test(date)
  const note=notes[k]||(post?'战后形态，不能据此推定 1916 年的配置。':'仅作舰体识别参考，拍摄状态可能与参战时不同。')
  const author=credits[k]||v.author.replaceAll('Unknown authorUnknown author','佚名').replace('UnknownUnknown','Unknown').split(/ Alternative names | Description |institution QS|artist QS|author QS|—IWM shows/)[0].slice(0,118)||'佚名'

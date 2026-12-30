@@ -1,8 +1,10 @@
+import {lightGear}from './illumination.mjs'
+import {ranks,atlasUV,clothStation}from '../../data/colours.mjs'
 import {Yard,oval,chamfer,col,tint,plus,scale,cross,norm,WOOD,GLASS,FLAG,IRON}from './yard.mjs'
 import {deck,hullPoint}from './hull.mjs'
 import {arc,smooth,mix,clamp,DEG,TAU,seed}from '../sim/geo.mjs'
 const sides=[-1,1]
-const skin=p=>p.german?0x8b9394:p.type==='torpedo'?0x647177:0x7b898c
+const skin=p=>p.type==='torpedo'?(p.german?0x4b585d:0x647177):p.german?0x8b9394:0x7b898c
 const unit=p=>p.large?1:p.med?.855:p.type==='torpedo'?.509:.712
 function ladder(y,x,a,z,b,d=1,r=.051){
  if(y.level||b<=a)return
@@ -22,17 +24,6 @@ function windows(y,p,x,v,z,w,d,h){
    }
  }
 }
-function lamp(y,p,x,v,z,heading,k){
- if(y.level>1)return
- const dir=[Math.cos(heading),.042,Math.sin(heading)]
- const a=[x,v+1.37*k,z],f=u=>plus(a,scale(dir,u*k))
- y.drum(x,v,z,.55*k,.37*k,col.ring,8,.4*k)
- y.tube([x,v+.25*k,z],a,.198*k,col.bolt,6)
- y.tube(f(-.56),f(.45),.54*k,skin(p),12,.66*k)
- y.tube(f(.43),f(.51),.68*k,col.ring,12)
- y.tube(f(.51),f(.53),.57*k,0x91a09f,12,.57*k,true,GLASS)
- if(!y.level)for(let i of sides)y.tube([x+i*.33*k,v+.34*k,z],plus(a,[i*.54*k,0,0]),.073,col.plate,5)
-}
 function finder(y,p,x,v,z,k,w=5){
  const c=skin(p)
  y.drum(x,v,z,1.16*k,.67*k,col.plate,12,.94*k)
@@ -45,9 +36,11 @@ function finder(y,p,x,v,z,k,w=5){
 }
 function bridge(y,p){
  const k=unit(p),x=p.bridge,v=deck(p,x)-.086,w=p.w,c=skin(p),u=p.mod,j=p.german
- const towerDepth=(j?7.28:8.38)*k
+ const nearBow=p.tors.findLast(t=>!t.z&&t.x>x)
+ const close=nearBow&&nearBow.x-x<13.3&&p.large
+ const towerDepth=(j?close?5.49:7.28:8.38)*k
  const tier=p.large?3:p.med?3:p.type==='torpedo'?1:2
- const depth=(u.includes('extendedBridge')?12.57:p.german?9.89:11.23)*k
+ const depth=(p.layout==='HEX'||close?6.32:u.includes('extendedBridge')?12.57:p.german?9.89:11.23)*k
  const beam=Math.min(w*1.33,13.23*k),armour=p.large?1:.687
  const raised=x>p.step&&p.raise>0
  // Sheltered forecastle battery and deckhouse under the flying bridge.
@@ -62,7 +55,8 @@ function bridge(y,p){
  }
  const top=v+(tier===1?4.15:tier===2?6.29:7.33)*k
  // Conning tower, slit armour, flared bridge wings with inclined supports.
- const rx=x+depth*.445
+ const nearest=p.tors.filter(t=>!t.z&&t.x>x).at(-1)
+ const rx=Math.min(x+depth*.445,nearest?nearest.x-(p.large?11.42:8.13)*k:Infinity)
  if(p.large||p.med){
    y.drum(rx,v,0,3.38*k,4.6*k,tint(c,.77),16,3.08*k)
    y.drum(rx,v+4.47*k,0,3.33*k,.38*k,col.shadow,16)
@@ -86,7 +80,6 @@ function bridge(y,p){
        const pt=(u,w)=>[x+u*towerDepth,wh,s*w*wings]
        y.rail([pt(-.43,.344),pt(-.42,.472),pt(-.3,.497),pt(.306,.497),pt(.45,.46),pt(.45,.31)],1*k,1.75,.045,true)
        y.drum(x+1.41*k,wh,z,.31*k,.98*k,0x674e36,7,.25*k,col.brass)
-       lamp(y,p,x-1.79*k,wh,z,s*1.04,k*.67)
        if(!y.level){
          y.block(x-.58*k,wh+1.3*k,z,.49,.38,.41,col.plate)
          y.drum(x-.58*k,wh+1.7*k,z,.177,.32,s>0?0x537e6b:0x79463b,8)
@@ -104,9 +97,21 @@ function funnel(y,p,fp,i){
  const n=[30,16,10,6][l],rx=t=>x-rake*(t-v)
  const circle=(t,f=1)=>oval(rx(t),t,0,r*f,b*f,n)
  const band=(base,top,r0,r1,shade,inv=false)=>y.band(circle(base,r0),circle(top,r1),shade,true,0,inv)
+ const tight=p.layout==='HEX'||p.med||p.type==='cruiser'
  const boot=v+.164*(h-v)
- band(v,boot,1.39,1.16,col.plate)
- band(boot,h,1,.956,c)
+ band(v,boot,tight?1.09:1.39,tight?1.05:1.16,col.plate)
+ if(g&&i===p.stacksPlan.length-1){
+    // Recognition paint appears on the after funnel. The extent varied in
+    // descriptions. Keep forward casing grey, feather the red along the beam.
+    const lower=circle(boot),upper=circle(h,.956),base=y.tag.length
+    const wash=(t)=>Math.cos(t)<(p.key==='Moltke'?.64:0)
+    for(let j=0;j<n;j++){
+       const shade=wash(j*TAU/n),next=base+(j+1)%n*2,v0=base+j*2
+       const paint=shade?(p.key==='Moltke'?0xa25549:0x985f55):c
+       y.vertex(lower[j],tint(paint,.81));y.vertex(upper[j],paint)
+       y.index.push(v0,v0+1,next+1,v0,next+1,next)
+    }
+ }else band(boot,h,1,.956,c)
  const crown=(p.key==='Lion'||p.key==='QueenMary')?.24*k:.517*k
  band(h-crown*1.54,h-crown*1.15,1,1,col.ring)
  band(h-crown*1.15,h,1,.988,col.plate)
@@ -141,7 +146,7 @@ function funnel(y,p,fp,i){
    if(!l){
      const a=[x+dx*.5,boot+.38*k,dz*1.125],b0=[rx(h)+dx*.5,h-1.12*k,dz*1.125]
      y.tube(a,b0,.097*k,col.bolt,6)
-     for(let d of [1,-1])y.cable([rx(t)+d*.59*r,t-1.3*k,s*b*.933],[x+d*.99*r,v+.42*k,s*(p.large?p.w*.306:p.w*.62)],.046*k,col.plate)
+     for(let d of [1,-1])y.cable([rx(t)+d*.59*r,t-1.3*k,s*b*.933],[x+d*.99*r,v+.42*k,s*(p.large?p.w*(p.layout==='HEX'?.148:.306):p.med?p.w*.278:p.w*.421)],.046*k,col.plate)
    }
  }
  if(!l)ladder(y,x+r*1.013,boot,0,h-.35,-1,.046)
@@ -154,12 +159,17 @@ function mast(y,p,mp,idx){
  const main=idx===0,wide=main?1:.76
  const top=Math.min(spot,h*.852)
  const flagPole=main?h*.935:h*.893
- y.tube([x,v,0],[x,top+2.77*k,0],lower*wide,c,l<1?11:6,upper*wide)
+ const paintLine=p.stacksPlan.at(-1)[3]
+ if(p.german&&!main&&top>paintLine){
+   y.tube([x,v,0],[x,paintLine,0],lower*wide,c,l<1?11:6,upper*1.13*wide)
+   y.tube([x,paintLine,0],[x,top+2.77*k,0],upper*1.13*wide,col.shadow,l<1?11:6,upper*wide)
+ }else y.tube([x,v,0],[x,top+2.77*k,0],lower*wide,c,l<1?11:6,upper*wide)
  y.tube([x,top,0],[x,h,0],(l>1?.337:.183)*k,col.gun,l?4:7,(l>1?.167:.069)*k)
  if(legs===3){
    for(let s of sides){
     const f=main&&p.mod.includes('foreStruts')?.76:1
-    y.tube([x+sign*6.44*k,v,k*6.61*s],[x,top,0],.521*k*f,col.plate,l?5:9,.39*k*f)
+    const dz=p.key==='Invincible'&&!main?4.03:p.med?4.76:6.61
+    y.tube([x+sign*6.44*k,v,k*dz*s],[x,top,0],.521*k*f,col.plate,l?5:9,.39*k*f)
     if(l<2)y.cable([x+sign*3.19*k,(v+top)*.48,s*3.38*k],[x,(v+top)*.48,0],.149*k,c)
    }
  }
@@ -181,6 +191,7 @@ function mast(y,p,mp,idx){
  if(l>2)return
  const levels=main?[top-2.66*k,top+(h-top)*.451,flagPole]:[top-.58*k,top+(h-top)*.571,flagPole]
  for(let [i,yy]of levels.entries()){
+   if(main&&i===0&&p.id==='warspite')continue
    const wd=(main?[1.04,.732,.437]:[.716,.627,.394])[i]*p.w
    y.tube([x,yy,-wd],[x,yy,wd],(l===2?.16:.09)*k,col.cable,l?4:6)
    if(l<2)for(let s of sides){
@@ -193,10 +204,11 @@ function mast(y,p,mp,idx){
    }
  }
  if(l<2){
+   const flank=p.tors.some(t=>t.z&&Math.abs(t.x-x)<16*k)
    for(let s of sides){
     y.cable([x,h-.34*k,0],[x,top-6.83*k,p.w*.42*s],y.wire*.599)
-    y.cable([x,top-.16*k,.22*s],[x,p.top+1.63*k,p.w*.87*s],y.wire*.87)
-    y.cable([x,top-.39*k,.21*s],[x+(main?-1:1)*p.h*.044,v+.94*k,.641*p.w*s],y.wire*.74)
+    y.cable([x,top-.16*k,.22*s],[x,p.top+1.63*k,p.w*(flank?.066:.87)*s],y.wire*.87)
+    y.cable([x,top-.39*k,.21*s],[x+(main?-1:1)*p.h*.044,v+.94*k,(flank?.042:.641)*p.w*s],y.wire*.74)
    }
    if(!main){
      y.tube([x,top-4*k,0],[x-p.h*.163,top+2.5*k,0],.146*k,col.plate,6,.084*k)
@@ -256,10 +268,11 @@ function utilityDeck(y,p){
  if(!small){
    for(let i=0;i<p.stacksPlan.length;i++){
      const [x,d,b]=p.stacksPlan[i],v=deck(p,x)
-     const beam=wing?w*.544:Math.min(w*1.33,b+6.05*k)
+     const cramped=p.med&&p.key!=='Minotaur'||p.layout==='HEX'
+     const beam=cramped?w*(p.med?.342:.315):wing?w*.51:p.type==='cruiser'?w*.798:Math.min(w*1.33,b+6.05*k)
      y.block(x,v-.09,0,d+3.64*k,beam,1.93*k,tint(c,.842),.32,1,col.gun)
      y.block(x,v+1.85*k,0,d+3.92*k,beam+.25,.2*k,col.plate,.32,1,col.deck)
-     if(l<2&&!wing)for(let s of sides){
+     if(l<2&&!wing&&!cramped&&p.type!=='cruiser')for(let s of sides){
        const n=beam*s*.41
        for(let h of [-1,1]){
           y.block(x+h*.289*d,v+1.96*k,n,1.64*k,1.36*k,k,col.ring,.38,1,col.plate)
@@ -270,25 +283,25 @@ function utilityDeck(y,p){
    }
  }
  const rear=p.masts[1][0],v=deck(p,rear)
- const room=p.tors.every(t=>Math.abs(t.x-rear)>5.35*k||Math.abs(t.z)>2.11*k)
+ const room=p.tors.every(t=>Math.abs(t.x-rear)>12.24*k||Math.abs(t.z)>2.11*k)
  if(room&&!small&&p.type!=='tender'){
-   const w2=wing?8.21:10.59
+   const w2=p.layout==='HEX'||p.med?6.04:wing?8.21:10.59
    y.block(rear,v,0,k*9.14,k*w2,k*3.51,tint(c,.913),.35,.94,col.plate)
    y.block(rear,v+3.41*k,0,k*9.77,k*(w2+1.7),.35*k,col.plate,.31,1,col.deck)
    y.block(rear+k,v+3.72*k,0,k*5.47,k*6.34,k*2.17,c,.41,.91,col.gun)
    if(l<2){
      windows(y,p,rear+k,v+4.61*k,0,k*5.54,k*6.38,.641*k)
-     if(p.large)finder(y,p,rear-1.88*k,v+5.89*k,0,.833*k)
-     for(let s of sides)lamp(y,p,rear-1.74*k,v+3.78*k,s*w2*.455*k,s*2.21,.936*k)
+     if(p.large)finder(y,p,rear-(p.key==='Indefatigable'?.63:1.88)*k,v+5.89*k,0,.833*k)
    }
  }
  if(l>1)return
  if(!small){
-   const places=p.type==='tender'?[5.41]:p.key==='IronDuke'?[12.7,.13,-30.44]:p.key==='Konig'?[16.44,-16.3]:p.key==='Agincourt'?[29,-17]:wing?[p.masts[0][0]-2.1,rear]:p.large?
+   const places=p.key==='Invincible'?[18.86,-32.2]:p.type==='tender'?[5.41]:p.key==='IronDuke'?[12.7,.13,-30.44]:p.key==='Konig'?[16.44,-16.3]:p.key==='Agincourt'?[29,-17]:wing?[p.masts[0][0]-2.1,rear]:p.large?
      (p.stacksPlan.length===1?[x1-.77,-11.4]:p.stacksPlan.map(t=>t[0])):p.med?[12.82,-12.6]:[4.22,-9.8]
    for(let i=0;i<places.length;i++)for(let s of sides){
       const x=places[i],sz=(p.large?10.4:9.31)*k,v=deck(p,x)+k*1.75,z=(p.large?.666:.738)*w*s
-      if(p.tors.some(t=>Math.abs(t.x-x)<sz*.9&&Math.abs(t.z-z)<2.84*k))continue
+      if(p.tors.some(t=>Math.abs(t.x-x)<sz*(p.med?1.37:1.07)&&Math.abs(t.z-z)<(p.large?5.26:4.26)*k))continue
+      if(p.banks.some(t=>Math.abs(t.x-x)<sz*.58+3.9&&Math.abs(t.z-z)<4*k))continue
       y.block(x,v-.3*k,z,sz*1.13,sz*.29,.246*k,col.plate,.15)
       if(!(p.german&&p.large))boat(y,x,v,z,sz,i%2?col.bolt:col.white,!!(i%2))
       if(!l&&p.large&&!wing&&!p.german)boat(y,x-.39,v-.36,z+3.17*s,sz*.82,col.bolt,true)
@@ -301,9 +314,9 @@ function utilityDeck(y,p){
       }
    }
    if(p.large||p.med){
-     const x=p.key==='Tiger'?x1+2.18:wing?rear-1.77:['KGV','Orion','IronDuke','Konig','Erin','Canada'].includes(p.key)?rear+2.43:Math.min(-5,x2),u=deck(p,x)
+     const x=p.key==='Tiger'?x1+2.18:p.key==='Invincible'?rear-9.61:p.med?-.017*p.length:wing?(p.german&&['Seydlitz','Moltke'].includes(p.key)?p.stacksPlan.at(-1)[0]:rear-1.77):['KGV','Orion','IronDuke','Konig','Erin','Canada'].includes(p.key)?rear+2.43:Math.min(-5,x2),u=deck(p,x)
      for(let s of sides){
-        const z=s*w*.42,h=u+9.64*k
+        const z=s*w*(p.key==='Invincible'?.296:.42),h=u+9.64*k
         y.tube([x,u-1,z],[x,h,z],.416*k,col.plate,9,.312*k)
         const tip=[x+(wing?1:1)*12.51*k,h-.961*k,z+s*1.22]
         y.tube([x,h-3.41*k,z],tip,.188*k,col.gun,7,.114*k)
@@ -316,21 +329,26 @@ function utilityDeck(y,p){
 }
 function colours(y,p){
  if(y.level>1)return
- // UV-mapped curved cloth, animated by vertex waves; position on after mast gaff.
- const [x,top,,spot]=p.masts[1],k=unit(p),v=spot+2.49*k
- const a=p.masts[1][2]===0?-p.h*.951:x-p.h*.159,wide=5.72*k
- for(let i=0;i<12;i++){
-   const pt=(j,b)=>{
-     const u=j/12,z=.417*Math.sin(u*8.91)*u
-     return y.vertex([a-u*wide,(p.masts[1][2]===0?p.side+7.51*k:v)-wide*.55*b-.57*u,z],col.white,FLAG,u,b)
-   }
-   const i0=pt(i,0),i1=pt(i+1,0),i2=pt(i+1,1),i3=pt(i,1)
-   y.index.push(i0,i1,i2,i0,i2,i3)
+ const {x,y:v,k,w,staff}=clothStation(p)
+ const cloth=(row,x,h,z,wide,hi)=>{
+    y.part('ensign',{row})
+    const strips=y.level?7:17
+    for(let i=0;i<strips;i++){
+       const pt=(j,b)=>{
+         const u=j/strips,d=wide*u
+         const flutter=.066*d*Math.sin(u*9.1+b*.73)
+         return y.vertex([x-d,h-hi*b-d*.077+.025*d*Math.sin(u*7.1+b*2),z+flutter],0xffffff,FLAG,...atlasUV(row,u,b))
+       }
+       const a=pt(i,0),b=pt(i+1,0),c=pt(i+1,1),d=pt(i,1)
+       y.index.push(a,b,c,a,c,d)
+    }
  }
- if(p.flag&&y.level===0){
-    const [x,h]=p.masts[0]
-    y.tri([x,h,0],[x-4.2*k,h-.67*k,.45],[x,h-1*k,0],col.canvas)
- }
+ if(!staff)y.cable([x,v,0],[x,v-.63*w-.38*k,0],.031*k,col.bolt)
+ cloth(p.german?1:0,x,v,0,w,p.german?w*.6:w*.5)
+ const [a,h]=p.masts[0]
+ const rank=ranks[p.id]
+ if(rank)cloth(rank,a-.12*k,h-.17*k,0,3.71*k,rank>5?3.71*k:2.49*k)
+ if(p.mod.includes('ownColours'))cloth(2,a-.12*k,h-.17*k,0,4.572,2.286)
 }
 export function superstructure(y,p){
  y.part('bridge')
@@ -339,6 +357,7 @@ export function superstructure(y,p){
  utilityDeck(y,p)
  p.stacksPlan.forEach((s,i)=>{y.part('funnel',{i});funnel(y,p,s,i)})
  p.masts.forEach((s,i)=>{y.part('mast',{i});mast(y,p,s,i)})
+ lightGear(y,p)
  y.part('rig')
  if(y.level<2&&p.masts[1][2]===0){colours(y,p)}
  if(y.level<2&&p.masts[1][2]!==0){

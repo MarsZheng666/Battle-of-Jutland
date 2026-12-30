@@ -1,3 +1,4 @@
+import {ranks}from '../../data/colours.mjs'
 import {sourceKeys}from '../../data/outfit.mjs'
 import {$,ic,esc,idButton,flag,dir,outLink,profile,chapterNo}from './shared.mjs'
 import {days,gmt,positionText,range,compass}from '../sim/geo.mjs'
@@ -32,7 +33,12 @@ const jumpAt=(t,name,s,entry,desc)=>idButton('locate','<time>'+gmt(t,false)+'</t
 const citeKeys=(s,sim,chosen)=>{
  const keys=new Set(['C',s.fleet==='GB'?'D':'S','B','O'])
  if(['BC','BB','PD'].includes(s.spec.type))keys.add(s.fleet==='GB'?'T':'K')
- if(s.fleet==='DE')keys.add(s.plan.large?'GN':'GA')
+ if(s.fleet==='DE'){
+   for(const k of [s.plan.large?'GN':'GA','FDE','GPA','GPF','D149','D267'])keys.add(k)
+ }else keys.add('FGB')
+ if(s.spec.key==='QE')for(const k of ['WMS','WHS'])keys.add(k)
+ if(s.id==='malaya'){keys.add('MALF');keys.add('FMA')}
+ if(ranks[s.id])keys.add(['FRA','FRV','FRR'][ranks[s.id]-3]||'FRD')
  for(const k of chosen.split(' '))keys.add(k)
  if(s.gun.source)keys.add(s.gun.source)
  for(const key of sourceKeys[s.spec.key]||[])keys.add(key)

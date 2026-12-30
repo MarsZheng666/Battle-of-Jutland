@@ -12,7 +12,8 @@ const vertex=/*glsl*/`
  uniform vec4 fracture,damageMask;
  uniform mat4 hullInverse;
  varying vec4 vStation;
- uniform float uTime;
+ uniform float uTime,uShowroom;
+ uniform vec2 uWind,flagState;
  uniform float longHalf;
  void main(){
    mat4 model=modelMatrix;
@@ -27,8 +28,21 @@ const vertex=/*glsl*/`
    localN=normal;
    vUV=uv;
    if(abs(kind-3.)<.1){
-     vec3 sway=vec3(.12*cos(uTime*3.4+uv.x*10.),.19*sin(uTime*3.8+uv.x*7.),.51*cos(uTime*4.5+uv.x*8.));
-     p+=mat3(model)*sway*uv.x;
+     vec2 relWind=uWind-fore*flagState.x;
+     float motion=length(relWind);
+     float u=clamp((uv.x-.003)/.994,0.,1.);
+     float w=uv.y<.333?min(5.72,longHalf*.064):3.71;
+     if(uv.y>.222&&uv.y<.333)w=4.572;
+     // Apparent wind deflects the loose end of the ensign. A slack flag
+     // hangs down when steerageway and wind both fail.
+     vec2 away=relWind/max(.05,motion);
+     vec2 off=vec2(-fore.y,fore.x);
+     float phi=uShowroom>.1?0.:atan(dot(away,off),-dot(away,fore)+.001);
+     float pull=uShowroom>.1?1.:smoothstep(.15,5.,motion)*.741+.259;
+     float f=uTime*(3.31+min(1.,motion/14.)*2.87)+u*9.4+uv.y*11.;
+     vec3 sway=vec3(w*(1.-cos(phi)*pull),-w*(1.-pull)*.849,w*sin(phi)*pull);
+     sway+=vec3(.049*w*cos(f+.88),.032*w*sin(f*.77),.065*w*sin(f));
+     p+=mat3(model)*sway*u;
    }
    vStation=vec4(0.);
    if(dot(damageMask.xyz,damageMask.xyz)>0.||abs(fracture.x)>.0001){
@@ -82,42 +96,31 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
  varying float kind;
  varying vec3 vLocal,vWorld,vColor,wNormal,localN;
  varying vec2 vUV;
- uniform sampler2D wood,steel,grain,ironN;
+ uniform sampler2D wood,steel,grain,ironN,flags;
+ uniform vec2 flagState;
  uniform vec3 centre;
  uniform vec2 fore;
  uniform vec4 fracture,scar,scar2,damageMask;
  varying vec4 vStation;
  uniform float country,longHalf,beam;
- // Ensigns are redrawn in normalized fabric coordinates.
- vec3 colours(vec2 uv){
-   vec3 white=vec3(.79,.799,.723),blue=vec3(.016,.04,.107),red=vec3(.52,.029,.019),black=vec3(.017,.026,.028);
-   vec2 r=uv-vec2(.336,.5);
-   vec3 result=white;
-   if(country<.5){
-     if(uv.x<.49&&uv.y<.46){
-       vec2 canton=uv/vec2(.49,.46)-.5;
-       float d=abs(abs(canton.x)-abs(canton.y));
-       vec3 v=d<.151?white:blue;
-       if(d<.058)v=red;
-       if(abs(canton.x)<.134||abs(canton.y)<.21)v=white;
-       if(abs(canton.x)<.076||abs(canton.y)<.12)v=red;
-       result=v;
-     }else result=abs(uv.x-.519)<.043||abs(uv.y-.5)<.078?red:white;
-   }else{
-   vec3 outc=white;
-   if(uv.x<.315&&uv.y<.427){
-     outc=uv.y<.142?black:uv.y<.285?white:red;
-     vec2 q=(uv-vec2(.157,.207))*vec2(1.,.56);
-     if(length(q)<.089&&min(abs(q.x),abs(q.y))<.021+.206*length(q))outc=black;
+ uniform sampler2D uRoof;
+ uniform vec4 uRoofSpan;
+ float cavity(vec3 p,vec3 n){
+   if(n.y<-.1||p.y<1.)return 1.;
+   vec2 uv=vec2(p.x,-p.z)/uRoofSpan.xy+.5;
+   vec2 v=vec2(1.,0.);
+   vec2 nn=vec2(n.x,-n.z);
+   float count=0.;
+   for(int i=0;i<16;i++){
+      float d=.226+float(i)*.19;
+      vec2 u=uv+(v*d+nn*.227)/uRoofSpan.xy;
+      float top=uRoofSpan.z-uRoofSpan.w*textureLod(uRoof,u,0.).r;
+      float reach=max(0.,top-p.y-.067);
+      float facing=clamp(n.y+.19+dot(nn,v),0.,1.);
+      count+=facing*reach/(reach+d);
+      v=mat2(-.73737,-.67549,.67549,-.73737)*v;
    }
-   vec2 p=abs(r*vec2(1.,.56));
-   float k=min(p.x,p.y);
-   if(k<.034||abs(k-.052)<.006)outc=black;
-   if(length(p)<.123)outc=white;
-   if(abs(length(p)-.121)<.009)outc=black;
-   if(length(p)<.091&&(p.y<.016+.34*p.x||p.x<.027&&p.y<.077))outc=black;
-   result=outc;}
-   return result;
+   return 1.-.965*min(.68,count*.0625);
  }
  float defect(vec3 p,vec4 impact){
    vec3 v=(p-impact.xyz)/vec3(1.3,1.,1.);
@@ -125,6 +128,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
    return (1.-smoothstep(.14,1.,length(v)*irregular/max(.1,impact.w)))*step(.02,impact.w);
  }
  void main(){
+   if(abs(kind-3.)<.1&&vUV.y>.333333&&flagState.y<.5)discard;
    if(damageMask.x>0.&&vStation.x>longHalf*.176&&vStation.x<longHalf*.604&&
       vStation.y>5.+(1.-damageMask.x)*27.+.61*sin(vStation.z*11.+vStation.x*7.))discard;
    if(damageMask.z>.0&&vStation.x<-longHalf+1.524*damageMask.z+.22*sin(vStation.y*20.+vStation.z*4.))discard;
@@ -176,11 +180,17 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
         paint*=vec3(.62+timber.r*.77,.59+timber.g*.813,.55+timber.b*.93)*(1.-.3*joints);
         ao*=1.-.29*exp(-abs(pos.z)/3.44)*exp(-abs(pos.x)/48.);
       }
-      if(ensign){paint=colours(vUV);ao=1.;}
+
       if(!deck&&!ensign&&uDetail>1.5){
         vec2 dt=texture2D(ironN,uv).rg-.5;
         N=normalize(N+vec3(dt.x,dt.y,dt.x)*.186);
       }
+   }
+   if(ensign){
+      paint=pow(texture2D(flags,vUV).rgb,vec3(2.18))*.865+.005;
+      ao=1.;
+      N=normalize(cross(dFdx(vWorld),dFdy(vWorld)));
+      N=faceforward(N,-V,N);
    }
    float incidence=max(0.,dot(N,uDirection));
    vec3 H=normalize(uDirection+V);
@@ -195,8 +205,16 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
    col+=uDaylight*fresnel*lobe*glow*shadow;
    if(glazing)col+=uDome*(.13+.61*pow(1.-facing,3.));
    if(uShowroom>.1){
-      col=paint*(.64+max(dot(N,normalize(vec3(.62,.74,.25))),0.)*.79+max(0.,N.y)*.31)+vec3(.11)*lobe;
-      col+=vec3(.045,.059,.064)*pow(1.-facing,3.);
+      float sky=cavity(vWorld,N);
+      vec3 topLight=mix(vec3(.154,.18,.217),vec3(.54,.66,.748),vert);
+      vec3 floorLight=vec3(.09,.081,.076)*(1.-vert);
+      vec3 rim=vec3(.67,.82,.91)*max(0.,dot(N,normalize(vec3(-.44,.56,.7))));
+      float edge=pow(1.-facing,3.);
+      float key=shadow*(ensign?abs(dot(N,uDirection)):incidence);
+      col=paint*(sky*(topLight+floorLight+rim*.492)+vec3(1.161,1.097,.96)*key);
+      col+=vec3(.11)*lobe*key+(.69*rim+vec3(.073,.085,.096))*edge*sky;
+      if(glazing)col+=vec3(.061,.108,.154)*(.2+fresnel)*sky;
+      if(ensign)col+=paint*.187;
    }
    float wound=max(defect(vWorld,scar),defect(vWorld,scar2));
    col=mix(col,vec3(.011,.009,.007),wound);
@@ -222,7 +240,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
  }
 `
 export function hullMaterial(shared,maps){
- const U={...shared,wood:uniform(maps.deck),steel:uniform(maps.hull),grain:uniform(maps.deckN),ironN:uniform(maps.ironN),
+ const U={...shared,uRoof:uniform(null),uRoofSpan:uniform(new T.Vector4(1,1,0,0)),flags:uniform(maps.flags),flagState:uniform(new T.Vector2(0,1)),wood:uniform(maps.deck),steel:uniform(maps.hull),grain:uniform(maps.deckN),ironN:uniform(maps.ironN),
     centre:uniform(new T.Vector3()),fore:uniform(new T.Vector2()),fracture:uniform(new T.Vector4()),
     damageMask:uniform(new T.Vector4(0,0,0,0)),hullInverse:uniform(new T.Matrix4()),
     scar:uniform(new T.Vector4(0,0,0,0)),scar2:uniform(new T.Vector4(0,0,0,0)),country:uniform(0),longHalf:uniform(0),beam:uniform(0)}

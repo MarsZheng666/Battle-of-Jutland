@@ -43,10 +43,10 @@ Bristol|城镇 · 布里斯托尔|CL|138.1|14.3|4.7|4880|25|2|152|10 × 102 mm �
 Boadicea|布狄卡|CL|123.4|12.5|4.3|3400|25|6|102|457 mm 鱼雷管|-|2|CL|boadicea bellona
 Blonde|金发女郎|CL|123.4|12.5|4.4|3400|25|10|102|533 mm 鱼雷管|-|2|CL|blanche
 Active|主动|CL|123.4|12.6|4.3|3390|25|10|102|533 mm 鱼雷管|-|2|CL|active fearless
-Wiesbaden|威斯巴登|CL|145.3|13.9|5.8|5180|27.5|8|150|500 mm 鱼雷管|60|3|CL|frankfurt wiesbaden
-Pillau|皮劳|CL|135.3|13.6|5.98|4390|27.5|8|150|500 mm 鱼雷管|-|3|CL|elbing pillau
+Wiesbaden|威斯巴登|CL|145.3|13.9|5.8|5180|27.5|8|150|4 × 500 mm 鱼雷管（含水下双管位）|60|3|CL|frankfurt wiesbaden
+Pillau|皮劳|CL|135.3|13.6|5.98|4390|27.5|8|150|2 × 500 mm 鱼雷管|-|3|CL|elbing pillau
 Graudenz|格劳登茨|CL|142.7|13.8|5.8|4912|27.5|12|105|500 mm 鱼雷管|60|3|CL|regensburg
-Karlsruhe|卡尔斯鲁厄|CL|142.2|13.7|5.4|4900|27.5|12|105|500 mm 鱼雷管|60|3|CL|rostock
+Karlsruhe|卡尔斯鲁厄|CL|142.2|13.7|5.4|4900|27.5|12|105|500 mm 鱼雷管|60|4|CL|rostock
 Konigsberg|柯尼斯堡|CL|115.3|13.2|5.3|3814|24|10|105|450 mm 鱼雷管|-|3|CL|stettin stuttgart
 Bremen|不来梅|CL|111.1|13.3|5.6|3278|22|10|105|450 mm 鱼雷管|-|3|CL|hamburg munchen
 Gazelle|瞪羚|CL|105|12.4|5.4|2706|21.5|10|105|450 mm 鱼雷管|-|2|CL|frauenlob

@@ -121,26 +121,26 @@
     "ship": "wiesbaden",
     "target": "marlborough",
     "release": "18:44:52",
-    "distance": 10209,
+    "distance": 10201,
     "angle": 89,
     "length": 7881,
     "arrival": "18:54:00",
     "side": 1,
     "contacts": [],
-    "nearest": "marlborough 18:53:58 24.7"
+    "nearest": "marlborough 18:53:58 24.4"
   },
   {
     "id": 10,
     "ship": "s54",
     "target": "shark",
     "release": "19:00:20",
-    "distance": 1808,
+    "distance": 1809,
     "angle": -128,
     "length": 1797,
     "arrival": "19:02:00",
     "side": -1,
     "contacts": [],
-    "nearest": "shark 19:01:58 32.0"
+    "nearest": "shark 19:01:58 32.8"
   },
   {
     "id": 11,
@@ -160,7 +160,7 @@
     "ship": "g41",
     "target": "ironduke",
     "release": "19:19:50",
-    "distance": 6794,
+    "distance": 6795,
     "angle": -73,
     "length": 10000,
     "arrival": "19:31:24",
@@ -192,27 +192,27 @@
     "arrival": "19:32:05",
     "side": 0,
     "contacts": [],
-    "nearest": "g87 19:20:38 108.2"
+    "nearest": "g87 19:20:39 110.5"
   },
   {
     "id": 15,
     "ship": "v44",
     "target": "benbow",
     "release": "19:20:36",
-    "distance": 5940,
+    "distance": 5941,
     "angle": -84,
     "length": 10000,
     "arrival": "19:32:10",
     "side": 0,
     "contacts": [],
-    "nearest": "g87 19:20:44 116.9"
+    "nearest": "g87 19:20:44 118.0"
   },
   {
     "id": 16,
     "ship": "g87",
     "target": "royaloak",
     "release": "19:21:00",
-    "distance": 6586,
+    "distance": 6587,
     "angle": -83,
     "length": 10000,
     "arrival": "19:32:34",
@@ -225,7 +225,7 @@
     "ship": "g87",
     "target": "royaloak",
     "release": "19:21:07",
-    "distance": 6643,
+    "distance": 6644,
     "angle": -81,
     "length": 10000,
     "arrival": "19:32:41",
@@ -238,20 +238,20 @@
     "ship": "g86",
     "target": "canada",
     "release": "19:21:22",
-    "distance": 6046,
+    "distance": 6047,
     "angle": -85,
     "length": 10000,
     "arrival": "19:32:56",
     "side": 0,
     "contacts": [],
-    "nearest": "superb 19:32:56 125.7"
+    "nearest": "superb 19:32:56 125.2"
   },
   {
     "id": 19,
     "ship": "g86",
     "target": "canada",
     "release": "19:21:28",
-    "distance": 6094,
+    "distance": 6095,
     "angle": -81,
     "length": 10000,
     "arrival": "19:33:02",
@@ -290,46 +290,46 @@
     "ship": "v28",
     "target": "ironduke",
     "release": "19:21:35",
-    "distance": 7280,
+    "distance": 7281,
     "angle": -93,
     "length": 10000,
     "arrival": "19:33:09",
     "side": 0,
     "contacts": [],
-    "nearest": "v48 19:25:24 57.4"
+    "nearest": "v48 19:25:24 56.3"
   },
   {
     "id": 23,
     "ship": "s51",
     "target": "benbow",
     "release": "19:23:10",
-    "distance": 6832,
+    "distance": 6833,
     "angle": -91,
     "length": 10000,
     "arrival": "19:34:44",
     "side": 0,
     "contacts": [],
-    "nearest": "s52 19:23:48 64.1"
+    "nearest": "s52 19:23:48 65.5"
   },
   {
     "id": 24,
     "ship": "s52",
     "target": "royaloak",
     "release": "19:23:15",
-    "distance": 6407,
+    "distance": 6408,
     "angle": -84,
     "length": 10000,
     "arrival": "19:34:49",
     "side": 0,
     "contacts": [],
-    "nearest": "royaloak 19:34:49 30.7"
+    "nearest": "royaloak 19:34:49 30.4"
   },
   {
     "id": 25,
     "ship": "s36",
     "target": "canada",
     "release": "19:22:42",
-    "distance": 6258,
+    "distance": 6259,
     "angle": -105,
     "length": 10000,
     "arrival": "19:34:16",
@@ -369,12 +369,12 @@
     "target": "lutzow",
     "release": "02:04:17",
     "distance": 783,
-    "angle": 95,
+    "angle": 96,
     "length": 767,
     "arrival": "02:05:00",
     "side": -1,
     "contacts": [],
-    "nearest": "lutzow 02:04:58 32.3"
+    "nearest": "lutzow 02:04:58 32.4"
   },
   {
     "id": 29,

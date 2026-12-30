@@ -1,3 +1,4 @@
+import {activeLantern}from '../models/illumination.mjs'
 import * as T from 'three'
 import {Particles}from './particles.mjs'
 import {Hawsers}from './assistance.mjs'
@@ -348,7 +349,9 @@ export class Effects{
    const phase=Math.sin(t*.193+s.serial*.346)
    if(phase<-.47||range(q,q.target.state)>5600)return
    const spot=this.lights[this.beams++],target=q.target
-   localPoint(s,this.base,s.plan.bridge,s.plan.top+(s.plan.large?8:5),0,origin)
+   const sight=Math.atan2(q.target.state.x-q.x,q.z-q.target.state.z)
+   const lamp=activeLantern(s.plan,sight-q.bearing)
+   localPoint(s,this.base,lamp.x,lamp.y,lamp.z,origin)
    localPoint(target,this.base,target.plan.h*phase*.81,9,0,aim)
    aim.sub(origin)
    const len=aim.length()

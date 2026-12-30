@@ -22,8 +22,41 @@ function eased(t){
  const u=.12
  return t<=u?t*t/(2*u*(1-u)):t>=1-u?1-(1-t)**2/(2*u*(1-u)):(t-u*.5)/(1-u)
 }
-function required(g,a,b){
+function segment(g,a,b){
  return rise*Math.max(Math.abs(b.angle-a.angle)/(g.train*DEG),Math.abs(b.tilt-a.tilt)/(g.raise*DEG))
+}
+// Keep the muzzle above the opposite wing turret while crossing the waist.
+// Training and elevation are bounded independently. No extra historical
+// shots or artificial jumps are introduced by the intermediate attitudes.
+function over(gun,a,b){
+ if(!gun.overWing)return []
+ const u=gun.part.z<0?[-265,-214]:[-85,-34]
+ const da=a.angle/DEG,db=b.angle/DEG
+ if(Math.max(da,db)<=u[0]||Math.min(da,db)>=u[1])return []
+ return (db>da?u:u.reverse()).filter(i=>i>Math.min(da,db)&&i<Math.max(da,db))
+   .map(i=>({angle:i*DEG,tilt:13.48*DEG}))
+}
+function required(g,a,b,gun){
+ let cost=0,p=a
+ if(gun.overWing)for(const q of over(gun,a,b)){cost+=segment(g,p,q);p=q}
+ return cost+segment(g,p,b)
+}
+function insertClearance(g,gun){
+ if(!gun.overWing)return
+ const route=gun.axis,points=[route[0]]
+ for(let i=1;i<route.length;i++){
+    const a=route[i-1],b=route[i],via=over(gun,a,b)
+    if(via.length){
+      const scale=(b.time-a.time)/required(g,a,b,gun)
+      for(const q of via){
+        const p=points.at(-1)
+        q.time=p.time+segment(g,p,q)*scale
+        points.push(q)
+      }
+    }
+    points.push(b)
+ }
+ gun.axis=points
 }
 function neutral(gun,time){
  return {angle:gun.home,tilt:1.6*DEG,time}
@@ -31,7 +64,7 @@ function neutral(gun,time){
 function canMove(s,gun,key){
  const prev=gun.shots.at(-1)
  if(!prev)return true
- return key.time-prev.time>=Math.max(3.8,s.gun.cycle*.38,required(s.gun,prev,key)+.24)
+ return key.time-prev.time>=Math.max(3.8,s.gun.cycle*.38,required(s.gun,prev,key,gun)+.24)
 }
 export function buildPaths(s){
  for(const gun of s.mounts){
@@ -39,14 +72,14 @@ export function buildPaths(s){
     const n=neutral(gun,0),axis=gun.axis
     let before=null
     for(const shot of gun.shots){
-       const dt=Math.max(15,required(s.gun,n,shot)+6)
+       const dt=Math.max(15,required(s.gun,n,shot,gun)+6)
        if(!before)axis.push(neutral(gun,shot.time-dt))
        else{
-          const reset=Math.max(15,required(s.gun,before,n)+6)
+          const reset=Math.max(15,required(s.gun,before,n,gun)+6)
           if(before.time+reset+48<shot.time-dt){
              axis.push({...before,time:before.time+6},neutral(gun,before.time+reset+6),neutral(gun,shot.time-dt))
           }else if(shot.time-before.time>102){
-             const travel=required(s.gun,before,shot)+2
+             const travel=required(s.gun,before,shot,gun)+2
              if(travel+42<shot.time-before.time)axis.push({...before,time:shot.time-travel-16})
           }
        }
@@ -54,7 +87,8 @@ export function buildPaths(s){
        before=shot
     }
     const end=Math.max(before.time+4,before.windowEnd+4)
-    axis.push({...before,time:end},neutral(gun,end+Math.max(19,required(s.gun,before,n)+4)))
+    axis.push({...before,time:end},neutral(gun,end+Math.max(19,required(s.gun,before,n,gun)+4)))
+    insertClearance(s.gun,gun)
  }
 }
 export function gunPose(s,g,t){

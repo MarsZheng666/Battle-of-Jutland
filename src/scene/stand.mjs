@@ -10,6 +10,10 @@ export class Stand{
     this.r=new T.WebGLRenderer({canvas:this.canvas,alpha:true,antialias:true})
     this.r.setPixelRatio(Math.min(devicePixelRatio,2))
     this.r.setClearColor(0,0)
+    const depth=(w,h)=>new T.WebGLRenderTarget(w,h,{minFilter:T.NearestFilter,
+       magFilter:T.NearestFilter,depthTexture:new T.DepthTexture(w,h)})
+    this.shadow=depth(2048,2048)
+    this.relief=depth(2048,512)
     const u=this.u=common(maps)
     updateSky(u,weather(56000),new T.Vector3(),2)
     u.uShowroom.value=1
@@ -59,8 +63,35 @@ export class Stand{
     this.s=s;box.appendChild(this.canvas)
     this.actor=this.fleet.stand(s)
     this.scene.add(this.actor.root)
+    this.light()
     this.observe.observe(box)
     this.view('three')
+ }
+ light(){
+    // Stable, vessel-local shadow and height fields. A rotation or pan
+    // reuses both. Only a change of ship needs new auxiliary passes.
+    const {r,scene,u,shadow,relief,actor}=this
+    const p=this.s.plan,L=p.length
+    const dir=u.uDirection.value.set(.476,.83,-.687).normalize()
+    const w=L*.565,h=L*.325
+    const sun=new T.OrthographicCamera(-w,w,w,-w,.04,L*2.4)
+    sun.position.copy(dir).multiplyScalar(L*1.2)
+    sun.lookAt(0,L*.069,0);sun.updateMatrixWorld(true)
+    u.uMode.value=2;u.uShade.value=null
+    r.setRenderTarget(shadow);r.clear()
+    r.render(scene,sun)
+    u.uMap.value.multiplyMatrices(sun.projectionMatrix,sun.matrixWorldInverse)
+    const axis=new T.OrthographicCamera(-w,w,h*.5,-h*.5,.01,L*1.5)
+    axis.position.set(0,L,0)
+    axis.up.set(0,0,-1);axis.lookAt(0,0,0);axis.updateMatrixWorld()
+    r.setRenderTarget(relief);r.clear()
+    r.render(scene,axis)
+    r.setRenderTarget(null)
+    const U=actor.mat.uniforms
+    U.uRoof.value=relief.depthTexture
+    U.uRoofSpan.value.set(2*w,h,L-.01,L*1.5-.01)
+    u.uMode.value=0;u.uShadows.value=1
+    u.uMapSize.value=shadow.width;u.uShade.value=shadow.depthTexture
  }
  hide(){
     this.observe.disconnect()
