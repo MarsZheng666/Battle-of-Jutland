@@ -131,7 +131,7 @@ export function information(app,subject,shot){
    const now=app.director.tour.fromTime(t),a=app.director.tour.fromTime(e.time)
    const b=app.director.tour.fromTime(sim.db.chron[e.id+1]?.time??sim.db.end)
    const {parts}=app.pageId
-   const pos=app.audio.utterance&&app.audio.spokenAt!=null?app.audio.spokenAt:clamp((now-a)/Math.max(1,b-a))*e.detail.length
+   const pos=app.audio.spokenAt!=null?app.audio.spokenAt:clamp((now-a)/Math.max(1,b-a))*e.detail.length
    const i=subtitlePage(parts,e.detail.length,pos)
    if(i!==app.pageId.i){
       app.pageId.i=i

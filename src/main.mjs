@@ -538,9 +538,21 @@ class Exhibition{
     const {tour,losses}=this.director
     let t=this.t
     if(this.speed==='guide'){
-       const now=tour.fromTime(t)+dt
+       const baseline=tour.fromTime(t)
+       let now=baseline+dt
+       if(this.director.mode!=='command'&&this.audio.speaking()){
+         const event=this.sim.event(t)
+         const next=this.db.chron[event.id+1]
+         if(next){
+           const end=tour.fromTime(next.time),left=end-baseline
+           // Ease into a hold in the last second of the guide. Keep playing
+           // sea ambience and finish the sentence before cutting to a new one.
+           if(left<1.25)now=baseline+Math.min(left*.45,dt*left/1.25)
+           if(now>=end-.00001)now=baseline
+         }
+       }
        t=now>=tour.duration-.000001?this.db.end:tour.time(now)
-       this.rate=tour.current(t).speed
+       this.rate=tour.current(t).speed*(dt>0?(now-baseline)/dt:1)
     }else{
        const next=advance(t,dt,this.speed,losses,this.slow)
        t=next.t;this.rate=next.rate

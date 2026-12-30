@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-30T13:10:04.156Z",
+  "base": "http://127.0.0.1:1935/",
+  "channel": "chrome",
+  "quality": 2,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "runs": [
+    {
+      "target": 59160,
+      "errors": [],
+      "warnings": [],
+      "ready": 4916,
+      "graphics": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "programs": 18,
+      "first": {
+        "frames": 625,
+        "end": 59163.8049,
+        "ms95": 13.9,
+        "peak": {
+          "t": 59159.0687,
+          "ms": 62.5,
+          "programs": 18,
+          "smoke": 0
+        },
+        "around": [
+          {
+            "t": 59159.0687,
+            "ms": 62.5,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 59159.0895,
+            "ms": 20.8,
+            "programs": 18,
+            "smoke": 0
+          }
+        ],
+        "firstTail": {
+          "t": 59160.0271,
+          "ms": 14,
+          "programs": 18,
+          "smoke": 1
+        },
+        "near": [
+          {
+            "t": 59159.9923,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 59159.9992,
+            "ms": 6.9,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 59160.0062,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0131,
+            "ms": 6.9,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0271,
+            "ms": 14,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0339,
+            "ms": 6.8,
+            "programs": 18,
+            "smoke": 1
+          }
+        ]
+      },
+      "second": {
+        "frames": 643,
+        "end": 59163.8026,
+        "ms95": 13.8,
+        "peak": {
+          "t": 59161.122,
+          "ms": 20.9,
+          "programs": 18,
+          "smoke": 1
+        },
+        "around": [
+          {
+            "t": 59161.1011,
+            "ms": 6.9,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59161.122,
+            "ms": 20.9,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59161.1291,
+            "ms": 7.1,
+            "programs": 18,
+            "smoke": 1
+          }
+        ],
+        "firstTail": {
+          "t": 59160.004,
+          "ms": 14,
+          "programs": 18,
+          "smoke": 1
+        },
+        "near": [
+          {
+            "t": 59159.9832,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 59159.99,
+            "ms": 6.8,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 59160.004,
+            "ms": 14,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0178,
+            "ms": 13.8,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0248,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0386,
+            "ms": 13.8,
+            "programs": 18,
+            "smoke": 1
+          }
+        ]
+      }
+    },
+    {
+      "target": 66600,
+      "errors": [],
+      "warnings": [],
+      "ready": 4991,
+      "graphics": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "programs": 18,
+      "first": {
+        "frames": 441,
+        "end": 66603.8033,
+        "ms95": 20.9,
+        "peak": {
+          "t": 66599.0949,
+          "ms": 90.3,
+          "programs": 18,
+          "smoke": 0
+        },
+        "around": [
+          {
+            "t": 66599.0949,
+            "ms": 90.3,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 66599.1157,
+            "ms": 20.8,
+            "programs": 18,
+            "smoke": 0
+          }
+        ],
+        "firstTail": {
+          "t": 66600.0393,
+          "ms": 13.8,
+          "programs": 18,
+          "smoke": 1
+        },
+        "near": [
+          {
+            "t": 66599.9907,
+            "ms": 13.8,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 66599.9977,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 66600.0047,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 66600.0185,
+            "ms": 13.8,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 66600.0255,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 66600.0393,
+            "ms": 13.8,
+            "programs": 18,
+            "smoke": 1
+          }
+        ]
+      },
+      "second": {
+        "frames": 447,
+        "end": 66603.8364,
+        "ms95": 20.8,
+        "peak": {
+          "t": 66603.753,
+          "ms": 97.2,
+          "programs": 18,
+          "smoke": 1
+        },
+        "around": [
+          {
+            "t": 66603.6558,
+            "ms": 83.3,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 66603.753,
+            "ms": 97.2,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 66603.8364,
+            "ms": 83.4,
+            "programs": 18,
+            "smoke": 1
+          }
+        ],
+        "firstTail": {
+          "t": 66600.0168,
+          "ms": 14,
+          "programs": 18,
+          "smoke": 1
+        },
+        "near": [
+          {
+            "t": 66599.9821,
+            "ms": 6.9,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 66599.996,
+            "ms": 13.9,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 66600.0028,
+            "ms": 6.8,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 66600.0168,
+            "ms": 14,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 66600.0238,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 66600.0307,
+            "ms": 6.9,
+            "programs": 18,
+            "smoke": 1
+          }
+        ]
+      }
+    },
+    {
+      "target": 59160,
+      "errors": [],
+      "warnings": [],
+      "ready": 5336,
+      "graphics": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "programs": 18,
+      "first": {
+        "frames": 517,
+        "end": 59163.8012,
+        "ms95": 14,
+        "peak": {
+          "t": 59159.0858,
+          "ms": 83.4,
+          "programs": 18,
+          "smoke": 0
+        },
+        "around": [
+          {
+            "t": 59159.0858,
+            "ms": 83.4,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 59159.1069,
+            "ms": 21.1,
+            "programs": 18,
+            "smoke": 0
+          }
+        ],
+        "firstTail": {
+          "t": 59159.9886,
+          "ms": 13.9,
+          "programs": 18,
+          "smoke": 0
+        },
+        "near": [
+          {
+            "t": 59159.9886,
+            "ms": 13.9,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 59159.9955,
+            "ms": 6.9,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 59160.0025,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0163,
+            "ms": 13.8,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0233,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0303,
+            "ms": 7,
+            "programs": 18,
+            "smoke": 1
+          }
+        ]
+      },
+      "second": {
+        "frames": 467,
+        "end": 59163.8025,
+        "ms95": 20.9,
+        "peak": {
+          "t": 59161.8303,
+          "ms": 132,
+          "programs": 18,
+          "smoke": 1
+        },
+        "around": [
+          {
+            "t": 59161.6983,
+            "ms": 104.1,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59161.8303,
+            "ms": 132,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59161.858,
+            "ms": 27.7,
+            "programs": 18,
+            "smoke": 2
+          }
+        ],
+        "firstTail": {
+          "t": 59160.0039,
+          "ms": 20.9,
+          "programs": 18,
+          "smoke": 1
+        },
+        "near": [
+          {
+            "t": 59159.9761,
+            "ms": 6.9,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 59159.983,
+            "ms": 6.9,
+            "programs": 18,
+            "smoke": 0
+          },
+          {
+            "t": 59160.0039,
+            "ms": 20.9,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0181,
+            "ms": 14.2,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0248,
+            "ms": 6.7,
+            "programs": 18,
+            "smoke": 1
+          },
+          {
+            "t": 59160.0388,
+            "ms": 14,
+            "programs": 18,
+            "smoke": 1
+          }
+        ]
+      }
+    }
+  ],
+  "version": "159.0.8154.113"
+}

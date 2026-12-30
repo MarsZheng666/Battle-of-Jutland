@@ -28,6 +28,12 @@ const ink=(g,s,x,y,col,outline=3.5)=>{
  if(outline){g.lineWidth=outline;g.strokeStyle='#091a23dc';g.strokeText(s,x,y);g.lineWidth=1}
  g.fillStyle=col;g.fillText(s,x,y)
 }
+// These automatic map inserts use the ships' current positions. Only the
+// text selection changes. An explicit tactical view retains every label.
+const inserts=[
+ [59580,60420,{lion:'贝蒂',barham:'第五战列舰分队',southampton:'侦察线',lutzow:'希佩尔',konig:'德军主力前导',friedrichdergrosse:'舍尔'}],
+ [69780,69900,{ironduke:'杰利科',marlborough:'第一战列舰分队',kinggeorgev:'第二战列舰分队',g41:'雷击方向',s35:'雷击方向',derfflinger:'德国战巡',friedrichdergrosse:'舍尔'}]
+]
 const scaleSize=(z,length=115)=>{
  let n=length/z/1000,base=10**Math.floor(Math.log10(n))
  return base*(n/base<1.55?1:n/base<3.5?2:n/base<7.5?5:10)
@@ -350,6 +356,7 @@ export class Chart{
    let parts=[],notes=[],more=[]
    if(l.country)parts.push(s.fleet==='DK'?'丹':s.fleet==='GB'?'英':'德')
    if(l.name)parts.push(titleOf(s))
+   if(l.name&&this.brief?.[s.id]&&!l.unit)more.push(this.brief[s.id])
    if(l.heading)notes.push(dir(q.bearing))
    if(l.speed)notes.push(q.speed.toFixed(1)+' kn')
    if(l.unit)more.push(s.visitor?s.sub:s.spec.cn+'级 · '+s.formation.title)
@@ -417,6 +424,7 @@ export class Chart{
    g.setTransform(r,0,0,r,0,0);g.lineWidth=1;g.lineJoin='round'
    this.clear()
    this.sea=sea;this.command=command;this.layers=layers
+   this.brief=mode==='director'&&!sea&&!layers.dense?inserts.find(([a,b])=>a<=t&&t<b)?.[2]:null
    this.typography.length=0;this.points.clear()
    const q=focus.state
    if(!sea){
@@ -460,7 +468,8 @@ export class Chart{
    const capacity=sea&&!layers.dense?clamp(Math.floor(w/148),3,16):Infinity
    for(const s of keep){
       if(this.labels.length>=capacity)break
-      if(coarse&&s!==focus&&s.id!==hover&&!s.flag)continue
+      if(this.brief&&!this.brief[s.id]&&s!==focus&&s.id!==hover)continue
+      if(!this.brief&&coarse&&s!==focus&&s.id!==hover&&!s.flag)continue
       this.label(g,s,focus,hover)
    }
    if(this.ruler)this.scale(g,this.ruler)

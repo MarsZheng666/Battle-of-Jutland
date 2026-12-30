@@ -157,9 +157,10 @@ export class Sound{
  }
  reset(){
     this.last=null;this.stop()
-    this.lastScript=null
+    this.lastScript=null;this.script=null
  }
  stop(){
+    this.spokenAt=null
     clearTimeout(this.timer)
     if(this.utterance){this.speech.cancel();this.utterance=null}
     for(const node of this.sources)try{node.stop()}catch{}
@@ -172,13 +173,27 @@ export class Sound{
  speak(force=false){
     if(!force&&this.script===this.lastScript)return
     if(this.utterance){this.speech.cancel();this.utterance=null}
+    this.spokenAt=null
     this.lastScript=this.script
     const voice=this.hasSpeech()
     if(!voice||!this.levels.voice||!this.enabled||!this.running||!this.script)return
     const u=this.utterance=new SpeechSynthesisUtterance(this.script.replace(/(\d),(\d)/g,'$1$2'))
     u.voice=voice;u.lang='zh-CN';u.rate=1.02;u.volume=this.levels.voice*.01
-    u.onend=()=>{if(this.utterance===u)this.utterance=null}
+    this.spokenAt=0
+    this.voiceUntil=performance.now()+1000*Math.min(48,5+u.text.length*.46)
+    u.onboundary=e=>{if(this.utterance===u)this.spokenAt=e.charIndex}
+    u.onend=()=>{if(this.utterance===u){this.utterance=null;this.spokenAt=this.script?.length??null}}
+    u.onerror=()=>{if(this.utterance===u){this.utterance=null;this.spokenAt=null}}
     this.speech.speak(u)
+ }
+ // Wait at the end of an entry, never across a user seek. A missing
+ // engine completion callback cannot block the tour indefinitely.
+ speaking(){
+   if(!this.utterance||!this.enabled||!this.levels.voice)return false
+   if(performance.now()<this.voiceUntil)return true
+   this.speech.cancel()
+   this.utterance=null;this.spokenAt=null
+   return false
  }
 
  tick(ear,view,subject,speed){

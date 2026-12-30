@@ -1,3 +1,4 @@
+import {editList,takeAt,majorLoss,screenLife}from './edit.mjs'
 import {bearingOfFire}from './firing-view.mjs'
 import {secondBlast,slowCues}from './destruction.mjs'
 import {Vector3,Euler}from 'three'
@@ -17,10 +18,15 @@ export class Tour{
    }
    for(let i=0;i<db.chron.length-1;i++){
       const event=db.chron[i],a=event.time,b=db.chron[i+1].time,L=b-a
+      const partBegin=this.parts.length,begin=clock
       let t=a
       const dwell=(seconds,duration)=>{const n=Math.min(b,t+seconds);append(t,n,duration);t=n}
       const death=db.damage.find(d=>d.kind==='lost'&&d.ship===event.ship&&Math.abs(d.time-a)<1)
-      if(death?.style==='double'){
+      if(a===59209){
+        dwell(81,7.3);dwell(15,4.7);dwell(16,5.4)
+      }else if(a===69780){
+        dwell(20,6.3);dwell(100,11.6)
+      }else if(death?.style==='double'){
         dwell(4,6.5)
         dwell(secondBlast-7,8)
         dwell(3,2)
@@ -49,6 +55,17 @@ export class Tour{
          append(t,b-before,duration)
       }
       if(before)append(b-before,b,next.time===97800?7:next.shot==='impact'?7.5:4.5)
+      // Extend guide time only. Historical timestamps and the selected
+      // rate in any manual mode stay exactly as supplied.
+      const reading=Math.min(26,1+event.detail.length*.25)
+      if(clock-begin<reading){
+        const factor=reading/(clock-begin)
+        clock=begin
+        for(const p of this.parts.slice(partBegin)){
+           p.unit=clock;p.duration*=factor;p.speed/=factor
+           clock+=p.duration
+        }
+      }
    }
    this.duration=clock
  }
@@ -75,6 +92,7 @@ export class Director{
    })
    this.losses=slowCues(sim.db)
    this.cutaways=this.losses.filter(d=>sim.db.chron.some(e=>e.time===d.time&&e.ship===d.ship))
+   this.takes=editList(this)
    this.width=1280;this.height=800;this.keys=new Set()
    this.shot={id:'lion',position:zero(),look:zero(),fov:36,roll:0,near:.36}
    this.manual={angle:-54*DEG,dist:1.34,alt:.153,zoom:1,bearing:0,elevation:0}
@@ -84,15 +102,16 @@ export class Director{
  }
  aspect(w,h){this.width=w;this.height=h}
  factor(){return clamp(1.69*this.height/this.width,.92,3.1)}
- cue(t){
+ cue(t){return takeAt(this,t)}
+ story(t){
    const pre=cutaways.find(m=>t>=m.start&&t<m.end)
    if(pre)return {id:pre.id,name:pre.name,key:'pre'+pre.start,k:smooth(pre.start,pre.end,t),in:pre.start,out:pre.end}
    const ev=this.sim.event(t),e=this.cues[ev.id]
    const m=lastWhere(this.cutaways,'time',t+13),loss=this.cutaways[m]
    if(loss){
-     const important=['split','double','forward','chain','magazine'].includes(loss.style)
+     const important=majorLoss(loss)
      const age=t-loss.time
-     const len=loss.style==='double'?loss.duration+4:important?Math.min(105,loss.duration+15):Math.min(74,.71*loss.duration)
+     const len=screenLife(loss)
      if(age<len&&(ev.ship===loss.ship||ev.time<loss.time)){
        const ship=this.sim.byId[loss.ship]
        if(ship.id==='pommern'&&age>=15&&age<44){
@@ -114,7 +133,7 @@ export class Director{
    }
    const clock=this.tour.fromTime(t),a=this.tour.fromTime(e.start),b=this.tour.fromTime(e.end)
    const phase=clamp((clock-a)/Math.max(.001,b-a))
-   const num=Math.min(e.seq.length,Math.max(1,Math.ceil((b-a)/8.15)))
+   const num=e.takes??1
    const ix=Math.min(num-1,Math.floor(phase*num))
    const [name,subject]=(gone?'escape':e.seq[ix]).split('@')
    if(subject)id=subject
