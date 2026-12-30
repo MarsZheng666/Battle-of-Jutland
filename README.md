@@ -41,6 +41,8 @@ npm start
 | **鱼雷发射与航迹** | **同一交战阶段的战术海图** |
 | ![鱼雷](docs/screenshots/torpedo-start.jpg) | ![战术图](docs/screenshots/chart.jpg) |
 
+[指挥官经历](docs/screenshots/leader.jpg)　·　[主副炮用弹核对](docs/screenshots/rounds.jpg)
+
 ## 史料与复原
 
 名录按 151 艘英国舰艇和 99 艘德国舰艇编制，现场附录另列。展示时间采用 GMT。位置在北纬 57°、东经 6° 附近按局部平面投影重建。距离以米或海里表示，航速用节，航向从真北顺时针计量。
@@ -51,7 +53,7 @@ npm start
 | --- | --- |
 | 事件及证据索引 | [时间轴](data/chronology.txt) · [来源](data/sources.json) · [射距校勘](data/ranges.txt) |
 | 编制及舰历 | [编队](data/formations.txt) · [舰级](data/classes.txt) · [舰厂](data/shipyards.json) · [舰艇名录](public/data/fleet.csv) |
-| 战场数据 | [航迹约束](data/stations.mjs) · [炮战](data/fire.txt) · [鱼雷](data/torpedoes.txt) · [战损](data/incidents.txt) |
+| 战场数据 | [航迹约束](data/stations.mjs) · [炮战](data/fire.txt) · [用弹对照](public/data/ammunition.csv) · [鱼雷](data/torpedoes.txt) · [战损](data/incidents.txt) |
 | 运行资源 | [参数化舰体与构件](src/models/) · [场景与水面](src/scene/) · [声音](src/audio/) · [静态素材](public/) |
 | 交互与仿真 | [入口](src/main.mjs) · [战役状态](src/sim/) · [界面](src/ui/) |
 | 验证及修订 | [测试](tests/) · [实测数据](output/verification/) · [独立审查](reviews/v1/) · [制作日志](docs/制作日志.md) · [版本记录](CHANGELOG.md) |
