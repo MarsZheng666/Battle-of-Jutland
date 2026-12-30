@@ -241,7 +241,7 @@ class Exhibition{
       case 'recenter':
         if(focus.state.lost&&d.mode==='tactical')d.focus=this.sim.event(this.t).ship
         this.chart.reset();this.refresh(false);break
-      case 'archive':case 'history':case 'guide':a.show(name,key);break
+      case 'archive':case 'ranges':case 'history':case 'guide':a.show(name,key);break
       case 'historyTab':a.id=key;a.history(key);break
       case 'subject':a.show('subject',focus.id);break
       case 'inspect':a.show('subject',key);break

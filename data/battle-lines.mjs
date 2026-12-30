@@ -113,7 +113,7 @@ export function reversal(t,i){
  const e2=circle(final,82,turn)
  return move(e2,262,(t-third-turn)*.267)
 }
-export function germanDeployment(scheer,elbe,night,t,i){
+export function germanDeployment(scheer,elbe,night,t,i,mauve){
  const old=i>=16,lead=t-i*1.09
  const deploy=t>at(1512)&&t<at(1815)
  const spacing=700-200*phase(1611,1623,t)
@@ -123,6 +123,15 @@ export function germanDeployment(scheer,elbe,night,t,i){
  if(t>=pivot-31)p=t>pivot?reversal(t,i):blend(p,reversal(t,i),smooth(pivot-31,pivot-3,t))
  if(old&&t<at(1115))p=blend(add(elbe(t-(i-16)*1.2),0,-.3),p,phase(730,1115,t))
  const k=old?i:15-i
- if(t>=at(1919))p=blend(p,night(t-k*1.12),phase(old?1919:1920,old?2020:1958,t))
+ if(old&&t>=at(1919)&&t<at(2210)){
+   const trail=mauve(t-(21-i)*.963)
+   // C figs. 41–43. After the intervention the columns turn together.
+   // Rotate their line of bearing before falling in behind III Squadron.
+   const angle=3+64*phase(2022,2037,t)+39*phase(2035,2055,t)+70*phase(2051,2121,t)
+   const late=move(mauve(t),angle,(21-i)*.268)
+   p=blend(p,blend(trail,late,phase(2000,2019,t)),phase(1919,1934,t))
+   p=blend(p,night(t-k*1.12),phase(2121,2210,t))
+   p=add(p,-.271*phase(2131,2147,t)*(1-phase(2152,2207,t)),.227*phase(2137,2153,t)*(1-phase(2155,2210,t)))
+ }else if(t>=at(1919))p=blend(p,night(t-k*(1.12-.193*(1-phase(1944,1959,t)))),phase(1920,1958,t))
  return p
 }

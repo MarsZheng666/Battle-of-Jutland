@@ -1,3 +1,4 @@
+import {rangeBook,rangeLink}from './range-book.mjs'
 import {sightSources,sightNote}from '../../data/optics.mjs'
 import {silhouette}from '../../data/model-notes.mjs'
 import {ranks}from '../../data/colours.mjs'
@@ -92,6 +93,7 @@ export class Archive{
     else if(type==='subject')this.inspect(this.sim.byId[id])
     else if(type==='notes')this.notes()
     else if(type==='command')this.intelligence()
+    else if(type==='ranges')rangeBook(this,id)
     else if(type==='history')this.history(id||'method')
     else if(type==='photo')this.photo(this.sim.byId[id])
     else if(type==='guide')this.guide()
@@ -214,7 +216,7 @@ export class Archive{
       ${parts?'<p>战史附表所列中弹　'+parts+'</p>':''}
       ${damage||(!parts?'<p>未录入确切中弹时点。</p>':'')}
       <p>${s.loss?.style==='adrift'?'人员已于 6 月 1 日早晨转移。此后无人目击沉没，舰体的漂流和吃水只作示意。':s.loss?days(s.lossAt)+' '+gmt(s.lossAt,false)+' 前后损失。时点指事故、爆炸或弃舰的起点，没入海中的时长为推演。':'本役幸存。部分损伤未留下可据以定位的记录。'}</p>
-      ${wins?'<h3>交火时段选录</h3><small>点选时间回到战场。交火对象以目击报告和相对位置推定。场景内的射次和逐发命中归属均为推演。</small>'+wins:''}${fish?'<h3>雷击选录</h3><small>按推算发射时刻排列。舰名指瞄准方向，部分射向整个编队。仅演示有资料支持的典型攻击。</small>'+fish:''}
+      ${this.db.ranges[s.id]?rangeLink(this,s.id):''}${wins?'<h3>交火时段选录</h3><small>点选时间回到战场。交火对象以目击报告和相对位置推定。场景内的射次和逐发命中归属均为推演。</small>'+wins:''}${fish?'<h3>雷击选录</h3><small>按推算发射时刻排列。舰名指瞄准方向，部分射向整个编队。仅演示有资料支持的典型攻击。</small>'+fish:''}
     </section>`}
     <section><h3>资料出处</h3>
       ${s.reference?outLink(s.reference,'单舰索引 · '+nativeName(s)):''}
@@ -265,7 +267,7 @@ export class Archive{
     ${other?`<p>射击时段指向${titleOf(sim.byId[other.to])}，复原距离约 ${(rangeThen/1000).toFixed(1)} 千米。${other.reportedKm?'资料所列约 '+other.reportedKm+' 千米。':''}${esc(other.note)}</p>`:''}
     <div class="actionsSmall">${idButton('event',ic('RotateCcw',15)+' 回到时点',e.id,'secondary')}${idButton('mode',ic('Map',15)+' 从海图观察','tactical','secondary')}</div></section>
     <section><h3>史料与校勘</h3><p>${e.note}</p>
-      <small>事件以史料为据。单舰瞬时位置、命令执行过程和逐次齐射为合理推演，烟焰及舱室损伤外观为艺术性复原。</small>${refList(this.db,e.refs)}</section>
+      <small>事件以史料为据。单舰瞬时位置、命令执行过程和逐次齐射为合理推演，烟焰及舱室损伤外观为艺术性复原。</small>${rangeLink(this,e.ship)}${refList(this.db,e.refs)}</section>
     <section><h3>本章时点</h3>${sim.db.chron.filter(v=>v.chapter===c.id).map(v=>eventButton(v)).join('')}</section>
     ${e.chapter===15?idButton('history','查看损失与战果　→','losses','primary'):''}
    </div>`)
@@ -292,6 +294,7 @@ export class Archive{
      <p>1916 年 5 月 31 日，两支舰队接近时，没有一个人能看到全局。战报中的目击、发报、接收和执行，可能相隔数分钟，甚至数小时。</p>
      <p>本展以英方官方战史和战报为骨架，参照德方海战史图、两国指挥官的记述、馆藏档案与现代海床调查。每一条事件解说均列有依据和校勘说明。</p>
      ${idButton('notes',ic('ScrollText',16)+' 当前事件的依据　→','','linkButton')}
+     ${rangeLink(this)}
    </section>
    <section><h3>如何判断可信程度</h3>
     <h4>史料确认</h4><p>参战编制、重要命令、关键遭遇以及舰艇损失。事件虽有记录，若时刻、归因或对应舰只存在争议，仍在事件页单独说明。</p>
@@ -332,7 +335,8 @@ export class Archive{
      <label class="findReference">${ic('Search',16)}<input type="search" placeholder="检索档号、书名、馆藏或作者" aria-label="检索史料" id="queryRefs"></label>
      ${refList(this.db,Object.keys(this.db.sources))}</section>`
    if(key==='data')body=`<section><h3>复原底稿</h3><p>资料使用统一舰艇代号，并按 GMT 时点关联。秒数从 1916 年 5 月 31 日零时起算，负值表示前一天，超过 86,400 秒进入次日。</p>
-    ${[['battle.json','舰艇、编制、事件和资料索引'],['fleet.csv','舰艇名录与技术资料 · CSV'],['fire.csv','射击演示记录 · CSV'],['torpedoes.csv','鱼雷推演记录 · CSV'],['photos.json','影像署名与出处'],['tracks.bin','压缩航迹数据 · 二进制'],['trajectory.csv','五分钟采样舰位 · CSV'],['coast.json','海岸线坐标'],['intelligence.json','指挥记录选录']].map(([file,title])=>`<a class="download" href="./data/${file}" download>${ic('ArrowDownToLine',18)}<span>${title}<small>${file}</small></span></a>`).join('')}
+    ${rangeLink(this)}
+    ${[['battle.json','舰艇、编制、事件和资料索引'],['fleet.csv','舰艇名录与技术资料 · CSV'],['range-observations.csv','原始炮表与复原对照 · CSV'],['fire.csv','射击演示记录 · CSV'],['damage.csv','战损与推演恢复记录 · CSV'],['torpedoes.csv','鱼雷推演记录 · CSV'],['photos.json','影像署名与出处'],['tracks.bin','压缩航迹数据 · 二进制'],['trajectory.csv','五分钟采样舰位 · CSV'],['coast.json','海岸线坐标'],['intelligence.json','指挥记录选录']].map(([file,title])=>`<a class="download" href="./data/${file}" download>${ic('ArrowDownToLine',18)}<span>${title}<small>${file}</small></span></a>`).join('')}
    </section><section><h3>使用边界</h3><p>复原轨迹不具备实测精度。请在导出图表旁注明推演性质，并核对相应战报与海图。历史照片与馆藏资料各有权利声明，不因列入索引而统一改变。</p></section>`
    this.frame('史料考证','Archive　/　Sources & methods',`<div class="subnav">${Object.entries(items).map(([k,label])=>idButton('historyTab',label,k,k===key?'active':'')).join('')}</div><div class="inside">${body}</div>`,'side','evidence')
    if(key==='sources')$('queryRefs').oninput=e=>{

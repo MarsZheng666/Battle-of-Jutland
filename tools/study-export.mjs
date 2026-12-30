@@ -33,3 +33,9 @@ writeCSV('damage',['日期','GMT','舰艇','事件','说明','停用炮塔','推
  db.damage.map(v=>[dateString(v.time),gmt(v.time),v.ship,v.kind,v.desc,v.disabled.join(' '),v.recover?gmt(v.recover):'',v.refs.join(' '),v.style,v.duration]))
 writeCSV('fleet',['舰艇代号','原名','中文名','舰队','编制','编队指挥官','舰长','级','全长_m','型宽_m','吃水_m','排水量近似_t','速度_kn','主炮门数','主炮_mm','其他武备','舷带最大_mm','损失节点GMT','名录索引'],
  sim.ships.map(s=>[s.id,nativeName(s),s.cn,s.fleet,s.formation.title,s.formation.command,s.captain,s.spec.key,s.spec.length,s.spec.beam,s.spec.draught,s.spec.displacement,s.spec.speed,s.spec.count,s.spec.calibre,s.spec.secondary,s.spec.belt,s.loss?dateString(s.lossAt)+' '+gmt(s.lossAt):'',s.reference]))
+import {compareObservation}from '../src/sim/observations.mjs'
+writeCSV('range-observations',['舰艇','海军部页码','原表午后时分秒','本展校时_秒','校时后GMT','原表目标概述','原表_码','注明估计','原表折算_米','相对方位_右正左负','比对舰_推定','复原舰心距_米','复原减原表_米','复原相对方位_右正左负','摘要','原始扫描'],
+ Object.values(db.ranges).flat().map(v=>{
+   const r=compareObservation(sim,v)
+   return [r.ship,r.page,r.clock,r.offset,gmt(r.time),r.object,r.yards??'',r.estimate?'是':'',r.metres?.toFixed(1)??'',r.train??'',r.target??'',r.model?.toFixed(0)??'',r.difference?.toFixed(0)??'',r.azimuth?.toFixed(1)??'',r.note,db.sources[r.page][2]]
+ }))

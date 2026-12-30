@@ -1,0 +1,41 @@
+{
+  "evidence": [
+    {
+      "screen": 1920,
+      "scroll": 0,
+      "inside": 0,
+      "table": 58
+    },
+    {
+      "screen": 1366,
+      "scroll": 0,
+      "inside": 0,
+      "table": 58
+    },
+    {
+      "screen": 1024,
+      "scroll": 0,
+      "inside": 0,
+      "table": 58
+    },
+    {
+      "screen": 800,
+      "scroll": 0,
+      "inside": 0,
+      "table": 58
+    },
+    {
+      "screen": 390,
+      "scroll": 0,
+      "inside": 0,
+      "table": 58
+    },
+    {
+      "screen": 667,
+      "scroll": 0,
+      "inside": 0,
+      "table": 58
+    }
+  ],
+  "errors": []
+}

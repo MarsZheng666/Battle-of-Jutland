@@ -101,7 +101,7 @@
     "arrival": "16:37:19",
     "side": 0,
     "contacts": [],
-    "nearest": "moltke 16:36:36 156.3"
+    "nearest": "moltke 16:36:36 156.4"
   },
   {
     "id": 8,
@@ -148,7 +148,7 @@
     "target": "ironduke",
     "release": "19:19:44",
     "distance": 6758,
-    "angle": -67,
+    "angle": -68,
     "length": 10000,
     "arrival": "19:31:18",
     "side": 0,
@@ -161,7 +161,7 @@
     "target": "ironduke",
     "release": "19:19:50",
     "distance": 6795,
-    "angle": -73,
+    "angle": -74,
     "length": 10000,
     "arrival": "19:31:24",
     "side": 0,
@@ -174,12 +174,12 @@
     "target": "ironduke",
     "release": "19:19:55",
     "distance": 6823,
-    "angle": -67,
+    "angle": -68,
     "length": 10000,
     "arrival": "19:31:29",
     "side": 0,
     "contacts": [],
-    "nearest": "s52 19:19:55 119.4"
+    "nearest": "s52 19:19:55 118.8"
   },
   {
     "id": 14,
@@ -192,7 +192,7 @@
     "arrival": "19:32:05",
     "side": 0,
     "contacts": [],
-    "nearest": "g87 19:20:39 110.5"
+    "nearest": "g87 19:20:38 111.1"
   },
   {
     "id": 15,
@@ -205,7 +205,7 @@
     "arrival": "19:32:10",
     "side": 0,
     "contacts": [],
-    "nearest": "g87 19:20:44 118.0"
+    "nearest": "g87 19:20:44 120.3"
   },
   {
     "id": 16,
@@ -226,7 +226,7 @@
     "target": "royaloak",
     "release": "19:21:07",
     "distance": 6644,
-    "angle": -81,
+    "angle": -80,
     "length": 10000,
     "arrival": "19:32:41",
     "side": 0,
@@ -244,7 +244,7 @@
     "arrival": "19:32:56",
     "side": 0,
     "contacts": [],
-    "nearest": "superb 19:32:56 125.2"
+    "nearest": "superb 19:32:56 125.5"
   },
   {
     "id": 19,
@@ -252,7 +252,7 @@
     "target": "canada",
     "release": "19:21:28",
     "distance": 6095,
-    "angle": -81,
+    "angle": -82,
     "length": 10000,
     "arrival": "19:33:02",
     "side": 0,
@@ -264,21 +264,21 @@
     "ship": "v44",
     "target": "benbow",
     "release": "19:20:45",
-    "distance": 6012,
-    "angle": -97,
+    "distance": 6013,
+    "angle": -96,
     "length": 10000,
     "arrival": "19:32:19",
     "side": 0,
     "contacts": [],
-    "nearest": "bellerophon 19:30:27 22.5"
+    "nearest": "bellerophon 19:30:27 22.4"
   },
   {
     "id": 21,
     "ship": "g87",
     "target": "royaloak",
     "release": "19:21:13",
-    "distance": 6690,
-    "angle": -81,
+    "distance": 6691,
+    "angle": -80,
     "length": 10000,
     "arrival": "19:32:47",
     "side": 0,
@@ -309,7 +309,7 @@
     "arrival": "19:34:44",
     "side": 0,
     "contacts": [],
-    "nearest": "s52 19:23:48 65.5"
+    "nearest": "s52 19:23:48 65.2"
   },
   {
     "id": 24,
@@ -498,13 +498,13 @@
     "ship": "marvel",
     "target": "pommern",
     "release": "02:08:31",
-    "distance": 1643,
+    "distance": 1642,
     "angle": -90,
     "length": 3840,
     "arrival": "02:11:20",
     "side": 0,
     "contacts": [],
-    "nearest": "pommern 02:09:47 182.3"
+    "nearest": "pommern 02:09:46 166.4"
   },
   {
     "id": 39,
@@ -517,7 +517,7 @@
     "arrival": "02:11:28",
     "side": 0,
     "contacts": [],
-    "nearest": "pommern 02:09:48 20.0"
+    "nearest": "pommern 02:09:48 18.2"
   },
   {
     "id": 40,

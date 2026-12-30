@@ -32,7 +32,7 @@ export function curve(knots){
  }
 }
 const routes=Object.fromEntries(Object.entries(marks).map(([k,v])=>[k,curve(v)]))
-const {grand,scheer,beatty,hipper,evan,hood,galatea,scouts,night}=routes
+const {grand,scheer,beatty,hipper,evan,hood,galatea,scouts,night,mauve}=routes
 // Separate movements. H.I, H.V–VIII, X, XII, XIV, XV, XVIII; G.2, G.5–15, G.24, G.35–36.
 const cromarty=curve([[-2145,-316.4,40.9],[-2220,-315.6,40.9],[-2300,-307,43],[100,-274,51],[400,-223,60],[700,-173,69],[1000,-126,72],[1200,-99,69]])
 const elbe=curve([[100,94,-184],[300,92.4,-183.8],[400,79,-177],[530,63,-164],[730,61,-134],[1030,47,-92],[1200,37,-79]])
@@ -79,7 +79,7 @@ const castor=curve([[2124,-6.23,-35.26],[2148,-10.8,-40.54],[2204,-12.75,-44.72]
 const black=curve([[1810,-7.16,1.59],[1820,-5.72,-.84],[1845,-6.67,-6.16],[1930,-11.5,-17.41],[2030,-12.23,-29.15],[2155,-10.25,-44.2],[2255,-6.2,-57],[2345,-.23,-66.1],[2409,2.72,-68.33],[2415,3.19,-69.5]])
 const fleetOffset=(s,phase=0)=>{const a=(s%2-.5)*.3;return [(s%4)*.223-.3+a,(Math.floor(s/4)-1)*.266+phase+a*.35]}
 const lineB=(t,i)=>britishDeployment(grand,cromarty,t,i)
-const lineG=(t,i)=>germanDeployment(scheer,elbe,night,t,i)
+const lineG=(t,i)=>germanDeployment(scheer,elbe,night,t,i,mauve)
 // Faulknor and the 1st Division, D pp.332 & 339. Single V-class boat
 // seen on the starboard beam; first division breaks off, closes and rejoins.
 const goodenough=curve([[2140,-10.95,-38.2],[2154,-11.22,-41.6],[2205,-11.14,-44.38],[2214,-10.73,-46.92],
@@ -114,9 +114,22 @@ const getBase=(s,t)=>{
    // The gap left by a loss closes over several minutes.
    const back=slot-(slot>=3?smoothAt(1628,1644,t):0)
    p=beatty(t-back*.938-(id==="newzealand"?1.19*smoothAt(1615,1643,t)*(1-smoothAt(1715,1800,t)):0))
+   if(t>minute(1930)&&t<minute(2320))p=insert(t,p,lagged(beatty,t,back,532),1930,2002,2220,2320)
    return unit==='BC2'?add(p,-3.1*(1-smoothAt(1500,1536,t)),1.35*(1-smoothAt(1500,1536,t))):p
  }
- case 'BC3':return hood(q)
+ case 'BC3':{
+   if(!o)return hood(t)
+   // D165, 170. The two following ships turn out clear of the wreck,
+   // lose speed, then fall in astern of New Zealand.
+   const atWreck=t-.954*o
+   const turn=smoothAt(1828,1831,atWreck)*(1-smoothAt(1831,1835,atWreck))
+   const distance=lagged(hood,t,o-1,552)
+   p=blend(hood(atWreck),distance,smoothAt(1836,1848,t))
+   p=add(p,turn*.111,turn*.247)
+   const astern=beatty(t-(3+o)*.996)
+   const joined=t>minute(1930)&&t<minute(2320)?insert(t,astern,lagged(beatty,t,o+3,532),1930,2002,2220,2320):astern
+   return patch(t,p,joined,1848,1859)
+ }
  case 'BS5':{
    p=fifthAtNight(grand,t,o,evan(t-o*.995))
    if(id==='warspite'){
@@ -198,7 +211,7 @@ const getBase=(s,t)=>{
     const slot=o-smoothAt(1840,1855,t)
     const org=hipper(t-slot*1.047)
     if(id==='seydlitz'&&t>minute(1650)&&t<minute(1714))return insert(t,org,avoid(t),1650,1653,1707,1714)
-    return t<=minute(1536)||t>=minute(2045)?org:insert(t,org,lagged(hipper,t,slot,500),1536,1546,2012,2045)
+    return t<=minute(1536)||t>=minute(2116)?org:insert(t,org,lagged(hipper,t,slot,500),1536,1546,2051,2116)
  }
  case 'R2':{
    p=scouts(q)
