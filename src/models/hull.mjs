@@ -1,7 +1,7 @@
 import {hawses,groundTackle}from './anchors.mjs'
 import {armourWidth}from '../../data/dreadnoughts.mjs'
 import {propulsion}from './propulsion.mjs'
-import {oval,chamfer,col,tint,WOOD,GLASS,IRON,NET,WATER} from './yard.mjs'
+import {oval,chamfer,col,tint,WOOD,GLASS,IRON,NET,WATER,LINO} from './yard.mjs'
 import {mix,clamp,smooth,seed,TAU} from '../sim/geo.mjs'
 // Half-breadth coefficients at waterline stations. Fore-and-aft asymmetric curves.
 const stations=[-1,-.99,-.97,-.935,-.88,-.8,-.7,-.6,-.48,-.35,-.18,0,.17,.33,.48,.6,.72,.82,.91,.97,1]
@@ -100,7 +100,19 @@ function hullShell(y,p){
     const a=forms[i-1],b=forms[i]
     const inner=(f,u)=>[f.x,f.h+(1-u)*.108,s*f.upper*u]
     y.face(inner(a,1),inner(b,1),inner(b,.938),inner(a,.938),tint(base,.83),0,s<0)
-    y.face(inner(a,.938),inner(b,.938),inner(b,0),inner(a,0),p.german?0x81786b:0x83796c,WOOD,s<0)
+    const strip=(u,v,paint,tag=0)=>y.face(inner(a,u),inner(b,u),inner(b,v),inner(a,v),paint,tag,s<0)
+    if(Math.abs(a.h-b.h)>.6)strip(.938,0,bl,IRON)
+    else if(p.boatGun){
+      // Painted deck plate with reconstructed non-slip runs. Not planks.
+      const path=p.german?0x948169:0x795945
+      if(!low&&Math.min(a.upper,b.upper)>1.54){
+        strip(.938,.843,col.ring)
+        strip(.843,.815,0x554936)
+        strip(.815,.526,path,LINO)
+        strip(.526,.497,0x554936)
+        strip(.497,0,col.slate)
+      }else strip(.938,0,col.ring)
+    }else strip(.938,0,p.german?0x81786b:0x83796c,WOOD)
     if(!low&&s===1){
       const [x,h,w]=a.sections[0],[u,v,r]=b.sections[0]
       y.face([x,h,-w],[u,v,-r],[u,v,r],[x,h,w],col.copper)
@@ -130,11 +142,28 @@ function deckGuns(p){
  if(p.med)return true
  return p.preDread||['Arethusa','Caroline','Calliope','Cambrian'].includes(p.key)
 }
+// White 41 just ahead of the bridge, as photographed on 2 June.
+// Coordinates on the port side are estimated from the image. Starboard
+// orientation is inferred. Each stroke follows the flare of the shell.
+function spitfireMark(y,p,s){
+ const point=(u,v)=>{
+   const q=hullPoint(p,18.88+s*u,1.74+v,s)
+   q[2]+=s*.047
+   return q
+ }
+ const paint=(a,b,c,d)=>y.face(point(...a),point(...b),point(...c),point(...d),0xd4d4c9,0,s<0)
+ paint([.51,0],[.78,0],[.78,1.79],[.51,1.79])
+ paint([-.25,0],[.01,0],[.01,1.79],[-.25,1.79])
+ paint([-.994,.46],[-.25,.46],[-.25,.652],[-.994,.652])
+ paint([.01,.46],[.195,.46],[.195,.652],[.01,.652])
+ paint([-.994,.652],[-.78,.652],[-.25,1.451],[-.25,1.79])
+}
 function sideDetail(y,p){
  const spacing=p.large?2.17:p.med?2.31:2.72
  const radius=p.large?.187:.151
  for(let s of [-1,1]){
    for(let j=0,x=-p.h*.89;x<p.h*.855;x+=spacing,j++){
+    if(p.pattern==='SpitfireK'&&Math.abs(x-18.88)<1.38)continue
     for(let row=0;row<(p.large||p.med?2:1);row++){
      const h=deck(p,x)-1.25-row*2.55
      if(h<1.8||Math.abs(x)<.21*p.h&&row||row&&j%3===0||!row&&j%11===0)continue
@@ -146,6 +175,7 @@ function sideDetail(y,p){
      y.tube(at(y.level?-.075:.071),at(.107),radius,col.black,y.level?4:8,radius,true,GLASS)
     }
    }
+   if(p.pattern==='SpitfireK')spitfireMark(y,p,s)
    hawses(y,p,s)
    if((p.key==='Lion'||p.key==='QueenMary')&&y.level<2){
       // RN 1916 stowage. RMG 116756 and 116801 date the removal of the
@@ -227,6 +257,12 @@ function deckGear(y,p){
 export function buildHull(y,p){
  y.part('hull');hullShell(y,p)
  if(y.level<2){y.part('plating');sideDetail(y,p);y.part('fittings');deckGear(y,p)}
+ // Fairfield's Fortune had a clipper stem. Recede the cutwater, with
+ // the most pronounced curve below the hawse, keeping the deck length.
+ if(p.pattern==='FortuneK')for(let i=0;i<y.pos.length;i+=3){
+    const u=y.pos[i]/p.h,v=y.pos[i+1]
+    if(u>.801)y.pos[i]-=smooth(.801,1,u)*(1-smooth(-.37,4.67,v))*1.22
+ }
 }
 // The British armoured cruisers had a ram below the waterline. Register
 // the shell, rails, chain plates and bow staff together so that no deck

@@ -74,10 +74,7 @@ export function leaderDeck(y,p,boat){
       y.rail([[aft-2,roof+.18,i*z],[aft+2.51,roof+.18,i*z]],.83,1.6,y.wire)
       for(let j of [-1,1])y.tube([aft+j*1.51,roof+.571,1.31*i],[aft+j*1.51,roof+.571,1.376*i],.144,col.black,8)
    }
-   for(let t of p.tors)if(t.lvl){
-      y.block(t.x,b,0,2.37,3.1,1.02,col.plate,.24)
-      y.drum(t.x,b+.936,0,1.74,.201,col.plate,l?10:18,1.74,col.dark)
-   }
+
    if(l>=2)return
    for(let s of [-1,1]){
       const x=mine?8.83:13.4,z=s*3.585

@@ -1,59 +1,50 @@
 {
- "shots": 13951,
+ "shots": 14533,
  "records": [
   {
    "key": "nestor→v27 via v26",
-   "time": 58641.43937957448,
-   "when": "16:17:21",
-   "level": 4.78,
+   "time": 58634.87529257908,
+   "when": "16:17:15",
+   "level": 5.64,
    "mount": "A",
    "hit": false,
-   "id": 601
+   "id": 605
   },
   {
    "key": "nestor→v27 via v26",
-   "time": 58667.90511799507,
-   "when": "16:17:48",
-   "level": 6.17,
-   "mount": "A",
-   "hit": false,
-   "id": 614
-  },
-  {
-   "key": "nestor→v27 via v26",
-   "time": 58676.40838752011,
+   "time": 58676.23023030792,
    "when": "16:17:56",
-   "level": 8.35,
+   "level": 10.91,
    "mount": "A",
    "hit": true,
-   "id": 618
+   "id": 635
   },
   {
-   "key": "nestor→v27 via s52",
-   "time": 58788.23606626425,
-   "when": "16:19:48",
-   "level": 8.07,
+   "key": "nestor→v27 via v26",
+   "time": 58685.35781671308,
+   "when": "16:18:05",
+   "level": 6.95,
    "mount": "A",
    "hit": false,
-   "id": 675
+   "id": 644
   },
   {
    "key": "seydlitz→nestor via nicator",
    "time": 59616.47337407503,
    "when": "16:33:36",
-   "level": 9.55,
+   "level": 9.46,
    "mount": "E",
    "hit": false,
-   "id": 860
+   "id": 907
   },
   {
    "key": "seydlitz→nestor via nicator",
    "time": 59616.64537407503,
    "when": "16:33:37",
-   "level": 11.55,
+   "level": 11.46,
    "mount": "X",
    "hit": false,
-   "id": 860
+   "id": 907
   },
   {
    "key": "southampton→stettin via v30",
@@ -62,88 +53,61 @@
    "level": 4.42,
    "mount": "X",
    "hit": false,
-   "id": 924
+   "id": 971
   },
   {
    "key": "grosserkurfurst→warspite via warrior",
    "time": 66068.89107485535,
    "when": "18:21:09",
-   "level": 4.59,
+   "level": 4.76,
    "mount": "B",
    "hit": false,
-   "id": 1974
+   "id": 2044
   },
   {
    "key": "grosserkurfurst→warspite via warrior",
    "time": 66069.06307485535,
    "when": "18:21:09",
-   "level": 3.95,
+   "level": 4.12,
    "mount": "X",
    "hit": false,
-   "id": 1974
+   "id": 2044
   },
   {
    "key": "grosserkurfurst→warspite via warrior",
    "time": 66069.14907485535,
    "when": "18:21:09",
-   "level": 4.44,
+   "level": 4.61,
    "mount": "Y",
    "hit": false,
-   "id": 1974
+   "id": 2044
   },
   {
    "key": "grosserkurfurst→warspite via warrior",
    "time": 66260.82783919666,
    "when": "18:24:21",
-   "level": 4.51,
+   "level": 4.66,
    "mount": "X",
    "hit": false,
-   "id": 2040
+   "id": 2119
   },
   {
    "key": "onslow→wiesbaden via s35",
-   "time": 66288.5936075039,
-   "when": "18:24:49",
-   "level": 6.61,
+   "time": 66290.53346814317,
+   "when": "18:24:51",
+   "level": 11.68,
    "mount": "X",
    "hit": false,
-   "id": 2050
-  },
-  {
-   "key": "s54→shark via g42",
-   "time": 68403.17974318932,
-   "when": "19:00:03",
-   "level": 8.35,
-   "mount": "A",
-   "hit": false,
-   "id": 2288
-  },
-  {
-   "key": "s54→shark via g42",
-   "time": 68403.26574318932,
-   "when": "19:00:03",
-   "level": 7.65,
-   "mount": "P",
-   "hit": false,
-   "id": 2288
+   "id": 2131
   },
   {
    "key": "s54→shark via g42",
    "time": 68403.35174318933,
    "when": "19:00:03",
-   "level": 6.98,
+   "level": 11.55,
    "mount": "X",
    "hit": false,
-   "id": 2288
-  },
-  {
-   "key": "s54→shark via g42",
-   "time": 68415.86990697036,
-   "when": "19:00:16",
-   "level": 11.17,
-   "mount": "A",
-   "hit": false,
-   "id": 2290
+   "id": 2385
   },
   {
    "key": "royaloak→seydlitz via active",
@@ -152,7 +116,7 @@
    "level": 10.48,
    "mount": "A",
    "hit": false,
-   "id": 2558
+   "id": 2669
   },
   {
    "key": "royaloak→seydlitz via active",
@@ -161,7 +125,7 @@
    "level": 8.87,
    "mount": "X",
    "hit": false,
-   "id": 2558
+   "id": 2669
   },
   {
    "key": "royaloak→seydlitz via active",
@@ -170,7 +134,7 @@
    "level": 9.81,
    "mount": "Y",
    "hit": false,
-   "id": 2558
+   "id": 2669
   },
   {
    "key": "malaya→v28 via s36",
@@ -179,34 +143,34 @@
    "level": 7.26,
    "mount": "S4-6",
    "hit": false,
-   "id": 2754
+   "id": 2865
   },
   {
    "key": "southampton→b98 via garland",
    "time": 75005.84423543201,
    "when": "20:50:06",
-   "level": 9.35,
+   "level": 9.29,
    "mount": "T",
    "hit": false,
-   "id": 3455
+   "id": 3737
   },
   {
    "key": "southampton→b98 via garland",
    "time": 75006.01623543202,
    "when": "20:50:06",
-   "level": 11.87,
+   "level": 11.83,
    "mount": "X",
    "hit": false,
-   "id": 3455
+   "id": 3737
   },
   {
    "key": "southampton→b98 via garland",
    "time": 75025.60329056495,
    "when": "20:50:26",
-   "level": 9.1,
+   "level": 9.04,
    "mount": "X",
    "hit": false,
-   "id": 3456
+   "id": 3738
   },
   {
    "key": "southampton→v69 via inconstant",
@@ -215,25 +179,25 @@
    "level": 4.38,
    "mount": "A",
    "hit": false,
-   "id": 3463
+   "id": 3745
   },
   {
    "key": "southampton→v69 via sparrowhawk",
    "time": 75165.99512119162,
    "when": "20:52:46",
-   "level": 10.54,
+   "level": 10.5,
    "mount": "A",
    "hit": false,
-   "id": 3463
+   "id": 3745
   },
   {
    "key": "southampton→v69 via sparrowhawk",
    "time": 75166.08112119162,
    "when": "20:52:46",
-   "level": 8.06,
+   "level": 8.02,
    "mount": "P",
    "hit": false,
-   "id": 3463
+   "id": 3745
   },
   {
    "key": "southampton→v69 via inconstant",
@@ -242,718 +206,718 @@
    "level": 3.96,
    "mount": "R",
    "hit": false,
-   "id": 3463
+   "id": 3745
   },
   {
    "key": "southampton→v69 via inconstant",
    "time": 75166.59712119162,
    "when": "20:52:47",
-   "level": 5.39,
+   "level": 5.4,
    "mount": "X",
    "hit": false,
-   "id": 3463
+   "id": 3745
   },
   {
    "key": "southampton→v69 via sparrowhawk",
    "time": 75182.96345417025,
    "when": "20:53:03",
-   "level": 10.26,
+   "level": 10.22,
    "mount": "A",
    "hit": false,
-   "id": 3464
+   "id": 3746
   },
   {
    "key": "southampton→v69 via sparrowhawk",
    "time": 75199.60866631812,
    "when": "20:53:20",
-   "level": 9.92,
+   "level": 9.88,
    "mount": "A",
    "hit": false,
-   "id": 3465
+   "id": 3747
   },
   {
    "key": "southampton→v69 via sparrowhawk",
    "time": 75219.2301014812,
    "when": "20:53:39",
-   "level": 9.65,
+   "level": 9.6,
    "mount": "A",
    "hit": false,
-   "id": 3466
+   "id": 3748
   },
   {
    "key": "southampton→v69 via sparrowhawk",
    "time": 75234.17900398083,
    "when": "20:53:54",
-   "level": 9.41,
+   "level": 9.37,
    "mount": "A",
    "hit": false,
-   "id": 3467
+   "id": 3749
   },
   {
    "key": "southampton→v69 via sparrowhawk",
    "time": 75247.7072301643,
    "when": "20:54:08",
-   "level": 9.05,
+   "level": 9.01,
    "mount": "A",
    "hit": false,
-   "id": 3469
+   "id": 3751
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75277.41574247449,
    "when": "20:54:37",
-   "level": 8.25,
+   "level": 8.19,
    "mount": "X",
    "hit": false,
-   "id": 3473
+   "id": 3755
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75315.93776935764,
    "when": "20:55:16",
-   "level": 7.45,
+   "level": 7.39,
    "mount": "X",
    "hit": false,
-   "id": 3480
+   "id": 3762
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75334.36716362003,
    "when": "20:55:34",
-   "level": 7.6,
+   "level": 7.54,
    "mount": "X",
    "hit": false,
-   "id": 3483
+   "id": 3765
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75350.67463116556,
    "when": "20:55:51",
-   "level": 8.64,
+   "level": 8.56,
    "mount": "V",
    "hit": false,
-   "id": 3486
+   "id": 3768
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75350.76063116555,
    "when": "20:55:51",
-   "level": 7.22,
+   "level": 7.17,
    "mount": "X",
    "hit": false,
-   "id": 3486
+   "id": 3768
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75364.17518587218,
    "when": "20:56:04",
-   "level": 6.83,
+   "level": 6.77,
    "mount": "T",
    "hit": false,
-   "id": 3490
+   "id": 3772
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75364.34718587219,
    "when": "20:56:04",
-   "level": 8.76,
+   "level": 8.67,
    "mount": "V",
    "hit": false,
-   "id": 3490
+   "id": 3772
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75364.43318587219,
    "when": "20:56:04",
-   "level": 7.32,
+   "level": 7.25,
    "mount": "X",
    "hit": false,
-   "id": 3490
+   "id": 3772
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75382.3979007902,
    "when": "20:56:22",
-   "level": 6.7,
+   "level": 6.64,
    "mount": "T",
    "hit": false,
-   "id": 3494
+   "id": 3776
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75382.5699007902,
    "when": "20:56:23",
-   "level": 8.5,
+   "level": 8.41,
    "mount": "V",
    "hit": false,
-   "id": 3494
+   "id": 3776
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75382.6559007902,
    "when": "20:56:23",
-   "level": 6.97,
+   "level": 6.91,
    "mount": "X",
    "hit": false,
-   "id": 3494
+   "id": 3776
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75398.74264885351,
    "when": "20:56:39",
-   "level": 6.02,
+   "level": 5.95,
    "mount": "T",
    "hit": false,
-   "id": 3498
+   "id": 3780
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75398.91464885352,
    "when": "20:56:39",
-   "level": 8.28,
+   "level": 8.2,
    "mount": "V",
    "hit": false,
-   "id": 3498
+   "id": 3780
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75399.00064885351,
    "when": "20:56:39",
-   "level": 7.99,
+   "level": 7.95,
    "mount": "X",
    "hit": false,
-   "id": 3498
+   "id": 3780
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75411.87273966163,
    "when": "20:56:52",
-   "level": 5.65,
+   "level": 5.59,
    "mount": "R",
    "hit": false,
-   "id": 3501
+   "id": 3783
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75412.04473966162,
    "when": "20:56:52",
-   "level": 7.56,
+   "level": 7.52,
    "mount": "T",
    "hit": false,
-   "id": 3501
+   "id": 3783
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75412.21673966163,
    "when": "20:56:52",
-   "level": 9.63,
+   "level": 9.57,
    "mount": "V",
    "hit": false,
-   "id": 3501
+   "id": 3783
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75412.30273966162,
    "when": "20:56:52",
-   "level": 7.97,
+   "level": 7.93,
    "mount": "X",
    "hit": false,
-   "id": 3501
+   "id": 3783
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75431.32145856744,
    "when": "20:57:11",
-   "level": 5.69,
+   "level": 5.62,
    "mount": "R",
    "hit": false,
-   "id": 3506
+   "id": 3788
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75431.49345856743,
    "when": "20:57:11",
-   "level": 7.33,
+   "level": 7.29,
    "mount": "T",
    "hit": false,
-   "id": 3506
+   "id": 3788
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75431.66545856744,
    "when": "20:57:12",
-   "level": 9.12,
+   "level": 9.05,
    "mount": "V",
    "hit": false,
-   "id": 3506
+   "id": 3788
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75431.75145856744,
    "when": "20:57:12",
-   "level": 7.5,
+   "level": 7.46,
    "mount": "X",
    "hit": false,
-   "id": 3506
+   "id": 3788
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75449.96584725422,
    "when": "20:57:30",
-   "level": 5.6,
+   "level": 5.53,
    "mount": "P",
    "hit": false,
-   "id": 3510
+   "id": 3792
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75450.13784725423,
    "when": "20:57:30",
-   "level": 7.25,
+   "level": 7.21,
    "mount": "R",
    "hit": false,
-   "id": 3510
+   "id": 3792
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75450.30984725422,
    "when": "20:57:30",
-   "level": 7.17,
+   "level": 7.13,
    "mount": "T",
    "hit": false,
-   "id": 3510
+   "id": 3792
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75450.48184725422,
    "when": "20:57:30",
-   "level": 9.02,
+   "level": 8.95,
    "mount": "V",
    "hit": false,
-   "id": 3510
+   "id": 3792
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75450.56784725422,
    "when": "20:57:31",
-   "level": 7.15,
+   "level": 7.11,
    "mount": "X",
    "hit": false,
-   "id": 3510
+   "id": 3792
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75468.31791931376,
    "when": "20:57:48",
-   "level": 5.39,
+   "level": 5.31,
    "mount": "P",
    "hit": false,
-   "id": 3514
+   "id": 3796
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75468.48991931377,
    "when": "20:57:48",
-   "level": 7.08,
+   "level": 7.03,
    "mount": "R",
    "hit": false,
-   "id": 3514
+   "id": 3796
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75468.66191931376,
    "when": "20:57:49",
-   "level": 6.95,
+   "level": 6.91,
    "mount": "T",
    "hit": false,
-   "id": 3514
+   "id": 3796
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75468.83391931377,
    "when": "20:57:49",
-   "level": 8.79,
+   "level": 8.72,
    "mount": "V",
    "hit": false,
-   "id": 3514
+   "id": 3796
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75468.91991931376,
    "when": "20:57:49",
-   "level": 6.88,
+   "level": 6.84,
    "mount": "X",
    "hit": false,
-   "id": 3514
+   "id": 3796
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75482.90143010419,
    "when": "20:58:03",
-   "level": 6.94,
+   "level": 6.87,
    "mount": "A",
    "hit": false,
-   "id": 3518
+   "id": 3800
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75482.98743010419,
    "when": "20:58:03",
-   "level": 6.77,
+   "level": 6.73,
    "mount": "P",
    "hit": false,
-   "id": 3518
+   "id": 3800
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75483.15943010419,
    "when": "20:58:03",
-   "level": 6.96,
+   "level": 6.92,
    "mount": "R",
    "hit": false,
-   "id": 3518
+   "id": 3800
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75483.33143010418,
    "when": "20:58:03",
-   "level": 6.78,
+   "level": 6.73,
    "mount": "T",
    "hit": false,
-   "id": 3518
+   "id": 3800
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75483.50343010419,
    "when": "20:58:04",
-   "level": 8.79,
+   "level": 8.72,
    "mount": "V",
    "hit": false,
-   "id": 3518
+   "id": 3800
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75497.33768970093,
    "when": "20:58:17",
-   "level": 7.09,
+   "level": 7.03,
    "mount": "A",
    "hit": false,
-   "id": 3521
+   "id": 3803
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75497.42368970093,
    "when": "20:58:17",
-   "level": 6.29,
+   "level": 6.26,
    "mount": "P",
    "hit": false,
-   "id": 3521
+   "id": 3803
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75497.59568970093,
    "when": "20:58:18",
-   "level": 6.36,
+   "level": 6.32,
    "mount": "R",
    "hit": false,
-   "id": 3521
+   "id": 3803
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75516.33082336496,
    "when": "20:58:36",
-   "level": 8.83,
+   "level": 8.79,
    "mount": "A",
    "hit": false,
-   "id": 3525
+   "id": 3807
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75516.41682336495,
    "when": "20:58:36",
-   "level": 6.25,
+   "level": 6.21,
    "mount": "P",
    "hit": false,
-   "id": 3525
+   "id": 3807
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75516.58882336496,
    "when": "20:58:37",
-   "level": 6.05,
+   "level": 6.02,
    "mount": "R",
    "hit": false,
-   "id": 3525
+   "id": 3807
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75537.09801984516,
    "when": "20:58:57",
-   "level": 8.91,
+   "level": 8.87,
    "mount": "A",
    "hit": false,
-   "id": 3530
+   "id": 3812
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75537.18401984515,
    "when": "20:58:57",
-   "level": 6.32,
+   "level": 6.28,
    "mount": "P",
    "hit": false,
-   "id": 3530
+   "id": 3812
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75555.55796775933,
    "when": "20:59:16",
-   "level": 9.03,
+   "level": 8.99,
    "mount": "A",
    "hit": false,
-   "id": 3536
+   "id": 3818
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75555.64396775933,
    "when": "20:59:16",
-   "level": 6.6,
+   "level": 6.56,
    "mount": "P",
    "hit": false,
-   "id": 3536
+   "id": 3818
   },
   {
    "key": "nottingham→v46 via termagant",
    "time": 75569.17026510162,
    "when": "20:59:29",
-   "level": 11.09,
+   "level": 11.1,
    "mount": "A",
    "hit": false,
-   "id": 3538
+   "id": 3820
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75574.7838055848,
    "when": "20:59:35",
-   "level": 9.2,
+   "level": 9.15,
    "mount": "A",
    "hit": false,
-   "id": 3540
+   "id": 3822
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75574.86980558479,
    "when": "20:59:35",
-   "level": 6.68,
+   "level": 6.64,
    "mount": "P",
    "hit": false,
-   "id": 3540
+   "id": 3822
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75589.17401777042,
    "when": "20:59:49",
-   "level": 9.81,
+   "level": 9.77,
    "mount": "A",
    "hit": false,
-   "id": 3542
+   "id": 3824
   },
   {
    "key": "birmingham→v69 via laurel",
    "time": 75589.26001777042,
    "when": "20:59:49",
-   "level": 9.06,
+   "level": 8.98,
    "mount": "P",
    "hit": false,
-   "id": 3542
+   "id": 3824
   },
   {
    "key": "birmingham→v69 via laurel",
    "time": 75589.77601777042,
    "when": "20:59:50",
-   "level": 9.43,
+   "level": 9.35,
    "mount": "V",
    "hit": false,
-   "id": 3542
+   "id": 3824
   },
   {
    "key": "southampton→v69 via laurel",
    "time": 75594.62750624157,
    "when": "20:59:55",
-   "level": 10.48,
+   "level": 10.42,
    "mount": "P",
    "hit": false,
-   "id": 3544
+   "id": 3826
   },
   {
    "key": "southampton→v69 via laurel",
    "time": 75595.14350624157,
    "when": "20:59:55",
-   "level": 10.7,
+   "level": 10.62,
    "mount": "X",
    "hit": false,
-   "id": 3544
+   "id": 3826
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75609.7965419398,
    "when": "21:00:10",
-   "level": 10.06,
+   "level": 10.02,
    "mount": "A",
    "hit": false,
-   "id": 3548
+   "id": 3830
   },
   {
    "key": "dublin→s50 via moresby",
    "time": 75626.78880535372,
    "when": "21:00:27",
-   "level": 7.6,
+   "level": 7.52,
    "mount": "A",
    "hit": false,
-   "id": 3550
+   "id": 3832
   },
   {
    "key": "dublin→s50 via moresby",
    "time": 75627.39080535372,
    "when": "21:00:27",
-   "level": 6.16,
+   "level": 6.08,
    "mount": "X",
    "hit": false,
-   "id": 3550
+   "id": 3832
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75628.02407277514,
    "when": "21:00:28",
-   "level": 10.61,
+   "level": 10.57,
    "mount": "A",
    "hit": false,
-   "id": 3552
+   "id": 3834
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75647.54875582454,
    "when": "21:00:48",
-   "level": 10.69,
+   "level": 10.66,
    "mount": "A",
    "hit": false,
-   "id": 3556
+   "id": 3838
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75664.1102229328,
    "when": "21:01:04",
-   "level": 10.98,
+   "level": 10.95,
    "mount": "A",
    "hit": false,
-   "id": 3558
+   "id": 3840
   },
   {
    "key": "nottingham→v46 via centurion",
    "time": 75674.68466146641,
    "when": "21:01:15",
-   "level": 6.86,
+   "level": 6.91,
    "mount": "A",
    "hit": false,
-   "id": 3561
+   "id": 3843
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75678.82415316094,
    "when": "21:01:19",
-   "level": 11.57,
+   "level": 11.55,
    "mount": "A",
    "hit": false,
-   "id": 3562
+   "id": 3844
   },
   {
    "key": "nottingham→v46 via centurion",
    "time": 75690.2108004217,
    "when": "21:01:30",
-   "level": 8.24,
+   "level": 8.27,
    "mount": "A",
    "hit": false,
-   "id": 3565
+   "id": 3847
   },
   {
    "key": "nottingham→v46 via centurion",
    "time": 75690.2968004217,
    "when": "21:01:30",
-   "level": 5.44,
+   "level": 5.47,
    "mount": "P",
    "hit": false,
-   "id": 3565
+   "id": 3847
   },
   {
    "key": "birmingham→v69 via contest",
    "time": 75695.78979634875,
    "when": "21:01:36",
-   "level": 11.15,
+   "level": 11.13,
    "mount": "A",
    "hit": false,
-   "id": 3566
+   "id": 3848
   },
   {
    "key": "nottingham→v46 via centurion",
    "time": 75704.12161700538,
    "when": "21:01:44",
-   "level": 8.53,
+   "level": 8.56,
    "mount": "A",
    "hit": false,
-   "id": 3569
+   "id": 3851
   },
   {
    "key": "nottingham→v46 via centurion",
    "time": 75704.20761700538,
    "when": "21:01:44",
-   "level": 5.85,
+   "level": 5.88,
    "mount": "P",
    "hit": false,
-   "id": 3569
+   "id": 3851
   },
   {
    "key": "nottingham→v46 via centurion",
    "time": 75718.5856669946,
    "when": "21:01:59",
-   "level": 9.22,
+   "level": 9.26,
    "mount": "A",
    "hit": false,
-   "id": 3573
+   "id": 3855
   },
   {
    "key": "nottingham→v46 via centurion",
    "time": 75718.67166699459,
    "when": "21:01:59",
-   "level": 6.48,
+   "level": 6.53,
    "mount": "P",
    "hit": false,
-   "id": 3573
+   "id": 3855
   },
   {
    "key": "nottingham→v46 via centurion",
    "time": 75732.09585031566,
    "when": "21:02:12",
-   "level": 9.81,
+   "level": 9.84,
    "mount": "A",
    "hit": false,
-   "id": 3575
+   "id": 3857
   },
   {
    "key": "nottingham→v46 via centurion",
    "time": 75732.18185031565,
    "when": "21:02:12",
-   "level": 6.98,
+   "level": 7.02,
    "mount": "P",
    "hit": false,
-   "id": 3575
+   "id": 3857
   },
   {
    "key": "nottingham→v46 via centurion",
    "time": 75747.6808769535,
    "when": "21:02:28",
-   "level": 9.92,
+   "level": 9.96,
    "mount": "A",
    "hit": false,
-   "id": 3578
+   "id": 3860
   },
   {
    "key": "birmingham→hamburg via dublin",
@@ -962,7 +926,7 @@
    "level": 7.92,
    "mount": "V",
    "hit": false,
-   "id": 3808
+   "id": 4090
   },
   {
    "key": "birmingham→hamburg via dublin",
@@ -971,79 +935,79 @@
    "level": 9.2,
    "mount": "V",
    "hit": false,
-   "id": 3820
+   "id": 4102
   },
   {
    "key": "birmingham→hamburg via dublin",
    "time": 80550.90597449789,
    "when": "22:22:31",
-   "level": 7.81,
+   "level": 7.82,
    "mount": "X",
    "hit": false,
-   "id": 3820
+   "id": 4102
   },
   {
    "key": "birmingham→hamburg via dublin",
    "time": 80568.35295032838,
    "when": "22:22:48",
-   "level": 8.36,
+   "level": 8.37,
    "mount": "X",
    "hit": false,
-   "id": 3831
+   "id": 4113
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80619.26136717902,
    "when": "22:23:39",
-   "level": 3.15,
+   "level": 3.13,
    "mount": "T",
    "hit": false,
-   "id": 3858
+   "id": 4140
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80619.60536717903,
    "when": "22:23:40",
-   "level": 4.29,
+   "level": 4.27,
    "mount": "X",
    "hit": false,
-   "id": 3858
+   "id": 4140
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80630.32973640223,
    "when": "22:23:50",
-   "level": 4.38,
+   "level": 4.36,
    "mount": "P",
    "hit": false,
-   "id": 3862
+   "id": 4144
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80630.50173640224,
    "when": "22:23:51",
-   "level": 4.12,
+   "level": 4.1,
    "mount": "R",
    "hit": false,
-   "id": 3862
+   "id": 4144
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80630.67373640223,
    "when": "22:23:51",
-   "level": 3.54,
+   "level": 3.52,
    "mount": "T",
    "hit": false,
-   "id": 3862
+   "id": 4144
   },
   {
    "key": "birmingham→hamburg via elbing",
    "time": 80630.60836886376,
    "when": "22:23:51",
-   "level": 10.62,
+   "level": 10.63,
    "mount": "P",
    "hit": false,
-   "id": 3863
+   "id": 4145
   },
   {
    "key": "birmingham→hamburg via elbing",
@@ -1052,106 +1016,106 @@
    "level": 11.16,
    "mount": "V",
    "hit": false,
-   "id": 3863
+   "id": 4145
   },
   {
    "key": "birmingham→hamburg via elbing",
    "time": 80631.21036886376,
    "when": "22:23:51",
-   "level": 8.22,
+   "level": 8.23,
    "mount": "X",
    "hit": false,
-   "id": 3863
+   "id": 4145
   },
   {
    "key": "stuttgart→dublin via frauenlob",
    "time": 80636.52487744644,
    "when": "22:23:57",
-   "level": 4.31,
+   "level": 4.28,
    "mount": "P",
    "hit": false,
-   "id": 3868
+   "id": 4150
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80643.369335469,
    "when": "22:24:03",
-   "level": 4.44,
+   "level": 4.43,
    "mount": "R",
    "hit": false,
-   "id": 3870
+   "id": 4152
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80643.713335469,
    "when": "22:24:04",
-   "level": 4.49,
+   "level": 4.48,
    "mount": "V",
    "hit": false,
-   "id": 3870
+   "id": 4152
   },
   {
    "key": "birmingham→hamburg via elbing",
    "time": 80649.42502871732,
    "when": "22:24:09",
-   "level": 11.92,
+   "level": 11.93,
    "mount": "T",
    "hit": false,
-   "id": 3873
+   "id": 4155
   },
   {
    "key": "birmingham→hamburg via elbing",
    "time": 80649.68302871732,
    "when": "22:24:10",
-   "level": 9.52,
+   "level": 9.53,
    "mount": "X",
    "hit": false,
-   "id": 3873
+   "id": 4155
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80653.05009102321,
    "when": "22:24:13",
-   "level": 4.14,
+   "level": 4.11,
    "mount": "P",
    "hit": false,
-   "id": 3876
+   "id": 4158
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80653.22209102321,
    "when": "22:24:13",
-   "level": 3.35,
+   "level": 3.33,
    "mount": "R",
    "hit": false,
-   "id": 3876
+   "id": 4158
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80664.01272714844,
    "when": "22:24:24",
-   "level": 5.31,
+   "level": 5.29,
    "mount": "P",
    "hit": false,
-   "id": 3881
+   "id": 4163
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80664.18472714844,
    "when": "22:24:24",
-   "level": 4.31,
+   "level": 4.29,
    "mount": "R",
    "hit": false,
-   "id": 3881
+   "id": 4163
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80664.35672714844,
    "when": "22:24:24",
-   "level": 3.78,
+   "level": 3.76,
    "mount": "T",
    "hit": false,
-   "id": 3881
+   "id": 4163
   },
   {
    "key": "birmingham→hamburg via elbing",
@@ -1160,250 +1124,403 @@
    "level": 11.07,
    "mount": "V",
    "hit": false,
-   "id": 3884
+   "id": 4166
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80673.61759058048,
    "when": "22:24:34",
-   "level": 6.39,
+   "level": 6.37,
    "mount": "P",
    "hit": false,
-   "id": 3886
+   "id": 4168
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80673.78959058049,
    "when": "22:24:34",
-   "level": 5.04,
+   "level": 5.02,
    "mount": "R",
    "hit": false,
-   "id": 3886
+   "id": 4168
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80684.15269439705,
    "when": "22:24:44",
-   "level": 9.2,
+   "level": 9.18,
    "mount": "P",
    "hit": false,
-   "id": 3892
+   "id": 4174
   },
   {
    "key": "hamburg→dublin via frauenlob",
    "time": 80684.15269439705,
    "when": "22:24:44",
-   "level": 6.08,
+   "level": 6.05,
    "mount": "P",
    "hit": false,
-   "id": 3892
+   "id": 4174
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80684.32469439706,
    "when": "22:24:44",
-   "level": 5.71,
+   "level": 5.7,
    "mount": "R",
    "hit": false,
-   "id": 3892
+   "id": 4174
   },
   {
    "key": "hamburg→dublin via frauenlob",
    "time": 80684.32469439706,
    "when": "22:24:44",
-   "level": 3.89,
+   "level": 3.86,
    "mount": "R",
    "hit": false,
-   "id": 3892
+   "id": 4174
   },
   {
    "key": "hamburg→dublin via frauenlob",
    "time": 80684.49669439705,
    "when": "22:24:44",
-   "level": 3.67,
+   "level": 3.63,
    "mount": "T",
    "hit": false,
-   "id": 3892
+   "id": 4174
   },
   {
    "key": "hamburg→dublin via frauenlob",
    "time": 80684.84069439706,
    "when": "22:24:45",
-   "level": 3.41,
+   "level": 3.38,
    "mount": "X",
    "hit": false,
-   "id": 3892
+   "id": 4174
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80697.90911636915,
    "when": "22:24:58",
-   "level": 9.46,
+   "level": 9.44,
    "mount": "P",
    "hit": false,
-   "id": 3899
+   "id": 4181
   },
   {
    "key": "hamburg→dublin via elbing",
    "time": 80698.08111636915,
    "when": "22:24:58",
-   "level": 7.92,
+   "level": 7.9,
    "mount": "R",
    "hit": false,
-   "id": 3899
+   "id": 4181
   },
   {
    "key": "tipperary→westfalen via achates",
-   "time": 84611.87537395259,
-   "when": "23:30:12",
-   "level": 4.64,
+   "time": 84602.22183565058,
+   "when": "23:30:02",
+   "level": 3.33,
    "mount": "X",
    "hit": false,
-   "id": 3955
+   "id": 4235
+  },
+  {
+   "key": "tipperary→westfalen via achates",
+   "time": 84608.25529708933,
+   "when": "23:30:08",
+   "level": 5.53,
+   "mount": "X",
+   "hit": false,
+   "id": 4237
   },
   {
    "key": "tipperary→westfalen via ardent",
-   "time": 84611.87537395259,
-   "when": "23:30:12",
-   "level": 4.68,
+   "time": 84608.25529708933,
+   "when": "23:30:08",
+   "level": 6.48,
    "mount": "X",
    "hit": false,
-   "id": 3955
+   "id": 4237
+  },
+  {
+   "key": "tipperary→westfalen via achates",
+   "time": 84623.06529370767,
+   "when": "23:30:23",
+   "level": 3.18,
+   "mount": "X",
+   "hit": false,
+   "id": 4241
+  },
+  {
+   "key": "tipperary→westfalen via ardent",
+   "time": 84623.06529370767,
+   "when": "23:30:23",
+   "level": 5.44,
+   "mount": "X",
+   "hit": false,
+   "id": 4241
   },
   {
    "key": "tipperary→westfalen via ambuscade",
-   "time": 84633.3630785906,
-   "when": "23:30:33",
-   "level": 8.17,
+   "time": 84629.52702770349,
+   "when": "23:30:30",
+   "level": 9.73,
    "mount": "P",
    "hit": false,
-   "id": 3960
+   "id": 4244
   },
   {
    "key": "westfalen→tipperary via ambuscade",
    "time": 84634.26591382328,
    "when": "23:30:34",
-   "level": 3.47,
+   "level": 3.41,
    "mount": "A",
    "hit": false,
-   "id": 3961
+   "id": 4245
   },
   {
    "key": "westfalen→tipperary via ambuscade",
    "time": 84634.35191382328,
    "when": "23:30:34",
-   "level": 3.31,
+   "level": 3.25,
    "mount": "B",
    "hit": false,
-   "id": 3961
+   "id": 4245
   },
   {
    "key": "tipperary→westfalen via ambuscade",
-   "time": 84646.8836476688,
-   "when": "23:30:47",
-   "level": 7.62,
+   "time": 84635.98029493561,
+   "when": "23:30:36",
+   "level": 9.69,
    "mount": "P",
    "hit": false,
-   "id": 3964
+   "id": 4246
   },
   {
    "key": "tipperary→westfalen via ambuscade",
-   "time": 84647.0556476688,
-   "when": "23:30:47",
-   "level": 5.99,
+   "time": 84636.15229493561,
+   "when": "23:30:36",
+   "level": 7.44,
    "mount": "R",
    "hit": false,
-   "id": 3964
+   "id": 4246
   },
   {
    "key": "tipperary→westfalen via ambuscade",
-   "time": 84657.11402944426,
-   "when": "23:30:57",
-   "level": 7.37,
+   "time": 84642.110622814,
+   "when": "23:30:42",
+   "level": 9.79,
    "mount": "P",
    "hit": false,
-   "id": 3966
+   "id": 4248
   },
   {
    "key": "tipperary→westfalen via ambuscade",
-   "time": 84657.28602944427,
-   "when": "23:30:57",
-   "level": 5.65,
+   "time": 84642.282622814,
+   "when": "23:30:42",
+   "level": 8.35,
    "mount": "R",
    "hit": false,
-   "id": 3966
+   "id": 4248
+  },
+  {
+   "key": "tipperary→westfalen via ambuscade",
+   "time": 84642.454622814,
+   "when": "23:30:42",
+   "level": 7.32,
+   "mount": "X",
+   "hit": false,
+   "id": 4248
+  },
+  {
+   "key": "tipperary→westfalen via ambuscade",
+   "time": 84650.18094563764,
+   "when": "23:30:50",
+   "level": 8.98,
+   "mount": "P",
+   "hit": false,
+   "id": 4251
+  },
+  {
+   "key": "tipperary→westfalen via ambuscade",
+   "time": 84650.35294563764,
+   "when": "23:30:50",
+   "level": 7.38,
+   "mount": "R",
+   "hit": false,
+   "id": 4251
+  },
+  {
+   "key": "tipperary→westfalen via ambuscade",
+   "time": 84650.52494563763,
+   "when": "23:30:51",
+   "level": 7.18,
+   "mount": "X",
+   "hit": false,
+   "id": 4251
   },
   {
    "key": "westfalen→tipperary via ambuscade",
    "time": 84658.08474595536,
    "when": "23:30:58",
-   "level": 4.98,
+   "level": 4.92,
    "mount": "A",
    "hit": true,
-   "id": 3967
+   "id": 4253
   },
   {
    "key": "westfalen→tipperary via ambuscade",
    "time": 84658.51474595536,
    "when": "23:30:59",
-   "level": 3.81,
+   "level": 3.75,
    "mount": "D",
    "hit": false,
-   "id": 3967
+   "id": 4253
   },
   {
    "key": "tipperary→westfalen via ambuscade",
-   "time": 84667.10558401226,
-   "when": "23:31:07",
-   "level": 7.14,
+   "time": 84659.11595150804,
+   "when": "23:30:59",
+   "level": 8.05,
    "mount": "P",
    "hit": false,
-   "id": 3971
+   "id": 4254
+  },
+  {
+   "key": "tipperary→westfalen via ambuscade",
+   "time": 84659.28795150804,
+   "when": "23:30:59",
+   "level": 7.37,
+   "mount": "R",
+   "hit": false,
+   "id": 4254
+  },
+  {
+   "key": "tipperary→westfalen via ambuscade",
+   "time": 84667.65003536643,
+   "when": "23:31:08",
+   "level": 8.08,
+   "mount": "P",
+   "hit": false,
+   "id": 4258
   },
   {
    "key": "garland→s32 via spitfire",
-   "time": 84670.41386775246,
+   "time": 84670.28271117936,
    "when": "23:31:10",
-   "level": 5.67,
+   "level": 7.05,
    "mount": "X",
    "hit": true,
-   "id": 3972
+   "id": 4259
+  },
+  {
+   "key": "tipperary→westfalen via ambuscade",
+   "time": 84676.85037150803,
+   "when": "23:31:17",
+   "level": 7.61,
+   "mount": "P",
+   "hit": false,
+   "id": 4261
   },
   {
    "key": "tipperary→westfalen via achates",
-   "time": 84681.45337389018,
-   "when": "23:31:21",
-   "level": 3.16,
-   "mount": "R",
-   "hit": false,
-   "id": 3974
-  },
-  {
-   "key": "garland→s32 via ambuscade",
-   "time": 84694.1845227794,
-   "when": "23:31:34",
-   "level": 11.75,
-   "mount": "X",
-   "hit": true,
-   "id": 3977
-  },
-  {
-   "key": "tipperary→westfalen via ardent",
-   "time": 84695.20016470693,
-   "when": "23:31:35",
-   "level": 4.47,
+   "time": 84677.19437150803,
+   "when": "23:31:17",
+   "level": 4.15,
    "mount": "X",
    "hit": false,
-   "id": 3978
+   "id": 4261
   },
   {
-   "key": "tipperary→westfalen via ardent",
-   "time": 84707.10700273774,
-   "when": "23:31:47",
-   "level": 5.42,
+   "key": "tipperary→westfalen via achates",
+   "time": 84683.34950309362,
+   "when": "23:31:23",
+   "level": 3.93,
    "mount": "P",
    "hit": false,
-   "id": 3982
+   "id": 4263
+  },
+  {
+   "key": "tipperary→westfalen via achates",
+   "time": 84683.52150309362,
+   "when": "23:31:24",
+   "level": 4,
+   "mount": "R",
+   "hit": false,
+   "id": 4263
+  },
+  {
+   "key": "tipperary→westfalen via achates",
+   "time": 84683.69350309361,
+   "when": "23:31:24",
+   "level": 3.84,
+   "mount": "X",
+   "hit": false,
+   "id": 4263
+  },
+  {
+   "key": "tipperary→westfalen via achates",
+   "time": 84691.0015206554,
+   "when": "23:31:31",
+   "level": 4.93,
+   "mount": "P",
+   "hit": false,
+   "id": 4265
+  },
+  {
+   "key": "tipperary→westfalen via ardent",
+   "time": 84691.1735206554,
+   "when": "23:31:31",
+   "level": 5.26,
+   "mount": "R",
+   "hit": false,
+   "id": 4265
+  },
+  {
+   "key": "tipperary→westfalen via ardent",
+   "time": 84691.34552065539,
+   "when": "23:31:31",
+   "level": 5.27,
+   "mount": "X",
+   "hit": false,
+   "id": 4265
+  },
+  {
+   "key": "tipperary→westfalen via ardent",
+   "time": 84699.33817367458,
+   "when": "23:31:39",
+   "level": 6.64,
+   "mount": "P",
+   "hit": false,
+   "id": 4268
+  },
+  {
+   "key": "tipperary→westfalen via ardent",
+   "time": 84699.51017367459,
+   "when": "23:31:40",
+   "level": 5.06,
+   "mount": "R",
+   "hit": false,
+   "id": 4268
+  },
+  {
+   "key": "tipperary→westfalen via ardent",
+   "time": 84705.7105210667,
+   "when": "23:31:46",
+   "level": 6.17,
+   "mount": "P",
+   "hit": false,
+   "id": 4271
+  },
+  {
+   "key": "tipperary→westfalen via ardent",
+   "time": 84705.88252106671,
+   "when": "23:31:46",
+   "level": 4.4,
+   "mount": "R",
+   "hit": false,
+   "id": 4271
   },
   {
    "key": "hannover→onslaught via schlesien",
@@ -1412,7 +1529,7 @@
    "level": 10.33,
    "mount": "P2-17",
    "hit": false,
-   "id": 4138
+   "id": 4434
   },
   {
    "key": "hannover→onslaught via schlesien",
@@ -1421,7 +1538,7 @@
    "level": 11.56,
    "mount": "P3-17",
    "hit": false,
-   "id": 4138
+   "id": 4434
   },
   {
    "key": "hannover→onslaught via schlesien",
@@ -1430,7 +1547,7 @@
    "level": 10.52,
    "mount": "P4-17",
    "hit": false,
-   "id": 4138
+   "id": 4434
   }
  ]
 }

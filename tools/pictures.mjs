@@ -46,8 +46,14 @@ for(const k of [...selected].sort()){
  const type=k==='konig'?'识别画':['lutzow','dublin','g7','wiesbaden'].includes(k)?'明信片':'历史照片'
  const date=k==='mounsey'?'1914–1918':v.date.replace(/Unknown date.*/,'').slice(0,60)
  const post=/^(192|193|194|World War II|early 193|May 1919|March 1919)/.test(date)
- const note=notes[k]||(post?'战后形态，不能据此推定 1916 年的配置。':'仅作舰体识别参考，拍摄状态可能与参战时不同。')
- const author=credits[k]||v.author.replaceAll('Unknown authorUnknown author','佚名').replace('UnknownUnknown','Unknown').split(/ Alternative names | Description |institution QS|artist QS|author QS|—IWM shows/)[0].slice(0,118)||'佚名'
+ let note=notes[k]||(post?'战后形态，不能据此推定 1916 年的配置。':'仅作舰体识别参考，拍摄状态可能与参战时不同。')
+ let author=credits[k]||v.author.replaceAll('Unknown authorUnknown author','佚名').replace('UnknownUnknown','Unknown').split(/ Alternative names | Description |institution QS|artist QS|author QS|—IWM shows/)[0].slice(0,118)||'佚名'
+ // A creator-template label is not proof of individual authorship.
+ const launch=db.ships.find(s=>s.id===k)?.build?.launched
+ if(/^Ernest Hopkins/.test(author)&&Number(launch?.slice(0,4))>1911){
+    author='原图录署名 Ernest Hopkins，摄影者待考'
+    note+=' 图录给出的生卒年止于 1911 年，早于本舰下水，不能据此确定摄影者。'
+ }
  const href=v.link?.startsWith('//')?'https:'+v.link:v.link
  if(!fs.existsSync(outDir+path))fs.copyFileSync(src,outDir+path)
  photos[k]={path,width,height,type,author,date,src:v.source,licence:v.licence,url:href||v.source,title:v.title.replace(/^File:/,''),note}

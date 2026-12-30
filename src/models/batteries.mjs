@@ -89,7 +89,8 @@ function trainable(t,l){
     if(!l)y.tube([end,0,0],[end+.003,0,0],.055,col.black,8)
     return {...t,shell:y.geo(),shield:gunShield(t,l)}
  }
- y.tube([-.22,0,0],[.46,0,0],.332,col.dark,12,.302)
+ // Only the portion protruding through the revolving plate is visible.
+ y.tube([.107,0,0],[.46,0,0],.331,col.dark,12,.302)
  y.tube([.43,0,0],[1.29,0,0],.268,col.gun,10,.227)
  y.tube([1.21,0,0],[end,0,0],.209,col.plate,10,.137)
  if(!l){

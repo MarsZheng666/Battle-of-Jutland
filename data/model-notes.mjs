@@ -1,3 +1,4 @@
+import {deckNote}from './destroyers.mjs'
 // Interpretation notes are attached to the represented configuration, not
 // to a peacetime or post-refit historical photograph in the gallery.
 export const evidenceNotes={
@@ -41,5 +42,5 @@ const idNotes={
 }
 export function silhouette(s){
  const k=s.spec.key
- return [evidenceNotes[k],idNotes[s.id]].filter(Boolean).join('')
+ return [evidenceNotes[k],idNotes[s.id],deckNote(s)].filter(Boolean).join('')
 }

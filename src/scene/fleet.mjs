@@ -79,6 +79,16 @@ export function rig(geometry,mat,s){
    for(const {t:g,m,gun}of turrets){
      const a=display?{angle:g.home,tilt:3*DEG,kick:0}:gunPose(s,g,t)
      m.rotation.y=-a.angle;gun.rotation.z=a.tilt
+     if(s.id==='shark'&&g.name!=='P'){
+        // SKVC describes both end guns destroyed. Detachment, trajectory
+        // and disappearance in spray are illustrative and reversible.
+        const loss=s.damage.find(v=>v.kind==='turret'&&v.disabled.includes(g.name))
+        const age=display||!loss?0:Math.max(0,t-loss.time),dt=Math.min(age,2.2)
+        const side=g.name==='A'?-1:1
+        m.visible=age<2.2
+        m.position.set(g.x+.79*dt,g.rim+dt*(5.1-4.905*dt),g.z+side*dt*4.1)
+        m.rotation.set(1.19*dt*side,-a.angle,dt*2.11,'YZX')
+     }
      gun.position.x=g.pivot
      if(g.index<8){
         U.gunKick.value[2*g.index]=a.side>0?0:a.kick
@@ -181,6 +191,7 @@ export class Fleet{
      let level=fraction<2.7?0:fraction<6.35?1:fraction<23?2:3
      if(selected)level=Math.min(level,d>2300?1:0)
      if(q.sinking&&level>1&&d<2400)level=1
+     if(ship.id==='shark'&&q.disabled.length&&level===2)level=1
      if(level<=1||ship.visitor||q.sinking||q.blast||q.foregone||q.stern){
        const obj=this.getActor(ship,level)
        obj.root.visible=true

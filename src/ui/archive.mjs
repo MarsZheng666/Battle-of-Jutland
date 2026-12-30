@@ -56,6 +56,8 @@ const citeKeys=(s,sim,chosen)=>{
  for(const k of ammunitionKeys(s))keys.add(k)
  if(s.gun.source)keys.add(s.gun.source)
  if(s.sideGun?.source)keys.add(s.sideGun.source)
+ if(s.plan.boatGun){keys.add(s.plan.boatGun);keys.add('WWDECK')}
+ if(s.id==='spitfire'){keys.add('SPI41');keys.add('SPIB')}
  for(const key of sourceKeys[s.spec.key]||[])keys.add(key)
  for(const a of s.damage.concat(s.windows,sim.combat.torpedoes.filter(v=>v.from===s.id||v.to===s.id)))for(const k of a.refs)keys.add(k)
  return [...keys]
@@ -286,7 +288,7 @@ export class Archive{
     ${this.sim.visitors.filter(v=>v.related===s.id).map(v=>'<div class="actionsSmall">'+idButton('inspect',ic('BookOpen',16)+' 现场附录 · '+v.cn,v.id,'secondary')+'</div>').join('')}
     ${shipyard(s,this.db)}
     <section data-chapter="design"><h3>技术诸元<small>舰级代表值</small></h3>
-     ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',(s.plan.early?'推演 '+s.plan.early.guns+' × ':s.plan.shelter?'推演 ':'')+cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',cd.stacks+' 座'],['推进轴',s.plan.shafts+' 轴'],['甲板鱼雷管',s.plan.banks.map(b=>b.mult===1?'单管':'双联').join(' · ')||'未列或水下式']])}
+     ${cells([['全长 / 宽 / 吃水',[cd.length,cd.beam,cd.draught].join(' / ')+' m'],['排水量','约 '+cd.displacement.toLocaleString('en-US')+' 公吨'],['最高航速',cd.speed+' 节'],['主炮',cd.count+' × '+cd.calibre+' mm'],['其他武备',(s.plan.early?'推演 '+s.plan.early.guns+' × ':s.plan.shelter?'推演 ':'')+cd.secondary],['主装甲带',cd.belt?'最厚约 '+cd.belt+' mm':'无舷带或未列'],['烟囱',s.plan.stacks+' 座'],['推进轴',s.plan.shafts+' 轴'],['甲板鱼雷管',s.plan.banks.map(b=>b.mult===1?'单管':'双联').join(' · ')||'未列或水下式']])}
      ${sisterShips(s,this.sim,locked)}
      <small>尺度按舰级归纳，设计、常备与实载状态存在差异。原图不足的细部为艺术性复原。</small>
     </section>

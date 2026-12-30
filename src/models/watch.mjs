@@ -5,6 +5,7 @@ import {deck}from './hull.mjs'
 export function watch(p){
  const v=deck(p,p.bridge)
  const x=p.bridge,k=p.large?1:p.med?.855:p.type==='torpedo'?.509:.712
+ if(p.boatGun)return [x+1.046,v+4.995,.578]
  if(p.med)return [x+1.47,p.top+6.782,.842]
  if(p.early){
     const [x,h]=p.early.nav

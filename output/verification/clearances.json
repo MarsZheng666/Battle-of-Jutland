@@ -130,34 +130,14 @@
   {
    "key": "Revenge",
    "id": "revenge",
-   "count": 961,
+   "count": 958,
    "data": {}
   },
   {
    "key": "Colossus",
    "id": "hercules",
    "count": 1273,
-   "data": {
-    "BP1-4/upperBattery": {
-     "n": 69,
-     "first": 100204.84009135602,
-     "x": [
-      30.33,
-      8.952,
-      -5.255
-     ],
-     "min": [
-      30.32,
-      8.93,
-      -5.26
-     ],
-     "max": [
-      30.35,
-      9.04,
-      -5.25
-     ]
-    }
-   }
+   "data": {}
   },
   {
    "key": "Agincourt",
@@ -174,7 +154,7 @@
   {
    "key": "Lion",
    "id": "princessroyal",
-   "count": 2613,
+   "count": 2610,
    "data": {}
   },
   {
@@ -192,13 +172,13 @@
   {
    "key": "Indefatigable",
    "id": "newzealand",
-   "count": 1596,
+   "count": 1610,
    "data": {}
   },
   {
    "key": "Indefatigable",
    "id": "indefatigable",
-   "count": 312,
+   "count": 311,
    "data": {}
   },
   {
@@ -300,13 +280,13 @@
   {
    "key": "Chatham",
    "id": "southampton",
-   "count": 1689,
+   "count": 1668,
    "data": {}
   },
   {
    "key": "Birmingham",
    "id": "birmingham",
-   "count": 898,
+   "count": 892,
    "data": {}
   },
   {
@@ -318,7 +298,7 @@
   {
    "key": "Chatham",
    "id": "dublin",
-   "count": 1380,
+   "count": 1376,
    "data": {}
   },
   {
@@ -360,7 +340,7 @@
   {
    "key": "Caroline",
    "id": "comus",
-   "count": 231,
+   "count": 258,
    "data": {}
   },
   {
@@ -418,27 +398,45 @@
    "data": {}
   },
   {
+   "key": "Acheron",
+   "id": "defender",
+   "count": 1,
+   "data": {}
+  },
+  {
+   "key": "Acheron",
+   "id": "acheron",
+   "count": 1,
+   "data": {}
+  },
+  {
    "key": "Faulknor",
    "id": "tipperary",
-   "count": 187,
+   "count": 204,
    "data": {}
   },
   {
    "key": "Acasta",
    "id": "spitfire",
-   "count": 263,
+   "count": 268,
+   "data": {}
+  },
+  {
+   "key": "Acasta",
+   "id": "sparrowhawk",
+   "count": 1,
    "data": {}
   },
   {
    "key": "Acasta",
    "id": "garland",
-   "count": 506,
+   "count": 441,
    "data": {}
   },
   {
    "key": "Acasta",
    "id": "contest",
-   "count": 299,
+   "count": 300,
    "data": {}
   },
   {
@@ -449,8 +447,20 @@
   },
   {
    "key": "Acasta",
+   "id": "ardent",
+   "count": 1,
+   "data": {}
+  },
+  {
+   "key": "Acasta",
+   "id": "fortune",
+   "count": 1,
+   "data": {}
+  },
+  {
+   "key": "Acasta",
    "id": "shark",
-   "count": 289,
+   "count": 60,
    "data": {}
   },
   {
@@ -472,6 +482,12 @@
    "data": {}
   },
   {
+   "key": "M",
+   "id": "moorsom",
+   "count": 1,
+   "data": {}
+  },
+  {
    "key": "Cambrian",
    "id": "castor",
    "count": 767,
@@ -481,6 +497,12 @@
    "key": "M",
    "id": "magic",
    "count": 21,
+   "data": {}
+  },
+  {
+   "key": "M",
+   "id": "minion",
+   "count": 1,
    "data": {}
   },
   {
@@ -504,55 +526,61 @@
   {
    "key": "Faulknor",
    "id": "faulknor",
-   "count": 137,
+   "count": 347,
    "data": {}
   },
   {
    "key": "M",
    "id": "obedient",
-   "count": 681,
+   "count": 679,
    "data": {}
   },
   {
    "key": "M",
    "id": "mindful",
-   "count": 388,
+   "count": 386,
    "data": {}
   },
   {
    "key": "M",
    "id": "marvel",
-   "count": 410,
+   "count": 422,
    "data": {}
   },
   {
    "key": "M",
    "id": "onslaught",
-   "count": 340,
+   "count": 362,
    "data": {}
   },
   {
    "key": "M",
    "id": "maenad",
-   "count": 344,
+   "count": 440,
+   "data": {}
+  },
+  {
+   "key": "M",
+   "id": "narwhal",
+   "count": 41,
    "data": {}
   },
   {
    "key": "Marksman",
    "id": "marksman",
-   "count": 684,
+   "count": 723,
    "data": {}
   },
   {
    "key": "Calliope",
    "id": "champion",
-   "count": 249,
+   "count": 250,
    "data": {}
   },
   {
    "key": "M",
    "id": "obdurate",
-   "count": 328,
+   "count": 339,
    "data": {}
   },
   {
@@ -563,20 +591,26 @@
   },
   {
    "key": "M",
+   "id": "moresby",
+   "count": 41,
+   "data": {}
+  },
+  {
+   "key": "M",
    "id": "nestor",
-   "count": 171,
+   "count": 314,
    "data": {}
   },
   {
    "key": "M",
    "id": "nicator",
-   "count": 286,
+   "count": 470,
    "data": {}
   },
   {
    "key": "M",
    "id": "onslow",
-   "count": 303,
+   "count": 516,
    "data": {}
   },
   {
@@ -594,13 +628,13 @@
   {
    "key": "Konig",
    "id": "konig",
-   "count": 1269,
+   "count": 1460,
    "data": {}
   },
   {
    "key": "Konig",
    "id": "grosserkurfurst",
-   "count": 632,
+   "count": 1008,
    "data": {}
   },
   {
@@ -636,19 +670,19 @@
   {
    "key": "Kaiser",
    "id": "friedrichdergrosse",
-   "count": 1,
+   "count": 284,
    "data": {}
   },
   {
    "key": "Helgoland",
    "id": "ostfriesland",
-   "count": 45,
+   "count": 410,
    "data": {}
   },
   {
    "key": "Helgoland",
    "id": "thuringen",
-   "count": 63,
+   "count": 236,
    "data": {}
   },
   {
@@ -672,25 +706,25 @@
   {
    "key": "Nassau",
    "id": "nassau",
-   "count": 643,
+   "count": 1045,
    "data": {}
   },
   {
    "key": "Nassau",
    "id": "westfalen",
-   "count": 1280,
+   "count": 1456,
    "data": {}
   },
   {
    "key": "Deutschland",
    "id": "deutschland",
-   "count": 62,
+   "count": 58,
    "data": {}
   },
   {
    "key": "Braunschweig",
    "id": "hessen",
-   "count": 464,
+   "count": 540,
    "data": {}
   },
   {
@@ -702,19 +736,19 @@
   {
    "key": "Deutschland",
    "id": "hannover",
-   "count": 189,
+   "count": 348,
    "data": {}
   },
   {
    "key": "Deutschland",
    "id": "schlesien",
-   "count": 186,
+   "count": 369,
    "data": {}
   },
   {
    "key": "Deutschland",
    "id": "schleswigholstein",
-   "count": 184,
+   "count": 254,
    "data": {}
   },
   {
@@ -726,7 +760,7 @@
   {
    "key": "Derfflinger",
    "id": "derfflinger",
-   "count": 2626,
+   "count": 2628,
    "data": {}
   },
   {
@@ -750,7 +784,7 @@
   {
    "key": "Wiesbaden",
    "id": "frankfurt",
-   "count": 1082,
+   "count": 1093,
    "data": {}
   },
   {
@@ -798,7 +832,7 @@
   {
    "key": "Bremen",
    "id": "hamburg",
-   "count": 725,
+   "count": 726,
    "data": {}
   },
   {
@@ -810,7 +844,7 @@
   {
    "key": "Graudenz",
    "id": "regensburg",
-   "count": 646,
+   "count": 647,
    "data": {}
   },
   {
@@ -822,7 +856,7 @@
   {
    "key": "G37",
    "id": "g40",
-   "count": 391,
+   "count": 397,
    "data": {}
   },
   {
@@ -858,7 +892,7 @@
   {
    "key": "S49",
    "id": "s53",
-   "count": 456,
+   "count": 478,
    "data": {}
   },
   {
@@ -876,19 +910,19 @@
   {
    "key": "G85",
    "id": "g88",
-   "count": 518,
+   "count": 527,
    "data": {}
   },
   {
    "key": "V48",
    "id": "v48",
-   "count": 443,
+   "count": 457,
    "data": {}
   },
   {
    "key": "S49",
    "id": "s54",
-   "count": 479,
+   "count": 490,
    "data": {}
   },
   {
@@ -942,7 +976,7 @@
   {
    "key": "V43",
    "id": "v45",
-   "count": 400,
+   "count": 379,
    "data": {}
   },
   {
@@ -996,7 +1030,7 @@
   {
    "key": "S31",
    "id": "s36",
-   "count": 276,
+   "count": 310,
    "data": {}
   },
   {

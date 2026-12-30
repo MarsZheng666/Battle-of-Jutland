@@ -1,9 +1,17 @@
+import {boatGun}from './destroyers.mjs'
 // Approximate reference rounds. Distances are metres, speeds m/s, angles
 // degrees, times seconds. 4crh rows reduced to sparse control points
 // (distance, flight, elevation) for interpolation in this exhibit.
 // German tubes: speed and range anchors, flight is numerical inference.
 // Machinery limits are independent of practical spotting and rate of fire.
 export const guns={
+ // 1916 destroyer ammunition. The B97 curve ends at the last tabulated
+ // 30 degree observation, below the later LC/16 mechanical limit.
+ NB4Q:{velocity:722,range:8780,max:20,cycle:7,train:10.4,raise:9},
+ NB4B:{velocity:697,range:9340,max:20,cycle:8.7,train:9.1,raise:7.9},
+ NDE88T:{velocity:650,range:9150,max:25,cycle:6,train:10.5,raise:9.5},
+ NDE88S:{velocity:616,range:6890,max:20,cycle:5.6,train:10.5,raise:9.5},
+ NDE105T:{velocity:710,range:12700,max:30,cycle:6.6,train:10,raise:8},
  // WNBR 9.2in, 2crh. Use yards in the source to avoid the Mk XI
  // metric transcription discrepancy. Training and cycle are approximations.
  NB75I:{range:12800,velocity:843,train:3,raise:4.5,max:15,cycle:18},
@@ -33,7 +41,7 @@ const ordnance={
 }
 export const gunClasses=Object.fromEntries(Object.entries(ordnance).flatMap(([set,k])=>set.split(' ').map(id=>[id,k])))
 export function battery(c,ship){
- const k=gunClasses[c.key]
+ const k=gunClasses[c.key]||boatGun(c,ship||{})
  if(k){
     const out={...guns[k],source:k==='NBR34L'?'NBR34':k}
     if(ship?.id==='invincible')out.train=4

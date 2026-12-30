@@ -1,6 +1,7 @@
 // Names used by the Chinese guide. The link is to a unit or ship,
  // not a claim that the officer was on that ship at every point in time.
 export const people={
+ '琼斯':['GB','Loftus William Jones','鲨鱼号舰长','D4H','shark','SKVC SK1916'],
  '杰利科':['GB','John Jellicoe','大舰队总司令','B3','ironduke','J D5 C','jellicoe'],
  '戈德史密斯':['GB','M. L. Goldsmith','第九区舰队分遣队指挥官','D9','lydiard','D255 GE182 C'],
  '杰拉姆':['GB','Thomas Jerram','第二战列舰分队司令','B1','kinggeorgev','C D5'],

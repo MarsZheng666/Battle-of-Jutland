@@ -3598,5 +3598,125 @@
     "英制 7.5 英寸 50 倍径 Mk II、Mk V",
     "https://www.navweaps.com/Weapons/WNBR_75-50_mk2.php",
     "武士级与弥诺陶洛斯级的单装炮塔，发射初速 862 米每秒。按 2crh 弹估算射程，未假定已经全部换用 4crh。"
+  ],
+  "SP4IV": [
+    "格林尼治皇家博物馆",
+    "一战驱逐舰 4 英寸炮 · 习作",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-117617",
+    "K、L 和 M 等级常见 QF Mk IV 炮配 P IX 炮架。图中舰艏的炮盾与瞄准口清晰可辨。未以此断定每个炮位都有盾板。"
+  ],
+  "SK1916": [
+    "日德兰海战百年纪念项目",
+    "鲨鱼号 · 单舰武备与中炮",
+    "https://www.jutland1916.com/ship/shark/",
+    "列三门 4 英寸 Mk IV、P Mk IX 炮架。与部分按建造批次归类的技术表有出入。"
+  ],
+  "SKVC": [
+    "英国海军部 · 伦敦公报 · 1917 年 3 月 6 日",
+    "琼斯中校维多利亚十字勋章授勋事由 · 第 2254 页",
+    "https://www.thegazette.co.uk/London/issue/29972/page/2254/data.pdf#page=1",
+    "艏炮被毁后，艉炮也失去作用，琼斯等人转用中炮。报告没有给出各炮毁坏的精确分钟。"
+  ],
+  "SPA": [
+    "J. Rickard · History of War",
+    "阿卡斯塔级 · 鱼雷管和中炮的位置",
+    "https://www.historyofwar.org/articles/weapons_acasta_class_destroyer.html",
+    "标准艇的第一具鱼雷管在第二与第三烟囱之间，另一具紧接第三烟囱。中炮向后移。热忱、幸运等特型艇另有布置。"
+  ],
+  "SPAS": [
+    "Naval Encyclopedia",
+    "阿卡斯塔级 · 建造厂差异及火炮型号",
+    "https://naval-encyclopedia.com/ww1/uk/acasta-class-destroyer-1912.php",
+    "部分艇因供给因素沿用后装 Mk VIII。热忱号两烟囱，幸运号采用前伸的舰艏。"
+  ],
+  "SPAF": [
+    "J. Rickard · History of War",
+    "幸运号 · 造船厂特型",
+    "https://www.historyofwar.org/articles/weapons_HMS_Fortune_1913.html",
+    "中炮另设平台，位于后两根烟囱之间。"
+  ],
+  "NB4Q": [
+    "NavWeaps · Tony DiGiulian",
+    "英制 4 英寸 40 倍径速射炮 Mk IV",
+    "https://www.navweaps.com/Weapons/WNBR_4-40_mk4.php",
+    "P IX 炮架与水平滑动炮闩。采用一战弹药初速和 20 度时的 9,600 码数据。"
+  ],
+  "NB4B": [
+    "NavWeaps · Tony DiGiulian",
+    "英制 4 英寸 40 倍径后装炮 Mk VIII",
+    "https://navweaps.com/Weapons/WNBR_4-40_mk8.php",
+    "螺式炮闩，初速 697 米每秒。按 20 度时的 10,210 码作为射程上限。"
+  ],
+  "NDE88T": [
+    "NavWeaps · Tony DiGiulian",
+    "德制 8.8 厘米 45 倍径鱼雷艇炮",
+    "https://www.navweaps.com/Weapons/WNGER_88mm-45_tbts.php",
+    "Tbts LC/13 炮架，25 度最大射程 9,150 米。注意使用一战弹药初速。"
+  ],
+  "NDE88S": [
+    "NavWeaps · Tony DiGiulian",
+    "德制 8.8 厘米 30 倍径炮与鱼雷艇用型",
+    "https://www.navweaps.com/Weapons/WNGER_88mm-30_skc97.php",
+    "旧式鱼雷艇炮型属于较轻的 30 倍径分支。不同弹种与炮架表列数值有差别，弹道为近似。"
+  ],
+  "NDE105T": [
+    "NavWeaps · Tony DiGiulian",
+    "德制 10.5 厘米 45 倍径炮与鱼雷艇用型",
+    "https://www.navweaps.com/Weapons/WNGER_41-45_skc06.php",
+    "按换装后的单装炮型对照。各艇换装年月并不一致。"
+  ],
+  "DDM1": [
+    "J. Rickard · History of War",
+    "早期 M 级 · 海军部与亚罗方案",
+    "https://www.historyofwar.org/articles/weapons_m_class_destroyer_1914.html",
+    "标准型三锅炉、三烟囱、三轴，后两烟囱之间为中炮。亚罗型把两座锅炉的烟道并入第一烟囱，位置偏后。"
+  ],
+  "DDMI": [
+    "J. Rickard · History of War",
+    "米尔布鲁克号与后续 M 级",
+    "https://www.historyofwar.org/articles/weapons_HMS_Milbrook_1915.html",
+    "建造批次和战斗经历。与 NBMR 所载造船厂差异对读。"
+  ],
+  "SPL3": [
+    "帝国战争博物馆 · Q 75135",
+    "利迪亚德号舰艏和烟囱",
+    "https://commons.wikimedia.org/wiki/File:HMS_Lydiard,_Laforey-class_destroyer_-_IWM_Q_75135.jpg",
+    "照片可辨三根烟囱。参照本级菲尔菲尔德船厂设计，舰艏可见舰级字母。"
+  ],
+  "SPAR": [
+    "英国海军 · 1916 年前",
+    "热忱号 · 双烟囱与舯部特型炮位",
+    "https://commons.wikimedia.org/wiki/File:HMS_Ardent_(1913).jpg",
+    "丹尼船厂特型。舰上两烟囱的外形参照照片，中炮方位比对 SPA。"
+  ],
+  "NDE97D": [
+    "Aviation History Europe · 舰队表",
+    "B97 系列 · 改装时间的一个说法",
+    "https://www.aviation-history.eu/navies.php",
+    "该表给出 1916 年 3 至 4 月。德国历史船模工作组的研究只确认在 1916 年，尚缺逐艇船厂记录。"
+  ],
+  "NDE111": [
+    "德国历史船模工作组",
+    "B111 · 1916 年更换 8.8 厘米炮",
+    "https://www.arbeitskreis-historischer-schiffbau.de/mitglieder/modelle/torpedoboot-b-111/",
+    "以模型研究作辅助参考，确认换炮年份，不证明具体月份。"
+  ],
+  "WWDECK": [
+    "Mal Wright · GWPDA",
+    "Warship Colour Schemes of World War I",
+    "https://www.gwpda.org/naval/s1200000.htm",
+    "涂装二手综述。小型舰艇的防滑铺面颜色有英德之异，不据此断言每艘舰艇的铺设范围或颜色。"
+  ],
+  "SPI41": [
+    "摄影者未详 · Wikimedia Commons",
+    "HMS Spitfire · 2 June 1916",
+    "https://commons.wikimedia.org/wiki/File:HMSSpitfireJutlanddamage.jpg",
+    "左舷艏部有白色数字 41，舰桥及前部烟囱严重变形。"
+  ],
+  "SPIB": [
+    "The Battle of Jutland Centenary Initiative",
+    "Spitfire · Bush",
+    "https://www.jutland1916.com/ship/spitfire/",
+    "布什有关碰撞与甲板延烧的回忆，提及绳索、旗帜和椰纤维垫。"
   ]
 }

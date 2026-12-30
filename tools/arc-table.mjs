@@ -1,3 +1,4 @@
+import {fitting}from '../data/destroyers.mjs'
 // Offline angular clearance map for fixed fittings, derived from high
 // detail geometry. Test a small bundle through the bore and its perimeter
 // against both faces of the triangles. No web workers or GPU required.
@@ -26,10 +27,11 @@ const bands=[-2,.5,1.6,3,6,9,13,16,20,24,30],out={bands,classes:{}}
 const done=new Set()
 for(const s of db.ships){
  if(args.length&&!args.includes(s.class))continue
- if(done.has(s.class))continue
- done.add(s.class)
+ const key=fitting(db.classes[s.class],s)
+ if(done.has(key))continue
+ done.add(key)
  const g=shipGeometry(db.classes[s.class],s,0),bvh=new MeshBVH(g.body,{indirect:true})
- const result=out.classes[s.class]={}
+ const result=out.classes[key]={}
  for(const t of [...g.guns,...g.casemates.filter(u=>u.six||u.bl||u.seventeen||u.cruiserHood)]){
    const ranges=result[t.name]=[]
    for(let i=0;i<360;i++){
@@ -38,7 +40,7 @@ for(const s of db.ships){
       if(ranges.at(-1)!==mask)ranges.push(i,mask)
    }
  }
- console.log(s.class,Object.values(result).reduce((a,b)=>a+b.length,0)/2)
+ console.log(key,Object.values(result).reduce((a,b)=>a+b.length,0)/2)
  disposePlan(g)
 }
 fs.writeFileSync(args.length?'output/tmp/training.json':'data/training.json',JSON.stringify(out))

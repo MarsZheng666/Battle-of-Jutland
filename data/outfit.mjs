@@ -1,3 +1,4 @@
+import {isStandardK}from './destroyers.mjs'
 import {armourTypes}from './armoured-cruisers.mjs'
 // 1916 outfits. The turbine/shaft arrangements and above-water tubes differ
 // within classes. Physical locations are lofting stations, not yard dimensions.
@@ -36,6 +37,10 @@ export function tubeLayout(c,s){
     rack(large?-.265:-.252,pair?2:1)
  }else if(c.key==='Marksman'){
     rack(-.126,2);rack(-.21,2)
+ }else if(s.id==='lydiard'){
+    rack(-.136,2);rack(-.249,2)
+ }else if(isStandardK(c,s)){
+    rack(-1.09/L,1);rack(-11.812/L,1)
  }else if(c.type==='DL'||c.type==='DD'){
     const large=c.type==='DL',mult=c.secondary.includes('2 ×')?1:2
     const short=c.stacks===2
@@ -111,7 +116,7 @@ export const sourceKeys={
   "ND101"
  ],
  "B97": [
-  "ND97"
+  "ND97","NDE97D","NDE111"
  ],
  "Kaiser": [
   "GN",
@@ -159,13 +164,13 @@ export const sourceKeys={
  ],
  "Minotaur": ["NBM",...armourTypes.Minotaur.refs,"CARIG"],
  "Acasta": [
-  "NBA"
+  "NBA","SPA","SPAS","SPAF","SPAR","SP4IV","NB4B","NB4Q","SK1916","SKVC"
  ],
  "Acheron": [
   "NBAI"
  ],
  "Laforey": [
-  "NBL"
+  "NBL","SPL3","SP4IV"
  ],
  "Faulknor": [
   "NBF"
@@ -181,10 +186,10 @@ export const sourceKeys={
  ],
  "M": [
   "NBMD",
-  "NBMR"
+  "NBMR","DDM1","DDMI","SP4IV"
  ],
  "Yarrow": [
-  "NBMD"
+  "NBMD","DDM1","SP4IV"
  ],
  "Active": [
   "NBCA"

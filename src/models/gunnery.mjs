@@ -1,3 +1,4 @@
+import {lightSpecs,carriage,fork,breechBlock}from './light-mount.mjs'
 import {cpHood,cpTube}from './cruiser-mount.mjs'
 import {gunhouse}from './gunhouse.mjs'
 import {Yard,col,tint,oval,GLASS,IRON} from './yard.mjs'
@@ -5,7 +6,7 @@ import {deck,hullPoint} from './hull.mjs'
 import {DEG,TAU,arc,clamp,mix}from '../sim/geo.mjs'
 export function emplacement(p,t){
  const big=p.large||p.med
- const bore=.001*p.calibre,k=p.large?Math.sqrt(bore/.343):p.med?(p.key==='Minotaur'?.74:.59):bore>.12?.386:.305
+ const bore=.001*p.calibre,k=p.large?Math.sqrt(bore/.343):(p.key==='Minotaur'?.74:.59)
  const early=p.shelter||p.key==='Invincible'||p.key==='Indefatigable'
  if(p.med){
     const twin=t.barrels===2,light=p.key==='Devonshire'
@@ -14,14 +15,15 @@ export function emplacement(p,t){
     return {...t,big,bore,k,w,d,h,foot,rim,pitchY:h*.462,pivot,
        length:bore*(p.key==='Minotaur'?43.7:38.6)-.22*d,separation:twin?1.063:0}
  }
- const w=big?(early?9.24:10)*k:7.1*k,d=big?(early?9.73:10.45)*k:6.8*k,h=(p.high?2.841:big?early?3.37:3.59:5.3)*k
+ if(!big)return lightSpecs(p,t,bore,deck(p,t.x)-.02)
+ const w=(early?9.24:10)*k,d=(early?9.73:10.45)*k,h=(p.high?2.841:early?3.37:3.59)*k
  const foot=deck(p,t.x)-.02
- const pitchY=h*(big?.454:.59)
- const rim=t.axis!=null?Math.max(foot+.317*k,t.axis-pitchY):foot+(big?.13:.362)+(big?.953:.17)*k+t.lvl*(big?4.48:p.type==='torpedo'?1.99:3.5)*k**.6
+ const pitchY=h*.454
+ const rim=t.axis!=null?Math.max(foot+.317*k,t.axis-pitchY):foot+.13+.953*k+t.lvl*4.48*k**.6
  // Bore length includes the section inside the gunhouse. The visible
  // run here starts at the trunnion, forward of the breech.
- const length=bore*(p.preDread?32.055:p.german&&p.large?42:p.type==='torpedo'?35:p.large?38:39)
- return {...t,big,bore,k,w,d,h,foot,rim,length,pitchY,separation:t.barrels===2?(p.german?1.35:p.calibre===381?1.245:p.med?1.07:1.24):0,pivot:d*.31}
+ const length=bore*(p.preDread?32.055:p.german?42:38)
+ return {...t,big,bore,k,w,d,h,foot,rim,length,pitchY,separation:t.barrels===2?(p.german?1.35:p.calibre===381?1.245:1.24):0,pivot:d*.31}
 }
 export function trainLimits(t,p,desired){
  if(t.cruiserHood){
@@ -86,49 +88,38 @@ export function trainLimits(t,p,desired){
 }
 export function fixedBarbette(y,p,t){
  const {k,x,z,w,d,h,foot,rim,big}=t,l=y.level,n=[24,16,10,7][l]
- const r=w*(big?.48:.365)
+ if(!big)return carriage(y,p,t)
+ const r=w*.48
  y.drum(x,foot-.14,z,r*1.06,rim-foot+.07,p.german?0x647176:0x58676e,n,r,col.plate)
  if(l<2){
    y.drum(x,foot-.036,z,r*1.14,.26*k,col.ring,n,r*1.08)
    y.drum(x,rim-.24*k,z,r*1.032,.2*k,col.shadow,n)
-   if(t.lvl||big)y.drum(x,rim-.49*k,z,r*1.031,.18*k,col.bolt,n)
+   y.drum(x,rim-.49*k,z,r*1.031,.18*k,col.bolt,n)
  }
 }
 function turretShell(y,p,t){
+ if(!t.big)return fork(y,p,t)
  if(p.med)return cpHood(y,t)
- const {k,w,d,h,big}=t,l=y.level
- const facets=p.german&&big?[[.53,.25],[.395,.464],[.22,.50],[-.38,.50],[-.58,.333],[-.58,-.333],[-.38,-.5],[.22,-.50],[.395,-.464],[.53,-.25]]:
- big?[[.515,.31],[.28,.469],[-.12,.505],[-.47,.463],[-.61,.265],[-.61,-.265],[-.47,-.463],[-.12,-.505],[.28,-.469],[.515,-.31]]:
- [[.47,.42],[.315,.50],[-.415,.50],[-.47,.415],[-.47,-.415],[-.415,-.50],[.315,-.50],[.47,-.42]]
- const ring=(v,r,off,slant)=>facets.map(([x,z])=>[(x*r+off)*d,h*(v-Math.max(0,x-.16)*slant),z*w*r])
+ const {w,d,h}=t,l=y.level
  const paint=p.german?0x758188:0x657279,top=p.german?0x434d54:0x5b6366
- const a=ring(0,.973,0,0),b=ring(.13,1,0,0),c=ring(.87,.946,-.024,.15),e=ring(1,p.german?.78:.87,-.048,.1)
- if(l>=2){y.band(a,c,paint);y.close(c,top);return}
- if(p.large)return gunhouse(y,p,t,paint)
- y.close(a,col.shadow,false);y.band(a,b,tint(paint,.76));y.band(b,c,paint);y.band(c,e,tint(paint,1.08));y.close(e,top)
- if(!big){
-   y.block(-.44*d,.29*h,0,.23*k,w*.73,.61*h,col.shadow,.4)
-   return
- }
- if(!l){
-   y.drum(-1.55*k,h-.025,0,.694*k,.139*k,col.plate,12,.646*k,col.ring)
-   for(let s of [-1,1])y.block(.03*d,h-.06*k,s*w*.26,1.191*k,.85*k,.364*k,paint,.55,.781,top)
- }
+ if(l<2)return gunhouse(y,p,t,paint)
+ const facets=p.german?[[.53,.25],[.395,.464],[.22,.50],[-.38,.50],[-.58,.333],[-.58,-.333],[-.38,-.5],[.22,-.50],[.395,-.464],[.53,-.25]]:
+ [[.515,.31],[.28,.469],[-.12,.505],[-.47,.463],[-.61,.265],[-.61,-.265],[-.47,-.463],[-.12,-.505],[.28,-.469],[.515,-.31]]
+ const ring=(v,r,off,slant)=>facets.map(([x,z])=>[(x*r+off)*d,h*(v-Math.max(0,x-.16)*slant),z*w*r])
+ const a=ring(0,.973,0,0),c=ring(.87,.946,-.024,.15)
+ y.band(a,c,paint);y.close(c,top)
 }
 function barrelBank(y,p,t){
+ if(!t.big)return breechBlock(y,p,t)
  if(p.med)return cpTube(y,t,t.pivot)
- const {bore,k,big,separation,length,pivot,d}=t,l=y.level
- const n=[p.large?20:12,8,6,4][l],r=bore*(big?1.66:1.34)
+ const {bore,k,separation,length,d}=t,l=y.level
+ const n=[20,8,6,4][l],r=bore*1.66
  for(let s of (t.barrels===2?[-1,1]:[0])){
    const z=separation*s,tip=length
    const shaft=(a,b)=>[a,0,z]
    if(l>=2){y.tube(shaft(.24*k),shaft(tip),r*1.13,col.gun,n,r*.57);continue}
    const sleeve=(a,b,r0,r1,c)=>y.tube(shaft(a),shaft(b),r0*r,c,n,r1*r,false)
-   if(p.large)sleeve(.264*k,d*.29,1.108,1.135,col.ring)
-   else {
-      sleeve(.25*k,d*.241,1.57,1.21,col.shadow)
-      sleeve(d*.204,d*.303,1.45,1.132,col.plate)
-   }
+   sleeve(.264*k,d*.29,1.108,1.135,col.ring)
    sleeve(d*.28,length*.478,1.12,.964,col.gun)
    sleeve(length*.458,length*.49,1.031,1.034,col.ring)
    sleeve(length*.49,length*.675,.887,.777,col.gun)

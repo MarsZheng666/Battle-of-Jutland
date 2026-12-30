@@ -19,7 +19,9 @@ export function lightStations(p){
    const angled=(x,b,h,z,az=.93,pivot=x)=>{
      for(const j of [0,1])post(x,b+h*j,s*z,s*(az+.325*j),1,[pivot,s*1.1])
    }
-   if(p.med){
+   if(p.boatGun){
+      post(p.bridge-2.181,v+3.317,s*p.w*.554,s*1.16,.361,null,false)
+   }else if(p.med){
      post(p.bridge-1.477,p.top+5.09,s*6.133,s*1.04,.578,null,false)
      post(a+1.982,aft+3.254,s*3.163,s*2.06,.552,null,false)
    }else if(p.german&&p.large){

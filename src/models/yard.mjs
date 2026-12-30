@@ -5,7 +5,7 @@
  */
 import {BufferGeometry,BufferAttribute,Color} from 'three'
 import {TAU} from '../sim/geo.mjs'
-export const WOOD=1,GLASS=2,FLAG=3,IRON=4,NET=5,WATER=6
+export const WOOD=1,GLASS=2,FLAG=3,IRON=4,NET=5,WATER=6,LINO=9
 export const col={
  shadow:0x212a30,black:0x121b22,dark:0x354047,bolt:0x7b8586,plate:0x546168,
  ring:0x454d52,edge:0x909797,white:0xc9c6b8,brass:0x947247,deck:0x887765,

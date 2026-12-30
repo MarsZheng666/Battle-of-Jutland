@@ -1,3 +1,4 @@
+import {destroyerPlan,boatGun,fitting}from './destroyers.mjs'
 import {armouredPlan,armourTypes}from './armoured-cruisers.mjs'
 import {wingDeck}from './wing-decks.mjs'
 import {baseline}from './optics.mjs'
@@ -163,6 +164,8 @@ const stacks={
 function lightPlan(c,s){
  if(c.type==='CA')return armouredPlan(c.key)
  if(cruiser(c.key))return cruisers(c)
+ const pattern=destroyerPlan(c,s)
+ if(pattern)return pattern
  const L=c.length,w=c.beam,cr=['CL','AV'].includes(c.type),gb=s.fleet==='GB'
  const fp=stacks[c.key]
  const S=fp.map((u,i)=>[u*.01*L,w*(cr?(.204+Number(fp.length===2)*.112):(.194+(fp.length===2?.073:0))),w*(cr?.191:.202),L*((cr?.138:.149)+(gb?.008:0)-(i?0:-.003))])
@@ -260,7 +263,7 @@ export function planFor(c,s){
    seydlitz:['deepCowl'],tiger:['poleTop'],konig:['flagship'],marlborough:['flagship']
  }
  const shelter=wingDeck(c.key,side,side+raise),battery=sixInch(c.key),early=earlyWorks(c.key,s.id)
- return {...c,armour:armourTypes[c.key],preDread:c.type==='PD',shelter,tors,high:highSeas[c.key],poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
+ return {...c,pattern:fitting(c,s),boatGun:boatGun(c,s),stacks:stacks.length,armour:armourTypes[c.key],preDread:c.type==='PD',shelter,tors,high:highSeas[c.key],poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
    battery,early,recess:battery?returns(battery):null,second:shelter?[...shelter.forward,...shelter.after].map(v=>v[0]):early?[...early.f,...early.a].map(v=>v[0]):battery?[...battery.ports.map(v=>v[0]),battery.deck[0]]:second,german,large,med,type,
    h:c.length*.5,w:c.beam*.5,top:side+raise,flag:s.flag,mod:mods[s.id]||[],id:s.id}
 }

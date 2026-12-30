@@ -115,7 +115,7 @@ for(const [ids,note,refs,dispute] of table('aftermath')){
 }
 for(const s of ships)assert.equal(Boolean(s.later),!loss.some(d=>d.ship===s.id),s.id+' has either loss or later history')
 import {operationM}from '../data/barrier.mjs'
-const db={operationM,version:'1916.2',ranges:ranges(read('ranges.txt'),byID,sources),contacts,assists,transfers,start:chron[0].time,end:chron.at(-1).time,chapters,chron,ships,classes,units,damage,gunfire,torpedoes,searchlights,sources}
+const db={operationM,version:'1916.3',ranges:ranges(read('ranges.txt'),byID,sources),contacts,assists,transfers,start:chron[0].time,end:chron.at(-1).time,chapters,chron,ships,classes,units,damage,gunfire,torpedoes,searchlights,sources}
 fs.mkdirSync('public/data',{recursive:true})
 fs.writeFileSync('public/data/battle.json',JSON.stringify(db))
 console.log('Catalogue',Object.entries(db).map(([k,v])=>typeof v==='object'?k+' '+Object.keys(v).length:'').filter(Boolean).join(' · '))

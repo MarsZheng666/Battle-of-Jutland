@@ -1,3 +1,4 @@
+import {fitting}from '../../data/destroyers.mjs'
 import {airship}from './l11.mjs'
 import {seaplane}from './short184.mjs'
 import {packet}from './fjord.mjs'
@@ -22,7 +23,7 @@ export function shipGeometry(c,s,level=0,dynamic=level<2){
 }
 export function geometryKey(c,s,level){
  const indiv=s.flag||s.id==='revenge'||s.id==='stettin'||['Bellerophon','StVincent','Colossus','Lion','QE','IronDuke','Invincible','Indefatigable','Kaiser','Deutschland'].includes(c.key)
- return (indiv&&level<2?s.id:c.key)+'@'+level
+ return (indiv&&level<2?s.id:fitting(c,s))+'@'+level
 }
 export function disposePlan(data){
  for(const b of data.casemates||[]){b.shell.dispose();b.shield?.dispose()}

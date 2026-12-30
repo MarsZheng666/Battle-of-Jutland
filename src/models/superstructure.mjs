@@ -1,3 +1,4 @@
+import {boatBridge,destroyerDeck}from './destroyer-works.mjs'
 import {cruiserWorks,lightTop}from './ca-deck.mjs'
 import {wingWorks}from './wing-works.mjs'
 import {earlyWorksDeck}from './early-works.mjs'
@@ -105,7 +106,11 @@ function funnel(y,p,fp,i){
  const [x,d,w,h]=fp,l=y.level,k=unit(p),g=p.german
  const v=deck(p,x)-.18,r=d*.5,b=w*.5,c=tint(skin(p),g?.87:.927),rake=p.type==='tender'?.176:p.type==='torpedo'?.068:p.med?.041:0
  const n=[30,16,10,6][l],rx=t=>x-rake*(t-v)
- const circle=(t,f=1)=>oval(rx(t),t,0,r*f,b*f,n)
+ const circle=(t,f=1)=>{
+   const section=oval(rx(t),t,0,r*f,b*f,n)
+   if(p.pattern==='ThornycroftM')for(const a of section)a[2]=Math.sign(a[2])*Math.min(Math.abs(a[2])*1.274,b*f)
+   return section
+ }
  const band=(base,top,r0,r1,shade,inv=false)=>y.band(circle(base,r0),circle(top,r1),shade,true,0,inv)
  const tight=p.layout==='HEX'||p.med||p.type==='cruiser'
  const boot=v+.164*(h-v)
@@ -165,7 +170,7 @@ function mast(y,p,mp,idx){
  const [x,h,legs,spot,sign=-1]=mp,k=unit(p),l=y.level,c=tint(skin(p),.899)
  if(legs===0)return
  if(poleGear(p))return pole(y,p,mp,idx)
- const upper=(p.med?.209:p.german?.312:.337)*k,lower=(p.med?.451:p.german?.562:.689)*k
+ const upper=(p.boatGun?.192:p.med?.209:p.german?.312:.337)*k,lower=(p.boatGun?.36:p.med?.451:p.german?.562:.689)*k
  const v=deck(p,x)
  const main=idx===0,wide=main?1:.76
  const top=Math.min(spot,h*.852)
@@ -185,7 +190,7 @@ function mast(y,p,mp,idx){
    }
  }
  if(p.med&&main)lightTop(y,p,x,top,k)
- else if(main||legs===3||p.german&&p.large){
+ else if(main&&!p.boatGun||legs===3||p.german&&p.large){
    const w=k*(main?6.18:p.shelter?5.103:4.1)*(p.german?.76:1)
    const a=[x,top,0],abi=main?2.94:1.62
    y.block(x,top-.4*k,0,w*.86,w,.43*k,col.gun,.27,1,col.deck)
@@ -196,7 +201,7 @@ function mast(y,p,mp,idx){
       for(let s of sides)y.tube([x,top-2.63*k,0],[x,top-.3*k,s*w*.435],.119*k,col.bolt,6)
       if(main&&p.large&&!p.shelter)finder(y,p,x+.62*k,top+(abi+.24)*k,0,.749*k,4.68)
    }
- }else if(l<2){
+ }else if(l<2&&!p.boatGun){
     y.drum(x,top,0,1.93*k,.47*k,col.bolt,12)
     if(!l){const edge=oval(x,top+.44*k,0,1.89*k,1.89*k,10);y.rail([...edge,edge[0]],.8*k)}
  }
@@ -389,10 +394,11 @@ function colours(y,p){
 export function superstructure(y,p){
  y.part('bridge')
  const tools={windows,ladder,finder,boat}
- const bridgePoint=p.med?cruiserWorks(y,p,tools):p.shelter?wingWorks(y,p,tools):p.early?earlyWorksDeck(y,p,tools):p.high?seabridge(y,p,tools):p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
+ const bridgePoint=p.boatGun?boatBridge(y,p,tools):p.med?cruiserWorks(y,p,tools):p.shelter?wingWorks(y,p,tools):p.early?earlyWorksDeck(y,p,tools):p.high?seabridge(y,p,tools):p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
  if(!p.med&&!cats(p)&&!p.battery&&!p.high&&!p.early&&!p.shelter){
    y.part('utility')
-   utilityDeck(y,p)
+   if(p.boatGun&&!leaders(p))destroyerDeck(y,p,tools)
+   else utilityDeck(y,p)
  }
  p.stacksPlan.forEach((s,i)=>{y.part('funnel',{i});funnel(y,p,s,i)})
  p.masts.forEach((s,i)=>{

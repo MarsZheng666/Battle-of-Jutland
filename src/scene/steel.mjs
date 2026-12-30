@@ -183,6 +183,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
    vec3 V=cameraPosition-vWorld;
    float dist=length(V);
    V=normalize(V);
+   bool lino=abs(kind-9.)<.1;
    bool deck=kind>.78&&kind<1.2;
    bool plate=kind>3.79&&kind<4.25;
    bool glazing=kind>1.79&&kind<2.27;
@@ -221,7 +222,13 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
         ao*=1.-.29*exp(-abs(pos.z)/3.44)*exp(-abs(pos.x)/48.);
       }
 
-      if(!deck&&!ensign&&uDetail>1.5){
+      if(lino){
+         float seam=1.-smoothstep(.0017,.005+fwidth(pos.x)*.16,abs(fract(pos.x*.314)-.5));
+         float joint=seam*(1.-smoothstep(11.,126.,dist));
+         paint=mix(paint,vec3(.24,.158,.072),joint*.69);
+         N=normalize(N+.083*(texture2D(grain,mainUV*.414).xzy-.5));
+      }
+      if(!lino&&!deck&&!ensign&&uDetail>1.5){
         vec2 dt=texture2D(ironN,uv).rg-.5;
         N=normalize(N+vec3(dt.x,dt.y,dt.x)*.186);
       }
@@ -240,7 +247,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
    vec3 H=normalize(uDirection+V);
    float shadow=occlusion(vWorld,.00039+.00066*(1.-incidence));
    float fresnel=.033+.141*pow(1.-facing,3.);
-   float lobe=pow(sat(dot(N,H)),glazing?106.:deck?9.:34.);
+   float lobe=pow(sat(dot(N,H)),glazing?106.:lino?16.:deck?9.:34.);
    vec3 indirect=uAmbient*(.37+.71*vert);
    float front=sat(.55+.44*dot(N,normalize(vec3(-.32,.21,.61))));
    indirect*=.827+front*.27;
@@ -249,7 +256,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
    indirect+=vec3(.026,.037,.054)*night*(.38+.79*vert+.54*(1.-facing));
    incidence*=1.-night;
    vec3 col=paint*ao*(indirect+uDaylight*(.21+incidence*1.23)*(.54+.46*shadow));
-   float glow=glazing?.32:deck?.065:.72;
+   float glow=glazing?.32:lino?.16:deck?.065:.72;
    col+=uDaylight*fresnel*lobe*glow*shadow;
    if(glazing)col+=uDome*(.13+.61*pow(1.-facing,3.));
    if(uShowroom>.1){

@@ -60,7 +60,8 @@ const materialTypes=[
  ['Mesh and davit metalwork',.742,.259,null,1],
  ['Waterline fitting',.773,.172,null,1],
  ['Canvas gaiter',.921,.015,null,1],
- ['Danish colours',.951,0,'pennant',1]
+ ['Danish colours',.951,0,'pennant',1],
+ ['Linoleum deck covering',.943,.016,null,1]
 ]
 const surface=key=>key>=10?0:key
 const unit=(x,y,z)=>{

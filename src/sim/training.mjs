@@ -10,7 +10,7 @@ export function trainReference(t,c){
  return t.home
 }
 function envelope(plan,g){
- const a=table.classes[plan.key]?.[g.name]
+ const a=table.classes[plan.pattern??plan.key]?.[g.name]
  const out=new Uint16Array(360)
  if(a)for(let j=0;j<a.length;j+=2)out.fill(a[j+1],a[j],a[j+2]??360)
  return out
