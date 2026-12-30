@@ -122,6 +122,21 @@ export class NorthSea{
     if(this.effects)r.render(this.effects.scene,camera)
     this.stat={calls:r.info.render.calls,triangles:r.info.render.triangles,geometries:r.info.memory.geometries,onscreen:this.fleet.visible.length}
  }
+ async submitted(){
+   const gl=this.renderer.getContext()
+   if(gl.isContextLost())return
+   // Poll an actual WebGL2 fence instead of synchronously reading the
+   // framebuffer, or assuming that WebGLRenderer.compile warms all variants.
+   const fence=gl.fenceSync(gl.SYNC_GPU_COMMANDS_COMPLETE,0)
+   if(!fence)return
+   gl.flush()
+   const limit=performance.now()+1200
+   try{
+     while(gl.clientWaitSync(fence,0,0)===gl.TIMEOUT_EXPIRED&&performance.now()<limit){
+       await new Promise(resolve=>requestAnimationFrame(resolve))
+     }
+   }finally{gl.deleteSync(fence)}
+ }
  select(px,py){
     this.mouse.set(px/this.width*2-1,1-py/this.height*2)
     this.ray.setFromCamera(this.mouse,this.camera)

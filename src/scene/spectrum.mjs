@@ -110,6 +110,8 @@ export class WaveField{
    this.camera=new T.Camera()
    this.time=NaN
  }
+ // A restored WebGL context keeps the CPU timestamp but loses every GPU texel.
+ invalidate(){this.time=NaN}
  update(renderer,w,quality){
     if(!this.enabled)return
     this.u.uSpectrum.value=quality>0?1:0

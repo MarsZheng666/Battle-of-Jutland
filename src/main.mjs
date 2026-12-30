@@ -28,9 +28,9 @@ const viewAllowed=(key)=>viewOptions.some(([id])=>id===key)
 const describeBrowserError=e=>String(e?.message||e).slice(0,130)
 
 class Exhibition{
- constructor(db,tracks,photos,land,maps,sea){
+ constructor(db,sim,land,maps,sea){
     this.maps=maps;this.sea=sea
-    const sim=this.sim=new Campaign(db,tracks,photos)
+    this.sim=sim
     const pref=setting()
     this.notify=(s,d=2700)=>{
        clearTimeout(this.toast)
@@ -430,7 +430,9 @@ class Exhibition{
      this.notify('三维渲染上下文中断，已切到海图并暂停。',7000)
    })
    $('sea').addEventListener('webglcontextrestored',()=>{
-      this.sea=this.pausedSea;this.pausedSea=null;this.resize();this.refresh()
+      this.sea=this.pausedSea;this.pausedSea=null
+      this.sea?.seaField.invalidate()
+      this.resize();this.refresh()
       this.notify('三维渲染已经恢复，可返回战役复现。')
    })
  }
@@ -664,7 +666,30 @@ async function start(){
    if(maps&&canvas.getContext('webgl2',{alpha:false,antialias:true,stencil:false,powerPreference:'high-performance'})){
       try{sea=new NorthSea(canvas,maps)}catch(e){console.warn('WebGL 2',e)}
    }
-   const app=new Exhibition(db,binary,photos,land,maps,sea)
+   const sim=new Campaign(db,binary,photos)
+   if(sea){
+     // Exercise the actual reflection, shadow, spray and volume passes with
+     // a separate camera before starting playback. Never fire UI/audio cues.
+     const preview=new Director(sim)
+     const level=Number(params.get('quality')??setting().quality??2)
+     sea.adjust([0,1,2,3].includes(level)?level:2)
+     canvas.style.visibility='hidden'
+     sea.resize(288,162);preview.aspect(288,162)
+     try{
+       for(const [t,progress,label]of [[59163,.86,'正在准备日间炮火与烟柱'],[80432,.94,'正在准备夜间照明']]){
+         update(progress,label)
+         await tick()
+         const cue=preview.cue(t)
+         sim.seek(t,cue.id)
+         sea.draw(sim,preview.frame(t,cue,true))
+       }
+       await sea.submitted()
+     }catch(e){
+       console.warn('WebGL 2 · 载入场景',e)
+       sea=null
+     }finally{canvas.style.visibility=''}
+   }
+   const app=new Exhibition(db,sim,land,maps,sea)
    update(1,'北海 · 1916')
    await tick()
    if(params.get('inspect')==='1')window.jutland=app
