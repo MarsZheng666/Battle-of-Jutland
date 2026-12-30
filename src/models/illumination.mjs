@@ -19,7 +19,10 @@ export function lightStations(p){
    const angled=(x,b,h,z,az=.93,pivot=x)=>{
      for(const j of [0,1])post(x,b+h*j,s*z,s*(az+.325*j),1,[pivot,s*1.1])
    }
-   if(p.german&&p.large){
+   if(p.med){
+     post(p.bridge-1.477,p.top+5.09,s*6.133,s*1.04,.578,null,false)
+     post(a+1.982,aft+3.254,s*3.163,s*2.06,.552,null,false)
+   }else if(p.german&&p.large){
      if(['Moltke','Seydlitz'].includes(p.key)){
        angled(f[0]-2.64*s,f[3]-6.95,2.98,3.85,1.09,f[0])
        angled(a-.86,aft+7.15,3.04,2.7,1.87,a)

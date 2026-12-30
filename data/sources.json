@@ -3496,5 +3496,107 @@
     "国王级 · 桨舵资料",
     "https://www.sms-navy.com/bb/sms_bb_konig.htm",
     "3 轴，3 叶 3.80 米桨，并列双舵。仅据此站校对工程项目，具体站距、叶剖面仍是推演。"
+  ],
+  "CAMU": [
+    "格林尼治皇家博物馆 · J9965",
+    "弥诺陶洛斯号的主甲板及弹药提升筒",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-61074",
+    "参照同一馆藏发布的 J9965 图，辨认两座中线炮塔、两舷各五座 7.5 英寸炮塔和四根烟囱。量取的是压缩图，站位为近似值。"
+  ],
+  "CAMF": [
+    "格林尼治皇家博物馆",
+    "弥诺陶洛斯号 · 艏楼、艇位图",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-667998",
+    "参照该舰上部结构和舰载艇的收存。"
+  ],
+  "CAMP": [
+    "格林尼治皇家博物馆",
+    "弥诺陶洛斯号 · 完工侧剖图",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-667995",
+    "竣工时的短烟囱和早期指挥位置只用于确认站位。"
+  ],
+  "CAMR": [
+    "World War 1 Naval Combat",
+    "弥诺陶洛斯级烟囱加高",
+    "https://www.worldwar1.co.uk/armoured-cruiser/hms-minotaur.html",
+    "原烟囱较短，约 1909 至 1910 年加高。模型高度按照片、识别图和原始侧剖的差额推演。"
+  ],
+  "CAMB": [
+    "布拉西海军年鉴 · 1912",
+    "弥诺陶洛斯级 · 舷侧与俯视示意",
+    "https://commons.wikimedia.org/wiki/File%3AMinotaur_class_cruiser_diagrams_Brasseys_1912.jpg",
+    "同各舰馆藏图及照片对照，图中甲板线为简化示意。"
+  ],
+  "CAWP": [
+    "格林尼治皇家博物馆",
+    "科克伦号 · 侧剖图",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-52712",
+    "四烟囱和前后主炮的纵向相对位置。"
+  ],
+  "CAWU": [
+    "格林尼治皇家博物馆",
+    "科克伦号 · 上甲板图",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-52713",
+    "9.2 英寸翼炮之间为两门 7.5 英寸单炮。两舷对称布置，武士号按同级推演。"
+  ],
+  "CAWB": [
+    "布拉西海军年鉴 · 1912",
+    "武士级 · 翼炮和舰艉结构",
+    "https://commons.wikimedia.org/wiki/File%3AWarrior_class_cruiser_diagrams_Brasseys_1912.jpg",
+    "按年鉴核对各炮位的顺序，模型位置优先按 CAWU 作比例量取。"
+  ],
+  "CAEP": [
+    "格林尼治皇家博物馆",
+    "黑王子号 · 侧剖图",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-51098",
+    "司令塔、通风和烟囱相对位置。不能将原图的下层副炮沿用至海战。"
+  ],
+  "CAEU": [
+    "格林尼治皇家博物馆",
+    "黑王子号 · 上甲板图",
+    "https://www.rmg.co.uk/collections/objects/rmgc-object-51099",
+    "主炮轴位、舰桥与后桅基座。爱丁堡公爵号按同级推演。"
+  ],
+  "CAER": [
+    "J. Rickard · History of War",
+    "爱丁堡公爵级 · 1916 年 3 月更换副炮",
+    "https://www.historyofwar.org/articles/weapons_duke_of_edinburgh_class_cruisers.html",
+    "竣工时下层每舷五门 6 英寸炮。战前改为每舷三门带盾炮，置于两门翼炮之间。各舰具体炮座位置仍待复核。"
+  ],
+  "CAEB": [
+    "Burntwood Family History Group",
+    "霍华德·洛克利 · 黑王子号的改装",
+    "https://www.bfhg.org.uk/howard-frank-lockley",
+    "黑王子号 1916 年 3 月改装，换用六门独立带盾炮。与级别舰史交叉比对。"
+  ],
+  "CAEH": [
+    "Baldwin’s · 第 39 页",
+    "爱丁堡公爵号 · 信号兵查尔斯·卡宾的服役纪要",
+    "https://www.baldwin.co.uk/wp-content/uploads/2023/08/E-SALE2_MEDALS_sm3.pdf#page=39",
+    "附记六门炮转到上甲板及旧炮口封板。内容可能源自通行舰史，不作独立原始资料。"
+  ],
+  "CAHP": [
+    "布拉西海军年鉴 · 1905 · 图版七",
+    "德文郡级 · 舰侧和俯视图",
+    "https://commons.wikimedia.org/wiki/File%3ADevonshire_class_cruiser_-_Brassey%27s_Naval_Annual_1905.png",
+    "用原始图确认翼炮在前桅两侧、下层炮口及后双层炮廓站位。"
+  ],
+  "CAHR": [
+    "邓迪大学 · Rowland 等 · 2020",
+    "HMS Hampshire 100 · 第 12 至 14、73、80 页",
+    "https://discovery.dundee.ac.uk/ws/files/41490021/HMS_Hampshire_report.pdf#page=27",
+    "汉普郡号在贝尔法斯特于 1916 年 1 月 10 日至 2 月 16 日间拆出四门下层炮，移至上甲板装防盾。原炮口封闭，舰艉上层两炮保留。沉船调查证实舯部炮廓已空。"
+  ],
+  "NB75I": [
+    "NavWeaps · Tony DiGiulian",
+    "英制 7.5 英寸 45 倍径 Mk I",
+    "https://mail.navweaps.com/Weapons/WNBR_75-45_mk1.php",
+    "德文郡级四座单装炮。15 度表列射程 14,000 码，另有实际略短的说法。"
+  ],
+  "NB75V": [
+    "NavWeaps · Tony DiGiulian",
+    "英制 7.5 英寸 50 倍径 Mk II、Mk V",
+    "https://www.navweaps.com/Weapons/WNBR_75-50_mk2.php",
+    "武士级与弥诺陶洛斯级的单装炮塔，发射初速 862 米每秒。按 2crh 弹估算射程，未假定已经全部换用 4crh。"
   ]
 }

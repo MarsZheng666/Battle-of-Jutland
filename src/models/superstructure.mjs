@@ -1,3 +1,4 @@
+import {cruiserWorks,lightTop}from './ca-deck.mjs'
 import {wingWorks}from './wing-works.mjs'
 import {earlyWorksDeck}from './early-works.mjs'
 import {seabridge}from './seabridge.mjs'
@@ -164,7 +165,7 @@ function mast(y,p,mp,idx){
  const [x,h,legs,spot,sign=-1]=mp,k=unit(p),l=y.level,c=tint(skin(p),.899)
  if(legs===0)return
  if(poleGear(p))return pole(y,p,mp,idx)
- const upper=(p.german?.312:.337)*k,lower=(p.german?.562:.689)*k
+ const upper=(p.med?.209:p.german?.312:.337)*k,lower=(p.med?.451:p.german?.562:.689)*k
  const v=deck(p,x)
  const main=idx===0,wide=main?1:.76
  const top=Math.min(spot,h*.852)
@@ -183,7 +184,8 @@ function mast(y,p,mp,idx){
     if(l<2)y.cable([x+sign*3.22*k,(v+top)*.5,s*dz*k*.5],[x,(v+top)*.5,0],.149*k,c)
    }
  }
- if(main||legs===3||p.german&&p.large){
+ if(p.med&&main)lightTop(y,p,x,top,k)
+ else if(main||legs===3||p.german&&p.large){
    const w=k*(main?6.18:p.shelter?5.103:4.1)*(p.german?.76:1)
    const a=[x,top,0],abi=main?2.94:1.62
    y.block(x,top-.4*k,0,w*.86,w,.43*k,col.gun,.27,1,col.deck)
@@ -223,7 +225,7 @@ function mast(y,p,mp,idx){
    }
  }
  if(l<2){
-   const flank=p.tors.some(t=>t.z&&Math.abs(t.x-x)<16*k)
+   const flank=p.med||p.tors.some(t=>t.z&&Math.abs(t.x-x)<16*k)
    for(let s of sides){
     const pin=(u,r)=>{
        const a=[u,deck(p,u)+.042,s*p.w*(flank?.083:r)]
@@ -295,8 +297,8 @@ function utilityDeck(y,p){
  if(!small){
    for(let i=0;i<p.stacksPlan.length;i++){
      const [x,d,b]=p.stacksPlan[i],v=deck(p,x)
-     const cramped=p.med&&p.key!=='Minotaur'||p.layout==='HEX'
-     const beam=cramped?w*(p.med?.342:.315):wing?w*.51:p.type==='cruiser'?w*.798:Math.min(w*1.33,b+6.05*k)
+     const cramped=p.layout==='HEX'
+     const beam=cramped?w*.315:wing?w*.51:p.type==='cruiser'?w*.798:Math.min(w*1.33,b+6.05*k)
      y.block(x,v-.09,0,d+3.64*k,beam,1.93*k,tint(c,.842),.32,1,col.gun)
      y.block(x,v+1.85*k,0,d+3.92*k,beam+.25,.2*k,col.plate,.32,1,col.deck)
      if(l<2&&!wing&&!cramped&&p.type!=='cruiser')for(let s of sides){
@@ -312,7 +314,7 @@ function utilityDeck(y,p){
  const rear=p.masts[1][0],v=deck(p,rear)
  const room=p.tors.every(t=>Math.abs(t.x-rear)>12.24*k||Math.abs(t.z)>2.11*k)
  if(room&&!small&&p.type!=='tender'){
-   const w2=p.layout==='HEX'||p.med?6.04:wing?8.21:10.59
+   const w2=p.layout==='HEX'?6.04:wing?8.21:10.59
    y.block(rear,v,0,k*9.14,k*w2,k*3.51,tint(c,.913),.35,.94,col.plate)
    y.block(rear,v+3.41*k,0,k*9.77,k*(w2+1.7),.35*k,col.plate,.31,1,col.deck)
    y.block(rear+k,v+3.72*k,0,k*5.47,k*6.34,k*2.17,c,.41,.91,col.gun)
@@ -324,10 +326,10 @@ function utilityDeck(y,p){
  if(l>1)return
  if(!small){
    const places=p.key==='Invincible'?[18.86,-32.2]:p.type==='tender'?[5.41]:p.key==='IronDuke'?[12.7,.13,-30.44]:p.key==='Konig'?[16.44,-16.3]:p.key==='Agincourt'?[29,-21.61]:wing?[p.masts[0][0]-2.1,rear]:p.large?
-     (p.stacksPlan.length===1?[x1-.77,-11.4]:p.stacksPlan.map(t=>t[0])):p.med?[12.82,-12.6]:p.key==='Arethusa'?[7.28,-9.8]:[4.22,-9.8]
+     (p.stacksPlan.length===1?[x1-.77,-11.4]:p.stacksPlan.map(t=>t[0])):p.key==='Arethusa'?[7.28,-9.8]:[4.22,-9.8]
    for(let i=0;i<places.length;i++)for(let s of sides){
       const x=places[i],sz=(p.large?10.4:9.31)*k,v=deck(p,x)+k*1.75,z=(p.large?.666:.738)*w*s
-      if(p.tors.some(t=>Math.abs(t.x-x)<sz*(p.med?1.37:1.07)&&Math.abs(t.z-z)<(p.large?5.26:4.26)*k))continue
+      if(p.tors.some(t=>Math.abs(t.x-x)<sz*1.07&&Math.abs(t.z-z)<(p.large?5.26:4.26)*k))continue
       if(p.banks.some(t=>Math.abs(t.x-x)<sz*.58+3.9&&Math.abs(t.z-z)<4*k))continue
       y.block(x,v-.3*k,z,sz*1.13,sz*.29,.246*k,col.plate,.15)
       if(!(p.german&&p.large))boat(y,x,v,z,sz,i%2?col.bolt:col.white,!!(i%2))
@@ -341,7 +343,7 @@ function utilityDeck(y,p){
       }
    }
    if(p.large||p.med){
-     const x=p.key==='Tiger'?x1+2.18:p.key==='Invincible'?rear-9.61:p.med?-.017*p.length:wing?(p.german&&['Seydlitz','Moltke'].includes(p.key)?p.stacksPlan.at(-1)[0]:rear-1.77):['KGV','Orion','IronDuke','Konig','Erin','Canada'].includes(p.key)?rear+2.43:Math.min(-5,x2),u=deck(p,x)
+     const x=p.key==='Tiger'?x1+2.18:p.key==='Invincible'?rear-9.61:wing?(p.german&&['Seydlitz','Moltke'].includes(p.key)?p.stacksPlan.at(-1)[0]:rear-1.77):['KGV','Orion','IronDuke','Konig','Erin','Canada'].includes(p.key)?rear+2.43:Math.min(-5,x2),u=deck(p,x)
      for(let s of sides){
         const z=s*w*(p.key==='Invincible'?.296:.42),h=u+9.64*k
         y.tube([x,u-1,z],[x,h,z],.416*k,col.plate,9,.312*k)
@@ -387,8 +389,8 @@ function colours(y,p){
 export function superstructure(y,p){
  y.part('bridge')
  const tools={windows,ladder,finder,boat}
- const bridgePoint=p.shelter?wingWorks(y,p,tools):p.early?earlyWorksDeck(y,p,tools):p.high?seabridge(y,p,tools):p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
- if(!cats(p)&&!p.battery&&!p.high&&!p.early&&!p.shelter){
+ const bridgePoint=p.med?cruiserWorks(y,p,tools):p.shelter?wingWorks(y,p,tools):p.early?earlyWorksDeck(y,p,tools):p.high?seabridge(y,p,tools):p.battery?dreadnought(y,p,tools):cats(p)?battlecruiser(y,p,tools):bridge(y,p)
+ if(!p.med&&!cats(p)&&!p.battery&&!p.high&&!p.early&&!p.shelter){
    y.part('utility')
    utilityDeck(y,p)
  }

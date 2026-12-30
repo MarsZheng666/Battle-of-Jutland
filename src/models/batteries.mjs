@@ -1,3 +1,4 @@
+import {cruiserStations,cruiserBattery}from './ca-battery.mjs'
 import {oldStations,oldBattery}from './predreadnought.mjs'
 import {deckGuns}from './wing-works.mjs'
 import {sixBattery,sixStations}from './six-inch.mjs'
@@ -7,10 +8,11 @@ import {deck,hullPoint}from './hull.mjs'
 // shadowed aperture, rotating shield, lintel and a common deck above.
 // In particular the German flush-deck cruisers carried a battery deck
 // BELOW their weather deck, independent of any forecastle break.
-const recessed=new Set(['QE','IronDuke','Erin','Canada','Revenge','Tiger','Agincourt','Edinburgh','Devonshire'])
+const recessed=new Set(['QE','IronDuke','Erin','Canada','Revenge','Tiger','Agincourt'])
 const enclosedBL=p=>['Canada','Agincourt'].includes(p.key)
 const fourInch=p=>['Caroline','Calliope','Cambrian','Arethusa'].includes(p.key)
 export function caseStations(p){
+ if(p.med)return cruiserStations(p)
  if(p.preDread)return oldStations(p)
  if(p.shelter)return p.shelter.stations
  if(p.battery)return sixStations(p)
@@ -97,9 +99,9 @@ function trainable(t,l){
  return {...t,shell:y.geo(),shield:portLip(t,l)}
 }
 function breech(y,x,z,base,p,s,inside,mobile){
- const l=y.level,dh=inside?1.34:p.med?1.41:p.large?1.15:1.11,h=base+dh
+ const l=y.level,dh=inside?1.34:p.large?1.15:1.11,h=base+dh
  const calibre=+(p.secondary.match(/(\d+) mm/)?.[1]||102)*.001
- const r=calibre>=.14?1.43:.952,dir=Math.sign(x||1)
+ const dir=Math.sign(x||1)
  const arm=calibre>=.14?calibre*35:calibre*36
  const spread=inside?(Math.abs(x)>p.h*.261?.486:.19):.23
  const axis=f=>[x+dir*f*arm*spread,h+.152*f,z+s*f*arm*Math.sqrt(1-spread*spread)]
@@ -131,11 +133,6 @@ function breech(y,x,z,base,p,s,inside,mobile){
       if(!l)for(let j=-2;j<=2;j++){
          y.tube(wall(j*.383,roof-.24,1.358),wall(j*.383,roof-.24,1.401),.037,col.bolt,5)
       }
-   }else if(p.med){
-      y.drum(x,base,z,r*1.19,.48,col.ring,10,r)
-      y.drum(x,base+.4,z,r,2.24,col.plate,12,r*.93,col.bolt)
-      y.drum(x,base+2.63,z,r,.161,col.bolt,12,r*.96,col.gun)
-      y.block(x+dir*.28,h-.433,z+s*1.33,.66,.21,.991,col.shadow)
    }else{
       y.drum(x,base,z,.626,.294,col.plate,9,.591)
       y.drum(x,base+.27,z,.294,.81,col.ring,8,.391)
@@ -158,6 +155,7 @@ function breech(y,x,z,base,p,s,inside,mobile){
 export function secondary(y,p,mobile=false){
  if(p.preDread)return oldBattery(y,p,mobile)
  if(y.level>2||p.early||p.key==='Lion'||p.key==='QueenMary')return
+ if(p.med)return cruiserBattery(y,p,mobile)
  if(p.shelter){
     deckGuns(y,p,mobile)
     return mobile?p.shelter.stations.map(t=>trainable(t,y.level)):[]
@@ -171,7 +169,7 @@ export function secondary(y,p,mobile=false){
       const inside=below
       const base=deck(p,x)+(inside?-2.69:.028)
       const beam=hullPoint(p,x,base+1.33,1)[2]
-      const z=inside?s*(beam-.29):p.med?s*p.w*.357:s*Math.min(beam-1.11,p.w*(p.large?.719:.714))
+      const z=inside?s*(beam-.29):s*Math.min(beam-1.11,p.w*(p.large?.719:.714))
       if(prev&&inside&&y.level<2&&Math.abs(prev.base-base)<.77){
          const strip=(point,h,d)=>[point.x,point.base+h,point.z+s*d]
          const end={x,z,base}

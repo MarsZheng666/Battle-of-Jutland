@@ -1,3 +1,4 @@
+import {armouredPlan,armourTypes}from './armoured-cruisers.mjs'
 import {wingDeck}from './wing-decks.mjs'
 import {baseline}from './optics.mjs'
 import {earlyWorks}from './early.mjs'
@@ -147,7 +148,7 @@ export const capitalPlans={
 
 // Profile specific funnel stations (% length), forward of stern is positive, 0 at midship.
 const stacks={
-  Minotaur:[11.5,4,-4.6,-11.3],Edinburgh:[10,3,-3,-10],Warrior:[10.6,3.2,-3.2,-10.6],Devonshire:[10.6,3.4,-3.4,-10.6],
+
   Arethusa:[11.2,3.4,-7.4],Caroline:[11.3,4.5,-5.6],Calliope:[9.6,-2.2],Cambrian:[11.2,-1.4],
   Chatham:[12.6,5.5,-3.1,-10.3],Birmingham:[11.3,4.3,-4.8,-11.7],Birkenhead:[9.8,0,-10.3],
   Weymouth:[10.6,2.7,-5.8,-13.1],Bristol:[12,4.1,-3.8,-11.7],Boadicea:[9.2,-5.7],Blonde:[10.1,-6.4],Active:[9.6,-6.8],
@@ -160,8 +161,9 @@ const stacks={
   B97:[11.22,3.81,-9.12],G101:[11.51,3.97,-9.46],G41:[13.26,-3.88],V48:[12.39,-3.51]
 }
 function lightPlan(c,s){
+ if(c.type==='CA')return armouredPlan(c.key)
  if(cruiser(c.key))return cruisers(c)
- const L=c.length,w=c.beam,arm=c.type==='CA',cr=arm||['CL','AV'].includes(c.type),gb=s.fleet==='GB'
+ const L=c.length,w=c.beam,cr=['CL','AV'].includes(c.type),gb=s.fleet==='GB'
  const fp=stacks[c.key]
  const S=fp.map((u,i)=>[u*.01*L,w*(cr?(.204+Number(fp.length===2)*.112):(.194+(fp.length===2?.073:0))),w*(cr?.191:.202),L*((cr?.138:.149)+(gb?.008:0)-(i?0:-.003))])
  const M=[[L*(cr?.186:c.type==='TB'?.254:.201),L*(cr?.275:.256),1,L*.178,-1],[-L*(cr?.21:.239),L*(cr?.26:.178),1,L*.157,1]]
@@ -179,15 +181,13 @@ function lightPlan(c,s){
        mine?[[16.12,33.1,1,18.47,-1],[-32.73,19.25,1,12,1]]:[[21.17,27.6,1,17.3,-1],[-28.03,16.5,1,11.09,1]],
        mine?22.21:26.06,mine?15.13:20.64,2.69,2.14,[]]
  }
- if(c.layout==='AC6')stations=[first,[L*.128,w*.358],[L*.128,-w*.358],[-L*.12,w*.358],[-L*.12,-w*.358],last]
- if(c.layout==='AC4')stations=[first,[L*.071,w*.355],[L*.071,-w*.355],last]
  if(c.layout==='C1')stations=[[-L*.253,0,1],last]
  if(c.type==='AV'){
     stations=[[L*.316,w*.195],[L*.316,-w*.195],[-L*.35,w*.17],[-L*.35,-w*.17]]
     M[0]=[L*.268,L*.277,1,L*.153,-1]
     M[1]=[-L*.306,L*.16,1,L*.139,1]
  }
- if(!arm&&c.type!=='AV'){
+ if(c.type!=='AV'){
    if(c.count===3){
      stations=[first,[-L*.238,0,cr?1:0],last]
      M[1][0]=-L*.186
@@ -206,8 +206,6 @@ function lightPlan(c,s){
    }
  }
  const alt={
-   Minotaur:[36,17,0,-17,-36],Warrior:[10,-10],
-   Edinburgh:[33.1,16.7,.3,-16.1,-32.5],Devonshire:[24,0,-24],
    Caroline:[.321,.175,-.039,-.164],Calliope:[.321,.175,-.039,-.164],
    Cambrian:[.150,-.018,-.146],Arethusa:[.149,.004,-.165],
    Bristol:[.192,.097,.008,-.081,-.17],Acheron:[.047]
@@ -227,8 +225,8 @@ function lightPlan(c,s){
    if(long)stations=[first,[L*.004,w*.346],[L*.004,-w*.346],[-L*.36,0,0]]
    if(c.key==='Talisman')stations=[[.333*L,.228*w],[.333*L,-.228*w],[L*.028,w*.334],[L*.028,-w*.334],last]
  }
- const step=c.type==='AV'?.144:c.type==='TB'?.228:arm?.18:cr?.164:.203
- return [stations,S,M,L*(arm?.228:c.type==='TB'?.277:.24),L*step,arm?5.06:cr?3.86:2.21,arm?2.68:cr?2.34:1.74,secondary]
+ const step=c.type==='AV'?.144:c.type==='TB'?.228:cr?.164:.203
+ return [stations,S,M,L*(c.type==='TB'?.277:.24),L*step,cr?3.86:2.21,cr?2.34:1.74,secondary]
 }
 export function planFor(c,s){
  const [guns,stacks,masts,bridge,step,side,raise,second]=capitalPlans[c.key]||lightPlan(c,s)
@@ -262,7 +260,7 @@ export function planFor(c,s){
    seydlitz:['deepCowl'],tiger:['poleTop'],konig:['flagship'],marlborough:['flagship']
  }
  const shelter=wingDeck(c.key,side,side+raise),battery=sixInch(c.key),early=earlyWorks(c.key,s.id)
- return {...c,preDread:c.type==='PD',shelter,tors,high:highSeas[c.key],poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
+ return {...c,armour:armourTypes[c.key],preDread:c.type==='PD',shelter,tors,high:highSeas[c.key],poop:cruiser(c.key)?.poop,banks:tubeLayout(c,s),shafts:propellerCount(c,s),stacksPlan:stacks,masts,bridge,step,side,raise,
    battery,early,recess:battery?returns(battery):null,second:shelter?[...shelter.forward,...shelter.after].map(v=>v[0]):early?[...early.f,...early.a].map(v=>v[0]):battery?[...battery.ports.map(v=>v[0]),battery.deck[0]]:second,german,large,med,type,
    h:c.length*.5,w:c.beam*.5,top:side+raise,flag:s.flag,mod:mods[s.id]||[],id:s.id}
 }

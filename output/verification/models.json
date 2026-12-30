@@ -451,7 +451,7 @@
     "secondary": 10,
     "tubes": 0,
     "shafts": 2,
-    "triangles": 48578,
+    "triangles": 70765,
     "stand": [],
     "rest": []
   },
@@ -463,7 +463,7 @@
     "secondary": 4,
     "tubes": 0,
     "shafts": 2,
-    "triangles": 45636,
+    "triangles": 66311,
     "stand": [],
     "rest": []
   },
@@ -472,10 +472,10 @@
     "key": "Edinburgh",
     "issues": [],
     "barrelCount": 6,
-    "secondary": 10,
+    "secondary": 6,
     "tubes": 0,
     "shafts": 2,
-    "triangles": 48336,
+    "triangles": 71559,
     "stand": [],
     "rest": []
   },
@@ -484,10 +484,10 @@
     "key": "Edinburgh",
     "issues": [],
     "barrelCount": 6,
-    "secondary": 10,
+    "secondary": 6,
     "tubes": 0,
     "shafts": 2,
-    "triangles": 48336,
+    "triangles": 71559,
     "stand": [],
     "rest": []
   },
@@ -499,7 +499,7 @@
     "secondary": 10,
     "tubes": 0,
     "shafts": 2,
-    "triangles": 48578,
+    "triangles": 70765,
     "stand": [],
     "rest": []
   },
@@ -511,7 +511,7 @@
     "secondary": 6,
     "tubes": 0,
     "shafts": 2,
-    "triangles": 45768,
+    "triangles": 63543,
     "stand": [],
     "rest": []
   },
@@ -523,7 +523,7 @@
     "secondary": 4,
     "tubes": 0,
     "shafts": 2,
-    "triangles": 45636,
+    "triangles": 66311,
     "stand": [],
     "rest": []
   },
@@ -535,7 +535,7 @@
     "secondary": 10,
     "tubes": 0,
     "shafts": 2,
-    "triangles": 48544,
+    "triangles": 70731,
     "stand": [],
     "rest": []
   },

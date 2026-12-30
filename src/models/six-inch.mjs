@@ -9,7 +9,7 @@ const panel=0x66747b
 // British BL Mk VII and Mk XII six-inch batteries. Low central-pivot mountings in
 // the battery, separate pedestal guns above. The open backs had no box
 // enclosing the crew. See RMG 35173 and NB6VII / NB6XII.
-function sixInchMount(y,port,x,z,s,v,angle,mode='fixed'){
+export function sixInchMount(y,port,x,z,s,v,angle,mode='fixed'){
  const l=y.level,d=Math.sin(angle*DEG),c=Math.cos(angle*DEG)
  y.part(mode==='fixed'?'secondary':'shelter',{x,z,inside:port,calibre:.152})
  const pt=(a,h,b=0)=>[x+c*a-d*b,v+h,z+s*(d*a+c*b)]
@@ -97,7 +97,7 @@ export function sixStations(p){
  }
  return arr
 }
-function movingSix(t,l){
+export function movingSix(t,l){
  const y=new Yard(l)
  y.part('ordnance',{name:t.name,secondary:true})
  const r=t.inCase?portPivot:0

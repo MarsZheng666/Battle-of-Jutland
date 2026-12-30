@@ -2,7 +2,7 @@ import {airship}from './l11.mjs'
 import {seaplane}from './short184.mjs'
 import {packet}from './fjord.mjs'
 import {Yard} from './yard.mjs'
-import {buildHull} from './hull.mjs'
+import {buildHull,ramBow} from './hull.mjs'
 import {superstructure} from './superstructure.mjs'
 import {armament,torpedoTubes} from './gunnery.mjs'
 import {secondary} from './batteries.mjs'
@@ -16,6 +16,7 @@ export function shipGeometry(c,s,level=0,dynamic=level<2){
  const bridge=superstructure(y,p)
  const casemates=secondary(y,p,dynamic)||[]
  const banks=torpedoTubes(y,p,dynamic)
+ if(p.med)ramBow(y,p)
  const body=y.geo()
  return {p,level,body,guns,casemates,banks,bridge,dynamic}
 }

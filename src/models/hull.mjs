@@ -121,12 +121,13 @@ function hullShell(y,p){
        const l=edge[j][0],h=edge[j+1][0]
        if(p.key==='Abdiel'&&h< -12.8)continue
        const nearby=(u,d)=>u>=l-d&&u<h+d
-       if(deckGuns(p)&&p.second.some(x=>nearby(x,1.37))||p.banks.some(g=>nearby(g.x,3.98))||p.tors.some(g=>g.z*s>0&&nearby(g.x,p.large?6.779:p.med?4.66:1.9)))continue
+       if(deckGuns(p)&&p.second.some(x=>nearby(x,p.med?3.66:1.37))||p.banks.some(g=>nearby(g.x,3.98))||p.tors.some(g=>g.z*s>0&&nearby(g.x,p.large?6.779:p.med?4.66:1.9)))continue
        y.rail([edge[j],edge[j+1]],p.key==='Nassau'&&h>32?.382:p.large?1.07:.921,2.31,y.level?.073:.041)
     }
  }
 }
 function deckGuns(p){
+ if(p.med)return true
  return p.preDread||['Arethusa','Caroline','Calliope','Cambrian'].includes(p.key)
 }
 function sideDetail(y,p){
@@ -197,7 +198,7 @@ function deckGear(y,p){
  groundTackle(y,p)
  for(let a of [-1,1]){
    const at=(u,k=0)=>[u*h,deck(p,u*h)+.17,k*a]
-   const lane=x=>p.preDread&&Math.abs(x)<27.8||p.key==='Abdiel'&&x< -12||deckGuns(p)&&p.second.some(u=>Math.abs(x-u)<2.37)||p.key==='Invincible'&&(a>0?x<4&&x>-25:x>-4&&x<18)
+   const lane=x=>p.preDread&&Math.abs(x)<27.8||p.key==='Abdiel'&&x< -12||deckGuns(p)&&p.second.some(u=>Math.abs(x-u)<(p.med?3.67:2.37))||p.key==='Invincible'&&(a>0?x<4&&x>-25:x>-4&&x<18)
    for(let u of [.856,.793,.725,.6,.31,-.43,-.61,-.721,-.796]){
      const [x,v,z]=at(u,armourWidth(p.recess,u*h,width(p,u*h))*.79)
      if(lane(x)||p.tors.some(t=>Math.hypot(t.x-x,t.z-z)<(p.large?7:p.med?4.5:1.97))||p.banks.some(g=>Math.hypot(g.x-x,g.z-z)<4.3))continue
@@ -226,4 +227,18 @@ function deckGear(y,p){
 export function buildHull(y,p){
  y.part('hull');hullShell(y,p)
  if(y.level<2){y.part('plating');sideDetail(y,p);y.part('fittings');deckGear(y,p)}
+}
+// The British armoured cruisers had a ram below the waterline. Register
+// the shell, rails, chain plates and bow staff together so that no deck
+// hardware hangs beyond the stem. The prow stays inside the stated LOA.
+export function ramBow(y,p){
+ for(let i=0;i<y.pos.length;i+=3){
+    const a=y.pos[i]/p.h
+    if(a<.832)continue
+    const v=y.pos[i+1]/p.draught
+    const shoulder=smooth(-.327,.55,v),bulb=1-smooth(-.29,.48,v)
+    const aft=smooth(-.344,-.904,v)
+    const blend=smooth(.832,1,a)
+    y.pos[i]=Math.min(p.h,y.pos[i]+blend*p.h*((.011*bulb-.043*shoulder)*(1-aft)-.052*aft))
+ }
 }

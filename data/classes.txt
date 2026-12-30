@@ -29,7 +29,7 @@ Moltke|毛奇|BC|186.6|29.4|9.2|22979|25.5|10|280|12 × 150 mm · 4 × 500 mm �
 VonDerTann|冯·德·坦恩|BC|171.7|26.6|9.2|19370|24.8|8|280|10 × 150 mm · 4 × 450 mm 鱼雷管|250|2|APQY|vondertann
 Minotaur|弥诺陶洛斯|CA|158.2|22.7|7.9|14830|23|4|234|10 × 190 mm · 457 mm 鱼雷管|152|4|AY|defence minotaur shannon
 Warrior|武士|CA|154|22.4|8.2|12790|23|6|234|4 × 190 mm · 457 mm 鱼雷管|152|4|AC6|warrior cochrane
-Edinburgh|爱丁堡公爵|CA|154|22.4|8.2|12790|23|6|234|10 × 152 mm · 457 mm 鱼雷管|152|4|AC6|blackprince dukeofedinburgh
+Edinburgh|爱丁堡公爵|CA|154|22.4|8.2|12790|23|6|234|6 × 152 mm · 457 mm 鱼雷管|152|4|AC6|blackprince dukeofedinburgh
 Devonshire|德文郡|CA|144.3|20.9|7.3|11020|22|4|190|6 × 152 mm · 457 mm 鱼雷管|152|4|AC4|hampshire
 Arethusa|阿瑞图萨|CL|132.9|11.9|4.6|3556|28.5|2|152|6 × 102 mm · 533 mm 鱼雷管|76|3|CL|galatea phaeton inconstant royalist
 Caroline|卡罗琳|CL|136|12.6|4.9|4300|28.5|2|152|8 × 102 mm · 533 mm 鱼雷管|76|3|C1|caroline comus cordelia

@@ -18,5 +18,4 @@ export function expenditureAt(s,t=Infinity){
  return out
 }
 export const ammunitionKeys=s=>[...s.ammo?.refs||[],...s.figures?['FJ0',s.figures.source]:[]]
-export const sideCalibre=s=>s.sideGun?.calibre??s.figures?.calibre??Number(s.spec.secondary.match(/× (1[0-7]\d) mm/)?.[1]||0)
-
+export const sideCalibre=s=>s.sideGun?.calibre??s.figures?.calibre??Number(s.spec.secondary.match(/× (1[0-9]\d) mm/)?.[1]||0)

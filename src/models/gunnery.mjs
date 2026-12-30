@@ -1,3 +1,4 @@
+import {cpHood,cpTube}from './cruiser-mount.mjs'
 import {gunhouse}from './gunhouse.mjs'
 import {Yard,col,tint,oval,GLASS,IRON} from './yard.mjs'
 import {deck,hullPoint} from './hull.mjs'
@@ -6,6 +7,13 @@ export function emplacement(p,t){
  const big=p.large||p.med
  const bore=.001*p.calibre,k=p.large?Math.sqrt(bore/.343):p.med?(p.key==='Minotaur'?.74:.59):bore>.12?.386:.305
  const early=p.shelter||p.key==='Invincible'||p.key==='Indefatigable'
+ if(p.med){
+    const twin=t.barrels===2,light=p.key==='Devonshire'
+    const w=twin?7.01:light?4.75:5.28,d=twin?7.36:light?5.05:5.69,h=twin?2.84:light?2.38:2.61
+    const foot=deck(p,t.x)-.043,rim=foot+(twin?.637:.441),pivot=.286*d
+    return {...t,big,bore,k,w,d,h,foot,rim,pitchY:h*.462,pivot,
+       length:bore*(p.key==='Minotaur'?43.7:38.6)-.22*d,separation:twin?1.063:0}
+ }
  const w=big?(early?9.24:10)*k:7.1*k,d=big?(early?9.73:10.45)*k:6.8*k,h=(p.high?2.841:big?early?3.37:3.59:5.3)*k
  const foot=deck(p,t.x)-.02
  const pitchY=h*(big?.454:.59)
@@ -16,6 +24,10 @@ export function emplacement(p,t){
  return {...t,big,bore,k,w,d,h,foot,rim,length,pitchY,separation:t.barrels===2?(p.german?1.35:p.calibre===381?1.245:p.med?1.07:1.24):0,pivot:d*.31}
 }
 export function trainLimits(t,p,desired){
+ if(t.cruiserHood){
+    const a=Math.sign(t.z)*arc(desired)/DEG
+    return {yaw:desired,fire:a>=35&&a<=145}
+ }
  if(t.seventeen){
     // GN6/7. Limit each mounting to its own broadside.
     const a=Math.sign(t.z)*arc(desired)/DEG
@@ -83,6 +95,7 @@ export function fixedBarbette(y,p,t){
  }
 }
 function turretShell(y,p,t){
+ if(p.med)return cpHood(y,t)
  const {k,w,d,h,big}=t,l=y.level
  const facets=p.german&&big?[[.53,.25],[.395,.464],[.22,.50],[-.38,.50],[-.58,.333],[-.58,-.333],[-.38,-.5],[.22,-.50],[.395,-.464],[.53,-.25]]:
  big?[[.515,.31],[.28,.469],[-.12,.505],[-.47,.463],[-.61,.265],[-.61,-.265],[-.47,-.463],[-.12,-.505],[.28,-.469],[.515,-.31]]:
@@ -103,6 +116,7 @@ function turretShell(y,p,t){
  }
 }
 function barrelBank(y,p,t){
+ if(p.med)return cpTube(y,t,t.pivot)
  const {bore,k,big,separation,length,pivot,d}=t,l=y.level
  const n=[p.large?20:12,8,6,4][l],r=bore*(big?1.66:1.34)
  for(let s of (t.barrels===2?[-1,1]:[0])){

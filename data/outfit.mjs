@@ -1,3 +1,4 @@
+import {armourTypes}from './armoured-cruisers.mjs'
 // 1916 outfits. The turbine/shaft arrangements and above-water tubes differ
 // within classes. Physical locations are lofting stations, not yard dimensions.
 // References assigned per class in sourceKeys. See docs/舰型与图像.md.
@@ -69,6 +70,7 @@ export function bearingOfBank(ship,bank,t){
 }
 // Per-class catalogue entries, keyed into data/sources.json.
 export const sourceKeys={
+ ...Object.fromEntries(Object.entries(armourTypes).map(([k,row])=>[k,[...row.refs,'CARIG']])),
  "Helgoland": ["GN","GA"],
  "Nassau": ["GN","GA"],
  "Braunschweig": ["GN","GA"],
@@ -155,9 +157,7 @@ export const sourceKeys={
   "NDB",
   "GC"
  ],
- "Minotaur": [
-  "NBM"
- ],
+ "Minotaur": ["NBM",...armourTypes.Minotaur.refs,"CARIG"],
  "Acasta": [
   "NBA"
  ],

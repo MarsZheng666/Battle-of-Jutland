@@ -6,6 +6,7 @@
 export const guns={
  // WNBR 9.2in, 2crh. Use yards in the source to avoid the Mk XI
  // metric transcription discrepancy. Training and cycle are approximations.
+ NB75I:{range:12800,velocity:843,train:3,raise:4.5,max:15,cycle:18},
  NB92XI:{range:14813,velocity:881,train:3,raise:5,max:15,cycle:24},
  NB92X:{range:14173,velocity:847,train:3,raise:5,max:15,cycle:24},
  NBR38:{range:22360,velocity:747,train:2,raise:5,max:20,cycle:34,
@@ -24,7 +25,7 @@ export const guns={
  NDE28B:{range:18830,velocity:820,train:2.8,raise:3,max:30,cycle:36}
 }
 const ordnance={
- 'Warrior Edinburgh':'NB92X','Minotaur':'NB92XI',
+ 'Devonshire':'NB75I','Warrior Edinburgh':'NB92X','Minotaur':'NB92XI',
  'QE Revenge':'NBR38','Orion Lion':'NBR34L','KGV Erin IronDuke QueenMary Tiger':'NBR34',
  'Bellerophon Indefatigable Invincible':'NBR30','StVincent Neptune Colossus':'NBR30B',
  'Helgoland Konig Kaiser Derfflinger Lutzow':'NDE30','Seydlitz Moltke':'NDE28',
@@ -51,6 +52,8 @@ export function battery(c,ship){
 // own ballistic table, independent of their turrets. NavWeaps NDE15.
 // The rate of manual laying is inferred, not a design specification.
 export function caseBattery(spec,tower=false){
+ if(['Minotaur','Warrior'].includes(spec.key))return {range:13100,velocity:862,cycle:15,train:3,raise:4.5,max:15,calibre:190,kick:.322,source:'NB75V'}
+ if(spec.key==='Edinburgh'||spec.key==='Devonshire')return {range:11156,velocity:846,cycle:12.5,train:3.35,raise:4.7,max:15,calibre:152,kick:.259,source:'NB6VII'}
  if(spec.type==='PD')return {range:tower?17000:14500,velocity:850,cycle:12.8,train:tower?2.4:3.1,raise:tower?2.2:3.3,max:tower?30:22,calibre:170,kick:.341,source:'NDE17'}
  if(['Bellerophon','StVincent','Neptune','Colossus'].includes(spec.key))return {range:10610,velocity:873,cycle:9.6,train:4.5,raise:6,max:15,calibre:102,kick:.207,source:'NB4VII'}
  if(spec.key==='Agincourt')return {range:12320,velocity:844,cycle:16.3,train:2.6,raise:3,max:15,calibre:152,kick:.254,source:'NB6XIII'}

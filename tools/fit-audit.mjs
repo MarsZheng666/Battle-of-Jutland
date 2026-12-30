@@ -5,6 +5,7 @@ import {MeshBVH}from 'three-mesh-bvh'
 import {Line3,Matrix4}from 'three'
 import {Campaign}from '../src/sim/campaign.mjs'
 import {shipGeometry,geometryKey,disposePlan}from '../src/models/build.mjs'
+import {trainLimits}from '../src/models/gunnery.mjs'
 import {gunPose}from '../src/sim/fire-control.mjs'
 import {bearingOfBank}from '../data/outfit.mjs'
 import {DEG,gmt}from '../src/sim/geo.mjs'
@@ -74,9 +75,13 @@ function inspect(s){
        }
      }
   }
+  // Synthetic angle sweeps are geometry checks only and do not enter
+  // the battle's firing record. They exercise unfired CP mounts as well.
+  if(args.includes('--cruiser-angles')&&g.p.med)for(const pitch of [1.6,14.9])for(let a=5;a<180;a+=accuracy)poses.add({a,pitch})
   const data={}
   let count=0
-  for(const t of poses){
+  for(const v0 of poses){
+     const custom=typeof v0==='number'?null:v0,t=custom?null:v0
      for(const {t:v,turret,gun}of turrets){
        const a=t===null?{angle:v.home,tilt:3*DEG,kick:0}:gunPose(s,v,t)
        turret.world.makeRotationY(-a.angle).setPosition(v.x,v.rim,v.z)
@@ -84,6 +89,10 @@ function inspect(s){
      }
      for(const {v,shell,shield}of side){
        const a=t===null?{angle:v.home,tilt:1.6*DEG,kick:0}:gunPose(s,v,t)
+       if(custom){
+          const angle=custom.a*DEG*Math.sign(v.z)
+          if(trainLimits(v,g.p,angle).fire){a.angle=angle;a.tilt=custom.pitch*DEG}
+       }
        yaw.makeRotationY(-a.angle).setPosition(v.x,v.rim,v.z)
        if(shield)shield.world.copy(yaw)
        shell.world.makeRotationZ(a.tilt).premultiply(yaw).multiply(offset.makeTranslation(-a.kick,0,0))
