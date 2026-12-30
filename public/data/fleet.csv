@@ -1,0 +1,251 @@
+﻿舰艇代号,原名,中文名,舰队,编制,编队指挥官,舰长,级,全长_m,型宽_m,吃水_m,排水量近似_t,速度_kn,主炮门数,主炮_mm,其他武备,舷带最大_mm,损失节点GMT,名录索引
+kinggeorgev,HMS King George V,乔治五世,GB,第2战列舰分队 · 第1支队,Thomas Jerram,Frederick Field,KGV,182.1,27.2,8.7,25830,21,10,343,16 × 102 mm · 3 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_King_George_V_(1911)
+ajax,HMS Ajax,阿贾克斯,GB,第2战列舰分队 · 第1支队,Thomas Jerram,George Henry Baird,KGV,182.1,27.2,8.7,25830,21,10,343,16 × 102 mm · 3 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_Ajax_(1912)
+centurion,HMS Centurion,百夫长,GB,第2战列舰分队 · 第1支队,Thomas Jerram,Michael Culme-Seymour,KGV,182.1,27.2,8.7,25830,21,10,343,16 × 102 mm · 3 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_Centurion_(1911)
+erin,HMS Erin,爱尔兰,GB,第2战列舰分队 · 第1支队,Thomas Jerram,the Hon. Victor Stanley,Erin,170.5,27.7,8.7,23130,21,10,343,16 × 152 mm · 4 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_Erin
+orion,HMS Orion,猎户座,GB,第2战列舰分队 · 第2支队,Arthur Leveson,Oliver Backhouse,Orion,177.1,27,8.4,22560,21,10,343,16 × 102 mm · 3 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_Orion_(1910)
+monarch,HMS Monarch,君主,GB,第2战列舰分队 · 第2支队,Arthur Leveson,George Borrett,Orion,177.1,27,8.4,22560,21,10,343,16 × 102 mm · 3 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_Monarch_(1911)
+conqueror,HMS Conqueror,征服者,GB,第2战列舰分队 · 第2支队,Arthur Leveson,Hugh Tothill,Orion,177.1,27,8.4,22560,21,10,343,16 × 102 mm · 3 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_Conqueror_(1911)
+thunderer,HMS Thunderer,雷神,GB,第2战列舰分队 · 第2支队,Arthur Leveson,James Fergusson,Orion,177.1,27,8.4,22560,21,10,343,16 × 102 mm · 3 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_Thunderer_(1911)
+ironduke,HMS Iron Duke,铁公爵,GB,大舰队旗舰与第4战列舰分队 · 第3支队,John Jellicoe / Alexander Duff,Frederic Charles Dreyer,IronDuke,189.8,27.4,9,25401,21.25,10,343,12 × 152 mm · 4 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_Iron_Duke_(1912)
+royaloak,HMS Royal Oak,皇家橡树,GB,大舰队旗舰与第4战列舰分队 · 第3支队,John Jellicoe / Alexander Duff,Crawford Maclachlan,Revenge,189.2,27,9.3,28450,21,8,381,14 × 152 mm · 4 × 533 mm 鱼雷管,330,,https://en.wikipedia.org/wiki/HMS_Royal_Oak_(08)
+superb,HMS Superb,卓越,GB,大舰队旗舰与第4战列舰分队 · 第3支队,John Jellicoe / Alexander Duff,Edmond Hyde Parker,Bellerophon,160.3,25.1,8.2,19100,21,10,305,16 × 102 mm · 3 × 457 mm 鱼雷管,254,,https://en.wikipedia.org/wiki/HMS_Superb_(1907)
+canada,HMS Canada,加拿大,GB,大舰队旗舰与第4战列舰分队 · 第3支队,John Jellicoe / Alexander Duff,William Nicholson,Canada,201.4,28,8.8,29080,22.75,10,356,16 × 152 mm · 4 × 533 mm 鱼雷管,229,,https://en.wikipedia.org/wiki/Chilean_battleship_Almirante_Latorre
+benbow,HMS Benbow,本鲍,GB,第4战列舰分队 · 第4支队,Doveton Sturdee,Henry Wise Parker,IronDuke,189.8,27.4,9,25401,21.25,10,343,12 × 152 mm · 4 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_Benbow_(1913)
+bellerophon,HMS Bellerophon,柏勒洛丰,GB,第4战列舰分队 · 第4支队,Doveton Sturdee,Edward Francis Bruen,Bellerophon,160.3,25.1,8.2,19100,21,10,305,16 × 102 mm · 3 × 457 mm 鱼雷管,254,,https://en.wikipedia.org/wiki/HMS_Bellerophon_(1907)
+temeraire,HMS Temeraire,无畏勇士,GB,第4战列舰分队 · 第4支队,Doveton Sturdee,Edwin Veale Underhill,Bellerophon,160.3,25.1,8.2,19100,21,10,305,16 × 102 mm · 3 × 457 mm 鱼雷管,254,,https://en.wikipedia.org/wiki/HMS_Temeraire_(1907)
+vanguard,HMS Vanguard,前卫,GB,第4战列舰分队 · 第4支队,Doveton Sturdee,James Douglas Dick,StVincent,163.4,25.6,8.5,19900,21,10,305,20 × 102 mm · 3 × 457 mm 鱼雷管,254,,https://en.wikipedia.org/wiki/HMS_Vanguard_(1909)
+colossus,HMS Colossus,巨人,GB,第1战列舰分队 · 第5支队,Ernest Gaunt,Dudley Pound,Colossus,166.3,26,8.2,20350,21,10,305,16 × 102 mm · 3 × 533 mm 鱼雷管,279,,https://en.wikipedia.org/wiki/HMS_Colossus_(1910)
+collingwood,HMS Collingwood,科林伍德,GB,第1战列舰分队 · 第5支队,Ernest Gaunt,James Clement Ley,StVincent,163.4,25.6,8.5,19900,21,10,305,20 × 102 mm · 3 × 457 mm 鱼雷管,254,,https://en.wikipedia.org/wiki/HMS_Collingwood_(1908)
+neptune,HMS Neptune,海王星,GB,第1战列舰分队 · 第5支队,Ernest Gaunt,Vivian Bernard,Neptune,166.4,25.9,8.5,19980,21,10,305,16 × 102 mm · 3 × 457 mm 鱼雷管,254,,https://en.wikipedia.org/wiki/HMS_Neptune_(1909)
+stvincent,HMS St. Vincent,圣文森特,GB,第1战列舰分队 · 第5支队,Ernest Gaunt,William Wordsworth Fisher,StVincent,163.4,25.6,8.5,19900,21,10,305,20 × 102 mm · 3 × 457 mm 鱼雷管,254,,https://en.wikipedia.org/wiki/HMS_St_Vincent_(1908)
+marlborough,HMS Marlborough,马尔伯勒,GB,第1战列舰分队 · 第6支队,Cecil Burney,George Parish Ross,IronDuke,189.8,27.4,9,25401,21.25,10,343,12 × 152 mm · 4 × 533 mm 鱼雷管,305,,https://en.wikipedia.org/wiki/HMS_Marlborough_(1912)
+revenge,HMS Revenge,复仇,GB,第1战列舰分队 · 第6支队,Cecil Burney,Edward Buxton Kiddle,Revenge,189.2,27,9.3,28450,21,8,381,14 × 152 mm · 4 × 533 mm 鱼雷管,330,,https://en.wikipedia.org/wiki/HMS_Revenge_(06)
+hercules,HMS Hercules,赫拉克勒斯,GB,第1战列舰分队 · 第6支队,Cecil Burney,Lewis Clinton-Baker,Colossus,166.3,26,8.2,20350,21,10,305,16 × 102 mm · 3 × 533 mm 鱼雷管,279,,https://en.wikipedia.org/wiki/HMS_Hercules_(1910)
+agincourt,HMS Agincourt,阿金库尔,GB,第1战列舰分队 · 第6支队,Cecil Burney,Henry Montagu Doughty,Agincourt,204.7,27.1,9.1,28300,22,14,305,20 × 152 mm · 3 × 533 mm 鱼雷管,229,,https://en.wikipedia.org/wiki/HMS_Agincourt_(1913)
+lion,HMS Lion,狮,GB,战列巡洋舰队旗舰,David Beatty,Alfred Ernle Montacute Chatfield,Lion,213.4,27,9.9,26690,27.5,8,343,16 × 102 mm · 2 × 533 mm 鱼雷管,229,,https://en.wikipedia.org/wiki/HMS_Lion_(1910)
+princessroyal,HMS Princess Royal,皇家公主,GB,第1战列巡洋舰分队,Osmond Brock,Walter Cowan,Lion,213.4,27,9.9,26690,27.5,8,343,16 × 102 mm · 2 × 533 mm 鱼雷管,229,,https://en.wikipedia.org/wiki/HMS_Princess_Royal_(1911)
+queenmary,HMS Queen Mary,玛丽女王,GB,第1战列巡洋舰分队,Osmond Brock,Cecil Prowse,QueenMary,213.4,27.2,9.9,27200,28,8,343,102 mm 速射炮 · 2 × 533 mm 鱼雷管,229,1916.05.31 16:26:00,https://en.wikipedia.org/wiki/HMS_Queen_Mary
+tiger,HMS Tiger,虎,GB,第1战列巡洋舰分队,Osmond Brock,Henry Bertram Pelly,Tiger,214.6,27.6,9.9,28960,28,8,343,12 × 152 mm · 4 × 533 mm 鱼雷管,229,,https://en.wikipedia.org/wiki/HMS_Tiger_(1913)
+newzealand,HMS New Zealand,新西兰,GB,第2战列巡洋舰分队,William Pakenham,John Green,Indefatigable,179.8,24.4,9.1,18800,25,8,305,102 mm 速射炮 · 2 × 533 mm 鱼雷管,152,,https://en.wikipedia.org/wiki/HMS_New_Zealand_(1911)
+indefatigable,HMS Indefatigable,不倦,GB,第2战列巡洋舰分队,William Pakenham,Charles Fitzgerald Sowerby,Indefatigable,179.8,24.4,9.1,18800,25,8,305,102 mm 速射炮 · 2 × 533 mm 鱼雷管,152,1916.05.31 16:02:00,https://en.wikipedia.org/wiki/HMS_Indefatigable_(1909)
+invincible,HMS Invincible,无敌,GB,第3战列巡洋舰分队,Horace Hood,Arthur Lindesay Cay,Invincible,172.8,23.9,9.1,17530,25.5,8,305,102 mm 速射炮 · 457 mm 鱼雷管,152,1916.05.31 18:30:00,https://en.wikipedia.org/wiki/HMS_Invincible_(1907)
+inflexible,HMS Inflexible,不屈,GB,第3战列巡洋舰分队,Horace Hood,Edward Heaton-Ellis,Invincible,172.8,23.9,9.1,17530,25.5,8,305,102 mm 速射炮 · 457 mm 鱼雷管,152,,https://en.wikipedia.org/wiki/HMS_Inflexible_(1907)
+indomitable,HMS Indomitable,不挠,GB,第3战列巡洋舰分队,Horace Hood,Francis William Kennedy,Invincible,172.8,23.9,9.1,17530,25.5,8,305,102 mm 速射炮 · 457 mm 鱼雷管,152,,https://en.wikipedia.org/wiki/HMS_Indomitable_(1907)
+barham,HMS Barham,巴勒姆,GB,第5战列舰分队,Hugh Evan-Thomas,Arthur William Craig,QE,196.2,27.6,9.3,27940,24,8,381,12 × 152 mm · 4 × 533 mm 鱼雷管,330,,https://en.wikipedia.org/wiki/HMS_Barham_(04)
+valiant,HMS Valiant,英勇,GB,第5战列舰分队,Hugh Evan-Thomas,Maurice Woollcombe,QE,196.2,27.6,9.3,27940,24,8,381,12 × 152 mm · 4 × 533 mm 鱼雷管,330,,https://en.wikipedia.org/wiki/HMS_Valiant_(1914)
+warspite,HMS Warspite,厌战,GB,第5战列舰分队,Hugh Evan-Thomas,Edward Montgomery Phillpotts,QE,196.2,27.6,9.3,27940,24,8,381,12 × 152 mm · 4 × 533 mm 鱼雷管,330,,https://en.wikipedia.org/wiki/HMS_Warspite_(03)
+malaya,HMS Malaya,马来亚,GB,第5战列舰分队,Hugh Evan-Thomas,the Hon. Algernon Boyle,QE,196.2,27.6,9.3,27940,24,8,381,12 × 152 mm · 4 × 533 mm 鱼雷管,330,,https://en.wikipedia.org/wiki/HMS_Malaya
+defence,HMS Defence,防御,GB,第1巡洋舰分队,Robert Arbuthnot,Stanley Venn Ellis,Minotaur,158.2,22.7,7.9,14830,23,4,234,10 × 190 mm · 457 mm 鱼雷管,152,1916.05.31 18:20:00,https://en.wikipedia.org/wiki/HMS_Defence_(1907)
+warrior,HMS Warrior,武士,GB,第1巡洋舰分队,Robert Arbuthnot,Vincent Barkly Molteno,Warrior,154,22.4,8.2,12790,23,6,234,4 × 190 mm · 457 mm 鱼雷管,152,1916.06.01 08:15:00,https://en.wikipedia.org/wiki/HMS_Warrior_(1905)
+dukeofedinburgh,HMS Duke of Edinburgh,爱丁堡公爵,GB,第1巡洋舰分队,Robert Arbuthnot,Henry Blackett,Edinburgh,154,22.4,8.2,12790,23,6,234,10 × 152 mm · 457 mm 鱼雷管,152,,https://en.wikipedia.org/wiki/HMS_Duke_of_Edinburgh
+blackprince,HMS Black Prince,黑王子,GB,第1巡洋舰分队,Robert Arbuthnot,Thomas Parry Bonham,Edinburgh,154,22.4,8.2,12790,23,6,234,10 × 152 mm · 457 mm 鱼雷管,152,1916.06.01 00:09:00,https://en.wikipedia.org/wiki/HMS_Black_Prince_(1904)
+minotaur,HMS Minotaur,弥诺陶洛斯,GB,第2巡洋舰分队,Herbert Heath,Arthur Cloudesley Shovel Hughes D'Aeth,Minotaur,158.2,22.7,7.9,14830,23,4,234,10 × 190 mm · 457 mm 鱼雷管,152,,https://en.wikipedia.org/wiki/HMS_Minotaur_(1906)
+hampshire,HMS Hampshire,汉普郡,GB,第2巡洋舰分队,Herbert Heath,Herbert John Savill,Devonshire,144.3,20.9,7.3,11020,22,4,190,6 × 152 mm · 457 mm 鱼雷管,152,,https://en.wikipedia.org/wiki/HMS_Hampshire_(1903)
+cochrane,HMS Cochrane,科克伦,GB,第2巡洋舰分队,Herbert Heath,Eustace La Trobe Leatham,Warrior,154,22.4,8.2,12790,23,6,234,4 × 190 mm · 457 mm 鱼雷管,152,,https://en.wikipedia.org/wiki/HMS_Cochrane_(1905)
+shannon,HMS Shannon,香农,GB,第2巡洋舰分队,Herbert Heath,John Saumarez Dumaresq,Minotaur,158.2,22.7,7.9,14830,23,4,234,10 × 190 mm · 457 mm 鱼雷管,152,,https://en.wikipedia.org/wiki/HMS_Shannon_(1906)
+galatea,HMS Galatea,加拉蒂亚,GB,第1轻巡洋舰分队,Edwyn Alexander-Sinclair,Edwyn Alexander-Sinclair,Arethusa,132.9,11.9,4.6,3556,28.5,2,152,6 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Galatea_(1914)
+phaeton,HMS Phaeton,法厄同,GB,第1轻巡洋舰分队,Edwyn Alexander-Sinclair,John Cameron,Arethusa,132.9,11.9,4.6,3556,28.5,2,152,6 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Phaeton_(1914)
+inconstant,HMS Inconstant,无常,GB,第1轻巡洋舰分队,Edwyn Alexander-Sinclair,Bertram Thesiger,Arethusa,132.9,11.9,4.6,3556,28.5,2,152,6 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Inconstant_(1914)
+cordelia,HMS Cordelia,科迪莉亚,GB,第1轻巡洋舰分队,Edwyn Alexander-Sinclair,Tufton Beamish,Caroline,136,12.6,4.9,4300,28.5,2,152,8 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Cordelia_(1914)
+southampton,HMS Southampton,南安普敦,GB,第2轻巡洋舰分队,William Goodenough,William Goodenough,Chatham,139.1,14.9,4.9,5486,25.5,8,152,457 mm 鱼雷管,51,,https://en.wikipedia.org/wiki/HMS_Southampton_(1912)
+birmingham,HMS Birmingham,伯明翰,GB,第2轻巡洋舰分队,William Goodenough,Arthur Duff,Birmingham,139.3,15.2,4.9,5537,25.5,9,152,533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Birmingham_(1913)
+nottingham,HMS Nottingham,诺丁汉,GB,第2轻巡洋舰分队,William Goodenough,Charles Blois Miller,Birmingham,139.3,15.2,4.9,5537,25.5,9,152,533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Nottingham_(1913)
+dublin,HMS Dublin,都柏林,GB,第2轻巡洋舰分队,William Goodenough,Albert Charles Scott,Chatham,139.1,14.9,4.9,5486,25.5,8,152,457 mm 鱼雷管,51,,https://en.wikipedia.org/wiki/HMS_Dublin_(1912)
+falmouth,HMS Falmouth,法尔茅斯,GB,第3轻巡洋舰分队,Trevylyan Napier,John Douglas Edwards,Weymouth,138.1,14.5,4.7,5335,25,8,152,533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Falmouth_(1910)
+yarmouth,HMS Yarmouth,雅茅斯,GB,第3轻巡洋舰分队,Trevylyan Napier,Thomas Drummond Pratt,Weymouth,138.1,14.5,4.7,5335,25,8,152,533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Yarmouth_(1911)
+birkenhead,HMS Birkenhead,伯肯黑德,GB,第3轻巡洋舰分队,Trevylyan Napier,Edward Reeves,Birkenhead,139.1,15.2,4.9,5260,25.5,10,140,533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Birkenhead_(1915)
+gloucester,HMS Gloucester,格洛斯特,GB,第3轻巡洋舰分队,Trevylyan Napier,William Frederick Blunt,Bristol,138.1,14.3,4.7,4880,25,2,152,10 × 102 mm · 457 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Gloucester_(1909)
+calliope,HMS Calliope,卡利俄佩,GB,第4轻巡洋舰分队,Charles Le Mesurier,Charles Edward Le Mesurier,Calliope,135.9,12.6,4.5,4280,28.5,2,152,8 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Calliope_(1914)
+constance,HMS Constance,坚定,GB,第4轻巡洋舰分队,Charles Le Mesurier,Cyril Samuel Townsend,Cambrian,135.9,12.6,4.5,4380,28.5,3,152,6 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Constance_(1915)
+comus,HMS Comus,科摩斯,GB,第4轻巡洋舰分队,Charles Le Mesurier,Alan Hotham,Caroline,136,12.6,4.9,4300,28.5,2,152,8 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Comus_(1914)
+caroline,HMS Caroline,卡罗琳,GB,第4轻巡洋舰分队,Charles Le Mesurier,Henry Crooke,Caroline,136,12.6,4.9,4300,28.5,2,152,8 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Caroline_(1914)
+royalist,HMS Royalist,保王党,GB,第4轻巡洋舰分队,Charles Le Mesurier,the Hon. Herbert Meade,Arethusa,132.9,11.9,4.6,3556,28.5,2,152,6 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Royalist_(1915)
+boadicea,HMS Boadicea,布狄卡,GB,大舰队信号中继舰,John Jellicoe,Louis Charles Stirling Woollcombe,Boadicea,123.4,12.5,4.3,3400,25,6,102,457 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Boadicea_(1908)
+active,HMS Active,主动,GB,大舰队信号中继舰,John Jellicoe,Percy Withers,Active,123.4,12.6,4.3,3390,25,10,102,533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Active_(1911)
+blanche,HMS Blanche,布兰奇,GB,大舰队信号中继舰,John Jellicoe,John Casement,Blonde,123.4,12.5,4.4,3400,25,10,102,533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Blanche_(1909)
+bellona,HMS Bellona,贝洛娜,GB,大舰队信号中继舰,John Jellicoe,Arthur Brandreth Scott Dutton,Boadicea,123.4,12.5,4.3,3400,25,6,102,457 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Bellona_(1909)
+canterbury,HMS Canterbury,坎特伯雷,GB,第3战列巡洋舰分队 · 配属巡洋舰,Horace Hood,Percy Royds,Cambrian,135.9,12.6,4.5,4380,28.5,3,152,6 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Canterbury_(1915)
+chester,HMS Chester,切斯特,GB,第3战列巡洋舰分队 · 配属巡洋舰,Horace Hood,Robert Neale Lawson,Birkenhead,139.1,15.2,4.9,5260,25.5,10,140,533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Chester_(1915)
+abdiel,HMS Abdiel,阿卜迪尔,GB,大舰队直属舰艇,John Jellicoe,Berwick Curtis,Abdiel,99,9.7,3,1460,34,2,102,快速布雷设备,,,https://en.wikipedia.org/wiki/HMS_Abdiel_(1915)
+oak,HMS Oak,橡树,GB,大舰队直属舰艇,John Jellicoe,Douglas Faviell,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Oak_(1912)
+fearless,HMS Fearless,无畏惧,GB,第1驱逐舰区舰队,Charles D. Roper,Charles Donnison Roper,Active,123.4,12.6,4.3,3390,25,10,102,533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Fearless_(1912)
+defender,HMS Defender,保卫者,GB,第1驱逐舰区舰队,Charles D. Roper,Laurence Reynolds Palmer,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Defender_(1911)
+acheron,HMS Acheron,阿刻戎,GB,第1驱逐舰区舰队,Charles D. Roper,Charles Ramsey,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Acheron_(1911)
+ariel,HMS Ariel,爱丽儿,GB,第1驱逐舰区舰队,Charles D. Roper,Arthur Grendon Tippet,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Ariel_(1911)
+attack,HMS Attack,进攻,GB,第1驱逐舰区舰队,Charles D. Roper,Charles Herbert Neill James,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Attack_(1911)
+hydra,HMS Hydra,九头蛇,GB,第1驱逐舰区舰队,Charles D. Roper,Francis George Glossop,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Hydra_(1912)
+badger,HMS Badger,獾,GB,第1驱逐舰区舰队,Charles D. Roper,Charles Albert Fremantle,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Badger_(1911)
+lizard,HMS Lizard,蜥蜴,GB,第1驱逐舰区舰队,Charles D. Roper,Edward Brooke,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Lizard_(1911)
+goshawk,HMS Goshawk,苍鹰,GB,第1驱逐舰区舰队,Charles D. Roper,Dashwood Fowler Moir,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Goshawk_(1911)
+lapwing,HMS Lapwing,田凫,GB,第1驱逐舰区舰队,Charles D. Roper,Alexander Hugh Gye,Acheron,75,7.8,2.7,790,27,2,102,76 mm 速射炮 · 2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Lapwing_(1911)
+tipperary,HMS Tipperary,蒂珀雷里,GB,第4驱逐舰区舰队,Charles J. Wintour,Charles John Wintour,Faulknor,100.97,9.9,3.6,1770,30,6,102,4 × 533 mm 鱼雷管,,1916.06.01 02:00:00,https://en.wikipedia.org/wiki/HMS_Tipperary
+spitfire,HMS Spitfire,喷火,GB,第4驱逐舰区舰队,Charles J. Wintour,Clarence Walter Eyre Trelawney,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Spitfire_(1912)
+sparrowhawk,HMS Sparrowhawk,雀鹰,GB,第4驱逐舰区舰队,Charles J. Wintour,Sydney Hopkins,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,1916.06.01 09:10:00,https://en.wikipedia.org/wiki/HMS_Sparrowhawk_(1912)
+garland,HMS Garland,花环,GB,第4驱逐舰区舰队,Charles J. Wintour,Reginald Stannus Goff,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Garland_(1913)
+contest,HMS Contest,竞逐,GB,第4驱逐舰区舰队,Charles J. Wintour,Ernald Gilbert Hoskins Master,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Contest_(1913)
+broke,HMS Broke,布罗克,GB,第4驱逐舰区舰队,Charles J. Wintour,Walter Lingen Allen,Faulknor,100.97,9.9,3.6,1770,30,6,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Broke_(1914)
+porpoise,HMS Porpoise,鼠海豚,GB,第4驱逐舰区舰队,Charles J. Wintour,Hugh Davenport Colville,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Porpoise_(1913)
+unity,HMS Unity,团结,GB,第4驱逐舰区舰队,Charles J. Wintour,Arthur Macaulay Lecky,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Unity_(1913)
+achates,HMS Achates,阿卡忒斯,GB,第4驱逐舰区舰队,Charles J. Wintour,Reginald Becher Caldwell Hutchinson,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Achates_(1912)
+ambuscade,HMS Ambuscade,伏击,GB,第4驱逐舰区舰队,Charles J. Wintour,Gordon Alston Coles,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Ambuscade_(1913)
+ardent,HMS Ardent,热忱,GB,第4驱逐舰区舰队,Charles J. Wintour,Arthur Marsden,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,1916.06.01 00:25:00,https://en.wikipedia.org/wiki/HMS_Ardent_(1913)
+fortune,HMS Fortune,幸运,GB,第4驱逐舰区舰队,Charles J. Wintour,Frank Goodrich Terry,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,1916.05.31 23:59:00,https://en.wikipedia.org/wiki/HMS_Fortune_(1913)
+shark,HMS Shark,鲨鱼,GB,第4驱逐舰区舰队 · 配属胡德,Horace Hood,Loftus William Jones,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,1916.05.31 19:02:00,https://en.wikipedia.org/wiki/HMS_Shark_(1912)
+ophelia,HMS Ophelia,奥菲莉娅,GB,第4驱逐舰区舰队 · 配属胡德,Horace Hood,Lewis Gonne Eyre Crabbe,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Ophelia
+christopher,HMS Christopher,克里斯托弗,GB,第4驱逐舰区舰队 · 配属胡德,Horace Hood,Fairfax Moresby Kerr,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Christopher
+acasta,HMS Acasta,阿卡斯塔,GB,第4驱逐舰区舰队 · 配属胡德,Horace Hood,John Ouchterlony Barron,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Acasta_(1912)
+owl,HMS Owl,猫头鹰,GB,第4驱逐舰区舰队 · 第8组,John Jellicoe,Robert Gerald Hamond,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Owl_(1913)
+hardy,HMS Hardy,哈代,GB,第4驱逐舰区舰队 · 第8组,John Jellicoe,Richard Anthony Aston Plowden,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Hardy_(1912)
+mischief,HMS Mischief,顽童,GB,第4驱逐舰区舰队 · 第8组,John Jellicoe,the Hon. Cyril Augustus Ward,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,
+midge,HMS Midge,蠓,GB,第4驱逐舰区舰队 · 第8组,John Jellicoe,James Robert Carnegie Cavendish,Acasta,81.5,8.2,3.2,1089,29,3,102,2 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Midge
+lydiard,HMS Lydiard,利迪亚德,GB,第9、10驱逐舰区舰队 · 哈里奇支队,Malcolm Goldsmith,Malcolm Lennon Goldsmith,Laforey,81.9,8.4,3.2,980,29,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Lydiard_(1914)
+liberty,HMS Liberty,自由,GB,第9、10驱逐舰区舰队 · 哈里奇支队,Malcolm Goldsmith,Philip Wilfred Sidney King,Laforey,81.9,8.4,3.2,980,29,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Liberty_(1913)
+landrail,HMS Landrail,秧鸡,GB,第9、10驱逐舰区舰队 · 哈里奇支队,Malcolm Goldsmith,Francis Edward Henry Graham Hobart,Laforey,81.9,8.4,3.2,980,29,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Landrail_(1914)
+moorsom,HMS Moorsom,穆尔瑟姆,GB,第9、10驱逐舰区舰队 · 哈里奇支队,Malcolm Goldsmith,John Coombe Hodgson,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Moorsom_(1914)
+laurel,HMS Laurel,月桂,GB,第9、10驱逐舰区舰队 · 哈里奇支队,Malcolm Goldsmith,Henry Dawson Crawford Stanistreet,Laforey,81.9,8.4,3.2,980,29,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Laurel_(1913)
+morris,HMS Morris,莫里斯,GB,第9、10驱逐舰区舰队 · 哈里奇支队,Malcolm Goldsmith,Edward Sidney Graham,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Morris
+castor,HMS Castor,卡斯托尔,GB,第11驱逐舰区舰队,James Hawksley,J. R. P. Hawksley,Cambrian,135.9,12.6,4.5,4380,28.5,3,152,6 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Castor_(1915)
+ossory,HMS Ossory,奥索里,GB,第11驱逐舰区舰队,James Hawksley,Harold Victor Dundas,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Ossory_(1915)
+martial,HMS Martial,尚武,GB,第11驱逐舰区舰队,James Hawksley,Julian Harrison,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,
+magic,HMS Magic,魔法,GB,第11驱逐舰区舰队,James Hawksley,Gerald Charles Wynter,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Magic_(1915)
+minion,HMS Minion,宠臣,GB,第11驱逐舰区舰队,James Hawksley,Henry Clive Rawlings,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Minion
+mystic,HMS Mystic,神秘,GB,第11驱逐舰区舰队,James Hawksley,Claud Finlinson Allsup,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Mystic_(1915)
+mons,HMS Mons,蒙斯,GB,第11驱逐舰区舰队,James Hawksley,Robert Makin,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Mons_(1915)
+mandate,HMS Mandate,命令,GB,第11驱逐舰区舰队,James Hawksley,Edward McConnell Wyndham Lawrie,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Mandate_(1915)
+michael,HMS Michael,迈克尔,GB,第11驱逐舰区舰队,James Hawksley,Claude Lindsay Bate,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Michael
+kempenfelt,HMS Kempenfelt,肯彭费尔特,GB,第11驱逐舰区舰队,James Hawksley,Harold Ernest Sulivan,Marksman,99,9.7,3,1460,34,4,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Kempenfelt_(1915)
+marne,HMS Marne,马恩,GB,第11驱逐舰区舰队,James Hawksley,George Bibby Hartford,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Marne_(1915)
+milbrook,HMS Milbrook,米尔布鲁克,GB,第11驱逐舰区舰队,James Hawksley,Charles Granville Naylor,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Milbrook_(1915)
+manners,HMS Manners,曼纳斯,GB,第11驱逐舰区舰队,James Hawksley,Gerald Harrison,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Manners_(1915)
+moon,HMS Moon,月亮,GB,第11驱逐舰区舰队,James Hawksley,William Dion Irvin,Yarrow,82.75,8.1,2.7,900,35,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Moon_(1915)
+mounsey,HMS Mounsey,芒西,GB,第11驱逐舰区舰队,James Hawksley,Ralph Vincent Eyre,Yarrow,82.75,8.1,2.7,900,35,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Mounsey_(1915)
+morningstar,HMS Morning Star,晨星,GB,第11驱逐舰区舰队,James Hawksley,Hugh Undecimus Fletcher,Yarrow,82.75,8.1,2.7,900,35,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Morning_Star_(1915)
+faulknor,HMS Faulknor,福克纳,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Anselan John Buchanan Stirling,Faulknor,100.97,9.9,3.6,1770,30,6,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Faulknor_(1914)
+obedient,HMS Obedient,顺从,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,George William McOran Campbell,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Obedient_(1916)
+mindful,HMS Mindful,留心,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,John Jackson Cuthbert Ridley,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Mindful
+marvel,HMS Marvel,奇迹,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Reginald Watkins Grubb,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Marvel
+onslaught,HMS Onslaught,猛攻,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Arthur Gerald Onslow,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Onslaught_(1915)
+maenad,HMS Maenad,迈那得,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,John Pelham Champion,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Maenad_(1915)
+narwhal,HMS Narwhal,独角鲸,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Henry Victor Hudson,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Narwhal_(1915)
+nessus,HMS Nessus,涅索斯,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Eric Quentin Carter,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,
+noble,HMS Noble,高贵,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Henry Percy Boxer,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Noble_(1915)
+marksman,HMS Marksman,神射手,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Norton Allen Sulivan,Marksman,99,9.7,3,1460,34,4,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Marksman_(1915)
+opal,HMS Opal,蛋白石,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Charles Geoffrey Coleridge Sumner,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Opal_(1915)
+nonsuch,HMS Nonsuch,无双,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Herbert Inglis Nigel Lyon,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Nonsuch_(1915)
+menace,HMS Menace,威胁,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Charles Astley Poignand,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Menace
+munster,HMS Munster,芒斯特,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Spencer Francis Russell,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Munster
+maryrose,HMS Mary Rose,玛丽玫瑰,GB,第12驱逐舰区舰队,Anselan J. B. Stirling,Edwin Anderson Homan,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Mary_Rose_(1915)
+champion,HMS Champion,冠军,GB,第13驱逐舰区舰队,James U. Farie,James Uchtred Farie,Calliope,135.9,12.6,4.5,4280,28.5,2,152,8 × 102 mm · 533 mm 鱼雷管,76,,https://en.wikipedia.org/wiki/HMS_Champion_(1915)
+obdurate,HMS Obdurate,坚决,GB,第13驱逐舰区舰队,James U. Farie,Cecil Henry Hulton Sams,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Obdurate_(1916)
+nerissa,HMS Nerissa,涅里莎,GB,第13驱逐舰区舰队,James U. Farie,Montague George Bentinck Legge,Yarrow,82.75,8.1,2.7,900,35,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Nerissa_(1916)
+termagant,HMS Termagant,悍妇,GB,第13驱逐舰区舰队,James U. Farie,Cuthbert Patrick Blake,Talisman,94.5,8.7,3.1,1114,32,5,102,4 × 533 mm 鱼雷管,,,
+moresby,HMS Moresby,莫尔兹比,GB,第13驱逐舰区舰队,James U. Farie,Roger Vincent Alison,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Moresby
+nestor,HMS Nestor,涅斯托尔,GB,第13驱逐舰区舰队,James U. Farie,the Hon. Edward Bingham,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,1916.05.31 17:25:00,https://en.wikipedia.org/wiki/HMS_Nestor_(1915)
+nomad,HMS Nomad,游牧民,GB,第13驱逐舰区舰队,James U. Farie,Paul Whitfield,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,1916.05.31 17:05:00,https://en.wikipedia.org/wiki/HMS_Nomad
+nicator,HMS Nicator,尼卡托尔,GB,第13驱逐舰区舰队,James U. Farie,Jack Ernest Albert Mocatta,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Nicator
+onslow,HMS Onslow,昂斯洛,GB,第13驱逐舰区舰队,James U. Farie,John Tovey,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Onslow_(1916)
+narborough,HMS Narborough,纳伯勒,GB,第13驱逐舰区舰队,James U. Farie,Geoffrey Corlett,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Narborough_(1916)
+pelican,HMS Pelican,鹈鹕,GB,第13驱逐舰区舰队,James U. Farie,Kenneth Adair Beattie,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Pelican_(1916)
+petard,HMS Petard,爆破筒,GB,第13驱逐舰区舰队,James U. Farie,Evelyn Thomson,M,83.3,8.2,2.7,1025,34,3,102,4 × 533 mm 鱼雷管,,,https://en.wikipedia.org/wiki/HMS_Petard_(1916)
+turbulent,HMS Turbulent,骚动,GB,第13驱逐舰区舰队,James U. Farie,Dudley Stuart,Talisman,94.5,8.7,3.1,1114,32,5,102,4 × 533 mm 鱼雷管,,1916.06.01 02:37:00,https://en.wikipedia.org/wiki/HMS_Turbulent_(1916)
+engadine,HMS Engadine,恩加丁,GB,战列巡洋舰队 · 水上飞机母舰,David Beatty,Charles Gwillim Robinson,Engadine,98.5,12.5,4.2,2600,21.5,4,76,水上飞机及吊机,,,https://en.wikipedia.org/wiki/HMS_Engadine_(1911)
+konig,SMS König,国王,DE,第3战列舰分队 · 第5、6支队,Paul Behncke / Hermann Nordmann,Friedrich Brüninghaus,Konig,175.4,29.5,9.2,25796,21,10,305,14 × 150 mm · 5 × 500 mm 鱼雷管,350,,https://en.wikipedia.org/wiki/SMS_K%C3%B6nig
+grosserkurfurst,SMS Großer Kurfürst,大选帝侯,DE,第3战列舰分队 · 第5、6支队,Paul Behncke / Hermann Nordmann,Ernst Goette,Konig,175.4,29.5,9.2,25796,21,10,305,14 × 150 mm · 5 × 500 mm 鱼雷管,350,,https://en.wikipedia.org/wiki/SMS_Grosser_Kurf%C3%BCrst_(1913)
+kronprinz,SMS Kronprinz,皇储,DE,第3战列舰分队 · 第5、6支队,Paul Behncke / Hermann Nordmann,Constanz Feldt,Konig,175.4,29.5,9.2,25796,21,10,305,14 × 150 mm · 5 × 500 mm 鱼雷管,350,,https://en.wikipedia.org/wiki/SMS_Kronprinz_(1914)
+markgraf,SMS Markgraf,边境伯爵,DE,第3战列舰分队 · 第5、6支队,Paul Behncke / Hermann Nordmann,Karl Seiferling,Konig,175.4,29.5,9.2,25796,21,10,305,14 × 150 mm · 5 × 500 mm 鱼雷管,350,,https://en.wikipedia.org/wiki/SMS_Markgraf
+kaiser,SMS Kaiser,皇帝,DE,第3战列舰分队 · 第5、6支队,Paul Behncke / Hermann Nordmann,Walter Freiherr von Keyserlingk,Kaiser,172.4,29,9.1,24724,21,10,305,14 × 150 mm · 5 × 500 mm 鱼雷管,350,,https://en.wikipedia.org/wiki/SMS_Kaiser_(1911)
+prinzregentluitpold,SMS Prinzregent Luitpold,柳特波德摄政王,DE,第3战列舰分队 · 第5、6支队,Paul Behncke / Hermann Nordmann,Karl Heuser,Kaiser,172.4,29,9.1,24724,21,10,305,14 × 150 mm · 5 × 500 mm 鱼雷管,350,,https://en.wikipedia.org/wiki/SMS_Prinzregent_Luitpold
+kaiserin,SMS Kaiserin,皇后,DE,第3战列舰分队 · 第5、6支队,Paul Behncke / Hermann Nordmann,Karl Sievers,Kaiser,172.4,29,9.1,24724,21,10,305,14 × 150 mm · 5 × 500 mm 鱼雷管,350,,https://en.wikipedia.org/wiki/SMS_Kaiserin
+friedrichdergrosse,SMS Friedrich der Große,腓特烈大帝,DE,公海舰队旗舰,Reinhard Scheer,Theodor Fuchs,Kaiser,172.4,29,9.1,24724,21,10,305,14 × 150 mm · 5 × 500 mm 鱼雷管,350,,https://en.wikipedia.org/wiki/SMS_Friedrich_der_Grosse_(1911)
+ostfriesland,SMS Ostfriesland,东弗里斯兰,DE,第1战列舰分队 · 第1、2支队,Ehrhard Schmidt / Walter Engelhardt,Ernst-Oldwig von Natzmer,Helgoland,167.2,28.5,8.9,22808,20.5,12,305,14 × 150 mm · 6 × 500 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Ostfriesland
+thuringen,SMS Thüringen,图林根,DE,第1战列舰分队 · 第1、2支队,Ehrhard Schmidt / Walter Engelhardt,Hans Küsel,Helgoland,167.2,28.5,8.9,22808,20.5,12,305,14 × 150 mm · 6 × 500 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Th%C3%BCringen
+helgoland,SMS Helgoland,黑尔戈兰,DE,第1战列舰分队 · 第1、2支队,Ehrhard Schmidt / Walter Engelhardt,Friedrich von Kameke,Helgoland,167.2,28.5,8.9,22808,20.5,12,305,14 × 150 mm · 6 × 500 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Helgoland_(1909)
+oldenburg,SMS Oldenburg,奥尔登堡,DE,第1战列舰分队 · 第1、2支队,Ehrhard Schmidt / Walter Engelhardt,Wilhelm Höpfner,Helgoland,167.2,28.5,8.9,22808,20.5,12,305,14 × 150 mm · 6 × 500 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Oldenburg_(1910)
+posen,SMS Posen,波森,DE,第1战列舰分队 · 第1、2支队,Ehrhard Schmidt / Walter Engelhardt,Richard Lange,Nassau,146.1,26.9,8.9,18873,19,12,280,12 × 150 mm · 6 × 450 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Posen
+rheinland,SMS Rheinland,莱茵兰,DE,第1战列舰分队 · 第1、2支队,Ehrhard Schmidt / Walter Engelhardt,Heinrich Rohardt,Nassau,146.1,26.9,8.9,18873,19,12,280,12 × 150 mm · 6 × 450 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Rheinland
+nassau,SMS Nassau,拿骚,DE,第1战列舰分队 · 第1、2支队,Ehrhard Schmidt / Walter Engelhardt,Robert Kühne,Nassau,146.1,26.9,8.9,18873,19,12,280,12 × 150 mm · 6 × 450 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Nassau
+westfalen,SMS Westfalen,威斯特法伦,DE,第1战列舰分队 · 第1、2支队,Ehrhard Schmidt / Walter Engelhardt,Johannes Redlich,Nassau,146.1,26.9,8.9,18873,19,12,280,12 × 150 mm · 6 × 450 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Westfalen
+deutschland,SMS Deutschland,德意志,DE,第2战列舰分队 · 第3、4支队,Franz Mauve / Gottfried von Dalwigk,Hugo Meurer,Deutschland,127.6,22.2,8.2,13191,18,4,280,14 × 170 mm · 6 × 450 mm 鱼雷管,240,,https://en.wikipedia.org/wiki/SMS_Deutschland_(1904)
+hessen,SMS Hessen,黑森,DE,第2战列舰分队 · 第3、4支队,Franz Mauve / Gottfried von Dalwigk,Rudolf Bartels,Braunschweig,127.7,22.2,8.1,13208,18,4,280,14 × 170 mm · 6 × 450 mm 鱼雷管,250,,https://en.wikipedia.org/wiki/SMS_Hessen
+pommern,SMS Pommern,波美拉尼亚,DE,第2战列舰分队 · 第3、4支队,Franz Mauve / Gottfried von Dalwigk,Siegfried Bölken,Deutschland,127.6,22.2,8.2,13191,18,4,280,14 × 170 mm · 6 × 450 mm 鱼雷管,240,1916.06.01 02:10:00,https://en.wikipedia.org/wiki/SMS_Pommern
+hannover,SMS Hannover,汉诺威,DE,第2战列舰分队 · 第3、4支队,Franz Mauve / Gottfried von Dalwigk,Wilhelm Heine,Deutschland,127.6,22.2,8.2,13191,18,4,280,14 × 170 mm · 6 × 450 mm 鱼雷管,240,,https://en.wikipedia.org/wiki/SMS_Hannover
+schlesien,SMS Schlesien,西里西亚,DE,第2战列舰分队 · 第3、4支队,Franz Mauve / Gottfried von Dalwigk,Friedrich Behncke,Deutschland,127.6,22.2,8.2,13191,18,4,280,14 × 170 mm · 6 × 450 mm 鱼雷管,240,,https://en.wikipedia.org/wiki/SMS_Schlesien
+schleswigholstein,SMS Schleswig-Holstein,石勒苏益格-荷尔斯泰因,DE,第2战列舰分队 · 第3、4支队,Franz Mauve / Gottfried von Dalwigk,Eduard Varrentrapp,Deutschland,127.6,22.2,8.2,13191,18,4,280,14 × 170 mm · 6 × 450 mm 鱼雷管,240,,https://en.wikipedia.org/wiki/SMS_Schleswig-Holstein
+lutzow,SMS Lützow,吕措夫,DE,第1侦察集群,Franz Hipper,Victor Harder,Lutzow,210.4,29,9.2,26741,26.4,8,305,14 × 150 mm · 4 × 600 mm 鱼雷管,300,1916.06.01 02:05:00,https://en.wikipedia.org/wiki/SMS_L%C3%BCtzow
+derfflinger,SMS Derfflinger,德弗林格,DE,第1侦察集群,Franz Hipper,Johannes Hartog,Derfflinger,210.4,29,9.2,26600,26.5,8,305,12 × 150 mm · 4 × 500 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Derfflinger
+seydlitz,SMS Seydlitz,塞德利茨,DE,第1侦察集群,Franz Hipper,Moritz von Egidy,Seydlitz,200.6,28.5,9.3,24988,26.5,10,280,12 × 150 mm · 4 × 500 mm 鱼雷管,300,,https://en.wikipedia.org/wiki/SMS_Seydlitz
+moltke,SMS Moltke,毛奇,DE,第1侦察集群,Franz Hipper,Johannes von Karpf,Moltke,186.6,29.4,9.2,22979,25.5,10,280,12 × 150 mm · 4 × 500 mm 鱼雷管,270,,https://en.wikipedia.org/wiki/SMS_Moltke
+vondertann,SMS Von der Tann,冯·德·坦恩,DE,第1侦察集群,Franz Hipper,Hans Zenker,VonDerTann,171.7,26.6,9.2,19370,24.8,8,280,10 × 150 mm · 4 × 450 mm 鱼雷管,250,,https://en.wikipedia.org/wiki/SMS_Von_der_Tann
+frankfurt,SMS Frankfurt,法兰克福,DE,第2侦察集群,Friedrich Boedicker,Thilo von Trotha,Wiesbaden,145.3,13.9,5.8,5180,27.5,8,150,500 mm 鱼雷管,60,,https://en.wikipedia.org/wiki/SMS_Frankfurt
+elbing,SMS Elbing,埃尔宾,DE,第2侦察集群,Friedrich Boedicker,Rudolf Madlung,Pillau,135.3,13.6,5.98,4390,27.5,8,150,500 mm 鱼雷管,,1916.06.01 03:40:00,https://en.wikipedia.org/wiki/SMS_Elbing
+pillau,SMS Pillau,皮劳,DE,第2侦察集群,Friedrich Boedicker,Konrad Mommsen,Pillau,135.3,13.6,5.98,4390,27.5,8,150,500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_Pillau
+wiesbaden,SMS Wiesbaden,威斯巴登,DE,第2侦察集群,Friedrich Boedicker,Fritz Reiß,Wiesbaden,145.3,13.9,5.8,5180,27.5,8,150,500 mm 鱼雷管,60,1916.06.01 04:00:00,https://en.wikipedia.org/wiki/SMS_Wiesbaden
+stettin,SMS Stettin,斯德丁,DE,第4侦察集群,Ludwig von Reuter,Friedrich Rebensburg,Konigsberg,115.3,13.2,5.3,3814,24,10,105,450 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_Stettin
+munchen,SMS München,慕尼黑,DE,第4侦察集群,Ludwig von Reuter,Oscar Böcker,Bremen,111.1,13.3,5.6,3278,22,10,105,450 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_M%C3%BCnchen
+frauenlob,SMS Frauenlob,弗劳恩洛布,DE,第4侦察集群,Ludwig von Reuter,Georg Hoffman,Gazelle,105,12.4,5.4,2706,21.5,10,105,450 mm 鱼雷管,,1916.05.31 22:23:00,https://en.wikipedia.org/wiki/SMS_Frauenlob_(1902)
+stuttgart,SMS Stuttgart,斯图加特,DE,第4侦察集群,Ludwig von Reuter,Max Hagedorn,Konigsberg,115.3,13.2,5.3,3814,24,10,105,450 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_Stuttgart
+hamburg,SMS Hamburg,汉堡,DE,第4侦察集群,Ludwig von Reuter,Gerhard von Gaudecker,Bremen,111.1,13.3,5.6,3278,22,10,105,450 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_Hamburg
+rostock,SMS Rostock,罗斯托克,DE,第一、第二鱼雷艇指挥官座舰,Andreas Michelsen / Paul Heinrich,Otto Feldmann,Karlsruhe,142.2,13.7,5.4,4900,27.5,12,105,500 mm 鱼雷管,60,1916.06.01 04:25:00,https://en.wikipedia.org/wiki/SMS_Rostock
+regensburg,SMS Regensburg,雷根斯堡,DE,第一、第二鱼雷艇指挥官座舰,Andreas Michelsen / Paul Heinrich,Bruno Heuberer,Graudenz,142.7,13.8,5.8,4912,27.5,12,105,500 mm 鱼雷管,60,,https://en.wikipedia.org/wiki/SMS_Regensburg
+g39,SMS G39,G39,DE,第1鱼雷艇区舰队 · 第1半队,Conrad Albrecht,Franz-Ferdinand von Loefen,G37,79.5,8.3,3.5,822,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G39
+g40,SMS G40,G40,DE,第1鱼雷艇区舰队 · 第1半队,Conrad Albrecht,Richard Beitzen,G37,79.5,8.3,3.5,822,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G40
+g38,SMS G38,G38,DE,第1鱼雷艇区舰队 · 第1半队,Conrad Albrecht,Hermann Metger,G37,79.5,8.3,3.5,822,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G38
+s32,SMS S32,S32,DE,第1鱼雷艇区舰队 · 第1半队,Conrad Albrecht,Hermann Froelich,S31,79.6,8.33,3.64,802,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S32_(1914)
+b98,SMS B98,B98,DE,第2鱼雷艇区舰队,Heinrich Schuur,Theodor Hengstenberg,B97,98,9.35,3.8,1374,36,4,105,6 × 500 mm 鱼雷管,,,
+g101,SMS G101,G101,DE,第2鱼雷艇区舰队,Heinrich Schuur,Rudolf Schulte,G101,95.3,9.47,3.8,1116,33.5,4,88,6 × 500 mm 鱼雷管,,,
+g102,SMS G102,G102,DE,第2鱼雷艇区舰队,Heinrich Schuur,von Barendorff,G101,95.3,9.47,3.8,1116,33.5,4,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G102
+b112,SMS B112,B112,DE,第2鱼雷艇区舰队,Heinrich Schuur,Carl August Claussen,B97,98,9.35,3.8,1374,36,4,105,6 × 500 mm 鱼雷管,,,
+b97,SMS B97,B97,DE,第2鱼雷艇区舰队,Heinrich Schuur,Leo Riedel,B97,98,9.35,3.8,1374,36,4,105,6 × 500 mm 鱼雷管,,,
+b109,SMS B109,B109,DE,第2鱼雷艇区舰队,Heinrich Schuur,Victor Hahndorff,B97,98,9.35,3.8,1374,36,4,105,6 × 500 mm 鱼雷管,,,
+b110,SMS B110,B110,DE,第2鱼雷艇区舰队,Heinrich Schuur,August Vollheim,B97,98,9.35,3.8,1374,36,4,105,6 × 500 mm 鱼雷管,,,
+b111,SMS B111,B111,DE,第2鱼雷艇区舰队,Heinrich Schuur,Heinrich Schickhardt,B97,98,9.35,3.8,1374,36,4,105,6 × 500 mm 鱼雷管,,,
+g103,SMS G103,G103,DE,第2鱼雷艇区舰队,Heinrich Schuur,Fritz Spiess,G101,95.3,9.47,3.8,1116,33.5,4,88,6 × 500 mm 鱼雷管,,,
+g104,SMS G104,G104,DE,第2鱼雷艇区舰队,Heinrich Schuur,Georg von Bartenwerffer,G101,95.3,9.47,3.8,1116,33.5,4,88,6 × 500 mm 鱼雷管,,,
+s53,SMS S53,S53,DE,第3鱼雷艇区舰队,Wilhelm Hollmann,Friedrich Götting,S49,79.6,8.33,3.6,847,34,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S53_(1915)
+v71,SMS V71,V71,DE,第3鱼雷艇区舰队,Wilhelm Hollmann,Friedrich Ulrich,V67,82,8.3,3.6,924,34,3,88,6 × 500 mm 鱼雷管,,,
+v73,SMS V73,V73,DE,第3鱼雷艇区舰队,Wilhelm Hollmann,Martin Delbrück,V67,82,8.3,3.6,924,34,3,88,6 × 500 mm 鱼雷管,,,
+g88,SMS G88,G88,DE,第3鱼雷艇区舰队,Wilhelm Hollmann,Hans Scabell,G85,82.5,8.3,3.6,960,34,3,88,6 × 500 mm 鱼雷管,,,
+v48,SMS V48,V48,DE,第3鱼雷艇区舰队,Wilhelm Hollmann,Friedrich Eckoldt,V48,83.1,8.3,3.4,1188,33.5,3,88,6 × 500 mm 鱼雷管,,1916.05.31 19:50:00,https://en.wikipedia.org/wiki/SMS_V48
+s54,SMS S54,S54,DE,第3鱼雷艇区舰队,Wilhelm Hollmann,Otto Karlowa,S49,79.6,8.33,3.6,847,34,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S54_(1915)
+g42,SMS G42,G42,DE,第3鱼雷艇区舰队,Wilhelm Hollmann,Bernd von Arnim,G41,83,8.4,3.4,1147,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G42
+g11,SMS G11,G11,DE,第5鱼雷艇区舰队,Oskar Heinecke,Adolf Müller,G7,71.5,7.6,3.2,719,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G11
+v2,SMS V2,V2,DE,第5鱼雷艇区舰队,Oskar Heinecke,Gerhard Hoefer,V1,71.1,7.6,3.1,697,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V2
+v4,SMS V4,V4,DE,第5鱼雷艇区舰队,Oskar Heinecke,Armin Barop,V1,71.1,7.6,3.1,697,32,2,88,4 × 500 mm 鱼雷管,,1916.06.01 02:15:00,https://en.wikipedia.org/wiki/SMS_V4
+v6,SMS V6,V6,DE,第5鱼雷艇区舰队,Oskar Heinecke,Hans Behrendt,V1,71.1,7.6,3.1,697,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V6_(1913)
+v1,SMS V1,V1,DE,第5鱼雷艇区舰队,Oskar Heinecke,Hans Röthig,V1,71.1,7.6,3.1,697,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V1
+v3,SMS V3,V3,DE,第5鱼雷艇区舰队,Oskar Heinecke,Manfred von Killinger,V1,71.1,7.6,3.1,697,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V3
+g8,SMS G8,G8,DE,第5鱼雷艇区舰队,Oskar Heinecke,Ernst Rodenberg,G7,71.5,7.6,3.2,719,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G8
+v5,SMS V5,V5,DE,第5鱼雷艇区舰队,Oskar Heinecke,Paul Tils,V1,71.1,7.6,3.1,697,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V5_(1913)
+g7,SMS G7,G7,DE,第5鱼雷艇区舰队,Oskar Heinecke,Johannes Weinecke,G7,71.5,7.6,3.2,719,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G7
+g9,SMS G9,G9,DE,第5鱼雷艇区舰队,Oskar Heinecke,Hans Anschütz,G7,71.5,7.6,3.2,719,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G9
+g10,SMS G10,G10,DE,第5鱼雷艇区舰队,Oskar Heinecke,Waldemar Haumann,G7,71.5,7.6,3.2,719,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G10
+g41,SMS G41,G41,DE,第6鱼雷艇区舰队,Max Schultz,Hermann Boehm,G41,83,8.4,3.4,1147,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G41
+v44,SMS V44,V44,DE,第6鱼雷艇区舰队,Max Schultz,Karl von Holleuffer,V43,79.6,8.32,3.6,852,34.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V44
+g87,SMS G87,G87,DE,第6鱼雷艇区舰队,Max Schultz,Siegfried Karstens,G85,82.5,8.3,3.6,960,34,3,88,6 × 500 mm 鱼雷管,,,
+g86,SMS G86,G86,DE,第6鱼雷艇区舰队,Max Schultz,Kurt Grimm,G85,82.5,8.3,3.6,960,34,3,88,6 × 500 mm 鱼雷管,,,
+v69,SMS V69,V69,DE,第6鱼雷艇区舰队,Max Schultz,Robert Stecher,V67,82,8.3,3.6,924,34,3,88,6 × 500 mm 鱼雷管,,,
+v45,SMS V45,V45,DE,第6鱼雷艇区舰队,Max Schultz,Martin Laßmann,V43,79.6,8.32,3.6,852,34.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V45
+v46,SMS V46,V46,DE,第6鱼雷艇区舰队,Max Schultz,Bruno Krumhaar,V43,79.6,8.32,3.6,852,34.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V46
+s50,SMS S50,S50,DE,第6鱼雷艇区舰队,Max Schultz,Philipp Recke,S49,79.6,8.33,3.6,847,34,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S50
+g37,SMS G37,G37,DE,第6鱼雷艇区舰队,Max Schultz,Wolf von Trotha,G37,79.5,8.3,3.5,822,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_G37
+s24,SMS S24,S24,DE,第7鱼雷艇区舰队,Gottlieb von Koch,Max Fink,S13,71.5,7.4,3.1,695,32.5,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S24_(1913)
+s15,SMS S15,S15,DE,第7鱼雷艇区舰队,Gottlieb von Koch,Christian Schmidt,S13,71.5,7.4,3.1,695,32.5,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S15_(1912)
+s17,SMS S17,S17,DE,第7鱼雷艇区舰队,Gottlieb von Koch,Hans-Joachim von Puttkammer,S13,71.5,7.4,3.1,695,32.5,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S17_(1912)
+s20,SMS S20,S20,DE,第7鱼雷艇区舰队,Gottlieb von Koch,Albert Benecke,S13,71.5,7.4,3.1,695,32.5,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S20_(1912)
+s16,SMS S16,S16,DE,第7鱼雷艇区舰队,Gottlieb von Koch,Walter Loeffler,S13,71.5,7.4,3.1,695,32.5,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S16_(1912)
+s18,SMS S18,S18,DE,第7鱼雷艇区舰队,Gottlieb von Koch,Bruno Haushalter,S13,71.5,7.4,3.1,695,32.5,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S18_(1912)
+s19,SMS S19,S19,DE,第7鱼雷艇区舰队,Gottlieb von Koch,Georg Reimer,S13,71.5,7.4,3.1,695,32.5,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S19_(1912)
+s23,SMS S23,S23,DE,第7鱼雷艇区舰队,Gottlieb von Koch,Arthur von Killinger,S13,71.5,7.4,3.1,695,32.5,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S23_(1913)
+v189,SMS V189,V189,DE,第7鱼雷艇区舰队,Gottlieb von Koch,Wilhelm Keil,V189,73.9,7.9,3.1,666,32,2,88,4 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V189
+v28,SMS V28,V28,DE,第9鱼雷艇区舰队,Herbert Goehle,Otto Lenssen,V25,78.5,8.3,3.6,812,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V28
+v27,SMS V27,V27,DE,第9鱼雷艇区舰队,Herbert Goehle,Hartmut Buddecke,V25,78.5,8.3,3.6,812,33.5,3,88,6 × 500 mm 鱼雷管,,1916.05.31 16:32:00,https://en.wikipedia.org/wiki/SMS_V27
+v26,SMS V26,V26,DE,第9鱼雷艇区舰队,Herbert Goehle,Hans Köhler,V25,78.5,8.3,3.6,812,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V26
+s36,SMS S36,S36,DE,第9鱼雷艇区舰队,Herbert Goehle,Franz Fischer,S31,79.6,8.33,3.64,802,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S36
+s51,SMS S51,S51,DE,第9鱼雷艇区舰队,Herbert Goehle,Werner Dette,S49,79.6,8.33,3.6,847,34,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S51_(1915)
+s52,SMS S52,S52,DE,第9鱼雷艇区舰队,Herbert Goehle,Wilhelm Ehrentraut,S49,79.6,8.33,3.6,847,34,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S52_(1915)
+v30,SMS V30,V30,DE,第9鱼雷艇区舰队,Herbert Goehle,Ernst Wolf,V25,78.5,8.3,3.6,812,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_V30
+s34,SMS S34,S34,DE,第9鱼雷艇区舰队,Herbert Goehle,Otto Andersen,S31,79.6,8.33,3.64,802,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S34
+s33,SMS S33,S33,DE,第9鱼雷艇区舰队,Herbert Goehle,Waldemar von Münch,S31,79.6,8.33,3.64,802,33.5,3,88,6 × 500 mm 鱼雷管,,,https://en.wikipedia.org/wiki/SMS_S33
+v29,SMS V29,V29,DE,第9鱼雷艇区舰队,Herbert Goehle,Erich Steinbrinck,V25,78.5,8.3,3.6,812,33.5,3,88,6 × 500 mm 鱼雷管,,1916.05.31 16:26:32,https://en.wikipedia.org/wiki/SMS_V29
+s35,SMS S35,S35,DE,第9鱼雷艇区舰队,Herbert Goehle,Friedrich Ihn,S31,79.6,8.33,3.64,802,33.5,3,88,6 × 500 mm 鱼雷管,,1916.05.31 19:20:00,https://en.wikipedia.org/wiki/SMS_S35

@@ -1,6 +1,9 @@
 import test from 'node:test'
 import {strict as assert}from 'node:assert'
 import fs from 'node:fs'
+import {hullPoint}from '../src/models/hull.mjs'
+import {checkRun}from '../tools/torpedo-audit.mjs'
+import {bursts,emission}from '../src/sim/destruction.mjs'
 import {Vector3,Object3D}from 'three'
 import {Campaign}from '../src/sim/campaign.mjs'
 import {DEG,arc,range}from '../src/sim/geo.mjs'
@@ -75,10 +78,23 @@ test('从舰体、炮塔、摇架三层实景矩阵还原的炮口与弹道起�
 test('所有雷迹由本舰位置出发，符合航程限制与命中时点',()=>{
  for(const f of sim.combat.torpedoes){
     assert.ok(f.length<=f.range+.001&&f.finish>f.start)
-    assert.ok(range(torpedoAt(f,f.start),sim.at(f.from,f.start))<1e-3)
+    const q=sim.at(f.from,f.start),p=torpedoAt(f,f.start),plan=sim.byId[f.from].plan
+    const dx=p.x-q.x,dz=p.z-q.z,cs=Math.cos(q.bearing),sn=Math.sin(q.bearing)
+    const x=dx*sn-dz*cs,w=dx*cs+dz*sn
+    assert.ok(Math.abs(x)<plan.h)
+    assert.ok(Math.abs(hullPoint(plan,x,0,Math.sign(w))[2]-w)<1e-4)
+    assert.ok(Math.abs(f.relative)>=44.5&&Math.abs(f.relative)<136,f.from)
+    assert.deepEqual(checkRun(f,sim).contacts,[],f.from+' → '+f.to)
     if(f.result==='hit'){
        assert.ok(range(torpedoAt(f,f.finish),f.end)<.51)
-       assert.ok(db.damage.find(d=>d.time===f.finish&&d.ship===f.to))
+       const d=db.damage.find(d=>d.time+f.delay===f.finish&&d.ship===f.to)
+       assert.ok(d)
+       const stage=bursts(d).find(stage=>d.time+stage.delay===f.time)
+       assert.ok(stage)
+       const head=emission(sim.byId[f.to],d,stage)
+       assert.ok(range(head,f.end)<1e-4)
+       if(f.to==='seydlitz')assert.equal(f.sign,1)
+       if(f.to==='pommern')assert.equal(f.sign,-1)
     }
  }
 })

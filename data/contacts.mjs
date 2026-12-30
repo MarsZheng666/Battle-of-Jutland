@@ -139,13 +139,24 @@ export const contactPin=(id,t)=>!!rules[id]?.at(t)?.pin
 // Tow and transfer. A2 (McCartney 2018) and D, pp. 292–293, 321.
 // Longitude of Warrior at abandonment is disputed. Use a slower inferred
 // tow. Preserve the eyewitness sequence and the scale of the hulls.
+export const transfers=[
+ {a:'lutzow',b:'g39',time:68280,end:68460,side:1,azimuth:250,offset:20.56,refs:['C','SG31','LZ']},
+ {a:'moltke',b:'g39',time:78900,end:79020,side:-1,azimuth:155,offset:20.63,refs:['C','SG31']},
+ // Crew transfer is documented by Scheer. Sides, exact times and order
+ // are inferred. Keep rescue craft on opposite quarters, away from A turret.
+ ...['g40','v45','g37','g38'].map((b,i)=>({
+   a:'lutzow',b,time:92700+i*22,end:93600-i*56,
+   side:i===0||i===2?1:-1,azimuth:262,offset:20.52,fore:i<2?43:-47,refs:['S','LZ']
+ }))
+]
 export const assists=[
  {a:'engadine',b:'warrior',time:72000,end:113850,along:114300,off:116100,side:1,refs:['C','D','A2']},
  {a:'marksman',b:'sparrowhawk',time:112800,end:117090,along:117510,off:118500,side:1,astern:true,refs:['D','A2']},
  {a:'defender',b:'onslow',time:69300,end:129600,refs:['C','D']}
 ]
 export function authorisedSide(a,b,t){
- return assists.some(v=>v.along&&((a===v.a&&b===v.b)||(a===v.b&&b===v.a))&&
+ return transfers.some(v=>((a===v.a&&b===v.b)||(a===v.b&&b===v.a))&&t>=v.time-510&&t<=v.end+510)
+  ||assists.some(v=>v.along&&((a===v.a&&b===v.b)||(a===v.b&&b===v.a))&&
      t>v.end-100&&t<v.off+480)
 }
 const W=72000,R=112500 // 20.00 and 07.15
@@ -175,16 +186,20 @@ const rescue=passage([
  [4590,10060,-6,.29,0,180],[4820,10086,0,.057,.091,180],
  [6000,10168,142,.068,.121,180],[6900,10224,246,.054,.14,180]
 ])
+// Withdraw after taking off survivors, then use guns before rejoining.
+// ADM 53/48439 (A2), Sparrowhawk CO report p.321 (D).
+const depart=passage([[0,0,0,0,0,0],[115,87,31,1.37,.43,16],[438,567,180,1.5,.56,19],
+ [690,849,481,.54,1.94,75],[885,828,967,-.71,3.03,106],[1110,482,2023,-1.61,5.8,103],
+ [1430,736,4041,3.7,6.38,60],[2100,5806,7411,8.05,3.21,21]])
 add('marksman',search,t=>{
  const [x,z]=rescue(t)
  const take=smooth(4590,5010,t)
  const leave=Math.max(0,t-6000)
- const accel=1-Math.exp(-leave/210)
- const line=smooth(6000,6250,t)
+ const [dx,dz,r]=depart(leave)
  const dist=Math.max(-180-t,0)
- return [x+181*(1-take)-dist*dist/(dist+80)*6.95+leave*accel*8.4,
-    z+10.86*smooth(4410,4790,t)+68*line+accel*leave*1.86+dist*dist/(dist+139)*2.17,
-    -.27*(1-smooth(-410,-229,t))+.21*line]
+ return [x+181*(1-take)-dist*dist/(dist+80)*6.95+dx,
+    z+10.86*smooth(4410,4790,t)+dz+dist*dist/(dist+139)*2.17,
+    -.27*(1-smooth(-410,-229,t))+r]
 },[-5600,-1400])
 add('sparrowhawk',search,rescue,[-2160,-660])
 const helped=rules.sparrowhawk

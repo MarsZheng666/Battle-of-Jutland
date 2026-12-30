@@ -1,47 +1,54 @@
 # 舰 id | GMT | 状态 | 说明 | 依据 | 纵向位置(-1 艉至1 艏) | 强度 | 表现方案 | 演示持续秒数 | 失效炮位
 galatea|31/14:36|hit|中弹，主要能力仍在|C G2|0.34|0.16|minor|45|
-lion|31/16:00|turret|Q 炮塔中弹，炮塔停用|C D G5|-0.09|0.77|flash|360|Q
-indefatigable|31/16:02|lost|舰艉爆炸，继而舰艏爆炸沉没|A N C H5|-0.65|1|double|156|
-indefatigable|31/16:02:16|hit|前甲板和前炮塔再遭打击，秒数推演|A N|0.68|0.19|forehit|12|A
 seydlitz|31/15:55|hit|在炮战中受创|C G5|0.49|0.38|minor|195|
 tiger|31/15:55|hit|舰身和炮位遭重弹打击|C D G5|-0.38|0.42|flash|165|
 princessroyal|31/15:58|hit|遭德舰主炮命中|C G5|0.47|0.36|minor|150|
+lion|31/16:00|turret|Q 炮塔中弹，炮塔停用|C D G5|-0.09|0.77|flash|360|Q
+indefatigable|31/16:02|lost|舰艉爆炸，继而舰艏爆炸沉没|A N C H5|-0.65|1|double|156|
+indefatigable|31/16:02:16|hit|前甲板和前炮塔再遭打击，秒数推演|A N|0.68|0.19|forehit|12|A
 v27|31/16:18|disable|遭炮击失去动力，准备弃艇|C H5 G6|-0.15|0.6|fire|740|
-v29|31/16:20|lost|鱼雷命中后沉没|C H5 G6|-0.18|0.6|torpedo|285|
 nomad|31/16:22|disable|机舱受损，滞留战区|C H5 G6|0.03|0.52|machinery|2300|
+barham|31/16:23|hit|重弹在主甲板阅览室爆炸|D193 D199 BAR|0.43|0.25|minor|115|
 queenmary|31/16:26|lost|舰体前部剧烈爆炸，迅速沉没|C D A M|0.5|1|forward|62|
+v29|31/16:26:32|lost|鱼雷命中后沉没，命中分秒据发射记录推算|C DD H5 G6|-0.18|0.6|torpedo|285|
 lion|31/16:28|fire|中部炮位药包燃烧，弹药库隔离|C D|-0.09|0.68|flash|215|Q
 v27|31/16:32|lost|重创弃艇，己方处置|C H5 G7|-0.22|0.5|scuttle|195|
-nestor|31/16:38|disable|锅炉区域受创后停航|C D G7|0.06|0.58|machinery|2520|
-barham|31/16:50|hit|转向前后遭重炮命中|C D G8|0.27|0.42|minor|180|
-seydlitz|31/16:57|flood|舰艏中雷，持续进水|C S G8|0.74|0.7|torpedo|150|
+nestor|31/16:38|disable|锅炉区域受创后停航|C D241 G7|0.06|0.58|machinery|2520|
+seydlitz|31/16:57|flood|右舷舰艏中雷，持续进水|C S DD G8|0.74|0.7|torpedo|150|
+barham|31/16:58|hit|B 炮塔附近中弹，备用无线电室和医疗物资库被毁|C D200 BAR G8|0.43|0.56|flash|118|
 nomad|31/17:05|lost|失速后遭公海舰队炮击沉没|C D G8|0.06|0.68|gunfire|155|
-malaya|31/17:15|fire|炮廓发生火灾，副炮人员伤亡|C D G9|0.09|0.76|fire|625|
+warspite|31/17:19|hit|北返途中遭重炮打击，时刻推演|C D193 G9|0.33|0.42|minor|195|
+malaya|31/17:20|flood|舰艏右舷水线附近中弹，舷侧进水|D218 C G9|0.62|0.43|waterline|140|
+malaya|31/17:25|hit|弹片切断汽笛蒸汽管，妨碍观测通信|D218|0.18|0.29|steam|81|
 nestor|31/17:25|lost|失去机动后被德国炮火击沉|C D G9|-0.3|0.67|gunfire|125|
-warspite|31/17:20|hit|北返途中遭重炮打击|C D G9|0.33|0.42|minor|195|
-chester|31/17:38|hit|露天炮位遭德方轻巡洋舰打击|C D G10|-0.46|0.57|flash|355|
+malaya|31/17:27|hit|X 炮塔顶遭命中|D218|-0.42|0.38|minor|86|
+malaya|31/17:30|fire|右舷 6 英寸炮廓接连中弹起火，副炮人员伤亡|D218 C G9|0.17|0.76|fire|310|
+malaya|31/17:35|hit|右舷再次被击中|D218|0.02|0.28|minor|82|
+chester|31/17:40|hit|露天炮位遭德方轻巡洋舰打击|C D189 G10|-0.46|0.57|flash|355|
 wiesbaden|31/17:56|disable|动力丧失，此后漂流|C H9 G11|0.06|0.85|machinery|3650|
 shark|31/18:04|disable|锅炉和操舵受创，逐渐失速|C D|-0.13|0.76|fire|2800|
 warrior|31/18:19|disable|中弹后轮机舱进水，双轴仍在旋转，逐渐失速|C D A2 G12|-0.18|0.78|machinery|2400|
-warspite|31/18:19|steer|操舵故障，转圈并承受集中射击|C D G12|-0.52|0.7|fire|540|
+warspite|31/18:19|steer|操舵故障，转圈并承受集中射击|C D203 G12|-0.52|0.7|helm|540|
 defence|31/18:20|lost|近距离重炮命中后爆炸沉没|C D GB G13|-0.5|0.94|chain|54|
-onslow|31/18:25|disable|轮机舱受损，后由保卫者号拖带|C D|0.07|0.5|machinery|1240|
+warspite|31/18:22|hit|回转中受到集中射击，受创加重|D203 C G12|-0.24|0.58|fire|475|
+onslow|31/18:25|disable|轮机舱受损，后由保卫者号拖带|C D237|0.07|0.5|machinery|1240|
 lutzow|31/18:26|flood|舰艏水线下破损，大量进水|C S LZ|0.77|0.78|waterline|165|
 warspite|31/18:29|repair|操舵逐步恢复，降速脱离|C D|-0.46|0.3|minor|240|
 invincible|31/18:30|lost|中部爆炸断裂，两端在浅水中露出|C V W GB|0.01|1|split|84|
+konig|31/18:31|hit|遭英方战列线集中射击|C D G15|0.38|0.53|fire|380|
 marlborough|31/18:54|flood|中雷进水，继续射击，入夜后降速|C D G19|0.12|0.66|torpedo|210|
 shark|31/19:02|lost|重创后中雷沉没|C D|-0.38|0.61|torpedo|145|
-konig|31/18:31|hit|遭英方战列线集中射击|C D G15|0.38|0.53|fire|380|
 derfflinger|31/19:13|turret|后部炮塔起火失效|C F S|-0.43|0.82|flash|680|X
 derfflinger|31/19:15|turret|另一座后炮塔也被打坏|C F S|-0.67|0.76|flash|650|Y
 s35|31/19:20|lost|鱼雷攻击时被大口径炮火击沉|C DD G25|0.08|0.69|gunfire|64|
 v48|31/19:22|disable|中弹后瘫痪|C D G25|0.04|0.59|fire|2600|
 lutzow|31/19:38|turret|多处中弹，前后炮位陆续无法射击|C LZ|0.48|0.56|fire|525|A Y
-v48|31/20:30|lost|被英方轻舰炮火摧毁|C DD H14|0.16|0.58|gunfire|104|
+v48|31/19:50|lost|英国第 12 区舰队第一分队近前炮击，最后分钟推演|C D332 D339 H14|0.16|0.58|gunfire|104|
 schleswigholstein|31/20:25|hit|撤退掩护时遭重弹命中|C S G30|0.15|0.32|minor|210|
 castor|31/22:04|hit|夜间遭近距离打击|C DD G33|-0.47|0.49|flash|216|
-southampton|31/22:19|fire|舰桥、甲板与上层建筑受损|C D G34|0.3|0.69|fire|424|
-frauenlob|31/22:23|lost|近战中雷后倾覆|C GB G34|0.2|0.78|capsize|111|
+southampton|31/22:21|fire|舰桥、甲板与上层建筑受损|C D176 G34|0.3|0.69|fire|424|
+dublin|31/22:22|hit|舰桥附近中弹，航海军官阵亡，时刻据分队战报约校|D176 D181 C|0.42|0.44|flash|148|
+frauenlob|31/22:23|lost|近战中雷后倾覆|C GB G34 D178|0.2|0.78|capsize|896|
 tipperary|31/23:31|disable|集中炮击后燃烧，停航|C DD H15|0.44|0.93|fire|7620|
 rostock|31/23:32|disable|左舷中雷，失去动力|DD C S G35|0.12|0.66|torpedo|180|
 elbing|31/23:33|collision|波森号撞入右后舷，机舱进水，失去动力|C DD S H15|-0.52|0.57|waterline|840|
@@ -68,4 +75,4 @@ ostfriesland|01/05:20|flood|返航途中触雷，带伤返港|C S G36|0.6|0.43|t
 sparrowhawk|01/06:05|structure|碰撞受创的前段从断口脱落|D A2|0.51|0.65|foregone|128|
 warrior|01/07:45|abandon|失去浮力，恩加丁号靠帮撤人|A2 D C|-0.61|0.38|rescue|1800|
 warrior|01/08:15|lost|人员撤离后弃舰漂流，沉没时刻不详|A2 C D|-0.42|0.29|adrift|17280|
-sparrowhawk|01/09:10|lost|拖缆断裂，神射手号救人后将其击沉|A2 D H18|0.31|0.45|scuttle|208|
+sparrowhawk|01/09:10|lost|拖缆断裂，神射手号救人后将其击沉|A2 D321 H18|0.12|0.45|gunfire|208|

@@ -26,13 +26,15 @@ function cells(list){
 const groupClass=s=>esc(s.spec.cn)+'级'+roles[s.spec.type]
 const chapterTag=t=>`<time>${days(t)}　${gmt(t,false)} GMT</time>`
 const eventButton=(e,name=e.title)=>idButton('event','<time>'+gmt(e.time,false)+'</time> '+esc(name)+ic('ChevronRight',15),e.id,'jump')
-const jumpAt=(t,name,s)=>idButton('locate','<time>'+gmt(t,false)+'</time> '+esc(name)+ic('Crosshair',15),s.id+'|'+t,'jump')
+const jumpAt=(t,name,s,entry,desc)=>idButton('locate','<time>'+gmt(t,false)+'</time><span>'+esc(name)+
+ (entry?'<small>'+esc(desc??entry.note??'')+'　'+entry.refs.join(' · ')+'</small>':'')+'</span>'+ic('Crosshair',15),s.id+'|'+t,'jump')
 const citeKeys=(s,sim,chosen)=>{
  const keys=new Set(['C',s.fleet==='GB'?'D':'S','B','O'])
  if(['BC','BB','PD'].includes(s.spec.type))keys.add(s.fleet==='GB'?'T':'K')
  if(s.fleet==='DE')keys.add(s.plan.large?'GN':'GA')
  for(const k of chosen.split(' '))keys.add(k)
- for(const a of s.damage.concat(s.windows))for(const k of a.refs)keys.add(k)
+ if(s.gun.source)keys.add(s.gun.source)
+ for(const a of s.damage.concat(s.windows,sim.combat.torpedoes.filter(v=>v.from===s.id||v.to===s.id)))for(const k of a.refs)keys.add(k)
  return [...keys]
 }
 export class Archive{
@@ -153,9 +155,9 @@ export class Archive{
    const [summary,refs,formation]=historyFor(s)
    const cd=s.spec,q=s.state,now=this.sim.time
    const parts=s.hits?.map((n,i)=>n==null?'':(i?'中小口径':'大口径')+' '+n+' 发').filter(Boolean).join(' · ')
-   const damage=s.damage.map(a=>jumpAt(a.time,a.desc,s)).join('')
-   const wins=s.windows.map(a=>jumpAt(a.start,'至 '+gmt(a.end,false)+'　'+titleOf(this.sim.byId[a.to])+(a.reportedKm?' · 约 '+a.reportedKm+' km':''),s)).join('')
-   const fish=this.sim.combat.torpedoes.filter(v=>v.from===s.id||v.to===s.id).map(v=>jumpAt(v.start,'雷击推演　'+titleOf(this.sim.byId[v.from])+' → '+titleOf(this.sim.byId[v.to]),s)).join('')
+   const damage=s.damage.map(a=>jumpAt(a.time,a.desc,s,a)).join('')
+   const wins=s.windows.map(a=>jumpAt(a.start,'至 '+gmt(a.end,false)+'　'+titleOf(this.sim.byId[a.to])+(a.reportedKm?' · 约 '+a.reportedKm+' km':''),s,a)).join('')
+   const fish=this.sim.combat.torpedoes.filter(v=>v.from===s.id||v.to===s.id).sort((x,y)=>x.start-y.start).map(v=>jumpAt(v.start,titleOf(this.sim.byId[v.from])+' → '+titleOf(this.sim.byId[v.to]),s,v,v.speed+' 节 · 航程 '+(v.length/1000).toFixed(1)+' km · '+(v.result==='hit'?gmt(v.finish,false)+' 命中':'未中')+'。'+v.note)).join('')
    const related=this.db.chron.filter(e=>e.ship===s.id).map(e=>eventButton(e)).join('')
    const pre=s.loss&&q.lost,concealed=this.enemy(s)
    this.frame(flag(s.fleet)+esc(titleOf(s)),nativeName(s)+'　/　'+groupClass(s),`<div class="shipGrid">
@@ -191,7 +193,7 @@ export class Archive{
       ${parts?'<p>战史附表所列中弹　'+parts+'</p>':''}
       ${damage||(!parts?'<p>未录入确切中弹时点。</p>':'')}
       <p>${s.loss?.style==='adrift'?'人员已于 6 月 1 日早晨转移。此后无人目击沉没，舰体的漂流和吃水只作示意。':s.loss?days(s.lossAt)+' '+gmt(s.lossAt,false)+' 前后损失。时点指事故、爆炸或弃舰的起点，没入海中的时长为推演。':'本役幸存。部分损伤未留下可据以定位的记录。'}</p>
-      ${wins?'<h3>交火时段选录</h3>'+wins:''}${fish?'<h3>雷击选录</h3>'+fish:''}
+      ${wins?'<h3>交火时段选录</h3><small>点选时间回到战场。交火对象以目击报告和相对位置推定。场景内的射次和逐发命中归属均为推演。</small>'+wins:''}${fish?'<h3>雷击选录</h3><small>按推算发射时刻排列。舰名指瞄准方向，部分射向整个编队。仅演示有资料支持的典型攻击。</small>'+fish:''}
     </section>`}
     <section><h3>资料出处</h3>
       ${s.reference?outLink(s.reference,'单舰索引 · '+nativeName(s)):''}
@@ -298,7 +300,7 @@ export class Archive{
      <label class="findReference">${ic('Search',16)}<input type="search" placeholder="检索档号、书名、馆藏或作者" aria-label="检索史料" id="queryRefs"></label>
      ${refList(this.db,Object.keys(this.db.sources))}</section>`
    if(key==='data')body=`<section><h3>复原底稿</h3><p>资料使用统一舰艇代号，并按 GMT 时点关联。秒数从 1916 年 5 月 31 日零时起算，负值表示前一天，超过 86,400 秒进入次日。</p>
-    ${[['battle.json','舰艇、编制、事件和资料索引'],['photos.json','影像署名与出处'],['tracks.bin','压缩航迹数据 · 二进制'],['trajectory.csv','五分钟采样舰位 · CSV'],['coast.json','海岸线坐标'],['intelligence.json','指挥记录选录']].map(([file,title])=>`<a class="download" href="./data/${file}" download>${ic('ArrowDownToLine',18)}<span>${title}<small>${file}</small></span></a>`).join('')}
+    ${[['battle.json','舰艇、编制、事件和资料索引'],['fleet.csv','舰艇名录与技术资料 · CSV'],['fire.csv','射击演示记录 · CSV'],['torpedoes.csv','鱼雷推演记录 · CSV'],['photos.json','影像署名与出处'],['tracks.bin','压缩航迹数据 · 二进制'],['trajectory.csv','五分钟采样舰位 · CSV'],['coast.json','海岸线坐标'],['intelligence.json','指挥记录选录']].map(([file,title])=>`<a class="download" href="./data/${file}" download>${ic('ArrowDownToLine',18)}<span>${title}<small>${file}</small></span></a>`).join('')}
    </section><section><h3>使用边界</h3><p>复原轨迹不具备实测精度。请在导出图表旁注明推演性质，并核对相应战报与海图。历史照片与馆藏资料各有权利声明，不因列入索引而统一改变。</p></section>`
    this.frame('史料考证','Archive　/　Sources & methods',`<div class="subnav">${Object.entries(items).map(([k,label])=>idButton('historyTab',label,k,k===key?'active':'')).join('')}</div><div class="inside">${body}</div>`,'side','evidence')
    if(key==='sources')$('queryRefs').oninput=e=>{

@@ -1,4 +1,4 @@
-import {arc,clamp,mix,smooth,range,bearing,seed,KNOT,DEG,TAU,lastWhere} from './geo.mjs'
+import {arc,mix,smooth,range,bearing,seed,DEG,TAU,lastWhere} from './geo.mjs'
 import {sample}from './tracks.mjs'
 import {flight}from './ballistics.mjs'
 import {align,buildPaths,initialiseControl}from './fire-control.mjs'
@@ -49,7 +49,7 @@ function firingTimes(f,special,from){
  // A (McCartney), citing Staff and the German report, records thirteen
  // salvos. Their exact timing and the allocation of the hits are uncertain.
  const opening=f.start===56880
- const von=opening&&f.from==='vondertann'&&f.to==='indefatigable'
+ const von=f.from==='vondertann'&&f.to==='indefatigable'
  const initial=opening&&f.from==='lion'?4:opening&&f.from==='lutzow'?.65:seed(from.serial+f.start)*5.7
  const first=f.start+initial
  const times=[...special].sort((a,b)=>a.time-b.time)
@@ -68,35 +68,18 @@ function firingTimes(f,special,from){
  return times.sort((a,b)=>a.time-b.time)
 }
 
-function solveTorpedo(f,a,b,id){
- const target=sample(b.track,f.time),hit=f.result==='hit'
- const shift=hit?b.spec.length*(b.damage.find(e=>e.time===f.time)?.at||0)*.5:0
- const offset=hit?0:(id%2?1:-1)*(b.spec.beam*.5+104+seed(id)*160)
- const end={x:target.x+Math.sin(target.bearing)*shift+Math.cos(target.bearing)*offset,
-   z:target.z-Math.cos(target.bearing)*shift+Math.sin(target.bearing)*offset}
- const speed=f.speed*KNOT
- // Search for the latest feasible solution. A fast destroyer may be faster than its projectile.
- const err=dt=>range(sample(a.track,f.time-dt),end)-dt*speed
- let dt=0
- for(;dt<=f.range/speed+1&&err(dt)>0;dt+=.5){}
- let hi=Math.min(dt,f.range/speed),lo=Math.max(0,hi-1.5)
- for(let i=0;i<21;i++){
-   const m=(lo+hi)*.5
-   if(err(m)>0)lo=m;else hi=m
- }
- const start=f.time-hi,origin=sample(a.track,start),length=range(origin,end)
- const heading=bearing(origin,end)
- if(hit&&Math.abs(length-hi*speed)>2)throw Error(f.from+' 雷击条件超限')
- return {...f,id,origin,heading,start,end,speedMS:speed,length:hit?length:f.range,finish:hit?f.time:start+f.range/speed}
-}
-export function torpedoAt(torp,t){
- const r=clamp(t-torp.start,0,torp.finish-torp.start)*torp.speedMS
- return {x:torp.origin.x+Math.sin(torp.heading)*r,z:torp.origin.z-Math.cos(torp.heading)*r}
-}
+import {solveTorpedo}from './torpedo.mjs'
+export {torpedoAt}from './torpedo.mjs'
 export class Combat{
  constructor(db,ships){
    this.ships=ships
    this.torpedoes=db.torpedoes.map((f,i)=>solveTorpedo(f,ships[f.from],ships[f.to],i))
+   for(const shot of this.torpedoes){
+     const from=ships[shot.from],to=ships[shot.to]
+     ;(from.releases??=[]).push(shot)
+     if(shot.result==='hit')(to.strikes??=new Map()).set(shot.time,shot)
+   }
+   for(const ship of Object.values(ships))ship.releases?.sort((a,b)=>a.start-b.start)
    this.salvos=[]
    const bound=new Map()
    for(const d of db.damage){
@@ -104,7 +87,14 @@ export class Combat{
      const options=db.gunfire.filter(f=>f.to===d.ship&&f.start<=d.time&&f.end>=d.time-48)
        .map(f=>bindHit(f,d,ships)).filter(x=>x.start>=x.f.start&&x.start<=x.f.end)
      if(options.length){
-       const best=options.find(({f})=>f.from===({lion:'lutzow',queenmary:'derfflinger',invincible:'derfflinger',defence:'lutzow',warspite:'markgraf',wiesbaden:'invincible',blackprince:'thuringen'})[d.ship])||options[0]
+       // The model binds a visible splash/strike to a plausible gun, not a
+       // historical attribution. D193, D200, D218 limit the attacking groups.
+       const prefer={
+         barham:'derfflinger',
+         malaya:({62400:'konig',62700:'markgraf',62820:'grosserkurfurst',63000:'kronprinz'})[d.time],
+         lion:'lutzow',queenmary:'derfflinger',invincible:'derfflinger',defence:'lutzow',wiesbaden:'invincible',blackprince:'thuringen',warspite:d.kind==='hit'&&d.time<64800?'seydlitz':'markgraf'
+       }[d.ship]
+       const best=options.find(({f})=>f.from===prefer)||options[0]
        if(!bound.has(best.f))bound.set(best.f,[])
        bound.get(best.f).push({time:best.start,hit:d})
      }

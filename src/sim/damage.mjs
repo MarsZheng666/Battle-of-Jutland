@@ -36,6 +36,7 @@ export function damageState(s,t,q={}){
        const u=smooth(0,Math.min(a.style==='rescue'?1800:2400,a.duration*3.5),age)
        q.trim-=a.at*factor*u
        q.list+=u*(a.ship==='marlborough'?.106:.036)
+       if(a.ship==='malaya')q.list+=.034*smooth(0,1500,age)
        q.sink+=s.spec.draught*u*(a.kind==='abandon'?.34:.102)
     }
     if(a.ship==='lutzow'&&a.kind==='flood'){

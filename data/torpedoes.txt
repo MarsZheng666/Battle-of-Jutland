@@ -1,17 +1,44 @@
-# 发射舰|目标|目标时刻 GMT|航速节|最大航程 m|结果|来源|说明。秒级时刻、命中点及运行参数为可视化估算
-petard|v29|16:20|35|5000|hit|C DD G6|近战中雷
-nestor|lutzow|16:31|35|6500|miss|C S G7|目标转向规避
-nicator|derfflinger|16:32|35|6500|miss|C S G7|目标转向规避
-petard|seydlitz|16:57|29|9800|hit|C S G8|舰艏损伤，发射舰通常如此归属
+# 发射舰|攻击方向所取舰|命中时刻或未中者的发射时刻 GMT|航速节|最大航程 m|结果|来源|说明|散布角°|发射位|落点x|迟滞秒。分秒及运行参数属推演
+petard|v29|16:26:32|44|3840|hit|C DD G6|16 时 25 分向一群鱼雷艇发射一枚高速鱼雷，V29 中雷。命中时刻依航程推算
+nestor|lutzow|16:25:50|29|9800|miss|C DD G7|前导分队向德国战巡发射，落空|6
+nestor|lutzow|16:26:03|29|9800|miss|C DD G7|第二枚，目标和方位推演|-6
+nicator|derfflinger|16:26:35|29|9800|miss|C DD G7|另一枚卡在管内，未画出|-3
+petard|vondertann|16:27|29|9800|miss|DD G7|攻击德国战巡，具体目标推演|-5
+petard|seydlitz|16:30:36|29|9800|miss|DD G7|攻击德国战巡，具体目标推演|-6|1
+nestor|moltke|16:34:12|44|3840|miss|DD G7|折返前再射一枚，具体目标推演|4|1
+nicator|moltke|16:34:30|44|3840|miss|DD G7|折返前再射一枚，具体目标推演|-4|1
+petard|seydlitz|16:57|29|9800|hit|C S DD G8|塞德利茨号急转仍在右舷前部中雷。也可能来自涅瑞萨号等舰|0|1
 wiesbaden|marlborough|18:54|28|9800|hit|C D G19|发射舰存在争议
-s54|shark|19:02|33|6000|hit|C D|失速后沉没
-v28|ironduke|19:29|28|10000|miss|C S G25|鱼雷扇面为示意，未命中
-s33|benbow|19:28|28|10000|miss|C DD G25|英舰转向避雷
-s34|royaloak|19:28|28|10000|miss|C DD G25|英舰转向避雷
-s36|canada|19:29|28|10000|miss|C DD G25|英舰转向避雷
-southampton|frauenlob|22:23|35|5500|hit|C D G34|夜战近距命中
+s54|shark|19:02|35|4980|hit|C D|失速后沉没
+# C 载第11半队先发十一枚。个人分配与发射角为推演，非各艇原始发射表
+g41|ironduke|19:19:44|28|10000|miss|C S G25|第 11 半队，瞄准中部|0
+g41|ironduke|19:19:50|28|10000|miss|C S G25|扇面示意|-4
+g41|ironduke|19:19:55|28|10000|miss|C S G25|扇面示意|4|1
+v44|benbow|19:20:31|28|10000|miss|C S G25|扇面示意|-4
+v44|benbow|19:20:36|28|10000|miss|C S G25|扇面示意|4
+g87|royaloak|19:21|28|10000|miss|C S G25|扇面示意|-3
+g87|royaloak|19:21:07|28|10000|miss|C S G25|扇面示意|3
+g86|canada|19:21:22|28|10000|miss|C S G25|扇面示意|-3
+g86|canada|19:21:28|28|10000|miss|C S G25|扇面示意|3
+v44|benbow|19:20:45|28|10000|miss|C S G25|扇面示意|-5
+g87|royaloak|19:21:13|28|10000|miss|C S G25|扇面示意|5
+v28|ironduke|19:21:35|28|10000|miss|C S G25|第 9 区舰队，具名目标为扇面示意|3
+s51|benbow|19:23:10|28|10000|miss|C DD G25|英舰转向避雷|3
+s52|royaloak|19:23:15|28|10000|miss|C DD G25|英舰转向避雷|-4
+s36|canada|19:22:42|28|10000|miss|C DD G25|英舰转向避雷|-6
+southampton|frauenlob|22:23|35|5500|hit|C D178 G34|夜战近距命中
 spitfire|rostock|23:32|29|9800|hit|DD C S G35|英方报告目标有四座高烟囱，仅可判为可能命中
-g38|lutzow|02:05|35|4400|hit|LZ S|撤离后的自沉，具体时刻有争议
-marvel|pommern|02:10|35|6500|hit|DD C A|多舰声称命中，按驱逐舰研究的可能归属演示
-faulknor|hessen|02:09|35|6500|miss|DD C|目标规避
-obedient|hannover|02:11|35|6500|miss|DD C|航线为扇面示意
+g38|lutzow|02:05|35|4980|hit|LZ S|撤离后的自沉，具体时刻有争议
+g38|lutzow|02:05:03.5|35|4980|hit|LZ S|按 LZ 采用两枚。间隔与触雷部位推演|0|1|0.49|3.5
+faulknor|hessen|02:06:11|29|9800|miss|DD C|德国纵队向东南，英国驱逐舰向西北，目标推演|-3
+faulknor|hessen|02:06:16|29|9800|miss|DD C|目标规避|3
+obedient|hannover|02:06:42|29|9800|miss|DD C|瞄准前无畏舰队列，航线为扇面示意|-4
+obedient|hannover|02:06:49|29|9800|miss|DD C|航线为扇面示意|4
+onslaught|konig|02:06:50|29|9800|miss|DD C|向德国纵队发射四枚。目标推演|-5
+onslaught|konig|02:06:56|29|9800|miss|DD C|扇面示意|-2
+onslaught|konig|02:07:01|29|9800|miss|DD C|扇面示意|2|1
+onslaught|konig|02:07:06|29|9800|miss|DD C|扇面示意|5|1
+marvel|pommern|02:08:31|44|3840|miss|DD C|四枚高速鱼雷，前后两组|-6
+marvel|pommern|02:08:39|44|3840|miss|DD C|扇面示意|-3
+marvel|pommern|02:10|44|3840|hit|DD C A|多舰声称命中，按驱逐舰研究的可能归属演示|0|1
+marvel|pommern|02:08:57|44|3840|miss|DD C|扇面示意|10|1

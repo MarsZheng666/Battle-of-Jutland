@@ -5,7 +5,7 @@
 import {sample}from './tracks.mjs'
 export const secondBlast=46
 export const ruptures=new Set(['double','forward','split','chain','magazine'])
-const quiet=new Set(['rescue','adrift','flood','foregone','contact','cut'])
+const quiet=new Set(['rescue','adrift','flood','foregone','contact','cut','helm','steam'])
 const flame=new Set(['fire','flash','gunfire','forward','chain','split','double','magazine'])
 export function leavesFlame(d){
  return d.kind!=='repair'&&flame.has(d.style)
@@ -33,6 +33,12 @@ export function bursts(d){
 export function emission(ship,hit,stage,out={}){
  const t=hit.time+stage.delay
  sample(ship.track,t,out)
+ const torpedo=ship.strikes?.get(t)
+ if(torpedo){
+    out.x=torpedo.end.x
+    out.z=torpedo.end.z
+    return out
+ }
  const dx=stage.at*ship.plan.h
  out.x+=Math.sin(out.bearing)*dx
  out.z-=Math.cos(out.bearing)*dx

@@ -119,7 +119,7 @@ try{
       await action('chapter',i)
       assert.equal(await page.evaluate(()=>window.jutland.sim.chapter.id),i)
    }
-   await action('event',24);assert.equal((await state()).clock,59160)
+   await action('event',await page.evaluate(()=>window.jutland.sim.db.chron.findIndex(e=>e.time===59160)));assert.equal((await state()).clock,59160)
  })
  await check('Museum catalogue, vessel viewer, rotation, photo and follow',async()=>{
     await action('home');await click('#nav-archive');await wait(185)

@@ -121,3 +121,7 @@ figcaption small{font-size:11px}
 .facts dd{margin:0;text-align:right;color:#e2e8e9}
 .bigPhoto figure img{width:100%;height:auto;max-height:58vh;object-fit:contain}
 .bigPhoto figcaption{margin:22px auto;max-width:920px}
+
+.paper .jump>span{flex:auto;min-width:0;line-height:1.68}
+.paper .jump>span small{display:block;line-height:1.65;margin-top:4px;color:#a7bcc6;letter-spacing:.02em;font-size:.91em}
+.paper .jump>time,.paper .jump>.icon{flex:none}

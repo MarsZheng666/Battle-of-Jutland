@@ -3,12 +3,13 @@
  * No physical integration, approximation or accumulated drift is needed on a seek.
  */
 import fs from 'node:fs'
+import {solveTorpedo}from '../src/sim/torpedo.mjs'
 import {hull,world,clearance,check}from './contact-audit.mjs'
 import {planFor}from '../data/plans.mjs'
 import db from './database.mjs'
 import {nightRule,nightStep,acceptedContact,contactPin} from '../data/contacts.mjs'
 import {createPaths} from '../data/stations.mjs'
-import {clamp,KNOT,NM,DEG,arc,unproject,gmt} from '../src/sim/geo.mjs'
+import {clamp,KNOT,NM,DEG,arc,smooth,unproject,gmt} from '../src/sim/geo.mjs'
 import {readTracks,hermite,sample,STRIDE} from '../src/sim/tracks.mjs'
 const paths=createPaths(db)
 const timeGrid=[]
@@ -139,7 +140,7 @@ function nearPairs(margin=0){
          const px=dx+vx*f,pz=dz+vz*f,rr=A.near+B.near+margin,ds=px*px+pz*pz
          if(ds>=rr*rr)continue
          const key=a*K+b,at=t-dt*f,dist=Math.sqrt(ds)
-         if(at>84500&&at<85600&&acceptedContact(A.s.id,B.s.id,at))continue
+         if(acceptedContact(A.s.id,B.s.id,at))continue
          const e=events[pairs[key]]
          if(!e||e.end<at-100){
            pairs[key]=events.length
@@ -214,6 +215,18 @@ for(const p of paths){
     z[o+i-k]=z[o]+u*(vz*Math.cos(r)+vx*Math.sin(r))
  }
 }
+// Bring G39 alongside the solved positions of the flagships, with the
+// side chosen for clearance and explicitly inferred. Match heading alongside.
+for(const q of db.transfers){
+ const a=paths.find(p=>p.s.id===q.a).index*N,b=paths.find(p=>p.s.id===q.b).index*N
+ for(let i=0;i<N;i++){
+    const t=time[i],f=smooth(q.time-408,q.time,t)*(1-smooth(q.end,q.end+395,t))
+    if(!f)continue
+    const r=q.azimuth*DEG
+    x[b+i]+=f*(x[a+i]+q.side*q.offset*Math.cos(r)+(q.fore||0)*Math.sin(r)-x[b+i])
+    z[b+i]+=f*(z[a+i]+q.side*q.offset*Math.sin(r)-(q.fore||0)*Math.cos(r)-z[b+i])
+ }
+}
 const near=nearPairs(-20)
 const packed=[1916,K,STRIDE]
 const errors=[]
@@ -236,10 +249,16 @@ for(const p of paths){
        (time[i]>110800&&['engadine','warrior','sparrowhawk'].includes(p.s.id))||
        (time[i]>112240&&['marksman'].includes(p.s.id)))
     const use=guide?locked?1:guide.w**2*clamp((2.2-speed)/1.4):0
-    const wish=use?target+arc(guide.heading-target)*use:target
+    let wish=use?target+arc(guide.heading-target)*use:target
+    const tied=db.transfers.find(q=>(p.s.id===q.b||p.s.id===q.a)&&time[i]>=q.time-160&&time[i]<=q.end+160)
+    if(tied){
+       const fade=tied.b==='g38'?smooth(tied.end+34,tied.end+119,time[i]):smooth(tied.end+34,tied.end+160,time[i])
+       const w=smooth(tied.time-160,tied.time-35,time[i])*(1-fade)
+       wish+=w*arc(tied.azimuth*DEG-wish)
+    }
     const jammed=p.s.id==='warspite'&&time[i]>65890&&time[i]<66780
     const turn=(i?time[i]-time[i-1]:30)*(jammed?.029:p.len>150?.016:p.len>105?.024:.042)
-    if(speed>.3||guide?.pin)angle+=clamp(arc(wish-angle),-turn,turn)
+    if(speed>.3||guide?.pin||tied)angle+=clamp(arc(wish-angle),-turn,turn)
     azimuth[i]=arc(angle)
  }
  const knots=[0],q={}
@@ -250,7 +269,7 @@ for(const p of paths){
      hermite(q,alpha,x[base+a],z[base+a],ux[a],uz[a],x[base+b],z[base+b],ux[b],uz[b],dt)
      const dx=q.x-x[base+j],dz=q.z-z[base+j],du=q.vx-ux[j],dv=q.vz-uz[j]
      const da=arc(azimuth[a]+arc(azimuth[b]-azimuth[a])*alpha-azimuth[j])
-     const precision=p.constraint&&((time[j]>=84720&&time[j]<85350)||time[j]>111600)&&contactPin(p.s.id,time[j])
+     const precision=db.transfers.some(q=>(p.s.id===q.b||p.s.id===q.a)&&time[j]>=q.time-150&&time[j]<=q.end+150)||p.constraint&&((time[j]>=84720&&time[j]<85350)||time[j]>111600)&&contactPin(p.s.id,time[j])
      const err=Math.max((dx*dx+dz*dz)/(precision?.0016:2.25),(du*du+dv*dv)/(precision?.0004:.0225),da*da/(precision?.000002:.00047))
      if(err>worst){mid=j;worst=err}
    }
@@ -266,15 +285,14 @@ const data=Float32Array.from(packed)
 const tracks=readTracks(data,db.ships)
 const d=(s1,s2,t)=>{const a=sample(tracks[s1],t),b=sample(tracks[s2],t);return Math.hypot(a.x-b.x,a.z-b.z)}
 const windows=db.gunfire.map(f=>({from:f.from,to:f.to,time:gmt(f.start),start:Math.round(d(f.from,f.to,f.start)),end:Math.round(d(f.from,f.to,f.end))}))
-const torps=db.torpedoes.map(f=>{
- const b=sample(tracks[f.to],f.time)
- let dt=0
- for(let i=0;i<120;i++){
-    const a=sample(tracks[f.from],f.time-dt)
-    dt=Math.hypot(a.x-b.x,a.z-b.z)/(f.speed*KNOT)
- }
- const distance=Math.round(dt*f.speed*KNOT)
- return {from:f.from,to:f.to,time:gmt(f.time),distance,max:f.range,valid:distance<=f.range,launch:gmt(f.time-dt)}
+const actor=id=>{
+ const ship=db.ships.find(s=>s.id===id)
+ return {track:tracks[id],plan:planFor(db.classes[ship.class],ship),damage:db.damage.filter(d=>d.ship===id)}
+}
+const torps=db.torpedoes.map((f,i)=>{
+ const q=solveTorpedo(f,actor(f.from),actor(f.to),i)
+ return {from:f.from,to:f.to,time:gmt(q.finish),distance:Math.round(q.length),max:f.range,
+    valid:q.length<=f.range+.1,launch:gmt(q.start),angle:Math.round(q.relative),gap:Math.round(q.launchRange)}
 })
 const losses=paths.filter(p=>p.loss).map(p=>{
  const q=sample(tracks[p.s.id],p.dying)

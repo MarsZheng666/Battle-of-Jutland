@@ -18,7 +18,7 @@ const targetPairs=[
  ['kinggeorgev','ironduke',2118,2200,2330,2400],['ironduke','colossus',2200,2330,2400],
  ['colossus','barham',2200,2330],['colossus','marlborough',2200,2330],
  ['g39','moltke',2153,2155,2157],['g39','lutzow',1854,1900,1903],
- ['tipperary','westfalen',2330],['blackprince','thuringen',2401,2409],
+ ['tipperary','westfalen',2330,2331],['faulknor','v48',1935],['dublin','stuttgart',2219,2220,2222],['southampton','dublin',2240,2400,2600,3200,3405],['blackprince','thuringen',2401,2409],
  ['southampton','frauenlob',2215,2220,2223],['marksman','sparrowhawk',3115,3150,3245,3310]]
 const measures=targetPairs.map(([a,b,...times])=>({a,b,series:times.map(tt=>{
  const t=minute(tt)*60,from=p(a,t),to=p(b,t)
@@ -27,15 +27,15 @@ const measures=targetPairs.map(([a,b,...times])=>({a,b,series:times.map(tt=>{
  return {tt,metres:Math.round(m),yd:Math.round(m/.9144),relative:compass(rel),true:compass(from.bearing),speed:round(from.speed)}
 })}))
 if(process.argv.includes('--pairs'))for(let r of measures)console.log(r.a,r.b,r.series.map(q=>q.tt+'='+q.metres+'∠'+q.relative).join(' '))
-const assists=db.assists.map(f=>{
+const assists=[...db.assists,...db.transfers].map(f=>{
  const {a,b,time,end,along,off}=f
  let m=1e7,d=0,tm=0,gap=1e10,closest=''
  const poly=id=>{let s=db.ships.find(v=>v.id===id);return hull(planFor(db.classes[s.class],s))}
  const a1=poly(a),b1=poly(b)
- for(let t=time-40;t<=Math.min((off||end)+100,db.end);t+=2){
+ for(let t=time-(f.azimuth?525:250);t<=Math.min((off||end)+(f.azimuth?525:250),db.end);t+=f.azimuth?.33:1){
     const x=p(a,t),z=p(b,t),r=range(x,z)
     if(r<m){m=r;tm=t}
-    if(r<225&&r<Math.max(70,m+20)){
+    if(r<240){
       const c=clearance(world(a1,x),world(b1,z))
       if(c<gap){gap=c;closest=gmt(t)}
     }

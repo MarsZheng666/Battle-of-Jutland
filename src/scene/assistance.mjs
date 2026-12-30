@@ -56,6 +56,15 @@ export class Hawsers{
         }
      }
    }
+   for(const h of sim.db.transfers){
+     if(t<h.time||t>h.end||(!sea.fleet.ships.has(h.a)&&!sea.fleet.ships.has(h.b)))continue
+     const a=sim.byId[h.a],b=sim.byId[h.b]
+     for(const dir of [-1,1]){
+       attach(a,sea.base,.22*dir+(h.fore||0)/a.plan.h,h.side*.951,A)
+       attach(b,sea.base,.39*dir,-h.side*.943,B)
+       this.span(A,B,.62,.073,t)
+     }
+   }
    m.visible=m.count!==0
    if(m.visible)m.instanceMatrix.needsUpdate=true
  }

@@ -263,6 +263,16 @@ export class Effects{
    const major=ruptures.has(h.style)
    const extent=s.plan.h*h.at,k=h.power*(s.plan.large?1:s.plan.med?.794:.53)
    if(e<195)for(const [phase,burst]of bursts(h).entries())this.eruption(s,h,e,burst,phase)
+   if(h.style==='steam'&&e<h.duration+16){
+      for(let i=0;i<44;i++){
+        const t=Math.floor(time*3-i)/3,u=time-t
+        if(h.time>t||t>h.time+h.duration)continue
+        const a=sample(s.track,t,this.q),size=3.1+1.18*u
+        const x=a.x+Math.sin(a.bearing)*extent+Math.cos(a.bearing)*5+windX*u*.91
+        const z=a.z-Math.cos(a.bearing)*extent+Math.sin(a.bearing)*5+windZ*u*.91
+        p.add(x-base.x,s.plan.top+8+u*1.72,z-base.z,size,size*1.52,.72*(1-smooth(6,15,u)),3,u,i*.53,Math.sin(t))
+      }
+   }
    if(h.style==='foregone'&&e<65){
       const a=localPoint(s,base,extent+6,.8,0,temp)
       for(let j=0;j<9;j++)if(e>j*5&&e-j*5<8)this.splash(a.x,a.z,e-j*5,.11,j)
@@ -333,6 +343,7 @@ export class Effects{
  }
  lamp(s,t){
    const q=s.state
+   if((s.id==='birmingham'||s.id==='nottingham')&&t>=79980&&t<=81450)return
    if(!q.target||this.beams>=this.lights.length||this.w.sun.altitude>-3.25)return
    const phase=Math.sin(t*.193+s.serial*.346)
    if(phase<-.47||range(q,q.target.state)>5600)return

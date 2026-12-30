@@ -66,7 +66,7 @@ export function check(db,tracks,raw=false){
    return {a,b,time:gmt(time),begin,end,atMin,min:round(min),peak:round(peak),atPeak,strike,trace}
  })
 }
-if(import.meta.url===pathToFileURL(process.argv[1]).href){
+if(import.meta.url===pathToFileURL(process.argv[1]||'.').href){
  const db=JSON.parse(fs.readFileSync('public/data/battle.json','utf8'))
  const tracks=readTracks(Uint8Array.from(fs.readFileSync('public/data/tracks.bin')).buffer,db.ships)
  const out=check(db,tracks,process.argv.includes('--raw'))
