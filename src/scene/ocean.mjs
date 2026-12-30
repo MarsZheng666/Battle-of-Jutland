@@ -172,6 +172,10 @@ const waterFrag=baseGLSL+skyFunctions+shadowGLSL+/*glsl*/`
      float shine=pow(sat(dot(normalize(q),R)),23.);
      water+=vec3(1.,.364,.115)*f.w*(.088+shine*1.38)/(1.+l*.00054);
    }
+   if(uLampCount>0){
+      float spot=illumination(pWorld,N,R);
+      water+=spot*(vec3(.187,.213,.235)+.71*foam);
+   }
    float opticalDepth=distanceToEye;
    vec3 fog=fogTone(I);
    if(cameraPosition.y>232.){

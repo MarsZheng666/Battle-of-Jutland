@@ -63,6 +63,7 @@ export class NorthSea{
  }
  offscreen(sim,focus){
    const {U,renderer:r,sun,mirrorCam:c,camera,base}=this
+   U.uLampDepth.value=null;U.uLampTile.value=0
    if(this.quality===0)return
    // Diffuse skylight at night casts no hard directional shadows.
    U.uShadows.value=Number(U.uDirection.value.y>-.012)
@@ -78,6 +79,7 @@ export class NorthSea{
    r.setRenderTarget(this.shadow);r.clear()
    r.render(this.fleet.scene,sun)
    }
+   if(!U.uShadows.value&&U.uLampCount.value>0)this.effects.lights.shadows(r,this.fleet.scene,this.shadow,camera)
    // Reflected viewpoint, no artificial clone of the subject below water.
    c.copy(camera,false)
    c.position.y=-camera.position.y

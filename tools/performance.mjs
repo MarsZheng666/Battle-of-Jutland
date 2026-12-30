@@ -26,6 +26,18 @@ const vfx=[
  [2560,1440,3,59160,'follow','queenmary'],
  [3840,2160,3,66603,'follow','invincible']
 ]
+const night=[
+ ...[0,1,2,3].map(q=>[1920,1080,q,80426,'director','dublin']),
+ [1920,1080,3,84621,'director','tipperary'],
+ [1920,1080,3,86685,'director','thuringen'],
+ [1920,1080,3,88622,'follow','petard'],
+ [1920,1080,3,94229,'director','pommern'],
+ [2560,1440,3,80437,'director','dublin'],
+ [3840,2160,3,80437,'director','dublin'],
+ [3840,2160,-1,80437,'director','dublin',false]
+]
+// In contrast to a forced GPU readback, this run follows normal frame scheduling.
+const playback=night.map(([w,h,q,t,m,id])=>[w,h,q,t,m,id,false])
 const full=[
  [1920,1080,-1,56884.241,'director','lion',false],
  ...[0,1,2,3].map(q=>[1920,1080,q,56884.241,'follow','lion']),
@@ -48,7 +60,7 @@ try{
         dpr:devicePixelRatio,resources:performance.getEntriesByType('resource').reduce((a,v)=>a+v.transferSize,0)}
   })
   console.log(report.runtime.gpu,report.readyMs)
-  for(const [width,height,quality,t,mode,id,read=true]of (suite==='full'?full:suite==='vfx'?vfx:main)){
+  for(const [width,height,quality,t,mode,id,read=true]of (suite==='full'?full:suite==='vfx'?vfx:suite==='night'?night:suite==='playback'?playback:main)){
      await page.setViewportSize({width,height})
      const item={width,height,quality,t,mode,id,read}
      const data=await page.evaluate(async({quality,t,mode,id,read,ms})=>{

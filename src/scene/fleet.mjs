@@ -148,7 +148,7 @@ export class Fleet{
      mat.uniforms.country.value=ship.fleet==='GB'?0:1
      const mesh=new T.InstancedMesh(this.plan(ship,l,key).body,mat,64)
      mesh.instanceMatrix.setUsage(T.DynamicDrawUsage)
-     mesh.frustumCulled=false;mesh.count=0
+     mesh.frustumCulled=true;mesh.count=0
      mesh.name=key
      this.scene.add(mesh)
      b={mesh,ids:[],key};this.byGeometry.set(key,b)
@@ -194,7 +194,8 @@ export class Fleet{
    for(const b of this.byGeometry.values())if(b.mesh.count){
       b.mesh.visible=true;b.mesh.userData.ids=b.ids
       b.mesh.instanceMatrix.needsUpdate=true
-      b.mesh.boundingSphere=null
+      // Refit to the live instances for the narrower off-screen cameras.
+      b.mesh.computeBoundingSphere()
       this.pickList.push(b.mesh)
    }
    if((this.frame%64===0||this.actors.size>34)&&this.actors.size>10){

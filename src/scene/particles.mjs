@@ -102,6 +102,7 @@ const fragment=baseGLSL+/*glsl*/`
    vec3 d=pos-cameraPosition;
    float fog=air(length(d),pos.y);
    if(kind<1.51||kind>5.59)col+=flames(pos)*(.018+.063*w);
+   if(uLampCount>0)col+=vec3(.224,.255,.277)*illumination(pos,vec3(0.),vec3(0.));
    col=mix(col,fogTone(normalize(d)),fog);
    gl_FragColor=vec4(shoulder(col),sat(a*opacity));
    ${tone}

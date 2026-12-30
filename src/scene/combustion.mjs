@@ -111,6 +111,7 @@ const fragment=baseGLSL+vary+/*glsl*/`
          float rim=1.-.57*d.x;
          vec3 soot=mix(vec3(.094,.083,.081),vec3(.184,.167,.149),decay);
          vec3 col=soot*(uAmbient*(.389+.192*v.y)+uDaylight*shade*rim*1.364);
+         if(uLampCount>0)col+=vec3(.097,.107,.116)*illumination(front+ray*travel,vec3(0.),vec3(0.));
          vec3 glow=vec3(4.16,1.48,.41)*vec3(heat*heat,pow(heat,3.6),pow(heat,5.6));
          col+=glow+vec3(1.,.324,.089)*.143*max(.0,1.-age*.163)*d.x;
          float w=(1.-sum.a)*extinction;

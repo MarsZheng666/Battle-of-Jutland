@@ -1,0 +1,27 @@
+# GMT. The cited accounts record an illumination, not the precise platform,
+# target pair, exact duration, colour, look angle or number of beams shown.
+# start|end|from|to|refs|note|optional mode
+22:04:58|22:06:47|hamburg|castor|GE166 D303 D305|识别信号加深了英舰的疑虑，灯光骤亮以后才遭到急射。
+22:05:02|22:08:18|elbing|castor|GE166 D303 D304|攻击舰身份在英德记述中有差别，灯束按一组轻巡洋舰的交火推演。
+22:20:01|22:25:02|stettin|southampton|GE167 D176|德方记约有十二束灯光。此处每舰只取一束，斯德丁号灯位中弹后收灯。
+22:20:02|22:22:02|stuttgart|dublin|GE167 D181|都柏林号先开火，随即与前舰一起暴露在探照灯下。
+22:20:03|22:22:56|frauenlob|southampton|GE167 GE168 D176|依照交火位置推演中雷前的灯光。
+22:20:03|22:23:35|munchen|southampton|GE167 D176|后面的两艘英舰没有暴露自己的灯光。
+22:20:04|22:22:30|hamburg|dublin|GE167 D181|按集中照射英军前两舰的记述选取目标。
+22:20:07|22:21:00|southampton|frauenlob|GE167 GE168 D176|英方旗舰的灯和炮位受到重创，灯光熄灭。照射对象未能确定。
+23:29:59|23:31:49|westfalen|tipperary|GE171 GE172|德方战史提到在灯光下看清舷号，后有灯组受损。
+23:30:02|23:31:17|rheinland|tipperary|GE171 GE172|集中照射领舰，逐灯位置推演。
+23:30:04|23:32:19|stuttgart|tipperary|GE171|斯图加特号从侧面为舰列照明。
+23:30:42|23:33:18|nassau|spitfire|GE171 GE172|后续驱逐舰朝灯位反击，拿骚号舰艉有两盏灯失效。
+23:37:58|23:40:16|westfalen|broke|GE173 GE174|布罗克号发出识别信号，迎来强光与炮火，随后失控。
+23:38:01|23:39:47|rheinland|broke|GE173 GE174|英舰报告同时有数盏探照灯亮起，具体照明舰不详。
+23:55:01|23:57:51|westfalen|fortune|GE175 GE176|德方凭灯光辨认舰艏号码。接敌时刻存在异议。
+00:04:36|00:07:19|thuringen|blackprince|GE176 GE177|未获识别信号答复后，德舰认出一艘四烟囱的装甲巡洋舰。
+00:19:57|00:23:50|westfalen|ardent|GE177|英舰试图用摩尔斯信号表明身份。其锅炉和蒸汽管受到重创后，德舰熄灯。
+00:36:33|00:36:47|westfalen|pelican|D226 D227 D230 D234 GE182|鹈鹕号报告三盏竖灯上两红、下一绿。爆破筒号记最下一盏为白色。|signal
+00:36:37|00:36:43|westfalen|pelican|D227 GE182|灯光短暂扫到舰艉，旋即转向后方。
+00:36:43|00:37:42|westfalen|petard|D226 D227 GE182 GE183|自舰艏前方通过后遭照射。灯光交接和具体钟点推演。
+00:36:48|00:37:53|rheinland|petard|D227 GE183|英舰记有两舰照射，后舰身份按队位推演。
+00:37:43|00:38:48|westfalen|turbulent|D227 D230 GE182 GE183|后方英舰在照明下遭到攻击，沉没原因存在异议。
+00:52:30|00:53:21|s53|broke|D323 D324 GE178|德方认出四烟囱的英舰，两艇中负责照射的一艇无法确证。
+00:52:34|00:53:43|g88|broke|D324 GE178|德方误以为英舰已在沉没，停止攻击。

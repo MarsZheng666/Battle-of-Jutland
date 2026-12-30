@@ -26,6 +26,8 @@ const writeCSV=(name,heads,rows)=>{
  fs.writeFileSync(dst+name+'.csv','\uFEFF'+[heads,...rows].map(row=>row.map(word).join(',')).join('\r\n')+'\r\n')
 }
 const {salvos,torpedoes}=sim.combat
+writeCSV('searchlights',['性质','日期','开始GMT','结束GMT','照明舰推定','观察对象推定','灯型','依据','说明'],
+ db.searchlights.map(v=>['目击照明，时段与舰艇配对为推演',dateString(v.start),gmt(v.start),gmt(v.end),v.from,v.to,v.mode==='signal'?'识别灯':'探照灯',v.refs.join(' '),v.note]))
 writeCSV('torpedoes',['性质','发射日期','发射GMT','发射舰','目标示意','直航速度_节','方位_真北顺时针','发射距离_m','实际运行_m','最大航程_m','终止GMT','结果','命中舷侧','依据','说明'],
  torpedoes.toSorted((a,b)=>a.start-b.start).map(v=>['合理推演',dateString(v.start),gmt(v.start),v.from,v.to,v.speed,compass(v.heading),Math.round(v.launchRange),v.length.toFixed(0),v.range,gmt(v.finish),v.result==='hit'?'中':'未中',v.sign>0?'右':v.sign<0?'左':'',v.refs.join(' '),v.note]))
 writeCSV('fire',['性质','日期','发射GMT','发射舰','目标示意','口径_mm','首发飞行_s','可见弹道数','战损演示关联','战史依据','时段说明','火炮资料','炮组','发射炮位_每弹一项'],

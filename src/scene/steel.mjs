@@ -265,6 +265,10 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
      float facingLight=max(0.,dot(N,normalize(f+vec3(.001))));
      bounce+=vec3(1.,.301,.042)*src.w*(.010+.208*facingLight)/(.84+dot(f,f)*.00463);
    }
+   if(uShowroom<.1&&uLampCount>0){
+     float exposure=illumination(vWorld,N,reflect(-V,N));
+     bounce+=(paint*vec3(1.63,1.79,1.87)+vec3(.024,.033,.042))*ao*exposure;
+   }
    if(uShowroom<.1)col+=bounce;
    if(uShowroom<.1){
       float d=air(dist,vWorld.y);

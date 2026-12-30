@@ -1,4 +1,4 @@
-import {activeLantern}from '../models/illumination.mjs'
+import {Searchlights}from './searchlights.mjs'
 import * as T from 'three'
 import {SprayField}from './spray.mjs'
 import {PlumeField}from './combustion.mjs'
@@ -13,34 +13,10 @@ import {shellAt}from '../sim/ballistics.mjs'
 import {localPoint}from './fleet.mjs'
 import {mix,clamp,seed,smooth,range,arc,KNOT,TAU,DEG} from '../sim/geo.mjs'
 import {seaLevel}from '../sim/weather.mjs'
-import {baseGLSL,tone}from './atmosphere.mjs'
 
-const temp=new T.Vector3(),tail=new T.Vector3(),origin=new T.Vector3(),aim=new T.Vector3()
-const axisZ=new T.Vector3(0,0,1),dummy=new T.Object3D(),axisY=new T.Vector3(0,1,0)
+const temp=new T.Vector3()
+const axisZ=new T.Vector3(0,0,1),dummy=new T.Object3D()
 const roll=e=>2*seed(e)-1
-const tex=/*glsl*/`
- varying float depth;
- varying vec3 world;
- void main(){
-   depth=uv.y;
-   world=(modelMatrix*vec4(position,1.)).xyz;
-   gl_Position=projectionMatrix*viewMatrix*vec4(world,1.);
- }`
-function searchlight(U){
- const g=new T.CylinderGeometry(1,.008,1,18,1,true)
- g.translate(0,.5,0)
- const m=new T.ShaderMaterial({uniforms:U,transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide,
-   forceSinglePass:true,vertexShader:tex,fragmentShader:baseGLSL+`
-    varying float depth;
-    varying vec3 world;
-    void main(){
-       float l=(1.-smoothstep(.0,1.,depth))*.084+.011;
-       gl_FragColor=vec4(vec3(.699,.774,.827),l*exp(-length(world-cameraPosition)/4000.));
-       ${tone}
-    }`})
- const n=new T.Mesh(g,m);n.frustumCulled=false;n.renderOrder=7
- return n
-}
 export class Effects{
  constructor(U){
     this.scene=new T.Scene();this.p=new Particles(U);this.spray=new SprayField(U,this.scene)
@@ -49,8 +25,7 @@ export class Effects{
     this.laying=new Laying(U);this.scene.add(this.laying.mesh)
     this.hawsers=new Hawsers()
     this.scene.add(this.p.mesh,this.p.distant.mesh,this.wake.mesh,this.hawsers.mesh)
-    this.lights=Array.from({length:8},()=>searchlight(U))
-    for(let m of this.lights)this.scene.add(m)
+    this.lights=new Searchlights(U,this.scene)
     this.shells=new T.InstancedMesh(new T.SphereGeometry(1,7,4),new T.MeshBasicMaterial({color:0x222226}),300)
     this.shells.frustumCulled=false
     this.scene.add(this.shells);this.q={};this.shocks=U.uShock.value
@@ -365,25 +340,6 @@ export class Effects{
      p.add(x+roll(m+1)*4,11+u*.32,z,size*1.9,size,.642*(1-smooth(56,135,u)),0,u,(m%173)+ship.serial,roll(m)*.82,0,.19)
    }
  }
- lamp(s,t){
-   const q=s.state
-   if((s.id==='birmingham'||s.id==='nottingham')&&t>=79980&&t<=81450)return
-   if(!q.target||this.beams>=this.lights.length||this.w.sun.altitude>-3.25)return
-   const phase=Math.sin(t*.193+s.serial*.346)
-   if(phase<-.47||range(q,q.target.state)>5600)return
-   const spot=this.lights[this.beams++],target=q.target
-   const sight=Math.atan2(q.target.state.x-q.x,q.z-q.target.state.z)
-   const lamp=activeLantern(s.plan,sight-q.bearing)
-   localPoint(s,this.base,lamp.x,lamp.y,lamp.z,origin)
-   localPoint(target,this.base,target.plan.h*phase*.81,9,0,aim)
-   aim.sub(origin)
-   const len=aim.length()
-   spot.visible=true;spot.position.copy(origin)
-   spot.quaternion.setFromUnitVectors(axisY,aim.normalize())
-   spot.scale.set(len*.028,len,len*.028)
-   this.p.add(origin.x,origin.y,origin.z,20,20,.89,3,t,311)
-   this.flash(origin.x+aim.x*len,11,origin.z+aim.z*len,.122)
- }
  seaplane(s){
    const {p,time:t,windX,windZ,base}=this,q=s.state
    if(!q.visible)return
@@ -432,8 +388,8 @@ export class Effects{
  update(sim,sea,focus){
    this.time=sim.time;this.w=sim.weather;this.base=sea.base;this.quality=sea.quality
    this.windX=this.w.windSpeed*this.w.flowX;this.windZ=this.w.windSpeed*this.w.flowZ
-   this.camera=sea.camera.position;this.beams=0;this.shells.count=0
-   for(let m of this.lights)m.visible=false
+   this.camera=sea.camera.position;this.shells.count=0
+   this.lights.update(sim,sea)
    this.brightness=[0,0,0,0]
    for(let u of this.shocks)u.w=0
    this.p.begin(sea.camera);this.spray.begin(this);this.plumes.begin(sea.camera)
@@ -446,7 +402,7 @@ export class Effects{
    for(let {ship,d,level}of sea.fleet.visible){
      if(ship.air)continue
      if(ship.id==='fjord')this.steam(ship,d)
-     this.bow(ship,d);this.stacks(ship,d,level);this.lamp(ship,sim.time)
+     this.bow(ship,d);this.stacks(ship,d,level)
    }
    // Smoke can remain on screen even when its source has sunk or moved off frame.
    for(let s of sim.ships){

@@ -22,6 +22,9 @@ export function common(textures){
    uLight:1,uWarm:0,uTwilight:0,uTime:0,uHour:0,uDrift:0,uCover:0,uScud:0,uSwell:.75,uVis:15000,uWind:new T.Vector2(),
    uOrigin:new T.Vector2(),uWaterUV:Array.from({length:flows.length+bands.length},()=>new T.Vector2()),uDirection:new T.Vector3(),uHor:0,
    uAmbient:new T.Vector3(),uDaylight:new T.Vector3(),uDome:new T.Vector3(),uMist:new T.Vector3(),
+   uLampCount:0,uLamp:Array.from({length:6},()=>new T.Vector4()),
+   uLampWater:Array.from({length:6},()=>new T.Vector4()),uLampTile:0,uLampMap:Array.from({length:6},()=>new T.Matrix4()),uLampDepth:null,
+   uAim:Array.from({length:6},()=>new T.Vector4()),
    uShock:Array.from({length:4},()=>new T.Vector4(0,0,0,0)),
    uDetail:2,uMode:0,uShadows:0,uMapSize:1024,uMap:new T.Matrix4(),uShade:null,
    uWaveStep:.032,uWave: Array.from({length:7},()=>new T.Vector4()),uShowroom:0,
@@ -56,6 +59,54 @@ export const baseGLSL=/*glsl*/`
  uniform vec2 uOrigin,uWind;
  uniform vec3 uDirection,uAmbient,uDaylight,uDome,uMist;
  uniform vec4 uShock[4];
+ uniform int uLampCount;
+ uniform vec4 uLamp[6],uAim[6],uLampWater[6];
+ uniform sampler2D uLampDepth;
+ uniform mat4 uLampMap[6];
+ uniform float uLampTile;
+ // From 74 m to 6500 m in the lamp's frustum. Express the depth bias in
+ // metres. An unlit shadow map must not obscure a deck in the model viewer.
+ float beamShadow(vec3 p,int i,float width){
+   if(uLampTile<.001||uMode>1.5)return 1.;
+   vec4 c=uLampMap[i]*vec4(p,1.);
+   if(c.w<=74.)return 1.;
+   vec3 uv=c.xyz/c.w*.5+.5;
+   if(max(abs(uv.x-.5),abs(uv.y-.5))>.494||uv.z>=1.)return 1.;
+   vec2 centre=(uv.xy+vec2(float(i%3),float(i/3)))*uLampTile;
+   float k=c.w*c.w/74.85;
+   float bias=.043+.000155*c.w;
+   float lamp=0.;
+   for(int j=0;j<4;j++){
+      vec2 offset=(vec2(float(j%2),float(j/2))-.5)*width;
+      float z=textureLod(uLampDepth,centre+offset,0.).r;
+      lamp+=smoothstep(-bias*2.,bias,(z-uv.z)*k+bias);
+      if(width==0.)return lamp;
+   }
+   return lamp*.25;
+ }
+ // A beam widens from a reflector at its actual station. Share the same
+ // directions and radial irradiance profile across water, smoke and steel.
+ float illumination(vec3 point, vec3 normal, vec3 reflected){
+   float light=0.;
+   for(int i=0;i<6;i++){
+     if(i>=uLampCount)break;
+     if(point.y<=6.&&any(greaterThan(abs(point.xz-uLampWater[i].xy),uLampWater[i].zw)))continue;
+     vec3 delta=point-uLamp[i].xyz;
+     vec3 axis=uAim[i].xyz;
+     float d=dot(delta,axis);
+     if(d<.28||d>uAim[i].w*1.48)continue;
+     vec3 transverse=delta-d*axis;
+     float radius=.58+.0141*d;
+     float r=dot(transverse,transverse)/(radius*radius);
+     if(r>4.2)continue;
+     float span=1.-smoothstep(1.02,1.48,d/uAim[i].w);
+     float incidence=clamp(-dot(normal,axis),.0,1.);
+     float highlight=pow(max(0.,-dot(reflected,axis)),59.);
+     light+=beamShadow(point,i,.92/max(1.,float(textureSize(uLampDepth,0).x)))*uLamp[i].w*span*(.11+.89*incidence+highlight*.96)
+        *exp(-r*1.572-d*.000284)/(1.+.00000069*d*d);
+   }
+   return light;
+ }
  uniform sampler2D uNoise;
  const float PI=3.14159265359;
  float sat(float x){return clamp(x,0.,1.);}

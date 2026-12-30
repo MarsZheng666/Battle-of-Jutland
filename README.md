@@ -43,6 +43,12 @@ npm start
 
 [指挥官经历](docs/screenshots/leader.jpg)　·　[主副炮用弹核对](docs/screenshots/rounds.jpg)　·　[6 月 1 日的空中侦察](docs/screenshots/airship.jpg)　·　[复仇号对空射击](docs/screenshots/revenge.jpg)
 
+| 夜战中遭照射的都柏林号 | 波美拉尼亚号倾覆的舰艉 |
+| --- | --- |
+| ![交叉照射](docs/screenshots/dublin.jpg) | ![舵与螺旋桨](docs/screenshots/pommern.jpg) |
+
+[威斯特法伦号的识别灯](docs/screenshots/signal.jpg)　·　[照明记录与证词差异](data/searchlights.txt)　·　[逐秒定位回归](output/verification/night.json)
+
 ## 史料与复原
 
 名录按 151 艘英国舰艇和 99 艘德国舰艇编制，现场附录另列。展示时间采用 GMT。位置在北纬 57°、东经 6° 附近按局部平面投影重建。距离以米或海里表示，航速用节，航向从真北顺时针计量。

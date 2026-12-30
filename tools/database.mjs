@@ -95,6 +95,11 @@ const torpedoes=table('torpedoes').map(([from,to,s,speed,range,result,src,note,b
  assert(byID[from]&&byID[to]);return {from,to,time:time(s),speed:+speed,range:+range,result,refs:refset(src),note,
     launch:launch||undefined,bias:+bias||0,slot:+slot||0,at:at?+at:null,delay:+delay||0}
 })
+const searchlights=table('searchlights').map(([a,b,from,to,src,note,mode='beam'])=>{
+ const start=time(a),end=time(b)
+ assert(byID[from]&&byID[to]&&from!==to&&end>start&&note&&['beam','signal'].includes(mode))
+ return {start,end,from,to,mode,refs:refset(src),note}
+})
 const loss=damage.filter(d=>d.kind=='lost')
 assert.equal(loss.length,25);assert.equal(loss.filter(d=>ships.find(s=>s.id==d.ship).fleet==='GB').length,14)
 for(const [ids,note,refs,dispute] of table('aftermath')){
@@ -106,7 +111,7 @@ for(const [ids,note,refs,dispute] of table('aftermath')){
 }
 for(const s of ships)assert.equal(Boolean(s.later),!loss.some(d=>d.ship===s.id),s.id+' has either loss or later history')
 import {operationM}from '../data/barrier.mjs'
-const db={operationM,version:'1916.2',ranges:ranges(read('ranges.txt'),byID,sources),contacts,assists,transfers,start:chron[0].time,end:chron.at(-1).time,chapters,chron,ships,classes,units,damage,gunfire,torpedoes,sources}
+const db={operationM,version:'1916.2',ranges:ranges(read('ranges.txt'),byID,sources),contacts,assists,transfers,start:chron[0].time,end:chron.at(-1).time,chapters,chron,ships,classes,units,damage,gunfire,torpedoes,searchlights,sources}
 fs.mkdirSync('public/data',{recursive:true})
 fs.writeFileSync('public/data/battle.json',JSON.stringify(db))
 console.log('Catalogue',Object.entries(db).map(([k,v])=>typeof v==='object'?k+' '+Object.keys(v).length:'').filter(Boolean).join(' · '))
