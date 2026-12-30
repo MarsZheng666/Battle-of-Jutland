@@ -7,7 +7,7 @@ fs.mkdirSync(output,{recursive:true})
 const browser=await chromium.launch({channel:'chrome',headless:true,args:['--enable-gpu','--use-angle=d3d11','--ignore-gpu-blocklist']})
 const page=await browser.newPage({viewport:{width:1440,height:900}})
 const errors=[],cases=[]
-page.setDefaultTimeout(4000)
+page.setDefaultTimeout(9200)
 page.on('pageerror',e=>errors.push(e.message))
 page.on('console',m=>{if(m.type()==='error')errors.push(m.text().slice(0,350))})
 const snap=async name=>{
@@ -21,7 +21,7 @@ try{
  await page.goto(url+'?inspect=1&t=51600',{timeout:20000})
  await page.waitForSelector('body[data-ready=true]',{timeout:25000})
  await snap('receive')
- for(let [id,name]of [['short184','8359'],['fjord','Fjord']]){
+ for(let [id,name]of [['short184','8359'],['fjord','Fjord'],['l11','LZ 41']]){
     await page.click('#nav-archive')
     await page.click('[data-act=resetFilter]')
     assert.equal(await page.locator('.vesselRow').count(),250)

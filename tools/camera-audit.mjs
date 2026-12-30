@@ -25,7 +25,7 @@ for(const [width,height]of [[1920,1080],[1366,768],[390,844],[320,884],[667,375]
    cam.position.copy(q.position);cam.fov=q.fov;cam.near=q.near;cam.updateProjectionMatrix()
    cam.lookAt(q.look);cam.updateMatrixWorld(true)
    const target=shot.to.state
-   proj.set(target.x,shot.to.plan.top,target.z).project(cam)
+   proj.set(target.x,shot.to.air?target.heave:shot.to.plan.top,target.z).project(cam)
    const dif=angle(q,target)
    maxX=Math.max(maxX,Math.abs(proj.x));maxY=Math.max(maxY,Math.abs(proj.y))
    const info={t,time:gmt(t),subject:shot.from.id,expected:shot.to.id,observed:q.aim,cut:cut.name,x:+proj.x.toFixed(3),y:+proj.y.toFixed(3),error:+dif.toFixed(2)}

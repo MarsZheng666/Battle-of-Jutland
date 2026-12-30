@@ -6,6 +6,7 @@ export const people={
  '胡德':['GB','Horace Hood','第三战列巡洋舰分队司令','BC3','invincible','C D V'],
  '希思':['GB','Herbert Heath','第二巡洋舰分队司令','A2','minotaur','C D5'],
  '贝蒂':['GB','David Beatty','战列巡洋舰队司令','BC0','lion','C D149','beatty'],
+ '舒策':['DE','Schütze','德国海军飞艇 L 11 艇长','MLA','l11','Z11D GE204 GE205'],
  '拉特兰':['GB','F. J. Rutland','肖特水上飞机驾驶员','AV','short184','D265 D266'],
  '特鲁因':['GB','G. S. Trewin','肖特水上飞机观察员','AV','short184','D265 D266'],
  '埃文-托马斯':['GB','Hugh Evan-Thomas','第五战列舰分队司令','BS5','barham','D195 C'],

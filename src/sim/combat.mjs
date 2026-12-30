@@ -1,6 +1,7 @@
 import {arc,mix,smooth,range,bearing,seed,DEG,TAU,lastWhere} from './geo.mjs'
 import {sample}from './tracks.mjs'
-import {flight}from './ballistics.mjs'
+import {airshipAltitude}from './witnesses.mjs'
+import {flight,skySolution}from './ballistics.mjs'
 import {align,paired,buildPaths,initialiseControl}from './fire-control.mjs'
 export {battery}from '../../data/ordnance.mjs'
 export {flight,shellAt,elevate}from './ballistics.mjs'
@@ -11,6 +12,15 @@ function findPair(ship,to,time,arm){
  let dt=flight(arm,range(A,sample(to.track,time)))
  for(let k=0;k<3;k++)dt=flight(arm,range(A,sample(to.track,time+dt)))
  return [A,sample(to.track,time+dt),dt]
+}
+function airPair(a,to,t,dt,arm){
+   let point,solution
+   for(let i=0;i<5;i++){
+      point=sample(to.track,t+dt)
+      solution=skySolution(arm,range(a,point),airshipAltitude(t+dt))
+      dt=solution.dt
+   }
+   return [point,solution]
 }
 function bindHit(f,d,ships){
  const a=ships[f.from],target=ships[d.ship]
@@ -23,6 +33,11 @@ function cluster(v,screen){
  const {time:t,from,to,window}=v
  const arm=window.secondary?from.sideGun:from.gun
  let [a,b,dt]=findPair(from,to,t,arm)
+ let air
+ if(to.airship){
+    [b,air]=airPair(a,to,t,dt,arm)
+    dt=air.dt
+ }
  // A dispatch can record a check at extreme range: generate water impacts
  // without inventing a hit or displacing the distant target. WAR1, D15.
  if(window.aim==='short'&&!v.hit){
@@ -39,7 +54,8 @@ function cluster(v,screen){
  const dist=range(a,b)
  if(dist>arm.range+from.plan.h||(!h&&t+dt>to.lossAt))return null
  const limit=window.salvo?.[v.ordinal]??Infinity
- const blocked=screen(a,b,t,dt,from,to)
+ const farPoint=d=>({x:a.x+Math.sin(hdg)*d,z:a.z-Math.cos(hdg)*d})
+ const blocked=screen(a,air?farPoint(arm.range):b,t,air?flight(arm,arm.range):dt,from,to)
  for(const [j,gun]of from.mounts.entries()){
     if(stars.length>=limit)break
     if(!!gun.arm!==!!window.secondary)continue
@@ -57,6 +73,14 @@ function cluster(v,screen){
     const y=hit&&damage.style==='barbette'?to.plan.side+.305:part?part.rim+(part.secondary?0:.827)*part.h:hit?damage.style==='waterline'?0:to.plan.side:0
     const proposal={x:b.x+u*longAxisX-w*longAxisZ,z:b.z+u*longAxisZ+w*longAxisX,y,time:hit?h.time:t+dt,start,hit,id:j,
       side:gun.part.barrels===1?0:(v.ordinal+j)%2?1:-1}
+    if(air){
+       // No verified hit on L 11. Allow for lee drift and plotting error;
+       // the impact point must not sit directly below the air target.
+       const distance=air.distance-29-162*delta
+       const error=(seed(id+4.22*j)>.5?1:-1)*(109+61*seed(id*1.618+j))/dist
+       proposal.x=a.x+Math.sin(hdg+error)*distance
+       proposal.z=a.z-Math.cos(hdg+error)*distance
+    }
     const star=align(from,gun,proposal,window,blocked)
     if(star)stars.push(star)
  }
@@ -164,7 +188,7 @@ export class Combat{
       }
    }
    pending.sort((a,b)=>a.time-b.time)
-   const screen=passingShips(Object.values(ships))
+   const screen=passingShips(Object.values(ships).filter(s=>!s.visitor))
    for(const [id,v]of pending.entries()){
       const shot=cluster({...v,id},screen)
       if(!shot)continue

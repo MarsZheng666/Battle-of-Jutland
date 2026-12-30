@@ -253,13 +253,14 @@ export class Chart{
     const {layers:l,sea}=this,q=s.state,o=q.target?.state
     if(!o||(!l.aim&&!l.distance)||this.command||o.sinking||o.lost)return
     const hero=s===focus||q.target===focus
-    const a=this.screen(q.x,q.z,Math.max(3,s.plan.top)),b=this.screen(o.x,o.z,Math.max(3,q.target.plan.top))
+    const aimHeight=q.target.air?o.heave:Math.max(3,q.target.plan.top)
+    const a=this.screen(q.x,q.z,Math.max(3,s.plan.top)),b=this.screen(o.x,o.z,aimHeight)
     if(sea&&!(a.visible||b.visible))return
     const c=s===focus?colour.focus:colour[s.fleet]
     g.lineWidth=hero?1.5:1
     if(l.aim){
        g.strokeStyle=c+(hero?'c4':'77');g.setLineDash([7,6])
-       this.curve(g,40,i=>this.screen(mix(q.x,o.x,i/40),mix(q.z,o.z,i/40),mix(s.plan.top,q.target.plan.top,i/40)))
+       this.curve(g,40,i=>this.screen(mix(q.x,o.x,i/40),mix(q.z,o.z,i/40),mix(s.plan.top,aimHeight,i/40)))
        g.setLineDash([])
        if(!sea||a.visible&&b.visible){
          const u=b.x-a.x,v=b.y-a.y,mag=Math.hypot(u,v)

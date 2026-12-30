@@ -1,3 +1,4 @@
+import {airship}from './l11.mjs'
 import {seaplane}from './short184.mjs'
 import {packet}from './fjord.mjs'
 import {Yard} from './yard.mjs'
@@ -8,7 +9,7 @@ import {secondary} from './batteries.mjs'
 import {planFor} from '../../data/plans.mjs'
 export function shipGeometry(c,s,level=0,dynamic=level<2){
  const y=new Yard(level)
- if(s.visitor)return (s.air?seaplane:packet)(y,s,level)
+ if(s.visitor)return (s.airship?airship:s.air?seaplane:packet)(y,s,level)
  const p=planFor(c,s)
  buildHull(y,p)
  const guns=armament(y,p,dynamic)

@@ -66,7 +66,10 @@ export const baseGLSL=/*glsl*/`
    return uMist+vec3(1.,.775,.541)*against*(.096*uLight+.176*uWarm);
  }
  float air(float d,float h){
+   // The haze lies chiefly on the surface. A high target can be lit
+   // against the dawn even when a ship below it is nearly invisible.
    float q=d/max(uVis,1250.);
+   q*=1.-.56*smoothstep(380.,1110.,h);
    return 1.-exp(-q*(1.52+.46*exp(-max(h,0.)*.039))-.32*q*q);
  }
  vec3 flames(vec3 p){

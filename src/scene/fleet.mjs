@@ -27,8 +27,11 @@ export function rig(geometry,mat,s){
     parent.add(m);return m
  }
  const body=mesh(geometry.body,'Hull')
- const prop=geometry.prop&&mesh(geometry.prop,'Propeller')
- if(prop)prop.position.set(...geometry.propPivot)
+ const props=geometry.prop?(geometry.propPivots??[geometry.propPivot]).map((a,i)=>{
+    const m=mesh(geometry.prop,'Propeller_'+i)
+    m.position.set(...a)
+    return m
+ }):[]
  const turrets=[]
  if(geometry.dynamic)for(const t of geometry.guns){
     const m=mesh(t.shell,'Turret_'+t.name)
@@ -50,7 +53,7 @@ export function rig(geometry,mat,s){
    const q=s.state
    if(display){root.position.set(0,0,0);root.rotation.set(0,0,0)}
    else shipTransform(root,s,base)
-   if(prop)prop.rotation.x=display?.731:q.prop
+   for(let i=0;i<props.length;i++)props[i].rotation.x=(display?.731:q.prop)*(i===2?-1:1)+i*1.27
    U.flagState.value.set(display?8:q.speed*.514444,display||commandFlag(s.id,t)?1:0)
    U.centre.value.copy(root.position);U.fore.value.set(Math.sin(q.bearing),-Math.cos(q.bearing))
    U.fracture.value.set(display?0:q.split,display?0:q.fracture*s.plan.h,display?0:q.gap,display||s.loss?.style!=='double'?0:1)

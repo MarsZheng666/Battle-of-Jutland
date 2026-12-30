@@ -38,3 +38,33 @@ export function shellAt(star,time,out={}){
  out.vy=((star.y-r.y)+h*(1-2.224*u+.336*u*u))/dt
  return out
 }
+// The shell still falls into the sea after passing the *bearing* of an
+// airship. Invert shellAt at the estimated horizontal crossing range and
+// find the least tabulated elevation which attains the requested height.
+// If the battery cannot reach the elevation use its practical ceiling.
+export function skySolution(arm,d,height,muzzle=11){
+   const upper=arm.range-Math.max(216,.019*arm.range)
+   const test=distance=>{
+      const pitch=elevate(arm,distance)-Math.atan2(muzzle,distance),dt=flight(arm,distance)
+      const k=clamp(arm.velocity*Math.cos(pitch)*dt/distance-1,-.05,.997)
+      let a=0,b=1
+      for(let j=0;j<17;j++){
+         const u=(a+b)*.5
+         if(distance*(u+u*(1-u)*k*(1-.53*u))<d)a=u
+         else b=u
+      }
+      const u=(a+b)*.5
+      const h=muzzle*(1-u)+((1+k)*distance*Math.tan(pitch)+muzzle)*u*(1-u)*(1-.112*u)
+      return {distance,height:h,dt:dt*u}
+   }
+   if(d>=upper)return test(upper)
+   let lo=d,hi=upper,q=test(hi)
+   if(q.height<height)return q
+   for(let i=0;i<17;i++){
+     const mid=(lo+hi)/2
+     q=test(mid)
+     if(q.height<height)lo=mid
+     else hi=mid
+   }
+   return q
+}

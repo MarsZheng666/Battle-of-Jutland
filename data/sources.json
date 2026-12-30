@@ -1899,7 +1899,7 @@
     "英国海军部 · 1920 · 第 114 页",
     "雷神号和布狄卡号的观测",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=148",
-    "两舰报告约 22 时 30 分看见对方用灯光询问，雷神号担心暴露战列线而不开火。布狄卡号自报在雷神号之后。"
+    "两舰报告约 22 时 30 分看见对方用灯光询问，雷神号担心暴露战列线而不开火。布狄卡号自报在雷神号之后。 同页另记雷神号对空一轮。"
   ],
   "SDC": [
     "莫里茨·冯·埃吉迪 · 1973 年选编",
@@ -2013,7 +2013,7 @@
     "英国海军部 · 1920 · 第 90 页",
     "海王星号转射鱼雷艇",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=118",
-    "一轮十二英寸炮火，随后使用四英寸炮。所见击沉和潜艇均属舰上判断。"
+    "一轮十二英寸炮火，随后使用四英寸炮。所见击沉和潜艇均属舰上判断。 次日约 03 时 45 分 X 炮塔向飞艇开火一发。"
   ],
   "D91": [
     "英国海军部 · 1920 · 第 91 页",
@@ -2061,13 +2061,13 @@
     "英国海军部 · 1920 · 第 100 页",
     "马尔伯勒号中雷",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=130",
-    "18 时 54 分，右倾七度，柴油机室、液压系统与锅炉舱进水，减至十七节。"
+    "18 时 54 分，右倾七度，柴油机室、液压系统与锅炉舱进水，减至十七节。 同页上半记 03 时 52 分见铁公爵号向飞艇发射十三点五英寸炮。"
   ],
   "D101": [
     "英国海军部 · 1920 · 第 101 页",
     "马尔伯勒号的反击",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=131",
-    "中雷之后四轮与十四轮射击，19 时 10 分与 24 分发射鱼雷。舰上对命中的判断不等同于对方的战损。"
+    "中雷之后四轮与十四轮射击，19 时 10 分与 24 分发射鱼雷。舰上对命中的判断不等同于对方的战损。 同页上半为次日向飞艇发射主炮四发、高射炮十二发的记录。"
   ],
   "D120": [
     "英国海军部 · 1920 · 第 120 页",
@@ -3142,5 +3142,65 @@
     "德国主力舰主副炮发射弹数",
     "https://navgunschl2.sakura.ne.jp/tenji/fujimoto/Fujimoto_Jutland_No1_BW.pdf#page=58",
     "30.5 厘米炮各舰复算比印表多 21 发，保留异文。依舰名及原列的主炮、15 或 17 厘米炮转录，其他小口径、照明弹和沉舰缺项另论。空栏不直接记为零。"
+  ],
+  "Z11D": [
+    "赖因哈德·舍尔 · 第十章 · 第 165–166 页",
+    "6 月 1 日 L 11 侦察日记",
+    "https://en.wikisource.org/wiki/Germany%27s_High_Seas_Fleet_in_the_World_War/Chapter_10",
+    "自诺德霍尔茨出发，发现煤烟和三群舰只，受射击，下降到五百米。该段沿用德国夏令时，换算为 GMT 减两小时。对照德国战史 204–206 页及双方信号。"
+  ],
+  "Z11P": [
+    "历史照片 · 汉堡富尔斯比特尔 · 1915 年秋",
+    "停泊场上的 L 11 和 L 6",
+    "https://commons.wikimedia.org/wiki/File%3AL_11_und_L_6_in_Fuhlsb%C3%BCttel_1915.jpg",
+    "近艇的尾舵、骨架、侧面标识、两吊舱和艇鼻结构。照片早于海战。"
+  ],
+  "Z11C": [
+    "历史照片 · 德国海军",
+    "飞行中的 L 11 · 迷彩试验",
+    "https://commons.wikimedia.org/wiki/File%3AL_11_Bunte_Kuh.jpg",
+    "用作下方视角、外形与吊舱间距对照。此图不能确认海战当天的蒙皮涂装。"
+  ],
+  "Z11G": [
+    "普吉特湾飞艇学会 · LZ-41",
+    "P 型海军飞艇 L 11 · 尺度与动力",
+    "https://pugetairship.org/zeppelins/list_2.html",
+    "建造编号、战术编号和性能。航速为静风名义值。仅采用可对照的建造与尺度数据。"
+  ],
+  "Z11F": [
+    "托尔斯滕·布兰德 · 2012 · 第 3、10、15 页",
+    "P 型飞艇结构与个体变体表",
+    "https://jleslie48.com/zep/model_parts/Pclass_description.pdf#page=15",
+    "LZ 41 行列明早期前舱、后期后舱、梯形舵及短滑橇。外宽和总高参照 LZ 45 图样，同型代用，无法实测吊舱各站位。"
+  ],
+  "Z11H": [
+    "美国海军学会 · Proceedings · 1956 年 7 月",
+    "德国海军的齐柏林飞艇",
+    "https://www.usni.org/magazines/proceedings/1956/july/zeppelins-german-navy-1914-18",
+    "海军飞艇的侦察使命与限制。以参战者记述和信号记录校准本次出航。"
+  ],
+  "GE204": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 204 页",
+    "霍恩礁外的空中警戒",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=220",
+    "美国海军情报局 1926 年增刊，1931 年重印。L 11 报告十二艘大舰，事后研判数量过高。第二群所指，译文与队形不易对应，保留观察者判断。"
+  ],
+  "GE205": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 205 页",
+    "飞艇视野与舍尔的情报判断",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=221",
+    "美国海军情报局 1926 年增刊，1931 年重印。日光照亮飞艇，海面薄雾限制向下观察。第一份报告于 03 时 30 分 GMT 到达，舍尔倾向判断为哈里奇部队。"
+  ],
+  "GE206": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 206 页",
+    "返港的决定",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=222",
+    "美国海军情报局 1926 年增刊，1931 年重印。主力战损、鱼雷存量与雾况妨碍再战，G40 说明吕措夫号已沉，04 时 07 分 GMT 下令各分队返港。"
+  ],
+  "D118": [
+    "英国海军部 · 1920 · 第 118 页",
+    "雾中听见的炮声",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=152",
+    "03 时 47 分记第三轻巡洋舰分队报告交战，03 时 57 分记战列舰对飞艇开火。不同舰只有不同记录。"
   ]
 }

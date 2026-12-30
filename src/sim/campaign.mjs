@@ -1,4 +1,4 @@
-import {witnessesFor,witnessState,witnessStatus}from './witnesses.mjs'
+import {witnessesFor,witnessState,witnessStatus,flak}from './witnesses.mjs'
 import {computeBarrier}from './barrier.mjs'
 import {damageState}from './damage.mjs'
 export {damageState}
@@ -24,8 +24,9 @@ export class Campaign{
    this.barrier=computeBarrier(this.byId[data.operationM.ship],data.operationM)
    const time=this.byId.ostfriesland.damage.find(d=>d.kind==='flood').time
    this.oldMine=this.at('ostfriesland',time,{time})
-   this.combat=new Combat(data,this.byId)
    this.visitors=witnessesFor(this)
+   this.flak=flak(this)
+   this.combat=new Combat(data,this.byId)
    this.actors=this.ships.concat(this.visitors)
  }
  event(t){return this.db.chron[Math.max(0,lastWhere(this.db.chron,'time',t))]}
@@ -52,7 +53,10 @@ export class Campaign{
       q.target=q.window?this.byId[q.window.to]:null
     }
     for(const a of this.visitors)witnessState(a,this.time,this.weather)
-    if(s.air&&s.state.visible){
+    if(s.airship&&s.state.visible){
+      this.weather.visibility=5600+884*Math.sin(t/91)-2900*smooth(101760,102850,t)
+      this.weather.scud=.22+.71*smooth(101780,102940,t)
+    }else if(s.air&&s.state.visible){
       // D266. The observer describes 1–4 miles, briefly 7–10 at the sighting.
       const high=smooth(90,245,s.state.altitude)
       const breakInMist=smooth(54962,55101,t)*(1-smooth(55208,55398,t))
@@ -87,7 +91,7 @@ export class Campaign{
     return q.target?'正在交战':q.speed<.35?'停泊':'航行中'
  }
 }
-export const roles={MS:'中立商船',FP:'水上飞机',BB:'战列舰',BC:'战列巡洋舰',CA:'装甲巡洋舰',CL:'轻巡洋舰',PD:'前无畏舰',DD:'驱逐舰',TB:'鱼雷艇',DL:'驱逐领舰',ML:'布雷舰',AV:'水上飞机母舰'}
+export const roles={ZR:'硬式飞艇',MS:'中立商船',FP:'水上飞机',BB:'战列舰',BC:'战列巡洋舰',CA:'装甲巡洋舰',CL:'轻巡洋舰',PD:'前无畏舰',DD:'驱逐舰',TB:'鱼雷艇',DL:'驱逐领舰',ML:'布雷舰',AV:'水上飞机母舰'}
 export const nations={DK:'丹麦',GB:'英国皇家海军',DE:'德国公海舰队'}
 export const titleOf=s=>s.visitor?s.cn:s.cn+(/\d$/.test(s.cn)?'':'号')
 export const nativeName=s=>s.visitor?s.name:(s.fleet==='GB'?'HMS ':'SMS ')+s.name

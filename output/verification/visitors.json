@@ -1,0 +1,149 @@
+{
+  "cases": [
+    {
+      "name": "receive",
+      "state": [
+        51600,
+        true,
+        "director",
+        "fjord"
+      ]
+    },
+    {
+      "name": "short184-gauge",
+      "state": [
+        51600,
+        true,
+        "director",
+        "fjord"
+      ]
+    },
+    {
+      "name": "short184-top",
+      "state": [
+        51600,
+        true,
+        "director",
+        "fjord"
+      ]
+    },
+    {
+      "name": "short184-follow",
+      "state": [
+        54480,
+        true,
+        "follow",
+        "short184"
+      ]
+    },
+    {
+      "name": "short184-seek",
+      "state": [
+        57545,
+        true,
+        "follow",
+        "short184"
+      ]
+    },
+    {
+      "name": "short184-out",
+      "state": [
+        58210,
+        true,
+        "follow",
+        "engadine"
+      ]
+    },
+    {
+      "name": "fjord-gauge",
+      "state": [
+        58210,
+        true,
+        "follow",
+        "engadine"
+      ]
+    },
+    {
+      "name": "fjord-top",
+      "state": [
+        58210,
+        true,
+        "follow",
+        "engadine"
+      ]
+    },
+    {
+      "name": "fjord-follow",
+      "state": [
+        51600,
+        true,
+        "follow",
+        "fjord"
+      ]
+    },
+    {
+      "name": "fjord-seek",
+      "state": [
+        52080,
+        true,
+        "follow",
+        "fjord"
+      ]
+    },
+    {
+      "name": "fjord-out",
+      "state": [
+        58210,
+        true,
+        "follow",
+        "galatea"
+      ]
+    },
+    {
+      "name": "l11-gauge",
+      "state": [
+        58210,
+        true,
+        "follow",
+        "galatea"
+      ]
+    },
+    {
+      "name": "l11-top",
+      "state": [
+        58210,
+        true,
+        "follow",
+        "galatea"
+      ]
+    },
+    {
+      "name": "l11-follow",
+      "state": [
+        97800,
+        true,
+        "follow",
+        "l11"
+      ]
+    },
+    {
+      "name": "l11-seek",
+      "state": [
+        102900,
+        true,
+        "follow",
+        "l11"
+      ]
+    },
+    {
+      "name": "l11-out",
+      "state": [
+        58210,
+        true,
+        "follow",
+        "friedrichdergrosse"
+      ]
+    }
+  ],
+  "errors": []
+}

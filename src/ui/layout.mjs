@@ -116,7 +116,7 @@ export function information(app,subject,shot){
  if(subject.id!==app.lastSubject){
    app.lastSubject=subject.id;app.position=null
    $('subject').innerHTML=`${profile(subject.plan)}<span class="spine"></span>
-    <span class="designation"><b>${flag(subject.fleet)}${esc(titleOf(subject))} <em>${subject.visitor?(subject.air?'Short 184':'DANMARK'):esc(nativeName(subject))}</em></b>
+    <span class="designation"><b>${flag(subject.fleet)}${esc(titleOf(subject))} <em>${subject.visitor?(subject.airship?'LZ 41':subject.air?'Short 184':'DANMARK'):esc(nativeName(subject))}</em></b>
     <span>${subject.visitor?'':esc(subject.spec.cn)+'级'}${roles[subject.spec.type]}<i></i><span id="shipSpeed"></span></span></span>${ic('ChevronRight',17)}`
    $('subject').setAttribute('aria-label','查看'+titleOf(subject)+'档案')
  }

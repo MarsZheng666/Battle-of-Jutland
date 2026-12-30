@@ -125,6 +125,7 @@ export class Director{
    if(mode==='free'&&prev!=='free')this.detach()
    if(mode!=='free'&&(prev!==mode||id!==before)){
      Object.assign(this.manual,{angle:-58*DEG,dist:1.42,alt:.168,zoom:1,bearing:0,elevation:-.022})
+     if(mode==='bridge'&&this.sim.byId[id]?.airship)this.manual.elevation=-.266
      if(mode==='aerial')Object.assign(this.manual,{angle:-.43,dist:4.63,alt:6.24})
      if(mode==='sea')Object.assign(this.manual,{angle:-42*DEG,dist:1.46,alt:.033})
    }
@@ -141,7 +142,7 @@ export class Director{
    }
    const q=this.shot,ship=this.sim.byId[q.id]
    if(!ship)return false
-   const s=ship.state,L=ship.air?ship.spec.beam:ship.spec.length
+   const s=ship.state,L=Math.max(ship.spec.length,ship.spec.beam)
    const dx=q.position.x-s.x,dz=q.position.z-s.z,h=q.position.y-(ship.air?s.heave:0)
    const radius=Math.hypot(dx,dz,h)
    const phi=Math.atan2(dx,-dz),t=this.sim.time
@@ -246,7 +247,7 @@ export class Director{
     const q=this.shot,m=this.manual,aut=this.mode==='director'
     q.id=aut?cue.id:this.focus
     const subject=this.sim.byId[q.id]
-    const s=subject.state,b=s.bearing,L=subject.air?subject.spec.beam:subject.spec.length,aspect=this.factor()
+    const s=subject.state,b=s.bearing,L=Math.max(subject.spec.length,subject.spec.beam),aspect=this.factor()
     const f=q.position,o=q.look
     q.fov=36;q.roll=0;q.near=.37;q.aim=null
     if(this.mode==='free'){
@@ -290,12 +291,21 @@ export class Director{
           const dual=cue.in>=69780&&cue.in<69900&&subject.id==='ironduke'
           const minLens=dual?2*Math.atan(.201*this.height/this.width)/DEG:32
           q.fov=Math.max(lens,32,minLens)
+          if(fire.shot.to.airship){
+             const target=fire.shot.to.state
+             const lift=Math.atan2(target.heave,Math.hypot(target.x-s.x,target.z-s.z)+r*L)
+             // Place the firing ship below centre, leaving sky for the target.
+             h=.135
+             v=h+Math.tan(.51*lift-.039)*r
+             q.fov=Math.max(36,28+lift/DEG)
+          }
         }
       }else{
         a=b+m.angle;r=m.dist*aspect;h=m.alt;v=.065;off=.051
         if(this.mode==='aerial'){q.fov=41;h*=Math.sqrt(aspect)}
       }
-      if(subject.air){v=aut?v:.123;off=aut?off:0}
+      if(subject.airship){v=aut?v:-.006;off=aut?off:0}
+      else if(subject.air){v=aut?v:.123;off=aut?off:0}
       else if(subject.visitor&&!aut)v=.121
       const side=L*off,cos=Math.cos(a),sn=Math.sin(a)
       const bob=1.-smooth(.06,.24,h)
@@ -306,7 +316,9 @@ export class Director{
         o.x=s.x-L*r*Math.sin(b);o.z=s.z+L*r*Math.cos(b)
       }
       if(subject.air){
-        f.y+=s.heave+1.782;o.y+=s.heave
+        if(subject.airship)f.y=s.heave+h*L
+        else f.y+=s.heave+1.782
+        o.y+=s.heave
         q.roll=s.roll*.245
       }
       q.near=clamp(r*L*.00181,.24,4)

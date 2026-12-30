@@ -40,11 +40,11 @@ writeCSV('range-observations',['舰艇','海军部页码','原表午后时分秒
    const r=compareObservation(sim,v)
    return [r.ship,r.page,r.clock,r.offset,gmt(r.time),r.object,r.yards??'',r.estimate?'是':'',r.metres?.toFixed(1)??'',r.train??'',r.target??'',r.model?.toFixed(0)??'',r.difference?.toFixed(0)??'',r.azimuth?.toFixed(1)??'',r.note,db.sources[r.page][2],r.alternate||'',r.alternateModel?.toFixed(0)??'',r.alternateDifference?.toFixed(0)??'',r.alternate?db.sources[r.ship==='monarch'?'D112':'D85'][2]:'']
  }))
-import {height as flightHeight}from '../src/sim/witnesses.mjs'
+import {airshipAltitude,height as flightHeight}from '../src/sim/witnesses.mjs'
 const theatre=[]
 for(const s of sim.visitors)for(let t=s.from;t<=s.to;t+=10){
  const p=sim.at(s.id,t),[lon,lat]=unproject(p.x,p.z)
- theatre.push(['合理推演',dateString(t),gmt(t),s.id,s.name,compass(p.bearing),p.speed.toFixed(2),lat.toFixed(5),lon.toFixed(5),s.air?flightHeight(t).toFixed(1):'',s.refs.join(' ')])
+ theatre.push(['合理推演',dateString(t),gmt(t),s.id,s.name,compass(p.bearing),p.speed.toFixed(2),lat.toFixed(5),lon.toFixed(5),s.air?(s.airship?airshipAltitude(t):flightHeight(t)).toFixed(1):'',s.refs.join(' ')])
 }
 writeCSV('witnesses',['性质','日期','GMT','代号','名称','真航向','航速_节','纬度_推演','经度_推演','离水高度_m','背景资料'],theatre)
 writeCSV('barrier',['性质','日期','GMT_约','舰名','序号','船艉纬度_推演','船艉经度_推演','低潮下深度_英尺','来源','注'],

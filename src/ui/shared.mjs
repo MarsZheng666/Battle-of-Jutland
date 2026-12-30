@@ -35,6 +35,7 @@ export function makeRose(){
 // The engraving uses the same stations as the 3D hull. Bow at left.
 export function profile(p){
  if(p.type==='merchant')return '<svg class="outline" viewBox="0 0 82 29" fill="currentColor" aria-hidden="true"><path d="M1 21Q27 23 81 22L78 26H2ZM26 22V18H43V22ZM27 18V15H32V18ZM35 19L34 8H37L38 19ZM66 22V19H74V22Z"/><path stroke="currentColor" stroke-width=".58" d="M15 24L17 7M55 23L57 3M10 14L16 21L20 15M49 14L55 21L59 15M78 23L79 15M17 7L57 3" fill="none"/></svg>'
+ if(p.type==='airship')return '<svg class="outline" viewBox="0 0 166 54" fill="currentColor" aria-hidden="true"><path d="M2 26Q4 17 45 16H96Q134 16 157 23L165 26L157 29Q128 36 96 36H45Q4 35 2 26ZM130 22L153 16L162 19L163 25ZM130 30L153 37L162 34L163 27ZM35 37H56L55 40H38ZM100 37H117L115 40H102Z"/><path stroke="currentColor" stroke-width="1" d="M41 33V39M52 33V39M105 33V39M114 33V39"/></svg>'
  if(p.type==='aircraft')return '<svg class="outline" viewBox="0 0 126 48" fill="currentColor" aria-hidden="true"><path d="M7 14Q25 11 43 15L99 21Q119 3 124 21L118 26L34 23H7ZM18 3L51 2L52 4L18 5ZM1 39Q16 37 70 41L72 45H23ZM100 36L118 37L119 40L101 39Z"/><path d="M4 0V40M22 4L28 40M47 4L49 40M105 22L108 37M116 23V37" stroke="currentColor" stroke-width="2" fill="none"/></svg>'
  const h=p.h,t=p.top,b=p.bridge,r=p.side,L=p.length,m=p.large?1:p.med?.89:p.type==='cruiser'?.74:.54
  const path=d=>`<path d="${d}"/>`

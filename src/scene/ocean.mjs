@@ -172,7 +172,19 @@ const waterFrag=baseGLSL+skyFunctions+shadowGLSL+/*glsl*/`
      float shine=pow(sat(dot(normalize(q),R)),23.);
      water+=vec3(1.,.364,.115)*f.w*(.088+shine*1.38)/(1.+l*.00054);
    }
-   water=mix(water,fogTone(I),air(distanceToEye,0.));
+   float opticalDepth=distanceToEye;
+   vec3 fog=fogTone(I);
+   if(cameraPosition.y>232.){
+      // Looking down from a gondola or an aircraft, thin moving strata
+      // break the sea into small windows. Sample in a fixed world frame.
+      float aerial=smoothstep(232.,740.,cameraPosition.y);
+      float frac=clamp(1.-157./cameraPosition.y,.0,1.);
+      vec2 drift=mix(cameraPosition.xz,pWorld.xz,frac)+uOrigin-uWind*uTime*.91;
+      float veil=.67*texture2D(uNoise,drift*.000078).r+.33*texture2D(uNoise,drift*.000292).g;
+      opticalDepth*=mix(1.,.38+1.11*smoothstep(.388,.71,veil),aerial);
+      fog*=1.+aerial*(veil-.49)*.48*(1.-smoothstep(9000.,16600.,distanceToEye));
+   }
+   water=mix(water,fog,air(opticalDepth,0.));
    gl_FragColor=vec4(shoulder(water),1.);
    ${tone}
  }

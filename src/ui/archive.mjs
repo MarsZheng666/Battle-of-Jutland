@@ -168,14 +168,14 @@ export class Archive{
    </div>
    <div class="tableHead"><strong id="count"></strong><span>舰名与原文</span><span>舰级与舰种</span><span>编队</span><span>当前状态</span><span></span></div>
    <div class="roster" aria-label="舰艇清单"></div>
-   <div class="sheetBottom"><span>${chapterTag(this.sim.time)} · 已暂停</span><span>英方 151 艘　/　德方 99 艘</span><span>现场附录　${idButton('inspect','商船','fjord','linkButton')}　${idButton('inspect','水上飞机','short184','linkButton')}</span></div>`,'full','catalogue')
+   <div class="sheetBottom"><span>${chapterTag(this.sim.time)} · 已暂停</span><span>英方 151 艘　/　德方 99 艘</span><span>现场附录　${idButton('inspect','商船','fjord','linkButton')}　${idButton('inspect','水上飞机','short184','linkButton')}　${idButton('inspect','飞艇','l11','linkButton')}</span></div>`,'full','catalogue')
    this.populate()
  }
  enemy(s){return this.app.command&&this.app.command.fleet!==s.fleet}
  populate(){
     const {fleet,type,unit,q,outcome}=this.filter
     const hits=this.sim.actors.filter(s=>{
-       if(s.visitor&&(!q&&fleet!=='DK'&&!['MS','FP'].includes(type)||outcome!=='all'))return false
+       if(s.visitor&&(!q&&fleet!=='DK'&&!['MS','FP','ZR'].includes(type)||outcome!=='all'))return false
        return (fleet==='all'||s.fleet===fleet)&&(type==='all'||s.spec.type===type)&&(unit==='all'||s.unit===unit)&&
           (outcome==='all'||(outcome==='photo'?!!s.photo:outcome==='lost'?!!s.loss:!s.loss))&&
           (!q||q.trim().split(/\s+/).every(k=>this.searchIndex.get(s.id).includes(fold(k))))
@@ -210,7 +210,7 @@ export class Archive{
  }
  witness(s){
    const q=s.state,now=this.sim.time
-   const contacts=s.air?[[54360,'吊出水上飞机'],[54480,'离水起飞'],[55494,'低空接近德舰'],[55800,'观察员报告转向'],[56700,'油管破裂'],[56880,'迫降海面'],[57545,'吊回恩加丁号']]:[[51480,'英舰发现白汽'],[51600,'中立船受检'],[52080,'交火与撤离']]
+   const contacts=s.airship?[[97200,'北方出现煤烟'],[97800,'发出第一份观察报告'],[98100,'遭到炮击'],[99300,'复仇号开火'],[99600,'发现第二群舰只'],[100200,'发现第三群舰只'],[100500,'英方下达对空射击令'],[101220,'马尔伯勒号开火'],[102000,'向东北脱离'],[102900,'下降至五百米']]:s.air?[[54360,'吊出水上飞机'],[54480,'离水起飞'],[55494,'低空接近德舰'],[55800,'观察员报告转向'],[56700,'油管破裂'],[56880,'迫降海面'],[57545,'吊回恩加丁号']]:[[51480,'英舰发现白汽'],[51600,'中立船受检'],[52080,'交火与撤离']]
    this.frame(flag(s.fleet)+esc(s.cn),s.sub,`<div class="shipGrid">
    <div class="leftModel">
      <div class="standButtons">
@@ -220,13 +220,13 @@ export class Archive{
      </div>
      <div id="modelView" aria-label="独立三维模型"></div>
      <div class="standInfo"><span>拖动旋转 · 滚轮缩放 · 右键平移 · 双击重置</span><span>${s.spec.length} m</span></div>
-     <div class="gallery"><p>${outLink(this.db.sources[s.air?'S18V':'FJP'][2],s.air?'对照同型机历史照片':'对照商船照片 · 第 29 页')}</p></div>
+     <div class="gallery"><p>${s.airship?['Z11P','Z11C'].map((k,i)=>outLink(this.db.sources[k][2],i?'对照试验迷彩':'对照 1915 年照片')).join('　'):outLink(this.db.sources[s.air?'S18V':'FJP'][2],s.air?'对照同型机历史照片':'对照商船照片 · 第 29 页')}</p></div>
    </div>
    <div class="rightText">
     <section class="sailData">
       <div class="sailTitle">${chapterTag(now)}<span>${this.sim.status(s)}</span></div>
       ${q.visible&&!this.app.command?`<div class="sailNums"><span>${dir(q.bearing)}<small>真航向</small></span><span>${(q.speed*(s.air?1.852:1)).toFixed(1)}<small>${s.air?'千米 / 时':'节'}</small></span><span class="fix">${s.air?Math.round(q.altitude)+' 米':positionText(q.x,q.z)}<small>${s.air?'高度':'位置'} · 推演</small></span></div>`:''}
-      <p>5 月 31 日 ${gmt(s.from,false)}–${gmt(s.to,false)} GMT · 现场对象，未计入 250 艘军舰。</p>
+      <p>${s.from>=86400?'6 月 1 日':'5 月 31 日'} ${gmt(s.from,false)}–${gmt(s.to,false)} GMT · 现场对象，未计入 250 艘军舰。</p>
       <div class="actionsSmall">${idButton('follow',ic('Crosshair',16)+(q.visible?'跟随观察':'跳至现场'),s.id,'primary')}${idButton('findShip',ic('Map',16)+' 海图定位',s.id,'secondary')}</div>
     </section>
     <section><h3>${esc(s.name)}<small>${roles[s.spec.type]}</small></h3>
@@ -349,7 +349,7 @@ export class Archive{
    const links=ships.map(s=>idButton('inspect',flag(s.fleet)+titleOf(s)+'　'+nativeName(s)+ic('ChevronRight',14),s.id,'shipLink')).join('')
    this.frame(flag(side)+' '+esc(key),esc(name),`<div class="inside">
      <section><p class="lead">${role}</p>
-     <p>${nations[side]}　·　${u.title}</p>
+     <p>${nations[side]}　·　${u?.title??s.formation.title}</p>
      ${links}
      ${view?idButton('pointOfView',ic('Compass',16)+' 以当时掌握的情报观察',view,'secondary'):''}</section>
      <section><h3>解说中的记录</h3>${list.map(e=>eventButton(e,(e.time>=86400?'6 月 1 日　':e.time<0?'5 月 30 日　':'')+e.title)).join('')}</section>
@@ -440,7 +440,7 @@ export class Archive{
      ${refList(this.db,Object.keys(this.db.sources))}</section>`
    if(key==='data')body=`<section><h3>复原底稿</h3><p>资料使用统一舰艇代号，并按 GMT 时点关联。秒数从 1916 年 5 月 31 日零时起算，负值表示前一天，超过 86,400 秒进入次日。</p>
     ${rangeLink(this)}
-    ${[['battle.json','舰艇、编制、事件和资料索引'],['fleet.csv','舰艇名录与技术资料 · CSV'],['construction.csv','舰厂、下水与动力 · CSV'],['aftermath.csv','本役结局与此后舰历 · CSV'],['range-observations.csv','原始炮表与复原对照 · CSV'],['ammunition.csv','主力舰用弹表与演示核对 · CSV'],['fire.csv','射击演示记录 · CSV'],['damage.csv','战损与推演恢复记录 · CSV'],['torpedoes.csv','鱼雷推演记录 · CSV'],['barrier.csv','阿卜迪尔号布雷推演 · CSV'],['photos.json','影像署名与出处'],['tracks.bin','压缩航迹数据 · 二进制'],['trajectory.csv','五分钟采样舰位 · CSV'],['witnesses.csv','商船与侦察机 · 10 秒航迹推演 · CSV'],['coast.json','海岸线坐标'],['intelligence.json','指挥记录选录']].map(([file,title])=>`<a class="download" href="./data/${file}" download>${ic('ArrowDownToLine',18)}<span>${title}<small>${file}</small></span></a>`).join('')}
+    ${[['battle.json','舰艇、编制、事件和资料索引'],['fleet.csv','舰艇名录与技术资料 · CSV'],['construction.csv','舰厂、下水与动力 · CSV'],['aftermath.csv','本役结局与此后舰历 · CSV'],['range-observations.csv','原始炮表与复原对照 · CSV'],['ammunition.csv','主力舰用弹表与演示核对 · CSV'],['fire.csv','射击演示记录 · CSV'],['damage.csv','战损与推演恢复记录 · CSV'],['torpedoes.csv','鱼雷推演记录 · CSV'],['barrier.csv','阿卜迪尔号布雷推演 · CSV'],['photos.json','影像署名与出处'],['tracks.bin','压缩航迹数据 · 二进制'],['trajectory.csv','五分钟采样舰位 · CSV'],['witnesses.csv','商船、水上飞机与飞艇 · 10 秒航迹推演 · CSV'],['coast.json','海岸线坐标'],['intelligence.json','指挥记录选录']].map(([file,title])=>`<a class="download" href="./data/${file}" download>${ic('ArrowDownToLine',18)}<span>${title}<small>${file}</small></span></a>`).join('')}
    </section><section><h3>使用边界</h3><p>复原轨迹不具备实测精度。请在导出图表旁注明推演性质，并核对相应战报与海图。历史照片与馆藏资料各有权利声明，不因列入索引而统一改变。</p></section>`
    this.frame('史料考证','Archive　/　Sources & methods',`<div class="subnav">${Object.entries(items).map(([k,label])=>idButton('historyTab',label,k,k===key?'active':'')).join('')}</div><div class="inside">${body}</div>`,'side','evidence')
    if(key==='sources')$('queryRefs').oninput=e=>{

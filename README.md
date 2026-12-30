@@ -41,7 +41,7 @@ npm start
 | **鱼雷发射与航迹** | **同一交战阶段的战术海图** |
 | ![鱼雷](docs/screenshots/torpedo-start.jpg) | ![战术图](docs/screenshots/chart.jpg) |
 
-[指挥官经历](docs/screenshots/leader.jpg)　·　[主副炮用弹核对](docs/screenshots/rounds.jpg)
+[指挥官经历](docs/screenshots/leader.jpg)　·　[主副炮用弹核对](docs/screenshots/rounds.jpg)　·　[6 月 1 日的空中侦察](docs/screenshots/airship.jpg)　·　[复仇号对空射击](docs/screenshots/revenge.jpg)
 
 ## 史料与复原
 

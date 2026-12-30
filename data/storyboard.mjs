@@ -1,6 +1,9 @@
 // Each cue describes starting camera height and standoff in ship lengths.
 // Port angles are negative, 0 is dead ahead. A film cut never changes a ship's position.
 export const shots={
+ dirigible:[-51,1.394,.26,33,-.029,.067,9,-.139],
+ ventral:[96,1.34,-.208,35,-.038,.011,-15,.18],
+ cables:[145,1.44,.341,31,-.046,.052,9,-.08],
  ferry:[-47,1.53,.588,35,.068,.014,14,-.22],
  launch:[48,1.48,.34,37,.17,.012,-16,-.154],
  lowFly:[-67,1.38,.292,37,.147,.0,19,-.118],
@@ -57,6 +60,10 @@ export const cues={
  71700:['twilight','column'],72420:['twilight','surface','escape'],73140:['light','twilight','salvo'],74100:['twilight','escape'],
  75600:['chart','light'],80580:['loss','wideLoss','light'],86400:['horizon','light','reverse'],89555:['salvo@broke','light@g88'],90540:['ferry','profile','overhead'],91080:['rise','chase@s54'],91200:['ferry','overhead','reverse'],92700:['loss','wideLoss'],
  94860:['column','chart'],96300:['ferry@marlborough','profile@fearless','chart'],97800:['ferry','column@revenge','escape'],
+ 97200:['dirigible@l11','cables@l11'],98040:['chase','ventral@l11'],98220:['gunnery','dirigible@l11','chase@tiger'],
+ 99297:['salvo','ventral@l11'],99600:['cables@l11','chart'],99900:['gunnery','dirigible@l11'],100320:['salvo','ventral@l11'],
+ 100560:['salvo','dirigible@l11','chase@benbow'],101218:['salvo','ventral@l11'],101280:['passage','chart'],
+ 102000:['cables@l11','dirigible@l11'],102900:['dirigible@l11','chart'],
  99840:['rise','column'],100500:['chart','bridge'],106800:['chart','van'],124260:['profile','column'],
  94200:['wideLoss','loss'],95940:['rise','chart','profile'],99000:['chart','horizon'],99020:['launch','salvo@champion'],99120:['hit','horizon@champion','surface@champion'],101400:['light','ferry@rostock','chase'],117300:['rise','chase@g40'],122400:['closing','escape'],129600:['closing']
 }

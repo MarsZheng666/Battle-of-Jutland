@@ -16,6 +16,7 @@ export function lexicon(sim){
     // Abbreviated mentions where two ships share a noun. Avoid tagging
     // unqualified ordinary words like 命令, 防御 or 前卫 as ship names.
     if(['moltke','seydlitz','castor','magic','marne'].includes(row.id))index.set(row.cn,item)
+    if(row.airship){index.set('L11 号飞艇',item);index.set('L 11',item)}
     if(row.id==='short184')index.set('肖特 184 型',item)
     if(row.id==='kinggeorgev')index.set('乔治五世国王号',item)
     if(row.id==='vondertann')index.set('冯·德·坦号',item)

@@ -27,7 +27,7 @@ for(let s of sim.visitors){
     ext('knots',q.speed,t)
     if(t>s.from)ext('turn',Math.abs(arc(q.bearing-prev))/DEG*2,t)
     prev=q.bearing
-    if(s.air&&t>=liftOff&&t<=alight){
+    if(s.airship||s.air&&t>=liftOff&&t<=alight){
        ext('altitude',q.altitude,t)
        ext('minKmH',q.speed*1.852,t,true)
        ext('maxKmH',q.speed*1.852,t)
@@ -37,7 +37,8 @@ for(let s of sim.visitors){
     for(let a of sim.ships){
        const p=sim.at(a.id,t)
        const d=range(q,p)
-       if(a.unit==='R2'&&s.air)ext('R2',d/NM,t,true)
+       if(s.airship&&a.id==='revenge'&&t===99300)result.d86={metres:Math.round(d),yards:Math.round(d/.9144)}
+       if(s.id==='short184'&&a.unit==='R2')ext('R2',d/NM,t,true)
        if(a.id==='galatea'&&t===51480&&s.id==='fjord')result.galatea={bearing:bearing(p,q)/DEG,rangeNM:d/NM}
        if(d>1100||q.altitude>48)continue
        const dx=q.x-p.x,dz=q.z-p.z,v=Math.cos(p.bearing),u=Math.sin(p.bearing)

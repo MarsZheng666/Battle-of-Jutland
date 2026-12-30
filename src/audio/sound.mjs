@@ -4,7 +4,8 @@ import {lastWhere,clamp,mix,range,bearing,seed}from '../sim/geo.mjs'
 const files=['north-sea','spray','turbine','heavy','impact','column']
 export function acousticEvents(sim){
  const rows=[]
- const push=(time,p,kind,key,level,pitch,far)=>rows.push({time,x:p.x,z:p.z,kind,key,level,pitch,far})
+ const push=(time,p,kind,key,level,pitch,far)=>rows.push({time,x:p.x,y:p.y??0,z:p.z,kind,key,level,pitch,far})
+ for(const q of sim.flak)push(q.time,q,'flak','flak'+q.i,.249,1.44+.32*seed(q.id),325)
  for(const v of sim.combat.salvos){
     const m=v.calibre/343
     for(const [i,round]of v.stars.entries()){
@@ -43,7 +44,7 @@ export function acousticEvents(sim){
  return rows.sort((a,b)=>a.time-b.time)
 }
 export function propagation(e,ear,heading){
- const r=range(e,ear)
+ const r=Math.hypot(range(e,ear),(ear.y??0)-(e.y??0))
  return {distance:r,arrival:e.time+r/343,pan:Math.sin(bearing(ear,e)-heading)*.96,
          attenuation:Math.exp(-r/14900)*e.far/(e.far+r),
          cutoff:clamp(12100/(1+r/1236),470,14600)}
@@ -183,13 +184,14 @@ export class Sound{
     const sim=this.sim,t=sim.time
     if(!this.enabled||!this.running||!this.listening)return
     const a=this.loops,n=this.ctx.currentTime,q=subject.state
-    const r=range(ear,q),near=1/(1+r/451)
+    const altitude=ear.y??0
+    const r=Math.hypot(range(ear,q),altitude-(q.heave??0)),near=1/(1+r/451)
     const v=clamp(q.speed/23),fromWind=clamp(sim.weather.windSpeed/7)
     const fade=(p,x)=>p.setTargetAtTime(x,n,.21)
     if(this.nextMix==null||n>this.nextMix){
       this.nextMix=n+.112
       fade(a.wind.gain,.014+.046*fromWind)
-      fade(a.spray.gain,.34+v*.39+fromWind*.19)
+      fade(a.spray.gain,(.34+v*.39+fromWind*.19)/(1+Math.max(0,altitude-58)/158))
       fade(a.turbine.gain,(.31+v*.81)*near*(q.deadMachinery?0:1))
       fade(a.turbine.rate,.57+v*.64)
       fade(a.fire.gain,near*Math.min(.13,q.fires.length*.068))
@@ -198,12 +200,12 @@ export class Sound{
       fade(a.music.gain,this.utterance?.55:1)
     }
     let past=this.last
-    const moved=this.ear&&range(this.ear,ear)>630
+    const moved=this.ear&&Math.hypot(range(this.ear,ear),altitude-this.ear.y)>630
     if(past===null||past>t||t-past>36||moved){
        past=t-.75
        this.fired.clear()
     }
-    this.last=t;this.ear={x:ear.x,z:ear.z}
+    this.last=t;this.ear={x:ear.x,y:altitude,z:ear.z}
     const hdg=bearing(ear,view)
     const ev=this.events,i=lastWhere(ev,'time',t),j=lastWhere(ev,'time',past-91)
     const queue=[]
@@ -255,6 +257,10 @@ export class Sound{
      case 'gun':
        sample('heavy',1.24);partial(128*e.pitch,33,.97,.164)
        sample('heavy',.24,.81,.37+.55*clamp(p.distance/4800))
+       break
+     case 'flak':
+       sample('impact',.84,1.74);sample('heavy',.21,1.92,.054)
+       partial(245,103,.22,.124)
        break
      case 'pass':
        partial(1269,370,.52,.122,0,'triangle')

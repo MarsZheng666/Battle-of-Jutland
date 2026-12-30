@@ -42,6 +42,7 @@ export function liveSummary(sim,s,t){
  const q=s.state,m=q.target
  if(q.lost||q.adrift||q.sinking)return ''
  const current=m?[['交战目标',ident(m)],['相对方位',heading(arc(bearing(q,m.state)-q.bearing)/DEG)+'　'+(range(q,m.state)/1000).toFixed(2)+' km']]:[]
+ if(m?.air)current.push(['目标高度与斜距',Math.round(m.state.altitude)+' m · '+(Math.hypot(range(q,m.state),m.state.altitude)/1000).toFixed(2)+' km'])
  const arriving=sim.active.filter(v=>v.to===s&&v.stars.some(p=>p.start<=t&&p.time>t))
  const inbounds=[...new Set(arriving.map(v=>v.from))]
  const running=sim.torpedoes.filter(v=>v.from===s.id)

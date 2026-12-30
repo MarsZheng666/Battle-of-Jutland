@@ -1,5 +1,3 @@
-import {airRaid}from '../../data/witnesses.mjs'
-import {height as flightHeight}from '../sim/witnesses.mjs'
 import {activeLantern}from '../models/illumination.mjs'
 import * as T from 'three'
 import {SprayField}from './spray.mjs'
@@ -380,20 +378,19 @@ export class Effects{
         p.add(pos.x,pos.y,pos.z,r,r*.83,(1-phase)*clamp(q.speed/33),3,phase,seed0,v*6)
      }
    }
-   // D266, shrapnel smoke near the aircraft. No confirmed airframe hit.
-   for(let i=0;i<airRaid.length;i++){
-      const onset=airRaid[i],age=t-onset
+ }
+ barrage(sim){
+   const {p,time:t,windX,windZ,base}=this
+   for(const {time,x:x0,y:y0,z:z0,id,i,large}of sim.flak){
+      const age=t-time
       if(age<0||age>24)continue
-      const id=i*7.25,a=sample(s.track,onset,this.q)
-      const theta=a.bearing+(onset>=55488&&onset<=55512?1.45+roll(id+4)*.766:roll(id+4)*1.881)
-      const r=48+29*seed(id+3)
-      const x=a.x+Math.sin(theta)*r-base.x+windX*age*.84,z=a.z-Math.cos(theta)*r-base.z+windZ*age*.84
-      const y=flightHeight(onset)+roll(id+5)*22+age*.381
-      if(age<.26)p.add(x,y,z,13,10,(1-age/.26)*.9,5,age,id)
+      const x=x0-base.x+windX*age*.84,z=z0-base.z+windZ*age*.84
+      const y=y0+age*.381,scale=large?1.54:1
+      if(age<.26)p.add(x,y,z,scale*13,10,(1-age/.26)*.9,5,age,id)
       const v=1.-Math.exp(-age*4.2)
       for(let j=0;j<18;j++){
-         const k=id+j*1.137,r=(3.6+seed(k+1)*3.2)*v+.93*age
-         const spread=(4.2+.28*age)*v
+         const k=id+j*1.137,r=scale*((3.6+seed(k+1)*3.2)*v+.93*age)
+         const spread=scale*(4.2+.28*age)*v
          p.add(x+roll(k+4)*spread,y+roll(k+2)*spread,z+roll(k+3)*spread,
           r,r*.946,(.86-.33*seed(k))*(1-smooth(.023,13+j*.62,age)),i%4?6:1,age,k,roll(k+1)*2.6+.076*age,0,.244)
       }
@@ -424,7 +421,7 @@ export class Effects{
    this.wake.update(sim,sea)
    this.hawsers.update(sim,sea)
    this.laying.update(sim,sea,this.p)
-   this.seaplane(sim.byId.short184)
+   this.seaplane(sim.byId.short184);this.barrage(sim)
    for(const c of sim.db.contacts)if(this.time>=c.time&&this.time<c.time+12)this.contact(sim,c)
    for(let h of sim.active)this.shot(h)
    for(let {ship,d,level}of sea.fleet.visible){

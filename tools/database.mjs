@@ -70,7 +70,7 @@ for(const q of chron){
  for(const track of seq){
     const [key,id]=track.split('@')
     assert(shots[key]||key==='chart',key)
-    if(id)assert(byID[id]||id==='short184'||id==='fjord',id)
+    if(id)assert(byID[id]||id==='l11'||id==='short184'||id==='fjord',id)
  }
 }
 for(let k=1;k<chron.length;k++)assert(chron[k-1].time<chron[k].time,chron[k].title)
@@ -81,7 +81,7 @@ const damage=table('incidents').map(([ship,s,kind,desc,src,at,power,style,durati
  return {ship,manual:manual||undefined,shooter:shooter||undefined,time:time(s),recover:recovery?time(recovery):undefined,kind,desc,refs:refset(src),at:+at,power:+power,style,duration:+duration,disabled:disabled?.split(' ').filter(Boolean)||[]}
 }).sort((a,b)=>a.time-b.time)
 const gunfire=table('fire').map(([a,b,from,to,km,src,note,count,mount,waves,station,aim])=>{
- assert(byID[from]&&byID[to],from+' '+to)
+ assert(byID[from]&&(byID[to]||to==='l11'),from+' '+to)
  let start=time(a),end=time(b);assert(end>start)
  const secondary=mount==='secondary'||undefined,paired=mount==='paired'||undefined
  assert(!mount||secondary||paired)
