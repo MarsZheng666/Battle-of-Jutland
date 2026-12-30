@@ -59,7 +59,7 @@ export function rig(geometry,mat,s){
       U.hullInverse.value.copy(root.matrix).invert()
    }
    for(const [i,k]of ['scar','scar2'].entries()){
-     const hit=display?null:s.damage.filter(d=>d.time<=t&&d.kind!=='repair'&&d.kind!=='abandon'&&d.style!=='adrift').at(-1-i)
+     const hit=display?null:s.damage.filter(d=>d.time<=t&&d.kind!=='repair'&&d.kind!=='abandon'&&d.kind!=='engine'&&d.style!=='adrift').at(-1-i)
      const sc=U[k].value
      if(hit){
        const local=localPoint(s,base,hit.at*s.plan.h,s.plan.top,0,vec)
@@ -69,7 +69,11 @@ export function rig(geometry,mat,s){
    for(const {t:g,m,gun}of turrets){
      const a=display?{angle:g.home,tilt:3*DEG,kick:0}:gunPose(s,g,t)
      m.rotation.y=-a.angle;gun.rotation.z=a.tilt
-     gun.position.x=g.pivot-a.kick
+     gun.position.x=g.pivot
+     if(g.index<8){
+        U.gunKick.value[2*g.index]=a.side>0?0:a.kick
+        U.gunKick.value[2*g.index+1]=a.side<0?0:a.kick
+     }else gun.position.x-=a.kick
      if(g.index<8)U.gunGrade.value[g.index]=Math.tan(a.tilt)
    }
    for(const {b,m}of launchers)m.rotation.y=-(display?b.home:bearingOfBank(s,b,t))

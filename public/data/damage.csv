@@ -2,24 +2,34 @@
 1916.05.31,14:36:00,galatea,hit,约 150 毫米炮弹击中，未爆炸,,,C D172 G2 U,dud,6
 1916.05.31,15:52:00,tiger,hit,舰艏甲板中弹,,,D155 JCT C,minor,43
 1916.05.31,15:55:00,seydlitz,hit,在炮战中受创,,,C G5,minor,195
-1916.05.31,15:55:00,tiger,turret,Q 炮塔顶部中弹，射击一度中断,Q,16:15:00,D155 JCT US25,flash,75
-1916.05.31,15:55:00,tiger,turret,X 炮塔也被击中，暂时无法开火,X,16:15:00,D155 JCT US25,minor,85
-1916.05.31,15:56:00,tiger,hit,左舷第六门六英寸炮下方中弹,,,D155 C,minor,56
-1916.05.31,15:58:00,princessroyal,hit,遭德舰主炮命中,,,C G5,minor,150
+1916.05.31,15:55:00,tiger,turret,Q 炮塔顶部中弹，射击一度中断,Q,16:15:00,D155 D390 D391 JCT US25,flash,75
+1916.05.31,15:55:00,tiger,turret,X 炮塔也被击中，暂时无法开火,X,16:10:05,D155 D390 D391 JCT US25,minor,85
+1916.05.31,15:56:00,tiger,hit,左舷第六门六英寸炮下方中弹起火,,,D155 D390 C,fire,56
+1916.05.31,15:56:00,princessroyal,hit,前部中弹，火控塔动力回转失效，改由 B 炮塔指挥约十分钟,,,D151 D152 G5,minor,150
 1916.05.31,16:00:00,lion,turret,Q 炮塔中弹，炮塔停用,Q,,C D G5,flash,360
 1916.05.31,16:02:00,indefatigable,lost,舰艉爆炸，继而舰艏爆炸沉没,,,A N C H5,double,156
 1916.05.31,16:02:16,indefatigable,hit,前甲板和前炮塔再遭打击，秒数推演,A,,A N,forehit,12
+1916.05.31,16:06:00,princessroyal,repair,火控塔恢复回转，测距仪仍不能用,,,D151 D152,jam,5
+1916.05.31,16:09:00,vondertann,hit,后部水线下中弹，约六百吨海水涌入,,,JCVT HVT RUVT D193,waterline,360
+1916.05.31,16:10:00,princessroyal,engine,A 炮塔左炮闭锁，故障起点为推演，右炮时有哑火,A左炮,,D152 JCP,jam,19
 1916.05.31,16:18:00,v27,disable,遭炮击失去动力，准备弃艇,,,C H5 G6,fire,740
+1916.05.31,16:20:00,queenmary,hit,Q 炮塔右炮受损，左炮继续发射,Q右炮,,D150 C G6,minor,92
+1916.05.31,16:20:00,vondertann,turret,前炮塔座圈受损，停用,A,,JCVT HVT NEVT RUVT,minor,82
 1916.05.31,16:22:00,nomad,disable,机舱受损，滞留战区,,,C H5 G6,machinery,2300
 1916.05.31,16:23:00,barham,hit,重弹在主甲板阅览室爆炸,,,D193 D199 BAR,minor,115
+1916.05.31,16:23:00,vondertann,turret,后部中弹，艉炮塔无法旋转,Y,20:00:00,JCVT HVT RUVT,flash,95
 1916.05.31,16:26:00,queenmary,lost,舰体前部剧烈爆炸，迅速沉没,,,C D A M,forward,62
+1916.05.31,16:26:00,newzealand,hit,X 炮塔左侧座圈中弹，甲板受损，仍能继续射击,,,D160 D162 NZB NZH JCVT,barbette,23
 1916.05.31,16:26:32,v29,lost,鱼雷命中后沉没，命中分秒据发射记录推算,,,C DD H5 G6,torpedo,285
 1916.05.31,16:28:00,lion,fire,中部炮位药包燃烧，弹药库隔离,Q,,C D,flash,215
 1916.05.31,16:32:00,v27,lost,重创弃艇，己方处置,,,C H5 G7,scuttle,195
 1916.05.31,16:38:00,nestor,disable,锅炉区域受创后停航,,,C D241 G7,machinery,2520
+1916.05.31,16:45:00,vondertann,engine,右舷炮塔复进困难，停用时点推演,P,19:30:00,HVT RUVT JCVT,jam,38
 1916.05.31,16:57:00,seydlitz,flood,右舷舰艏中雷，持续进水,,,C S DD G8,torpedo,150
 1916.05.31,16:58:00,barham,hit,B 炮塔附近中弹，备用无线电室和医疗物资库被毁,,,C D200 BAR G8,flash,118
 1916.05.31,17:05:00,nomad,lost,失速后遭公海舰队炮击沉没,,,C D G8,gunfire,155
+1916.05.31,17:09:45,tiger,engine,A 炮塔右炮机械故障，未核实恢复时刻,A右炮,,D392,jam,19
+1916.05.31,17:15:00,vondertann,engine,另一舷侧炮塔也停用，全部主炮一度失效,Q,18:45:00,JCVT HVT RUVT,jam,40
 1916.05.31,17:19:00,warspite,hit,北返途中遭重炮打击，时刻推演,,,C D193 G9,minor,195
 1916.05.31,17:20:00,malaya,flood,舰艏右舷水线附近中弹，舷侧进水,,,D218 C G9,waterline,140
 1916.05.31,17:25:00,malaya,hit,弹片切断汽笛蒸汽管，妨碍观测通信,,,D218,steam,81
@@ -34,6 +44,8 @@
 1916.05.31,18:19:00,warrior,disable,中弹后轮机舱进水，双轴仍在旋转，逐渐失速,,,C D A2 G12,machinery,2400
 1916.05.31,18:19:00,warspite,steer,操舵故障，转圈并承受集中射击,,,C D203 G12,helm,540
 1916.05.31,18:20:00,defence,lost,近距离重炮命中后爆炸沉没,,,C D GB G13,chain,54
+1916.05.31,18:22:00,princessroyal,turret,X 炮塔装甲受击，炮塔卡死,X,,D149 D151 D152 D389 JCP,flash,104
+1916.05.31,18:22:00,princessroyal,hit,同一轮另一弹打穿右舷后备煤舱,,,D151 D152 D389 JCP,minor,139
 1916.05.31,18:22:00,warspite,hit,回转中受到集中射击，受创加重,,,D203 C G12,fire,475
 1916.05.31,18:25:00,onslow,disable,轮机舱受损，后由保卫者号拖带,,,C D237,machinery,1240
 1916.05.31,18:26:00,lutzow,flood,舰艏水线下破损，大量进水,,,C S LZ,waterline,165
@@ -45,6 +57,7 @@
 1916.05.31,19:02:00,shark,lost,重创后中雷沉没,,,C D,torpedo,145
 1916.05.31,19:13:00,derfflinger,turret,后部炮塔起火失效,X,,C F S,flash,680
 1916.05.31,19:15:00,derfflinger,turret,另一座后炮塔也被打坏,Y,,C F S,flash,650
+1916.05.31,19:19:00,vondertann,hit,复仇号重弹击中后司令塔,,,HVT JCVT RUVT,minor,97
 1916.05.31,19:20:00,s35,lost,鱼雷攻击时被大口径炮火击沉,,,C DD G25,gunfire,64
 1916.05.31,19:22:00,v48,disable,中弹后瘫痪,,,C D G25,fire,2600
 1916.05.31,19:38:00,lutzow,turret,多处中弹，前后炮位陆续无法射击,A Y,,C LZ,fire,525

@@ -177,7 +177,7 @@
     "British Journal for Military History",
     "British Destroyers at Jutland",
     "https://journals.gold.ac.uk/index.php/bjmh/article/download/757/879/980",
-    "查阅第 12 区舰队攻击记录，特别是 02 时 05 分至 02 时 10 分的攻击顺序与命中归属。"
+    "表 1 列英德鱼雷的速度和航程，单位为节与码。另查阅第 12 区舰队攻击记录，特别是 02 时 05 分至 02 时 10 分的攻击顺序与命中归属。"
   ],
   "LZ": [
     "日德兰海战百年纪念项目",
@@ -829,7 +829,7 @@
   ],
   "PRC": [
     "皇家格林尼治博物馆",
-    "长公主号装甲指挥塔画稿",
+    "皇家公主号装甲指挥塔画稿",
     "https://www.rmg.co.uk/collections/objects/rmgc-object-116839",
     "指挥塔观察窗、前突露天平台与舰桥撑杆的关系。画作不能确定实际尺寸。"
   ],
@@ -1408,5 +1408,47 @@
     "第一次世界大战时期英联邦飞机标志",
     "https://www.adf-serials.com.au/newsletter/ADF%20Telegraph%202019%20Spring.pdf#page=31",
     "仅作同期通用识别色参考。无法据此确认日德兰当日本机的精确涂装。"
+  ],
+  "JCVT": [
+    "日德兰百年项目",
+    "冯·德·坦恩号损伤、转火及操纵记录",
+    "https://www.jutland1916.com/ship/von-der-tann/",
+    "原记录用中欧标准时，减一小时为 GMT。炮位按记录所述前、后、中部位置映射，射击来源及复射时点保留不确定性。"
+  ],
+  "NEVT": [
+    "Naval Encyclopedia",
+    "冯·德·坦恩号 · 作战记录",
+    "https://naval-encyclopedia.com/ww1/germany/von-der-tann.php",
+    "辅助核对前部座圈和后炮位受损。命中来自何舰不可由炮伤单独证实。"
+  ],
+  "HVT": [
+    "J. Rickard · History of War",
+    "冯·德·坦恩号的四次重弹命中",
+    "https://www.historyofwar.org/articles/weapons_SMS_Von_der_Tann.html",
+    "核对巴勒姆号命中、主炮一度全停、复射及复仇号击伤后司令塔。前后炮位中弹次序与百年项目有异。"
+  ],
+  "RUVT": [
+    "Seawarpeace · 德国大型巡洋舰资料",
+    "冯·德·坦恩号方案、战损与战历",
+    "https://www.seawarpeace.com/deutsch/grosserkreuzer/01_main/08_vondertann.html",
+    "俄文二手汇编。核对首尾炮塔失效、两座舷侧炮塔复进困难、艉部进水与留在战列线。"
+  ],
+  "D150": [
+    "英国海军部 · 1920 · 第 150 页",
+    "玛丽女王号 · 斯托里海军学员报告",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=198",
+    "Q 炮塔右炮先停，左炮仍在发射。原文约在 17 时 25 分覆没，钟面与 GMT 相差约一小时。幸存者随后被月桂号救起。"
+  ],
+  "JCP": [
+    "日德兰百年项目",
+    "皇家公主号 · 机械故障、鱼雷报告和尾部损伤",
+    "https://www.jutland1916.com/ship/princess-royal/",
+    "提供 A 炮塔早期故障、16 时 11 分疑似通过舰底的鱼雷和 18 时 22 分两发中弹的线索。后两项的具体发射舰有疑。"
+  ],
+  "JTorp": [
+    "日德兰百年项目",
+    "英德两国鱼雷的设置与航程",
+    "https://www.jutland1916.com/tactics-and-technologies-4/torpedoes-2/",
+    "对读 DD 表 1。主力舰可用 18 节、约 17,000 码的超远程设定。个别发射档位是推演。"
   ]
 }

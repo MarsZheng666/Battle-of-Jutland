@@ -35,7 +35,8 @@ function cluster(v){
     if(hit){
       u=part?part.x:ao*damage.at;w=part?part.z-ac*.104*Math.sign(side):(damage.style==='waterline'?.94:.21)*ac*-Math.sign(side)
     }else if(Math.abs(w)<ac+8&&Math.abs(u)<ao+17)w=Math.sign(w||1)*(ac+10+19*seed(id*1.7+j))
-    const y=part?part.rim+.827*part.h:hit?damage.style==='waterline'?0:to.plan.side:0
+    if(hit&&damage.style==='barbette')w=-to.mountByName.X.part.w*.491
+    const y=hit&&damage.style==='barbette'?to.plan.side+.305:part?part.rim+.827*part.h:hit?damage.style==='waterline'?0:to.plan.side:0
     const proposal={x:b.x+u*longAxisX-w*longAxisZ,z:b.z+u*longAxisZ+w*longAxisX,y,time:hit?h.time:t+dt,start,hit,id:j,
       side:gun.part.barrels===1?0:(v.ordinal+j)%2?1:-1}
     const star=align(from,gun,proposal,window)
@@ -95,8 +96,9 @@ export class Combat{
        // historical attribution. D193, D200, D218 limit the attacking groups.
        const prefer={
          barham:'derfflinger',
+         vondertann:({58140:'barham',58800:'tiger',58980:'tiger',69540:'revenge'})[d.time],
          malaya:({62400:'konig',62700:'markgraf',62820:'grosserkurfurst',63000:'kronprinz'})[d.time],
-         lion:'lutzow',queenmary:'derfflinger',invincible:'derfflinger',defence:'lutzow',wiesbaden:'invincible',blackprince:'thuringen',warspite:d.kind==='hit'&&d.time<64800?'seydlitz':'markgraf'
+         lion:'lutzow',queenmary:'derfflinger',invincible:'derfflinger',defence:'lutzow',wiesbaden:'invincible',blackprince:'thuringen',warspite:d.kind==='hit'&&d.time<64800?'seydlitz':'grosserkurfurst'
        }[d.ship]
        const best=options.find(({f})=>f.from===prefer)||options[0]
        if(!bound.has(best.f))bound.set(best.f,[])

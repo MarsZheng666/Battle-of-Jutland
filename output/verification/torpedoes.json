@@ -544,5 +544,18 @@
     "side": 0,
     "contacts": [],
     "nearest": null
+  },
+  {
+    "id": 42,
+    "ship": "princessroyal",
+    "target": "schleswigholstein",
+    "release": "20:32:00",
+    "distance": 8818,
+    "angle": 90,
+    "length": 15545,
+    "arrival": "20:59:58",
+    "side": 0,
+    "contacts": [],
+    "nearest": null
   }
 ]

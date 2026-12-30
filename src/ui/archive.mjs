@@ -203,7 +203,7 @@ export class Archive{
    const leaf=ht?Math.floor(ht.page/2)+3:0
    const fieldNote=ht?`<p>英方识别资料估计，前烟囱口距设计水线约 ${ht.funnels[0].toFixed(1)} 米，下桅顶约 ${ht.lower.toFixed(1)} 米。全桅高度另据照片推演。</p>${outLink(this.db.sources.GN[2]+'#page='+leaf,'GN 识别册 · 印刷页 '+ht.page)}`:''
    const parts=s.hits?.map((n,i)=>n==null?'':(i?'中小口径':'大口径')+' '+n+' 发').filter(Boolean).join(' · ')
-   const damage=s.damage.map(a=>jumpAt(a.time,a.desc,s,a,a.recover?'两处命中合为一轮是推演。复射时点不详，推演至 '+gmt(a.recover,false)+' 恢复。':'')).join('')
+   const damage=s.damage.map(a=>jumpAt(a.time,a.desc,s,a,a.recover?(a.ship==='tiger'?'两处命中合为一轮是推演。':'')+'按记录推演至 '+gmt(a.recover)+' 恢复。':a.ship==='newzealand'?'保留报告的 16 时 26 分，符合德舰打击巴勒姆号后转火的顺序。同舰行动表初段若减六分钟，则为 20 分。':'')).join('')
    const wins=s.windows.map(a=>{
       const reconstructed=range(this.sim.at(s.id,a.start),this.sim.at(a.to,a.start))/1000
       const remark=a.reportedKm?'记录约 '+a.reportedKm+' km，复原初距 '+reconstructed.toFixed(1)+' km。':''

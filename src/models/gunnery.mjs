@@ -123,7 +123,10 @@ export function armament(y,p,dynamic=true){
      addAt(y,bar,t.x+Math.cos(t.home)*t.pivot,t.rim+t.pitchY,t.z+Math.sin(t.home)*t.pivot,t.home,.027)
      return t
    }
-   return {...t,shell:h.geo(),barrelsGeometry:bar.geo()}
+   // The vertex shader indexes each gun tube separately for recoil. The
+     // two members of a twin mounting need not discharge in the same salvo.
+     if(t.index>=0&&t.index<8)bar.tag.fill(10+t.index)
+     return {...t,shell:h.geo(),barrelsGeometry:bar.geo()}
  })
 }
 

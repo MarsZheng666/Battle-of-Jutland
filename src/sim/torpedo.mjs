@@ -32,7 +32,8 @@ function solveMiss(f,a,b){
  const origin=release(a,start,target,f.slot),direct=bearing(origin,target)
  const across=target.vx*Math.cos(direct)+target.vz*Math.sin(direct)
  const lead=Math.asin(clamp(across/speedMS,-.94,.94))
- const heading=direct+lead+DEG*(f.bias||0)
+ const baseline=f.launch==='abeam'?origin.bearing+side(origin,target)*Math.PI*.5:direct+lead
+ const heading=baseline+DEG*(f.bias||0)
  const output={...f,start,origin,heading,finish,time:finish,speedMS,length:f.range}
  return {...output,end:torpedoAt(output,finish)}
 }

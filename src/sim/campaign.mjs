@@ -65,8 +65,8 @@ export class Campaign{
     if(q.damage){
        const stop=s.damage.filter(d=>d.recover&&d.time<=this.time)
        if(stop.length){
-          if(q.disabled.length)return q.disabled.join('、')+' 炮塔暂停射击'
-          return '曾遭炮击，复射时间为推演'
+          if(q.disabled.length)return q.disabled.map(n=>n.endsWith('炮')?n:n+' 炮塔').join('、')+' 暂停射击'
+          return q.damage===stop.at(-1)?'曾暂停射击，复射时点为推演':q.damage.desc
        }
        return q.damage.desc
     }

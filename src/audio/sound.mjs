@@ -264,6 +264,9 @@ export class Sound{
        sample('heavy',1.19);sample('heavy',.72,.64,.227)
        sample('column',.46,.7,.5);partial(112,28,2.4,.29)
        sample('heavy',.29,.87,1.36);break
+     case 'strike':
+       sample('impact',.82,1.32)
+       partial(603,415,.733,.147);partial(1281,991,.42,.074,.07,'triangle');break
      case 'break':
        for(const u of [487,892,1604,2361])partial(u,u*.8,2.64,.071,seed(u)*.63,'triangle')
        sample('impact',1.04,.57,.67);break

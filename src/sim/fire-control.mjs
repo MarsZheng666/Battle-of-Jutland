@@ -68,7 +68,9 @@ function canMove(s,gun,key){
  const prev=gun.shots.at(-1)
  if(!prev)return true
  let work=key.time-prev.time
- for(const d of gun.repairs)if(d.time>prev.time&&key.time>=d.recover)work-=d.recover-d.time
+ // The current repair pose is pinned to the last shot. There is no
+ // training credit for the interval from that shot to the damage.
+ for(const d of gun.repairs)if(d.time>prev.time&&key.time>=d.recover)work=Math.min(work,key.time-d.recover)
  return work>=Math.max(3.8,s.gun.cycle*.38,required(s.gun,prev,key,gun)+.24)
 }
 export function buildPaths(s){
@@ -98,7 +100,7 @@ export function buildPaths(s){
        axis.push(shot,{...shot,time:shot.time+.24})
        before=shot
     }
-    const end=Math.max(before.time+4,before.windowEnd+4)
+    const end=Math.max(before.time+4,before.windowEnd+4,...gun.repairs.filter(d=>d.time>before.time).map(d=>d.recover))
     axis.push({...before,time:end},neutral(gun,end+Math.max(19,required(s.gun,before,n,gun)+4)))
     insertClearance(s.gun,gun)
  }
@@ -112,7 +114,7 @@ export function gunPose(s,g,t){
  const angle=mix(a.angle,b.angle,v),tilt=mix(a.tilt,b.tilt,v)
  const last=gun.shots[lastWhere(gun.shots,'time',t)],age=t-(last?.time??-Infinity)
  const kick=age<2.28?smooth(0,.146,age)*(1-smooth(.26,2.28,age))*(s.spec.calibre*.002714):0
- return {angle,tilt,kick}
+ return {angle,tilt,kick,side:last?.side??0}
 }
 function prepare(s,t){
  const q=sample(s.track,t,{serial:s.serial})
@@ -129,6 +131,10 @@ export function align(s,gun,star,window){
  const g=gun.part,t=star.start
  if(t>=gun.halt||t>=window.end+.01||gun.repairs.some(d=>t>=d.time&&t<d.recover))return null
  const q=prepare(s,t)
+ // A single-gun outage does not halt its twin. D392 records Tiger A-right.
+ const right=q.disabled.includes(g.name+'右炮'),left=q.disabled.includes(g.name+'左炮')
+ if(right&&left)return null
+ if(right||left)star.side=right?-1:1
  const side=star.side*g.separation
  let yaw=arc(bearing(q,star)-q.bearing),tilt=.02,dt,pitch,azimuth,d
  for(let i=0;i<4;i++){
@@ -147,7 +153,7 @@ export function align(s,gun,star,window){
  }
  if(!trainLimits(g,s.plan,yaw).fire||tilt<-.0874||tilt>s.gun.max*DEG+.002)return null
  const angle=gun.around+arc(yaw-gun.around)
- const key={time:t,angle,tilt,windowEnd:window.end}
+ const key={time:t,angle,tilt,windowEnd:window.end,side:star.side}
  if(!canMove(s,gun,key)||!clearToTrain(gun,key))return null
  const length=d/(dt*s.gun.velocity)
  const speed=s.gun.velocity*Math.cos(pitch)

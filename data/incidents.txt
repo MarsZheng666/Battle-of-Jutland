@@ -2,24 +2,34 @@
 galatea|31/14:36|hit|约 150 毫米炮弹击中，未爆炸|C D172 G2 U|0.34|0.16|dud|6|
 tiger|31/15:52|hit|舰艏甲板中弹|D155 JCT C|0.75|0.33|minor|43|
 seydlitz|31/15:55|hit|在炮战中受创|C G5|0.49|0.38|minor|195|
-tiger|31/15:55|turret|Q 炮塔顶部中弹，射击一度中断|D155 JCT US25|-0.2147|0.42|flash|75|Q|31/16:15
-tiger|31/15:55|turret|X 炮塔也被击中，暂时无法开火|D155 JCT US25|-0.61845|0.43|minor|85|X|31/16:15
-tiger|31/15:56|hit|左舷第六门六英寸炮下方中弹|D155 C|-0.3|0.28|minor|56|
-princessroyal|31/15:58|hit|遭德舰主炮命中|C G5|0.47|0.36|minor|150|
+tiger|31/15:55|turret|Q 炮塔顶部中弹，射击一度中断|D155 D390 D391 JCT US25|-0.2147|0.42|flash|75|Q|31/16:15
+tiger|31/15:55|turret|X 炮塔也被击中，暂时无法开火|D155 D390 D391 JCT US25|-0.61845|0.43|minor|85|X|31/16:10:05
+tiger|31/15:56|hit|左舷第六门六英寸炮下方中弹起火|D155 D390 C|-0.3|0.28|fire|56|
+princessroyal|31/15:56|hit|前部中弹，火控塔动力回转失效，改由 B 炮塔指挥约十分钟|D151 D152 G5|0.47|0.36|minor|150|
 lion|31/16:00|turret|Q 炮塔中弹，炮塔停用|C D G5|-0.09|0.77|flash|360|Q
 indefatigable|31/16:02|lost|舰艉爆炸，继而舰艏爆炸沉没|A N C H5|-0.65|1|double|156|
 indefatigable|31/16:02:16|hit|前甲板和前炮塔再遭打击，秒数推演|A N|0.68|0.19|forehit|12|A
+princessroyal|31/16:06|repair|火控塔恢复回转，测距仪仍不能用|D151 D152|0.47|0|jam|5|
+vondertann|31/16:09|hit|后部水线下中弹，约六百吨海水涌入|JCVT HVT RUVT D193|-0.81|0.37|waterline|360|
+princessroyal|31/16:10|engine|A 炮塔左炮闭锁，故障起点为推演，右炮时有哑火|D152 JCP|.558|0|jam|19|A左炮
 v27|31/16:18|disable|遭炮击失去动力，准备弃艇|C H5 G6|-0.15|0.6|fire|740|
+queenmary|31/16:20|hit|Q 炮塔右炮受损，左炮继续发射|D150 C G6|-.088|.39|minor|92|Q右炮
+vondertann|31/16:20|turret|前炮塔座圈受损，停用|JCVT HVT NEVT RUVT|0.528|0.45|minor|82|A
 nomad|31/16:22|disable|机舱受损，滞留战区|C H5 G6|0.03|0.52|machinery|2300|
 barham|31/16:23|hit|重弹在主甲板阅览室爆炸|D193 D199 BAR|0.43|0.25|minor|115|
+vondertann|31/16:23|turret|后部中弹，艉炮塔无法旋转|JCVT HVT RUVT|-0.636|0.57|flash|95|Y|31/20:00
 queenmary|31/16:26|lost|舰体前部剧烈爆炸，迅速沉没|C D A M|0.5|1|forward|62|
+newzealand|31/16:26|hit|X 炮塔左侧座圈中弹，甲板受损，仍能继续射击|D160 D162 NZB NZH JCVT|-0.6385|0.34|barbette|23|
 v29|31/16:26:32|lost|鱼雷命中后沉没，命中分秒据发射记录推算|C DD H5 G6|-0.18|0.6|torpedo|285|
 lion|31/16:28|fire|中部炮位药包燃烧，弹药库隔离|C D|-0.09|0.68|flash|215|Q
 v27|31/16:32|lost|重创弃艇，己方处置|C H5 G7|-0.22|0.5|scuttle|195|
 nestor|31/16:38|disable|锅炉区域受创后停航|C D241 G7|0.06|0.58|machinery|2520|
+vondertann|31/16:45|engine|右舷炮塔复进困难，停用时点推演|HVT RUVT JCVT|0.013|0|jam|38|P|31/19:30
 seydlitz|31/16:57|flood|右舷舰艏中雷，持续进水|C S DD G8|0.74|0.7|torpedo|150|
 barham|31/16:58|hit|B 炮塔附近中弹，备用无线电室和医疗物资库被毁|C D200 BAR G8|0.43|0.56|flash|118|
 nomad|31/17:05|lost|失速后遭公海舰队炮击沉没|C D G8|0.06|0.68|gunfire|155|
+tiger|31/17:09:45|engine|A 炮塔右炮机械故障，未核实恢复时刻|D392|.62|0|jam|19|A右炮
+vondertann|31/17:15|engine|另一舷侧炮塔也停用，全部主炮一度失效|JCVT HVT RUVT|-0.232|0|jam|40|Q|31/18:45
 warspite|31/17:19|hit|北返途中遭重炮打击，时刻推演|C D193 G9|0.33|0.42|minor|195|
 malaya|31/17:20|flood|舰艏右舷水线附近中弹，舷侧进水|D218 C G9|0.62|0.43|waterline|140|
 malaya|31/17:25|hit|弹片切断汽笛蒸汽管，妨碍观测通信|D218|0.18|0.29|steam|81|
@@ -34,6 +44,8 @@ galatea|31/18:07|engine|左后强压通风机故障，暂降至 18 节|D172 D173
 warrior|31/18:19|disable|中弹后轮机舱进水，双轴仍在旋转，逐渐失速|C D A2 G12|-0.18|0.78|machinery|2400|
 warspite|31/18:19|steer|操舵故障，转圈并承受集中射击|C D203 G12|-0.52|0.7|helm|540|
 defence|31/18:20|lost|近距离重炮命中后爆炸沉没|C D GB G13|-0.5|0.94|chain|54|
+princessroyal|31/18:22|turret|X 炮塔装甲受击，炮塔卡死|D149 D151 D152 D389 JCP|-0.6583|0.64|flash|104|X
+princessroyal|31/18:22|hit|同一轮另一弹打穿右舷后备煤舱|D151 D152 D389 JCP|-.41|0.4|minor|139|
 warspite|31/18:22|hit|回转中受到集中射击，受创加重|D203 C G12|-0.24|0.58|fire|475|
 onslow|31/18:25|disable|轮机舱受损，后由保卫者号拖带|C D237|0.07|0.5|machinery|1240|
 lutzow|31/18:26|flood|舰艏水线下破损，大量进水|C S LZ|0.77|0.78|waterline|165|
@@ -45,6 +57,7 @@ marlborough|31/18:54|flood|中雷进水，继续射击，入夜后降速|C D G19
 shark|31/19:02|lost|重创后中雷沉没|C D|-0.38|0.61|torpedo|145|
 derfflinger|31/19:13|turret|后部炮塔起火失效|C F S|-0.43|0.82|flash|680|X
 derfflinger|31/19:15|turret|另一座后炮塔也被打坏|C F S|-0.67|0.76|flash|650|Y
+vondertann|31/19:19|hit|复仇号重弹击中后司令塔|HVT JCVT RUVT|-0.42|0.46|minor|97|
 s35|31/19:20|lost|鱼雷攻击时被大口径炮火击沉|C DD G25|0.08|0.69|gunfire|64|
 v48|31/19:22|disable|中弹后瘫痪|C D G25|0.04|0.59|fire|2600|
 lutzow|31/19:38|turret|多处中弹，前后炮位陆续无法射击|C LZ|0.48|0.56|fire|525|A Y

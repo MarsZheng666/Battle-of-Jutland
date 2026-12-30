@@ -5,7 +5,7 @@
 import {sample}from './tracks.mjs'
 export const secondBlast=46
 export const ruptures=new Set(['double','forward','split','chain','magazine'])
-const quiet=new Set(['rescue','adrift','flood','foregone','contact','cut','helm','steam','fan'])
+const quiet=new Set(['rescue','adrift','flood','foregone','contact','cut','helm','steam','fan','jam'])
 const flame=new Set(['fire','flash','gunfire','forward','chain','split','double','magazine'])
 export function leavesFlame(d){
  return d.kind!=='repair'&&flame.has(d.style)
@@ -43,6 +43,11 @@ export function emission(ship,hit,stage,out={}){
  const dx=stage.at*ship.plan.h
  out.x+=Math.sin(out.bearing)*dx
  out.z-=Math.cos(out.bearing)*dx
+ if(hit.style==='barbette'){
+   const port=ship.mountByName.X.part.w*.491
+   out.x-=Math.cos(out.bearing)*port
+   out.z-=Math.sin(out.bearing)*port
+ }
  return out
 }
 // Slow only actual destructive moments. Each interval is half-open and

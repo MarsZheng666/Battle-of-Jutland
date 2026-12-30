@@ -42,3 +42,4 @@ marvel|pommern|02:08:31|44|3840|miss|DD C|四枚高速鱼雷，前后两组|-6
 marvel|pommern|02:08:39|44|3840|miss|DD C|扇面示意|-3
 marvel|pommern|02:10|44|3840|hit|DD C A|多舰声称命中，按驱逐舰研究的可能归属演示|0|1
 marvel|pommern|02:08:57|44|3840|miss|DD C|扇面示意|10|1
+princessroyal|schleswigholstein|20:32|18|15545|miss|D149 D152 D389 DD JTorp G30|分队报告记发射，假定从右舷横向发出。目标、超远程设定、航向及水下发射口位置均为推演|0||||abeam

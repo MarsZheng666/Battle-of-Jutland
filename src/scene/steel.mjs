@@ -16,6 +16,7 @@ const vertex=/*glsl*/`
  uniform vec2 uWind,flagState;
  uniform float longHalf;
  uniform float gunGrade[8];
+ uniform vec2 gunKick[8];
  void main(){
    mat4 model=modelMatrix;
    #ifdef USE_INSTANCING
@@ -24,6 +25,11 @@ const vertex=/*glsl*/`
    vec3 p=(model*vec4(position,1.)).xyz;
    vec3 n=normalize(mat3(model)*normal);
    kind=surface;
+   if(surface>9.99&&surface<17.1){
+      vec2 kick=gunKick[int(surface)-10];
+      p-=mat3(model)*vec3(position.z>0.?kick.y:kick.x,0.,0.);
+      kind=0.;
+   }
    vColor=color;
    vLocal=position;
    localN=normal;
@@ -253,7 +259,7 @@ const fragment=baseGLSL+shadowGLSL+/*glsl*/`
  }
 `
 export function hullMaterial(shared,maps){
- const U={...shared,uRoof:uniform(null),uRoofSpan:uniform(new T.Vector4(1,1,0,0)),gunGrade:uniform(new Float32Array(8)),flags:uniform(maps.flags),flagState:uniform(new T.Vector2(0,1)),wood:uniform(maps.deck),steel:uniform(maps.hull),grain:uniform(maps.deckN),ironN:uniform(maps.ironN),
+ const U={...shared,uRoof:uniform(null),uRoofSpan:uniform(new T.Vector4(1,1,0,0)),gunGrade:uniform(new Float32Array(8)),gunKick:uniform(new Float32Array(16)),flags:uniform(maps.flags),flagState:uniform(new T.Vector2(0,1)),wood:uniform(maps.deck),steel:uniform(maps.hull),grain:uniform(maps.deckN),ironN:uniform(maps.ironN),
     centre:uniform(new T.Vector3()),fore:uniform(new T.Vector2()),fracture:uniform(new T.Vector4()),
     damageMask:uniform(new T.Vector4(0,0,0,0)),hullInverse:uniform(new T.Matrix4()),
     scar:uniform(new T.Vector4(0,0,0,0)),scar2:uniform(new T.Vector4(0,0,0,0)),country:uniform(0),longHalf:uniform(0),beam:uniform(0)}

@@ -52,9 +52,9 @@ const gunfire=table('fire').map(([a,b,from,to,km,src,note,count])=>{
  let start=time(a),end=time(b);assert(end>start)
  return {from,to,start,end,count:count?+count:undefined,reportedKm:+km||null,refs:refset(src),note}
 })
-const torpedoes=table('torpedoes').map(([from,to,s,speed,range,result,src,note,bias,slot,at,delay])=>{
+const torpedoes=table('torpedoes').map(([from,to,s,speed,range,result,src,note,bias,slot,at,delay,launch])=>{
  assert(byID[from]&&byID[to]);return {from,to,time:time(s),speed:+speed,range:+range,result,refs:refset(src),note,
-    bias:+bias||0,slot:+slot||0,at:at?+at:null,delay:+delay||0}
+    launch:launch||undefined,bias:+bias||0,slot:+slot||0,at:at?+at:null,delay:+delay||0}
 })
 const loss=damage.filter(d=>d.kind=='lost')
 assert.equal(loss.length,25);assert.equal(loss.filter(d=>ships.find(s=>s.id==d.ship).fleet==='GB').length,14)

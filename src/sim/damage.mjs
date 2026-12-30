@@ -40,6 +40,10 @@ export function damageState(s,t,q={}){
        if(a.ship==='malaya')q.list+=.034*smooth(0,1500,age)
        q.sink+=s.spec.draught*u*(a.kind==='abandon'?.34:.102)
     }
+    if(a.ship==='vondertann'&&a.style==='waterline'){
+       const progress=smooth(0,490,age)
+       q.trim+=progress*.0042;q.sink+=progress*.204
+    }
     if(a.ship==='lutzow'&&a.kind==='flood'){
        const seq=smooth(0,7.4*3600,age)
        q.trim-=seq*.039;q.sink+=seq*1.27

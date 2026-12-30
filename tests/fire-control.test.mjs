@@ -133,15 +133,36 @@ test('虎号同一分钟内的两座炮塔中弹，各按恢复窗口停用',()=
  assert.equal(hit.stars.filter(v=>v.hit).length,2)
  assert.equal(hit.hits.length,2)
  const disabled=time=>sim.seek(time,'tiger').byId.tiger.state.disabled.join('')
- for(const [time,want]of [[t-1,''],[t,'QX'],[t+600,'QX'],[t+1200,''],[t+1199,'QX'],[t-1,'']])assert.equal(disabled(time),want)
+ for(const [time,want]of [[t-1,''],[t,'QX'],[t+600,'QX'],[t+1200,''],[t+904,'QX'],[t+905,'Q'],[t+1199,'Q'],[t-1,'']])assert.equal(disabled(time),want)
  for(const name of ['Q','X']){
-   const g=s.mountByName[name]
+   const g=s.mountByName[name],until=name==='X'?905:1200
    assert.ok(g.shots.some(k=>k.time<t))
    assert.ok(g.shots.some(k=>k.time>t+1200))
-   assert.ok(!g.shots.some(k=>k.time>=t&&k.time<t+1200))
+   assert.ok(!g.shots.some(k=>k.time>=t&&k.time<t+until))
    const a=gunPose(s,g.part,t)
-   assert.equal(a.angle,gunPose(s,g.part,t+1200).angle)
-   assert.equal(a.tilt,gunPose(s,g.part,t+1200).tilt)
+   assert.equal(a.angle,gunPose(s,g.part,t+until).angle)
+   assert.equal(a.tilt,gunPose(s,g.part,t+until).tilt)
  }
  assert.equal(s.salvos.filter(v=>v.window.start===16*3600+50*60).length,2)
+})
+
+test('射击记录、单炮故障、恢复及约二十八分钟的超远程设定可回溯',()=>{
+ const {tiger,queenmary,newzealand,princessroyal,vondertann}=sim.byId
+ for(const [s,barrel,from,remain]of [[tiger,'A',17*3600+585,-1],[queenmary,'Q',58800,-1],[princessroyal,'A',58200,1]]){
+    const x=s.mountByName[barrel].shots.filter(o=>o.time>=from)
+    assert.ok(x.length&&x.every(o=>o.side===remain),s.id)
+    const g=gunPose(s,s.mountByName[barrel].part,x[0].time+.16)
+    assert.equal(g.side,remain)
+ }
+ sim.seek(62300)
+ assert.deepEqual([...vondertann.state.disabled].sort(),['A','P','Q','Y'])
+ sim.seek(68900)
+ assert.ok(!vondertann.state.disabled.includes('Q'))
+ const time=18*3600+360
+ assert.equal(newzealand.salvos.filter(f=>f.window.start===time).length,3)
+ assert.equal(newzealand.salvos.filter(f=>f.window.start===70080).length,2)
+ assert.equal(princessroyal.salvos.filter(f=>f.to.id==='regensburg').length,4)
+ assert.ok(newzealand.mountByName.X.shots.some(q=>q.time>59160))
+ const er=sim.combat.torpedoes.find(v=>v.from==='princessroyal')
+ assert.ok(er&&Math.abs(er.relative-90)<.01&&er.length>15000&&er.speed===18)
 })
