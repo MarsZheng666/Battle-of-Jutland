@@ -1,4 +1,5 @@
 import http from 'node:http'
+import {spawn}from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import {fileURLToPath}from 'node:url'
@@ -39,4 +40,12 @@ const server=http.createServer((req,res)=>{
     pipeline(fs.createReadStream(file,{start,end:last}),res,()=>{})
  })
 })
-server.listen(port,'127.0.0.1',()=>console.log(`Jutland ${arg} → http://127.0.0.1:${port}/`))
+server.listen(port,'127.0.0.1',()=>{
+ const url=`http://127.0.0.1:${server.address().port}/`
+ console.log(`Jutland ${arg} → ${url}`)
+ if(process.argv[4]==='--open'&&process.platform==='win32'){
+    const browser=spawn('explorer.exe',[url],{windowsHide:true,stdio:'ignore'})
+    browser.on('error',()=>console.log('Open the address above in a browser.'))
+    browser.unref()
+ }
+})
