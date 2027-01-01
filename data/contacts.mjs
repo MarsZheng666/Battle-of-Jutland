@@ -156,6 +156,8 @@ export const transfers=[
  }))
 ]
 export const assists=[
+ {a:'galatea',b:'acasta',time:68880,end:69000,refs:['SG31','D243']},
+ {a:'nonsuch',b:'acasta',time:129540,end:129600,refs:['D32','D308']},
  {a:'s54',b:'rostock',time:90900,end:100740,refs:['GE198','GE200','SG1']},
  // H2062 identifies G37. Breaks and replacement times of the
  // hawsers are unknown. Use an uninterrupted tow in this solution.

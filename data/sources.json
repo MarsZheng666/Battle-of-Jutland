@@ -1683,7 +1683,7 @@
     "英国海军部 · 1920 · 第 308 页",
     "第四驱逐舰区舰队的夜间航行",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=406",
-    "约 22 时 50 分编成单纵队。半队序次参看同册第 312、328 页。"
+    "约 22 时 50 分编成单纵队。半队序次参看同册第 312、328 页。页首还记阿卡斯塔号次日中午起由无双号拖带。"
   ],
   "D312": [
     "英国海军部 · 1920 · 第 312 页",
@@ -3724,5 +3724,65 @@
     "喷火号报告续页 · 舰艏破损与近射",
     "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=430",
     "舰桥、探照灯台、前桅和首座烟囱遭破坏。一弹穿过右舷舰桥围屏未爆，第二烟囱也有穿孔，发生时刻不详。"
+  ],
+  "D32": [
+    "英国海军部 · 1920 · 第 32 页",
+    "无双号和阿卡斯塔号",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=42",
+    "6 月 1 日 09:45 无双号报护航。中午约在北纬 57°16′、东经 4°08′ 开始拖带。另有 19 时位置，不宜混用。"
+  ],
+  "D185": [
+    "英国海军部 · 1920 · 第 185 页",
+    "纳皮尔报告 · 全速支援",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=241",
+    "17:33 目击大舰队前卫，逐渐转向东南。"
+  ],
+  "D186": [
+    "英国海军部 · 1920 · 第 186 页",
+    "第三轻巡洋舰分队的鱼雷与黄昏搜索",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=242",
+    "列明向轻巡洋舰和战巡攻击、坎特伯雷号加入及向西搜索。首次攻击目标原报疑为埃尔宾号。"
+  ],
+  "D187": [
+    "英国海军部 · 1920 · 第 187 页",
+    "纳皮尔报告续页 · 暮光与搜索",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=245",
+    "20:38 失去接触。记法尔茅斯号桅楼通信受损，时间不详。"
+  ],
+  "D307": [
+    "英国海军部 · 1920 · 第 307 页",
+    "阿卡斯塔号攻击报告与电报",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=405",
+    "舰长估在 18:12 至 18:18 使用前管，约 4,500 码。电报报 18:14。自报命中未获证实。"
+  ],
+  "D316": [
+    "英国海军部 · 1920 · 第 316 页",
+    "奥菲莉娅号的攻击",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=416",
+    "18:29 约八千码向战列巡洋舰放雷。后方见到水花，不能证实命中。"
+  ],
+  "GE99": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 99 页",
+    "德国旗舰遭雷击威胁",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=115",
+    "美国海军情报局 1926 年增刊，1931 年重印。阿卡斯塔号向吕措夫号放雷未中，转向和蒸汽管受损。"
+  ],
+  "GE104": [
+    "奥托·格罗斯 · 德国官方战史英译本 · 第 104 页",
+    "英轻巡和驱逐舰攻击",
+    "https://upload.wikimedia.org/wikipedia/commons/7/77/Monthly_Information_Bulletin_-_%28Office_of_Naval_Intelligence%2C_Navy_Department%29%2C_Supplement_Number_Four%2C_February_1926_%28IA_monthlyinformati1926unit%29.pdf#page=120",
+    "美国海军情报局 1926 年增刊，1931 年重印。德方将法尔茅斯、雅茅斯、奥菲莉娅的攻击列在 18:25 至 18:29 GMT。"
+  ],
+  "DPL15": [
+    "英国海军部 · 1920 · 图版 15",
+    "法尔茅斯号日志航向图",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4a/Battle_of_Jutland%2C_30th_May_to_1st_June%2C_1916._Official_dispatches_with_appendixes_%28IA_battleofjutland300grearich%29.pdf#page=244",
+    "采用整幅图所示的航向转折，舰位依据双方接触距离综合拟合。"
+  ],
+  "ACST": [
+    "日德兰百年项目",
+    "HMS Acasta",
+    "https://www.jutland1916.com/ship/acasta/",
+    "损管与临时修复。重新开航时间未详。"
   ]
 }

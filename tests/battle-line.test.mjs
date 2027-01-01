@@ -2,7 +2,7 @@ import test from 'node:test'
 import {strict as assert}from 'node:assert'
 import fs from 'node:fs'
 import {Campaign}from '../src/sim/campaign.mjs'
-import {arc,DEG}from '../src/sim/geo.mjs'
+import {arc,DEG,range}from '../src/sim/geo.mjs'
 const db=JSON.parse(fs.readFileSync('public/data/battle.json'))
 const sim=new Campaign(db,Uint8Array.from(fs.readFileSync('public/data/tracks.bin')).buffer)
 const by=sim.byId
@@ -57,7 +57,7 @@ test('极远距离射击按舰炮射程落在目标前方。所有窗口均有�
    assert.ok(a.length>0,f.from+' → '+f.to+' '+f.start)
    if(f.count)assert.equal(a.length,f.count,f.from+' '+f.start)
    if(f.aim!=='short')continue
-   assert.equal(a.length,({warrior:3,defence:3,collingwood:6,marlborough:10})[f.from])
+   assert.equal(a.length,({warrior:3,defence:3,collingwood:6,marlborough:10,ajax:1})[f.from])
    for(const q of a){
       const target=sim.at(f.to,q.time+q.dt)
       const distance=Math.hypot(q.a.x-target.x,q.a.z-target.z)
@@ -68,4 +68,19 @@ test('极远距离射击按舰炮射程落在目标前方。所有窗口均有�
       }
    }
  }
+})
+test('D307、D186、GE99 和 GE104 的前卫放雷，保留英方观察但不虚记命中',()=>{
+ const firing=['acasta','falmouth','yarmouth','ophelia'].flatMap(id=>by[id].releases)
+ assert.equal(firing.length,5)
+ assert.ok(firing.every(r=>r.result==='miss'))
+ const [r]=by.acasta.releases
+ assert.equal(r.to,'lutzow')
+ assert.ok(Math.abs(range(sim.at(r.from,r.start),sim.at(r.to,r.start))-4500*.9144)<150)
+ assert.deepEqual(db.assists.filter(q=>q.b==='acasta').map(q=>[q.a,q.time,q.end]),[['galatea',68880,69000],['nonsuch',129540,129600]])
+})
+test('GE146 复原的两次中弹均由交战中的弹道到达，汉堡号只打一轮',()=>{
+ const hits=['falmouth','yarmouth'].flatMap(id=>action(id).filter(q=>q.to.id==='munchen'&&q.stars.some(g=>g.hit)).map(q=>Math.round(q.time+q.dt)))
+ assert.deepEqual(hits.sort((a,b)=>a-b),by.munchen.damage.filter(q=>q.time<21*3600).map(q=>q.time))
+ assert.equal(hits.length,2)
+ assert.equal(action('hamburg').length,1)
 })

@@ -127,7 +127,9 @@ const abdiel=minelayerRoute({call,lineB,curve,patch,smoothAt,add,minute})
 import {coveringAttack}from './flotilla-attack.mjs'
 const cover=coveringAttack({curve,insert,minute,add})
 const ninth=fitNinth({curve,add,patch,minute,smoothAt,beatty})
-const getBase=(s,t)=>ninth(s,t,mainRoute(s,t))
+import {vanActions}from './van-1916.mjs'
+const scoutAction=vanActions({curve,insert,patch,add,smoothAt,blend})
+const getBase=(s,t)=>scoutAction(s,t,ninth(s,t,mainRoute(s,t)))
 const mainRoute=(s,t)=>rescue(s,t,escape(s,t,passages(s,t,missions(s,t,van(s,t,cover(s,t,regularStation(s,t)))))))
 const regularStation=(s,t)=>{
  const {unit,order:o,id}=s

@@ -14,6 +14,7 @@ export const people={
  '埃文-托马斯':['GB','Hugh Evan-Thomas','第五战列舰分队司令','BS5','barham','D195 C'],
  '古迪纳夫':['GB','William Goodenough','第二轻巡洋舰分队司令','L2','southampton','C D'],
  '阿巴思诺特':['GB','Robert Arbuthnot','第一巡洋舰分队司令','A1','defence','C D'],
+ '纳皮尔':['GB','Trevylyan Napier','第三轻巡洋舰分队司令','L3','falmouth','D185 D186 D187'],
  '勒梅叙里埃':['GB','Charles Le Mesurier','第四轻巡洋舰分队司令','L4','calliope','C D'],
  '柯蒂斯':['GB','Berwick Curtis','阿卜迪尔号舰长','DS','abdiel','D298 C'],
  '伯尼':['GB','Cecil Burney','大舰队副司令、第一战列舰分队司令','B6','marlborough','D26 D68 C'],
