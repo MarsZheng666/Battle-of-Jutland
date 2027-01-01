@@ -1,6 +1,6 @@
 {
-  "knots": 143469,
-  "bytes": 3444268,
+  "knots": 143476,
+  "bytes": 3444436,
   "grid": 8645,
   "violations": 0,
   "close": [
@@ -631,7 +631,7 @@
       "ma": 0.362,
       "at": "17:07:40",
       "to": 61660,
-      "size": 201
+      "size": 202
     },
     {
       "id": "inflexible",
@@ -1142,7 +1142,7 @@
       "ma": 0.138,
       "at": "15:25:40",
       "to": 55540,
-      "size": 535
+      "size": 534
     },
     {
       "id": "termagant",
@@ -1684,13 +1684,6 @@
       "size": 551
     },
     {
-      "id": "queenmary",
-      "ma": 0.07,
-      "at": "16:25:50",
-      "to": 59150,
-      "size": 498
-    },
-    {
       "id": "s18",
       "ma": 0.07,
       "at": "21:13:30",
@@ -1765,7 +1758,7 @@
       "ma": 0.058,
       "at": "12:00:00",
       "to": 129600,
-      "size": 875
+      "size": 876
     },
     {
       "id": "hardy",
@@ -1892,6 +1885,13 @@
       "at": "01:21:30",
       "to": 4890,
       "size": 339
+    },
+    {
+      "id": "queenmary",
+      "ma": 0.032,
+      "at": "15:01:30",
+      "to": 54090,
+      "size": 504
     }
   ],
   "windows": [
@@ -1942,14 +1942,14 @@
       "to": "queenmary",
       "time": "15:48:00",
       "start": 15420,
-      "end": 13894
+      "end": 13902
     },
     {
       "from": "moltke",
       "to": "tiger",
       "time": "15:48:00",
       "start": 15996,
-      "end": 16252
+      "end": 16258
     },
     {
       "from": "lion",
@@ -1969,22 +1969,22 @@
       "from": "vondertann",
       "to": "indefatigable",
       "time": "15:49:00",
-      "start": 17054,
-      "end": 11851
+      "start": 17053,
+      "end": 11857
     },
     {
       "from": "queenmary",
       "to": "seydlitz",
       "time": "15:49:00",
       "start": 14798,
-      "end": 13894
+      "end": 13902
     },
     {
       "from": "indefatigable",
       "to": "vondertann",
       "time": "15:49:00",
-      "start": 17054,
-      "end": 11851
+      "start": 17053,
+      "end": 11857
     },
     {
       "from": "newzealand",
@@ -1998,7 +1998,7 @@
       "to": "moltke",
       "time": "15:51:00",
       "start": 14050,
-      "end": 16252
+      "end": 16258
     },
     {
       "from": "barham",
@@ -2081,15 +2081,15 @@
       "from": "tiger",
       "to": "vondertann",
       "time": "16:18:00",
-      "start": 16413,
-      "end": 14846
+      "start": 16420,
+      "end": 14841
     },
     {
       "from": "derfflinger",
       "to": "queenmary",
       "time": "16:18:00",
-      "start": 16015,
-      "end": 13692
+      "start": 16016,
+      "end": 13696
     },
     {
       "from": "vondertann",
@@ -2109,8 +2109,8 @@
       "from": "tiger",
       "to": "derfflinger",
       "time": "16:27:00",
-      "start": 13356,
-      "end": 15184
+      "start": 13352,
+      "end": 15190
     },
     {
       "from": "lion",
@@ -2393,11 +2393,11 @@
       "end": 7588
     },
     {
-      "from": "lutzow",
+      "from": "moltke",
       "to": "acasta",
       "time": "18:13:05",
-      "start": 4749,
-      "end": 3341
+      "start": 5626,
+      "end": 5139
     },
     {
       "from": "defence",
@@ -2467,7 +2467,7 @@
       "to": "lutzow",
       "time": "18:20:00",
       "start": 8308,
-      "end": 7418
+      "end": 7422
     },
     {
       "from": "hercules",
@@ -2579,14 +2579,14 @@
       "to": "invincible",
       "time": "18:28:00",
       "start": 7348,
-      "end": 7418
+      "end": 7422
     },
     {
       "from": "derfflinger",
       "to": "invincible",
       "time": "18:28:00",
       "start": 7443,
-      "end": 7369
+      "end": 7378
     },
     {
       "from": "ironduke",
@@ -3508,9 +3508,9 @@
     {
       "from": "hamburg",
       "to": "gloucester",
-      "time": "20:20:01",
-      "start": 11393,
-      "end": 10872
+      "time": "20:21:28",
+      "start": 10835,
+      "end": 10585
     },
     {
       "from": "newzealand",
@@ -5242,26 +5242,26 @@
     {
       "id": "queenmary",
       "time": "16:26:00",
-      "lat": 56.719,
-      "lon": 5.8035,
-      "e": -6.446,
-      "n": -16.863
+      "lat": 56.7182,
+      "lon": 5.8045,
+      "e": -6.412,
+      "n": -16.907
     },
     {
       "id": "indefatigable",
       "time": "16:02:00",
-      "lat": 56.9054,
-      "lon": 5.666,
-      "e": -10.93,
-      "n": -5.678
+      "lat": 56.9051,
+      "lon": 5.6661,
+      "e": -10.927,
+      "n": -5.696
     },
     {
       "id": "invincible",
       "time": "18:30:00",
-      "lat": 57.0449,
-      "lon": 6.1195,
-      "e": 3.904,
-      "n": 2.696
+      "lat": 57.0447,
+      "lon": 6.1206,
+      "e": 3.94,
+      "n": 2.68
     },
     {
       "id": "defence",

@@ -157,7 +157,7 @@ const regularStation=(s,t)=>{
    // sheers to port through the smoke. New Zealand goes to starboard.
    const tiger=id==='tiger',zealand=id==='newzealand'
    const gain=smoothAt(1606,1625,t)*(1-smoothAt(1628,1645,t))
-   const close=tiger?.296*gain:zealand?.934*gain:0
+   const close=tiger?.365*gain:zealand?.934*gain:0
    p=add(beatty(t-back*.938-delay+close),-.135*aft,.02*aft)
    if(tiger||zealand){
      const pass=tiger?.044*smoothAt(1626,1626.79,t)*(1-smoothAt(1627.21,1629.19,t))
@@ -428,6 +428,7 @@ export function createPaths(db){
   const failAt=(fail?.time??Infinity)/60
   const lostAt=(sink?.time??Infinity)/60
   const dying=Math.min(failAt,lostAt)
+  const sudden=failAt>=lostAt&&['forward','double','split'].includes(sink?.style)
   const originAt=Number.isFinite(dying)?getBase(s,dying):null
   const after=(t)=>{
     const sea=t-dying
@@ -444,7 +445,7 @@ export function createPaths(db){
        if(t<minute(off))p=blend(moor,p,smooth(castOff,minute(off),t))
        p=jadeLane(p,t)
     }
-    if(t>dying-.55)p=blend(p,originAt,smooth(dying-.55,dying+.06,t))
+    if(t>dying-.55&&!sudden)p=blend(p,originAt,smooth(dying-.55,dying+.06,t))
     if(s.fleet==='DE'&&s.unit!=='T2'&&!['seydlitz','pillau'].includes(s.id)&&!escape.late.has(s.id)&&!rescue.late.includes(s.id)&&!sink&&t>minute(3230)){
       const j=serial%99
       const home=[72.51+(j%10-4.5)*.24,-185.14+(Math.floor(j/10)-4)*.255]
@@ -452,6 +453,6 @@ export function createPaths(db){
     }
     return p
   }
-  return {s,path,castOff,dying,lostAt,loss:sink,endOfLife:lostAt+(sink?.duration||0)/60}
+  return {s,path,castOff,dying,lostAt,sudden,loss:sink,endOfLife:lostAt+(sink?.duration||0)/60}
  })
 }

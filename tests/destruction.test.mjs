@@ -101,6 +101,7 @@ test('近距离交手中，英舰损管与德方救助艇各自作用',()=>{
 test('SG1 信号 2015、2062，D225 近失与拖航',()=>{
  const L=sim.byId.lutzow
  assert.equal(L.loss.time,92700)
+ assert.equal(sim.event(L.loss.time).refs[0],'SG1')
  const a=sim.combat.torpedoes.filter(f=>f.from==='g40'&&f.to==='champion')
  assert.equal(a.length,2)
  for(let i=0;i<a.length;i++){
@@ -203,4 +204,13 @@ test('章节索引与事件日期沿统一时间轴单调递进',()=>{
     chapter=e.chapter
  }
  assert.equal(chapter,15)
+})
+test('战巡突发爆炸前的航速不受事后漂移的平滑窗口影响',()=>{
+ for(const id of ['queenmary','invincible','indefatigable']){
+   const t=sim.byId[id].lossAt
+   const speed=offset=>sim.at(id,t+offset).speed
+   assert.ok(speed(-1)>=speed(-30)*.90,id+' braked before impact')
+   assert.ok(Math.abs(speed(0)-speed(-1))<.5)
+   assert.ok(speed(10)<speed(0)&&speed(40)<speed(10))
+ }
 })

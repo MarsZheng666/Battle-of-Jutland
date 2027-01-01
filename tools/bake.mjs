@@ -85,12 +85,22 @@ function stencil(sigma){
 }
 function fair(p,radius){
  const {ids,factor,weights,sum}=stencil(radius)
+ // For a sudden loss, a symmetric smoothing window must not see the
+ // wreck drifting ahead of the fatal hit. Continue the incoming tangent
+ // only inside the pre-hit filter. Actual drift is solved afterwards.
+ const last=p.sudden?indices.get(p.lostAt):undefined
  const base=p.index*N
  x1.set(x.subarray(base,base+N));z1.set(z.subarray(base,base+N))
  for(let i=0;i<N;i++){
    let a=0,b=0
    for(let d=0;d<25;d++){
       const k=i*25+d,j=ids[k],f=factor[k]
+      if(last&&i<=last&&j>=last){
+        const u=(time[j]-time[last]+f*(time[j+1]-time[j]))/(time[last]-time[last-1])
+        a+=weights[d]*(x1[last]+u*(x1[last]-x1[last-1]))
+        b+=weights[d]*(z1[last]+u*(z1[last]-z1[last-1]))
+        continue
+      }
       a+=weights[d]*(x1[j]+f*(x1[j+1]-x1[j]))
       b+=weights[d]*(z1[j]+f*(z1[j+1]-z1[j]))
    }
@@ -248,7 +258,7 @@ for(const p of paths){
  const base=p.index*N,ux=new Float64Array(N),uz=new Float64Array(N),azimuth=new Float64Array(N)
  let ma=0,to=null,at=null
  for(let i=0;i<N;i++){
-    const a=Math.max(0,i-1),b=Math.min(i+1,N-1)
+    const a=Math.max(0,i-1),b=p.sudden&&time[i]===p.lostAt?i:Math.min(i+1,N-1)
     ux[i]=(x[b+base]-x[a+base])/(time[b]-time[a]);uz[i]=(z[b+base]-z[a+base])/(time[b]-time[a])
     const r=Math.hypot(x[base+i]-x0[base+i],z[base+i]-z0[base+i])/NM
     if(r>ma&&time[i]<p.dying){ma=r;at=gmt(time[i]);to=time[i]}
@@ -309,7 +319,9 @@ for(const p of paths){
    if(mid<0)knots.push(b)
    else{fit(a,mid);fit(mid,b)}
  }
- fit(0,N-1)
+ const fatal=p.sudden&&indices.get(p.lostAt)
+ if(fatal){fit(0,fatal);fit(fatal,N-1)}
+ else fit(0,N-1)
  packed.push(knots.length)
  for(let j of knots)packed.push(time[j],x[base+j],z[base+j],ux[j],uz[j],azimuth[j])
  errors.push({id:p.s.id,ma:+ma.toFixed(3),at,to,size:knots.length})
