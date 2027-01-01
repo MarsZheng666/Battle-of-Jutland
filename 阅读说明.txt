@@ -7,10 +7,12 @@ Windows 用户双击「启动展览.cmd」。保留启动窗口，观看结束�
 遇到显卡兼容问题，可在页面地址末尾添加 ?chartOnly=1 使用海图。
 
 空格播放或暂停。点击「从序章观看」回到最早部署。C 选择章节，I 展开舰艇资料。
+三维视角中左键点舰名或舰体飞近并跟随，右键点选查档。海图上单击查档。
++ 和 − 调整导览节奏或手动倍率。0 恢复默认导览速度。调速保持当前镜头。
 导演视角中拖动鼠标绕舰观察，镜头仍会自动切舰。WASD 直接进入自由观察并移动。
 R 恢复导演或重置取景，T 进入海图，L 设置轨迹和标注。
 H 隐藏界面，M 静音。讲解以中文字幕呈现。
 
 全部时间为 GMT。航迹、配对与弹着含推演成分，请在「史料考证」中核查。
-对应网页源码 https://github.com/MarsZheng666/Battle-of-Jutland/tree/449bc262a99cd56a06f9becef3a9192c303bb3b4
+对应网页源码 https://github.com/MarsZheng666/Battle-of-Jutland/tree/b7df25876401ab7db45b81ffe75c3893c626eb86
 照片出处和第三方许可随附。环境贴图来自 Poly Haven (CC0)，海岸线据 Natural Earth。
