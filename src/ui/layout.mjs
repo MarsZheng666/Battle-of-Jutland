@@ -189,9 +189,9 @@ export function cameras(app){
  `<button class="selectRow" data-act="mode" data-key="${key}" aria-pressed="${app.director.mode===key}" ${!app.sea&&!['tactical','command','strategy'].includes(key)?'disabled':''}>${ic(symbol,18)}<span>${title}</span><small>${detail}</small></button>`).join('')
 }
 export function rateMenu(app){
- return `<h3>播放速度</h3><p>导览随战况自动变速，重大损失放慢播放。</p>
+ return `<h3>播放速度</h3><p>导览随战况变速。按 + 或 − 调整当前节奏，按 0 恢复默认导览。</p>
  <div class="options speeds">${speeds.map(k=>choose('rate',rateName(k),k,app.speed===k)).join('')}</div>
- <p>1× 为历史原速。使用 ← 和 → 移动 15 秒。</p>`
+ <p>${app.speed==='guide'?'当前导览节奏 '+rateName(app.guideScale)+'。选择数字可切换为手动倍率。':'当前手动倍率 '+rateName(app.speed)+'。1× 为历史原速。'}</p>`
 }
 export function settings(app){
  return `<h3>观看设置 ${idButton('guide',ic('Keyboard',15)+' 操作说明')}</h3>

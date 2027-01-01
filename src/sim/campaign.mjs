@@ -42,7 +42,7 @@ export class Campaign{
       const q=ship.state
       sample(ship.track,this.time,q)
       if(!ship.loss||ship.loss.style==='adrift'||t<ship.lossAt+3600)seakeeping(ship,q,t,this.weather)
-      else q.heave=q.roll=q.pitch=0
+      else q.heave=q.roll=q.pitch=q.heel=0
       damageState(ship,t,q)
       q.salvo=q.visible&&!q.sinking&&!q.adrift?this.combat.target(ship,t):null
       q.window=q.sinking||q.adrift||q.lost?null:ship.windows.find(w=>w.start<=t&&w.end>=t)

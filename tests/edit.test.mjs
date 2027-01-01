@@ -87,3 +87,52 @@ test('the two critical reversals get tactical inserts and the camera stays with 
    assert.ok(d.tour.fromTime(next.time)-d.tour.fromTime(e.time)>=Math.min(26,e.detail.length*.25+1)-.0001)
  }
 })
+test('飞近远舰从当前眼位连续开始，暂停和播放都能跟到同一目标，落点与跟随相同',()=>{
+ for(const playback of [0,1,60]){
+   const dir=new Director(sim),t=56884.245,cue=dir.cue(t),id='lutzow'
+   sim.seek(t,cue.id)
+   dir.frame(t,cue)
+   const start=dir.shot.position.clone(),look=dir.shot.look.clone()
+   dir.set('follow',id);dir.approach()
+   sim.seek(t,id);dir.frame(t,cue)
+   assert.ok(dir.shot.position.distanceTo(start)<1e-6)
+   assert.ok(dir.shot.look.distanceTo(look)<1e-6)
+   const length=dir.flight.duration
+   assert.ok(length>1&&length<2.4)
+   let range=Infinity
+   for(let n=1;n<=100;n++){
+      const sec=t+playback*length*n/100
+      sim.seek(sec,id)
+      dir.fly(length/100)
+      const {position:p,look:o}=dir.frame(sec,dir.cue(sec))
+      const s=sim.byId[id].state,r=Math.hypot(p.x-s.x,p.y,p.z-s.z)
+      assert.ok(p.y>2&&Number.isFinite(r)&&Number.isFinite(o.y))
+      if(!playback)assert.ok(r<range)
+      if(n>32)assert.ok(Math.hypot(o.x-s.x,o.z-s.z)<14)
+      range=r
+   }
+   if(dir.flight)dir.fly(.01)
+   const end=dir.shot.position.clone()
+   assert.equal(dir.flight,null)
+   assert.ok(range<360&&range>245)
+   assert.ok(dir.frame(sim.time,dir.cue(sim.time)).position.distanceTo(end)<1e-6)
+ }
+})
+test('飞行中可重新选舰、进入自由观察、恢复导演且不遗留相机状态',()=>{
+ const dir=new Director(sim),t=56884,cue=dir.cue(t)
+ sim.seek(t,cue.id);dir.frame(t,cue)
+ for(const name of ['lutzow','lion']){
+    const p=dir.shot.position.clone()
+    dir.set('follow',name);dir.approach()
+    assert.ok(dir.frame(t,cue).position.distanceTo(p)<1e-6)
+    dir.fly(.5);dir.frame(t,cue)
+ }
+ const p=dir.shot.position.clone()
+ dir.set('free')
+ assert.equal(dir.flight,null)
+ assert.ok(dir.frame(t,cue).position.distanceTo(p)<1e-6)
+ dir.set('follow','lion');dir.approach()
+ dir.set('director')
+ assert.equal(dir.flight,null)
+ assert.equal(dir.frame(t,cue).id,cue.id)
+})

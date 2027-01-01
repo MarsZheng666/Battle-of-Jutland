@@ -1,6 +1,16 @@
+import {advance,slowRate}from '../sim/time.mjs'
 import {gmt,dateString,days,pad,mix,clamp,lastWhere}from '../sim/geo.mjs'
 import {$,ic,chapterNo,esc,iButton}from './shared.mjs'
-export const speeds=['guide',.25,.5,1,5,15,30,60,120,300,600,1800]
+const manualRates=[.25,.5,.75,1,1.25,1.5,2,5,15,30,60,120,300,600,1800]
+const guideRates=[.25,.5,.75,1,1.25,1.5,2,3,4,6,8,12,16]
+export const speeds=['guide',...manualRates]
+export function nextRate(speed,guideScale,step){
+   if(!step)return {speed:'guide',guideScale:1}
+   const guide=speed==='guide',values=guide?guideRates:manualRates
+   const i=values.indexOf(guide?guideScale:speed)
+   const rate=values[clamp(i+step,0,values.length-1)]
+   return guide?{speed,guideScale:rate}:{speed:rate,guideScale:1}
+}
 export const rateName=k=>k==='guide'?'导览':k+'×'
 // A continuous piecewise ruler. Wide sections during line-of-battle actions
 // leave room for their many events. GPS distances and elapsed time stay independent.
@@ -36,7 +46,7 @@ export function transport(){
     ${iButton('forward','RotateCw','前进 15 秒（→）','',18)}
     ${iButton('next','SkipForward','下一事件（]）','',18)}
  </div>
- <button id="speed" class="rate menuButton" data-act="speed" title="播放速度" aria-expanded="false"><span></span>${ic('ChevronUp',14)}</button>
+ <button id="speed" class="rate menuButton" data-act="speed" title="播放速度（+ 加速，− 减速，0 恢复导览）" aria-keyshortcuts="= - 0" aria-expanded="false"><span></span>${ic('ChevronUp',14)}</button>
  <div class="railBox">
    <div id="rail" role="slider" aria-label="战役时间轴，按战况疏密分段" tabindex="0" aria-valuemin="-22800" aria-valuemax="129600">
      <div class="railBase"><i id="railFill"></i></div>
@@ -117,6 +127,7 @@ export class Timeline{
    if(drag)this.app.seek(t,!dropped)
  }
  update(t,e,weather){
+    if(this.app.slow||this.slowing)this.showRate()
     const current=timeToX(t)
     $('railFill').style.width=current+'%'
     $('scrubber').style.left=current+'%'
@@ -155,6 +166,22 @@ export class Timeline{
    b.innerHTML=ic(play?'Pause':'Play',23)
    b.title=(play?'暂停':this.app.t>=this.app.sim.db.end?'重新播放':'播放')+'（空格）'
    b.setAttribute('aria-label',b.title)
-   $('speed').firstElementChild.textContent=rateName(this.app.speed)
+   this.showRate(true)
+ }
+ showRate(force=false){
+   const {speed,guideScale,slow,t,director}=this.app
+   const active=slow&&speed!=='guide'&&advance(t,0,speed,director.losses,true).rate!==speed
+   if(!force&&this.slowing===active)return
+   this.slowing=active
+   // Discard a stale shortcut hint after a menu choice or slow-motion boundary.
+   const hint=$('message')
+   if(hint.dataset.kind==='rate'){
+      hint.classList.remove('show');hint.textContent='';delete hint.dataset.kind
+   }
+   const btn=$('speed'),scaled=speed==='guide'&&guideScale!==1
+   btn.classList.toggle('scaled',active||scaled)
+   btn.firstElementChild.textContent=active?'慢放\n'+rateName(slowRate):scaled?'导览\n'+rateName(guideScale):rateName(speed)
+   const note=active?'慢放 '+rateName(slowRate)+'，结束后恢复 '+rateName(speed):'播放速度'
+   btn.title=note+'（+ 加速，− 减速，0 恢复导览）'
  }
 }

@@ -1,4 +1,5 @@
 import {mix,smooth,clamp,DEG,TAU,unproject} from './geo.mjs'
+import {turnHeel}from './heel.mjs'
 /**
  * Direction indicates where the wind comes FROM. Speeds, time interpolation and
  * visibility radii are illustrative, not anemometer or per-ship readings.
@@ -56,6 +57,7 @@ export function seakeeping(s,q,t,w){
  const small=clamp((150-s.spec.length)*.013)
  q.heave=(bow+aft+mid*1.28)*.226+Math.cos(.67*t+q.serial)*.057*wave
  q.pitch=(bow-aft)*(.44+.2*small)/(2*l)+Math.sin(t*.355+q.serial*3.2)*.0021*wave
- q.roll=-(right-left)*(.142+.163*small)/(a*2)+Math.sin(.593*t+q.serial)*(.009+.012*small)*wave
+ q.heel=turnHeel(s,t)
+ q.roll=q.heel-(right-left)*(.142+.163*small)/(a*2)+Math.sin(.593*t+q.serial)*(.009+.012*small)*wave
  return q
 }

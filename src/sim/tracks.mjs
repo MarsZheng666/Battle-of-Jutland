@@ -8,11 +8,14 @@ export function hermite(out,k,x0,z0,u0,v0,x1,z1,u1,v1,dt){
  out.vx=u0+k*(2*ax+3*k*bx);out.vz=v0+k*(2*az+3*k*bz)
  return out
 }
-export function sample(track,time,out={}){
+export function legOffset(track,time){
  const n=track.length/STRIDE
  let l=0,h=n-1
  while(h-l>1){const m=(l+h)>>1;if(track[m*STRIDE]<=time)l=m;else h=m}
- const i=l*STRIDE,j=i+STRIDE,dt=track[j]-track[i]
+ return l*STRIDE
+}
+export function sample(track,time,out={}){
+ const i=legOffset(track,time),j=i+STRIDE,dt=track[j]-track[i]
  const k=clamp((time-track[i])/dt)
  hermite(out,k,track[i+1],track[i+2],track[i+3],track[i+4],track[j+1],track[j+2],track[j+3],track[j+4],dt)
  const speed=Math.hypot(out.vx,out.vz)

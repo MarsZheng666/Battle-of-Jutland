@@ -214,7 +214,7 @@ try{
        return [p.x,p.y,a.sea.select(p.x,p.y)]
     })
     assert.equal(chosen[2],'lion')
-    await page.mouse.click(chosen[0],chosen[1]);await wait()
+    await page.mouse.click(chosen[0],chosen[1],{button:'right'});await wait()
     assert.equal((await state()).panel,'subject')
     await snap('21-lion-file')
     await key('Escape');await page.mouse.move(910,424)

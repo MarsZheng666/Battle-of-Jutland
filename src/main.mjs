@@ -11,11 +11,11 @@ import {Chart,defaultLayers,getCommand}from './ui/chart.mjs'
 import {Sound}from './audio/sound.mjs'
 import {shell,controls,information,menus,popPosition}from './ui/layout.mjs'
 import {DisplayBounds}from './ui/bounds.mjs'
-import {Timeline,speeds}from './ui/timeline.mjs'
+import {Timeline,speeds,nextRate}from './ui/timeline.mjs'
 import {Archive}from './ui/archive.mjs'
 import {$,ic,esc,dir,idButton}from './ui/shared.mjs'
 import {clamp,days,gmt,lastWhere}from './sim/geo.mjs'
-import {advance}from './sim/time.mjs'
+import {advance,slowRate}from './sim/time.mjs'
 import {opening,viewOptions}from '../data/storyboard.mjs'
 import {commanders,reports}from '../data/commands.mjs'
 
@@ -34,16 +34,17 @@ class Exhibition{
     this.maps=maps;this.sea=sea
     this.sim=sim
     const pref=setting()
-    this.notify=(s,d=2700)=>{
+    this.notify=(s,d=2700,kind='')=>{
        clearTimeout(this.toast)
-       $('message').textContent=s;$('message').classList.add('show')
-       this.toast=setTimeout(()=>$('message').classList.remove('show'),d)
+       const node=$('message')
+       node.dataset.kind=kind;node.textContent=s;node.classList.add('show')
+       this.toast=setTimeout(()=>node.classList.remove('show'),d)
     }
     this.audio=new Sound(sim,this.notify,pref.levels)
     this.director=new Director(sim)
     this.chart=new Chart($('chart'),sim,land)
     this.db=db
-    this.t=opening;this.speed='guide';this.running=false;this.slow=false
+    this.t=opening;this.speed='guide';this.guideScale=1;this.running=false;this.slow=false
     this.timeline=new Timeline(this)
     this.bounds=new DisplayBounds(()=>this.refresh(false))
     this.archive=new Archive(this)
@@ -119,7 +120,7 @@ class Exhibition{
  }
  seek(t,scrub=false){
     if(!Number.isFinite(t))return
-    this.conclusion=null
+    this.conclusion=null;this.director.flight=null
     if(this.director.handle){this.director.handle=null;this.controlDirty=true}
     this.t=clamp(t,this.db.start,this.db.end)
     this.cut=true
@@ -194,7 +195,7 @@ class Exhibition{
       case 'begin':
         if(a.type)a.close(false)
         this.mode(this.sea?'director':'strategy',b.chron[0].ship)
-        this.speed='guide';this.timeline.sync();this.seek(b.start);this.play(true);break
+        this.speed='guide';this.guideScale=1;this.timeline.sync();this.seek(b.start);this.play(true);break
       case 'play':this.play(!this.running);break
       case 'previous':case 'next':{
         const next=name==='next'
@@ -210,7 +211,7 @@ class Exhibition{
       }
       case 'forward':case 'back':this.seek(this.t+(name==='forward'?15:-15));break
       case 'rate':
-        this.speed=key==='guide'?key:+key
+        this.speed=key==='guide'?key:+key;this.guideScale=1
         this.timeline.sync();break
       case 'event':{
          const q=b.chron[+key]
@@ -378,8 +379,10 @@ class Exhibition{
    }
    world.addEventListener('pointerdown',e=>{
       if(this.archive.type)return
+      // Lock the visible label on press, before the next frame moves it.
+      const id=this.clean?null:this.hit(e.clientX,e.clientY)
       this.hideHover()
-      this.pointers.set(e.pointerId,{x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY,drag:false})
+      this.pointers.set(e.pointerId,{id,map:this.mapping,x:e.clientX,y:e.clientY,x0:e.clientX,y0:e.clientY,drag:false})
       world.setPointerCapture(e.pointerId)
    })
    world.addEventListener('pointermove',e=>{
@@ -414,12 +417,22 @@ class Exhibition{
      const p=this.pointers.get(e.pointerId)
      this.pointers.delete(e.pointerId)
      if(!this.pointers.size)world.classList.remove('drag')
-     if(!p||p.drag||e.type==='pointercancel'||e.button>0)return
-     const id=this.hit(e.clientX,e.clientY)
+     if(!p||p.drag||e.type==='pointercancel'||(e.button!==0&&e.button!==2))return
      if(this.clean){
         if(e.pointerType==='touch'){this.awake();return}
-        this.play(!this.running)
-     }else if(id)this.archive.show('subject',id)
+        if(e.button===0)this.play(!this.running)
+        return
+     }
+     const {id,map}=p
+     if(!id||map!==this.mapping)return
+     if(map||e.button===2){
+        if(!map||e.button===0)this.archive.show('subject',id)
+        return
+     }
+     const ship=this.sim.byId[id]
+     if(!ship.state.visible||!stillVisible(ship,this.t))return
+     this.mode('follow',id)
+     if(!matchMedia('(prefers-reduced-motion: reduce)').matches)this.director.approach()
    }
    world.addEventListener('pointerup',release)
    world.addEventListener('pointercancel',release)
@@ -479,7 +492,7 @@ class Exhibition{
     node.hidden=!id
     if(!id)return
     const s=this.sim.byId[id],q=s.state
-    node.innerHTML=esc(titleOf(s))+' · '+roles[s.spec.type]+'<span>'+dir(q.bearing)+'　'+q.speed.toFixed(1)+' 节　点击查阅</span>'
+    node.innerHTML=esc(titleOf(s))+' · '+roles[s.spec.type]+'<span>'+dir(q.bearing)+'　'+q.speed.toFixed(1)+' 节　'+(this.mapping?'点击查阅':'左键飞近 · 右键查阅')+'</span>'
     node.style.left=clamp(x+14,6,innerWidth-node.offsetWidth-9)+'px'
     node.style.top=clamp(y+15,6,innerHeight-node.offsetHeight-8)+'px'
  }
@@ -507,6 +520,13 @@ class Exhibition{
        return
     }
     if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)||e.target.isContentEditable)return
+    const step={'+':1,'=':1,'-':-1,'−':-1,'0':0}[e.key]??
+      {Equal:1,NumpadAdd:1,Minus:-1,NumpadSubtract:-1,Digit0:0,Numpad0:0}[code]
+    if(step!==undefined){
+       e.preventDefault()
+       if(!e.repeat)this.adjustRate(step)
+       return
+    }
     const hot={
        Space:'play',KeyH:'clean',KeyF:'fullscreen',KeyM:'mute',KeyR:'film',KeyV:'view',KeyT:this.mapping?'film':'map',
        KeyI:'subject',KeyC:'chapters',KeyL:'layers',Comma:'settings',BracketLeft:'previous',BracketRight:'next'
@@ -537,13 +557,21 @@ class Exhibition{
     }
  }
 
+ adjustRate(step){
+    const change=nextRate(this.speed,this.guideScale,step)
+    this.speed=change.speed;this.guideScale=change.guideScale
+    this.timeline.sync()
+    if(this.control==='speed')this.popup('speed',true)
+    else if(this.timeline.slowing)this.notify('慢放 '+slowRate+'× · 结束后 '+this.speed+'×',1130,'rate')
+    else this.notify((this.speed==='guide'?'导览节奏 · '+this.guideScale:'播放速度 · '+this.speed)+'×',990,'rate')
+ }
  step(dt){
     const {tour,losses}=this.director
     let t=this.t
     if(this.speed==='guide'){
-       const now=tour.fromTime(t)+dt
+       const now=tour.fromTime(t)+dt*this.guideScale
        t=now>=tour.duration-.000001?this.db.end:tour.time(now)
-       this.rate=tour.current(t).speed
+       this.rate=tour.current(t).speed*this.guideScale
     }else{
        const next=advance(t,dt,this.speed,losses,this.slow)
        t=next.t;this.rate=next.rate
@@ -552,7 +580,7 @@ class Exhibition{
        this.t=this.db.end
        // A deliberate end hold gives visitors time to read the results.
        if(this.speed==='guide'&&isFinite(t)){
-         this.conclusion=(this.conclusion??0)+dt
+         this.conclusion=(this.conclusion??0)+dt*this.guideScale
          this.rate=0
          if(this.conclusion<22)return
        }
@@ -657,12 +685,13 @@ class Exhibition{
    const elapsed=now-this.last
    this.last=now
    const dt=clamp(elapsed*.001,0,.23)
-   if(!this.archive.type&&(this.running||this.frameWanted||this.director.keys.size)){
+   if(!this.archive.type&&(this.running||this.frameWanted||this.director.keys.size||this.director.flight)){
       this.evaluate(now,elapsed)
       if(this.running){
          this.step(dt)
          if(this.director.release(dt,this.pointers.size>0))this.controlDirty=true
       }
+      if(this.director.flight)this.director.fly(dt)
       if(this.director.keys.size)this.director.move(dt)
       try{this.draw()}
       catch(err){

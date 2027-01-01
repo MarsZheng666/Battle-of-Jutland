@@ -1,6 +1,7 @@
 import {editList,takeAt,majorLoss,screenLife}from './edit.mjs'
 import {bearingOfFire}from './firing-view.mjs'
 import {secondBlast,slowCues}from './destruction.mjs'
+import {impactPace}from './time.mjs'
 import {Vector3,Euler}from 'three'
 import {watch}from '../models/watch.mjs'
 const bridgeAttitude=new Euler()
@@ -21,30 +22,33 @@ export class Tour{
       const partBegin=this.parts.length,begin=clock
       let t=a
       const dwell=(seconds,duration)=>{const n=Math.min(b,t+seconds);append(t,n,duration);t=n}
+      const impact=(seconds,duration)=>dwell(seconds,duration/impactPace)
       const death=db.damage.find(d=>d.kind==='lost'&&d.ship===event.ship&&Math.abs(d.time-a)<1)
       if(a===59209){
         dwell(81,7.3);dwell(15,4.7);dwell(16,5.4)
       }else if(a===69780){
         dwell(20,6.3);dwell(100,11.6)
       }else if(death?.style==='double'){
-        dwell(4,6.5)
+        impact(4,6.5)
         dwell(secondBlast-7,8)
         dwell(3,2)
-        dwell(4,7)
+        impact(4,7)
         dwell(death.duration-secondBlast-4,12)
       }else if(death&&death.style!=='adrift'){
-        dwell(3.25,6.5)
+        impact(3.25,6.5)
         dwell(13,7)
-        dwell(Math.min(death.duration-16,102),11.5)
+        const settling=Math.min(death.duration-16,102)
+        // Avoid dragging out the last few seconds of a short sinking.
+        dwell(settling,Math.min(11.5,settling/.9))
        }else if(a===96300)dwell(155,8.7)
       else if(a===97800)dwell(37,7.4)
       else if(a===54480)dwell(17,8)
       else if(a===55488)dwell(25,10)
       else if(event.shot==='impact'){
-        dwell(7,8)
+        impact(7,8)
         dwell(15,5)
       }else if(event.shot==='salvo')dwell(9,8.5)
-      else if(event.shot==='hit')dwell(7,6.5)
+      else if(event.shot==='hit')impact(7,6.5)
       else if(event.shot==='attack'||event.shot==='night')dwell(21,6)
       else if(event.shot==='turn')dwell(120,9.5)
       const next=db.chron[i+1]
@@ -98,7 +102,7 @@ export class Director{
    this.manual={angle:-54*DEG,dist:1.34,alt:.153,zoom:1,bearing:0,elevation:0}
    this.freeTarget=zero()
    this.freeDistance=200;this.freeAzimuth=1;this.freeHeight=.25
-   this.handle=null
+   this.handle=null;this.flight=null
  }
  aspect(w,h){this.width=w;this.height=h}
  factor(){return clamp(1.69*this.height/this.width,.92,3.1)}
@@ -143,7 +147,7 @@ export class Director{
  set(mode,id=this.focus){
    const prev=this.mode
    const before=this.mode==='director'?this.shot.id:this.focus
-   this.mode=mode;this.focus=id;this.handle=null
+   this.mode=mode;this.focus=id;this.handle=null;this.flight=null
    if(mode==='free'&&prev!=='free')this.detach()
    if(mode!=='free'&&(prev!==mode||id!==before)){
      Object.assign(this.manual,{angle:-58*DEG,dist:1.42,alt:.168,zoom:1,bearing:0,elevation:-.022})
@@ -155,6 +159,41 @@ export class Director{
      if(id==='spitfire'&&(mode==='sea'||mode==='follow'))this.manual.angle*=-1
    }
    this.keys.clear()
+ }
+ // Arrive on the near side of the selected vessel. The endpoint is the
+ // ordinary follow shot evaluated against its live position on each frame.
+ approach(){
+   const q=this.shot,subject=this.sim.byId[this.focus],s=subject.state
+   const start=q.position.clone(),dx=start.x-s.x,dz=start.z-s.z
+   const dist=Math.hypot(dx,dz,start.y-(subject.air?s.heave:0))
+   const length=Math.max(subject.spec.length,subject.spec.beam)
+   const az=arc(Math.atan2(dx,-dz)-s.bearing)
+   const angle=(az<0?-1:1)*clamp(Math.abs(az),.61,Math.PI-.61)
+   Object.assign(this.manual,{angle,dist:1.42,alt:.18})
+   const dir=q.look.clone().sub(start),depth=dir.length()
+   this.flight={start,dir:dir.normalize(),depth,roll:q.roll,near:q.near,fov:q.fov,
+     lift:Math.min(1100,dist*.075),decay:Math.log1p(dist/Math.max(length*1.4,80)),
+     elapsed:0,duration:clamp(.62+Math.log1p(dist/500)*.385,.66,2.35)}
+ }
+ fly(dt){
+   if((this.flight.elapsed+=dt)>=this.flight.duration)this.flight=null
+ }
+ approachFrame(q){
+   const a=this.flight,k=clamp(a.elapsed/a.duration),p=smooth(0,1,k)
+   // Compress the range logarithmically, leaving time to read the final
+   // approach even when the label was many kilometres away.
+   const u=a.decay<1e-6?p:Math.expm1(-a.decay*p)/Math.expm1(-a.decay)
+   const f=q.position,o=q.look
+   f.lerp(a.start,1-u)
+   f.y+=a.lift*4*u*(1-u)
+   if(k<.32){
+     const turn=smooth(0,.32,k),depth=o.distanceTo(f)
+     o.sub(f).normalize().lerp(a.dir,1-turn).normalize()
+       .multiplyScalar(mix(a.depth,depth,turn)).add(f)
+   }
+   q.roll=mix(a.roll,q.roll,p)
+   q.near=mix(a.near,q.near,u)
+   q.fov=mix(a.fov,q.fov,p)
  }
  // Orbit is a temporary adjustment inside the director view. Store the
  // current camera on a sphere in the subject frame, never as a free eye.
@@ -353,7 +392,7 @@ export class Director{
     if(aut){
       this.currentCut=cue.key
       this.adjust(q,cue,subject)
-    }
+    }else if(this.flight)this.approachFrame(q)
     return q
  }
 }

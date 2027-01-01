@@ -375,7 +375,7 @@ export class Chart{
    // Font sizes are in CSS pixels and are independent of the WebGL
    // rendering scale. Distance changes the label size only within bounds.
    const priority=s===focus.state.target
-   const size=labelSize(this,s,main,high||priority)
+   const size=labelSize(this,s,main,priority||(!sea&&high))
    const font=mapFont(size)
    g.font=font;g.textAlign='left'
    const subSize=Math.max(12,size-2.5)
@@ -393,7 +393,7 @@ export class Chart{
        const c=main?colour.focus:colour[s.fleet]
        const opaque=main||high||sea
        line(g,x,y,clamp(x,a+2,a+w-2),clamp(y,b+2,b+h-2),c+(opaque?'ca':'72'))
-       g.fillStyle=opaque?'#0a1721d9':'#0c202ac6'
+       g.fillStyle=high&&sea?'#203a4bf5':opaque?'#0a1721d9':'#0c202ac6'
        g.fillRect(a,b,w,h)
        if(opaque){
           g.fillStyle=c;g.fillRect(a,b+1,2,h-2)
@@ -446,7 +446,8 @@ export class Chart{
       keep.sort((a,b)=>order(b)-order(a))
    }
    const taking=this.sim.byId[hover]
-   if(taking&&keep.includes(taking)){keep.splice(keep.indexOf(taking),1);keep.unshift(taking)}
+   // Keep the 3D label under the pointer stable until the click lands.
+   if(!sea&&taking&&keep.includes(taking)){keep.splice(keep.indexOf(taking),1);keep.unshift(taking)}
    const target=focus.state.target
    if(!side&&target&&keep.includes(target)){keep.splice(keep.indexOf(target),1);keep.unshift(target)}
    if(keep.includes(focus)){keep.splice(keep.indexOf(focus),1);keep.unshift(focus)}

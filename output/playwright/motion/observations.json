@@ -1,0 +1,429 @@
+{
+  "log": [
+    {
+      "id": "initial",
+      "data": {
+        "t": 60976,
+        "mode": "follow",
+        "focus": "barham",
+        "archive": "",
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1,
+        "playing": false,
+        "chart": false,
+        "distance": 266.88425131704844,
+        "heading": -94.58915606440988,
+        "slow": false,
+        "heel": -3.967307758309295,
+        "roll": -3.849250761652563,
+        "shot": "follow:barham",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "turn",
+      "data": {
+        "t": 60961,
+        "mode": "follow",
+        "focus": "barham",
+        "archive": "",
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1,
+        "playing": false,
+        "chart": false,
+        "distance": 266.88987021495075,
+        "heading": -107.22911097262464,
+        "slow": false,
+        "heel": -3.9548896861626575,
+        "roll": -4.173086093735124,
+        "shot": "follow:barham",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "turn",
+      "data": {
+        "t": 60973,
+        "mode": "follow",
+        "focus": "barham",
+        "archive": "",
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1,
+        "playing": false,
+        "chart": false,
+        "distance": 266.8810953679772,
+        "heading": -97.11714704605284,
+        "slow": false,
+        "heel": -3.96525389303772,
+        "roll": -4.544053308222885,
+        "shot": "follow:barham",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "turn",
+      "data": {
+        "t": 60976,
+        "mode": "follow",
+        "focus": "barham",
+        "archive": "",
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1,
+        "playing": false,
+        "chart": false,
+        "distance": 266.88425131704844,
+        "heading": -94.58915606440988,
+        "slow": false,
+        "heel": -3.967307758309295,
+        "roll": -3.849250761652563,
+        "shot": "follow:barham",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "turn",
+      "data": {
+        "t": 60979,
+        "mode": "follow",
+        "focus": "barham",
+        "archive": "",
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1,
+        "playing": false,
+        "chart": false,
+        "distance": 266.9038321847025,
+        "heading": -92.06116508276692,
+        "slow": false,
+        "heel": -3.9693383824415696,
+        "roll": -3.6108420210454555,
+        "shot": "follow:barham",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "turn",
+      "data": {
+        "t": 60991,
+        "mode": "follow",
+        "focus": "barham",
+        "archive": "",
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1,
+        "playing": false,
+        "chart": false,
+        "distance": 266.90360708144664,
+        "heading": -83.08461031041882,
+        "slow": false,
+        "heel": -3.692739352245844,
+        "roll": -3.860470458070773,
+        "shot": "follow:barham",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "far",
+      "data": {
+        "id": "champion",
+        "x": 582,
+        "y": 322,
+        "distance": 7539.53473321858,
+        "element": "world"
+      }
+    },
+    {
+      "id": "right",
+      "data": {
+        "t": 60976,
+        "mode": "follow",
+        "focus": "barham",
+        "archive": "subject",
+        "info": "champion",
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1,
+        "playing": false,
+        "chart": false,
+        "distance": 266.88425131704844,
+        "heading": -94.58915606440988,
+        "slow": false,
+        "heel": -3.967307758309295,
+        "roll": -3.849250761652563,
+        "shot": "follow:barham",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "left",
+      "data": {
+        "t": 60976,
+        "mode": "follow",
+        "focus": "champion",
+        "flight": 0.10420000000000075,
+        "archive": null,
+        "info": null,
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1,
+        "playing": false,
+        "chart": false,
+        "distance": 7240.902577580472,
+        "heading": -29.72876437524265,
+        "slow": false,
+        "heel": -0.41568341540343984,
+        "roll": -0.671550092478601,
+        "shot": "follow:champion",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "flight",
+      "data": {
+        "t": 60976,
+        "mode": "follow",
+        "focus": "champion",
+        "flight": 0.5418000000000006,
+        "archive": null,
+        "info": null,
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1,
+        "playing": false,
+        "chart": false,
+        "distance": 3119.9900302832975,
+        "heading": -29.72876437524265,
+        "slow": false,
+        "heel": -0.41568341540343984,
+        "roll": -0.671550092478601,
+        "shot": "follow:champion",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "arrived",
+      "data": {
+        "t": 60976,
+        "mode": "follow",
+        "focus": "champion",
+        "archive": null,
+        "info": null,
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1,
+        "playing": false,
+        "chart": false,
+        "distance": 185.06801454134788,
+        "heading": -29.72876437524265,
+        "slow": false,
+        "heel": -0.41568341540343984,
+        "roll": -0.671550092478601,
+        "shot": "follow:champion",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "impact",
+      "data": {
+        "t": 57720.91961538444,
+        "mode": "director",
+        "focus": "indefatigable",
+        "archive": null,
+        "info": null,
+        "speed": "guide",
+        "scale": 1,
+        "rate": 0.7692307692307692,
+        "playing": true,
+        "chart": false,
+        "distance": 454.69176107146825,
+        "heading": 171.016016158981,
+        "slow": false,
+        "heel": 0.33807103310871855,
+        "roll": 0.8885948504253403,
+        "shot": "lossindefatigableloss",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "Shift+Equal",
+      "data": {
+        "t": 57721.12923076903,
+        "mode": "director",
+        "focus": "indefatigable",
+        "archive": null,
+        "info": null,
+        "speed": "guide",
+        "scale": 1.25,
+        "rate": 0.9615384615384615,
+        "playing": true,
+        "chart": false,
+        "distance": 455.10332709916025,
+        "heading": 170.90780301573128,
+        "slow": false,
+        "heel": 0.3513182055808468,
+        "roll": 0.9264239767261654,
+        "shot": "lossindefatigableloss",
+        "speedUI": "导览\n1.25×"
+      }
+    },
+    {
+      "id": "Minus",
+      "data": {
+        "t": 57721.26419230746,
+        "mode": "director",
+        "focus": "indefatigable",
+        "archive": null,
+        "info": null,
+        "speed": "guide",
+        "scale": 1,
+        "rate": 0.7692307692307692,
+        "playing": true,
+        "chart": false,
+        "distance": 455.3705850538081,
+        "heading": 170.83812963598436,
+        "slow": false,
+        "heel": 0.3604338964711593,
+        "roll": 0.9421215577930647,
+        "shot": "lossindefatigableloss",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "Minus",
+      "data": {
+        "t": 57721.360365384346,
+        "mode": "director",
+        "focus": "indefatigable",
+        "archive": null,
+        "info": null,
+        "speed": "guide",
+        "scale": 0.75,
+        "rate": 0.5769230769230769,
+        "playing": true,
+        "chart": false,
+        "distance": 455.56203940769603,
+        "heading": 170.78848065165167,
+        "slow": false,
+        "heel": 0.3671316178298449,
+        "roll": 0.9486423143840582,
+        "shot": "lossindefatigableloss",
+        "speedUI": "导览\n0.75×"
+      }
+    },
+    {
+      "id": "Digit0",
+      "data": {
+        "t": 57721.49257692277,
+        "mode": "director",
+        "focus": "indefatigable",
+        "archive": null,
+        "info": null,
+        "speed": "guide",
+        "scale": 1,
+        "rate": 0.7692307692307692,
+        "playing": true,
+        "chart": false,
+        "distance": 455.8265166388657,
+        "heading": 170.72022694892547,
+        "slow": false,
+        "heel": 0.37653214362906967,
+        "roll": 0.9510218542490911,
+        "shot": "lossindefatigableloss",
+        "speedUI": "导览"
+      }
+    },
+    {
+      "id": "popup-key",
+      "data": {
+        "t": 57721.529961538145,
+        "mode": "director",
+        "focus": "indefatigable",
+        "archive": null,
+        "info": null,
+        "speed": "guide",
+        "scale": 1.25,
+        "rate": 0.7692307692307692,
+        "playing": false,
+        "chart": false,
+        "distance": 455.90155629920133,
+        "heading": 170.70092728374723,
+        "slow": false,
+        "heel": 0.3792189977222075,
+        "roll": 0.9503128373952389,
+        "shot": "lossindefatigableloss",
+        "speedUI": "导览\n1.25×"
+      }
+    },
+    {
+      "id": "speed2",
+      "data": {
+        "t": 57721.529961538145,
+        "mode": "director",
+        "focus": "indefatigable",
+        "archive": null,
+        "info": null,
+        "speed": 2,
+        "scale": 1,
+        "rate": 0.7692307692307692,
+        "playing": false,
+        "chart": false,
+        "distance": 455.90155629920133,
+        "heading": 170.70092728374723,
+        "slow": false,
+        "heel": 0.3792189977222075,
+        "roll": 0.9503128373952389,
+        "shot": "lossindefatigableloss",
+        "speedUI": "2×"
+      }
+    },
+    {
+      "id": "slow",
+      "data": {
+        "t": 57720.43184999978,
+        "mode": "director",
+        "focus": "indefatigable",
+        "archive": null,
+        "info": null,
+        "speed": 2,
+        "scale": 1,
+        "rate": 0.5,
+        "playing": true,
+        "chart": false,
+        "distance": 453.75285088691123,
+        "heading": 171.26782317946615,
+        "slow": true,
+        "heel": 0.31408337871141473,
+        "roll": 0.762766479194278,
+        "shot": "lossindefatigableloss",
+        "speedUI": "2×"
+      }
+    },
+    {
+      "id": "hit",
+      "data": {
+        "t": 56761.04322927905,
+        "mode": "director",
+        "focus": "short184",
+        "archive": null,
+        "info": null,
+        "speed": "guide",
+        "scale": 1,
+        "rate": 1.29336632673004,
+        "playing": true,
+        "chart": false,
+        "distance": 194.65772955173048,
+        "heading": -84.08478233623222,
+        "slow": true,
+        "heel": 0,
+        "roll": 1.0897622010957195,
+        "shot": "27:0:short184",
+        "speedUI": "导览"
+      }
+    }
+  ],
+  "errors": []
+}
