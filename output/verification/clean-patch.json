@@ -1,0 +1,46 @@
+{
+  "commit": "618e3fa735ad869abfd7530c4b9715d86f54826f",
+  "tag": "v1.0.0-alpha.3.1",
+  "date": "2027-01-01T03:29:49.459Z",
+  "node": "v22.19.0",
+  "from": "https://github.com/MarsZheng666/Battle-of-Jutland.git",
+  "commands": [
+    "fetch --depth 1 origin tag v1.0.0-alpha.3.1 and git switch --detach v1.0.0-alpha.3.1 (clean v3 clone)",
+    "npm ci --no-audit --no-fund --prefer-offline",
+    "npm test",
+    "npm run build"
+  ],
+  "summary": [
+    "1..86",
+    "# tests 86",
+    "# suites 0",
+    "# pass 86",
+    "# fail 0",
+    "# cancelled 0",
+    "# skipped 0",
+    "# todo 0",
+    "# duration_ms 3872.969"
+  ],
+  "comparison": [
+    "workspace",
+    "remote clean build",
+    "extracted viewer"
+  ],
+  "hash": "sha256 of sorted relative paths separated from file bytes by NUL, forward slashes",
+  "trees": [
+    [
+      302,
+      "1b2eaa1a8ae6d531ebc867135f62c4b917e997d62ef7fb921fda33e19d6d5c77"
+    ],
+    [
+      302,
+      "1b2eaa1a8ae6d531ebc867135f62c4b917e997d62ef7fb921fda33e19d6d5c77"
+    ],
+    [
+      302,
+      "1b2eaa1a8ae6d531ebc867135f62c4b917e997d62ef7fb921fda33e19d6d5c77"
+    ]
+  ],
+  "archive": "Jutland-618e3fa.zip",
+  "localZipSha256": "dc9e1a002884901455da261aa64a1ae9385aefa52c33bc454cebb58d6a8a9116"
+}

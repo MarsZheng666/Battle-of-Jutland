@@ -1,0 +1,177 @@
+{
+  "err": [],
+  "info": {
+    "notes": [
+      59160,
+      "director",
+      "notes",
+      "",
+      "queenmary"
+    ],
+    "subject": [
+      59160,
+      "director",
+      "subject",
+      "",
+      "queenmary"
+    ],
+    "history": [
+      59160,
+      "director",
+      "history",
+      "",
+      "queenmary"
+    ],
+    "archive": [
+      59160,
+      "director",
+      "archive",
+      "",
+      "queenmary"
+    ],
+    "layers": [
+      59160,
+      "director",
+      null,
+      "layers",
+      "queenmary"
+    ],
+    "view": [
+      59160,
+      "director",
+      null,
+      "view",
+      "queenmary"
+    ],
+    "settings": [
+      59160,
+      "director",
+      null,
+      "settings",
+      "queenmary"
+    ],
+    "sound": [
+      59160,
+      "director",
+      null,
+      "sound",
+      "queenmary"
+    ],
+    "chapters": [
+      59160,
+      "director",
+      null,
+      "chapters",
+      "queenmary"
+    ],
+    "speed": [
+      59160,
+      "director",
+      null,
+      "speed",
+      "queenmary"
+    ],
+    "map": [
+      59160,
+      "tactical",
+      null,
+      "",
+      "queenmary"
+    ],
+    "forward": [
+      59175,
+      false
+    ],
+    "back": [
+      59160,
+      false
+    ],
+    "next": [
+      59209,
+      false
+    ],
+    "previous": [
+      59160,
+      false
+    ],
+    "enhance": [
+      59160,
+      true
+    ],
+    "real": [
+      59160,
+      false
+    ],
+    "bow": [
+      59172,
+      "follow",
+      null,
+      "",
+      "queenmary"
+    ],
+    "high": [
+      67980,
+      "aerial",
+      null,
+      "",
+      "konig"
+    ],
+    "bridge": [
+      56888,
+      "bridge",
+      null,
+      "",
+      "lion"
+    ],
+    "indef": [
+      57767,
+      "director",
+      null,
+      "",
+      "indefatigable"
+    ],
+    "smoke": [
+      59170,
+      "director",
+      null,
+      "",
+      "queenmary"
+    ],
+    "after": [
+      59200,
+      "director",
+      null,
+      "",
+      "queenmary"
+    ],
+    "deep": [
+      86680,
+      "director",
+      null,
+      "",
+      "thuringen"
+    ]
+  },
+  "perf": [
+    {
+      "width": 1920,
+      "canvas": 1920,
+      "count": 619,
+      "ms": 4301.80000000447,
+      "p95": 7.600000001490116,
+      "max": 14,
+      "quality": 2,
+      "ratio": 1
+    },
+    {
+      "width": 3840,
+      "canvas": 3392,
+      "count": 619,
+      "ms": 4301.29999999702,
+      "p95": 7.5,
+      "max": 15.299999997019768,
+      "quality": 2,
+      "ratio": 1
+    }
+  ]
+}

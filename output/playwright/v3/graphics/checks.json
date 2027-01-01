@@ -1,0 +1,263 @@
+{
+  "version": "159.0.8154.113",
+  "errors": [],
+  "warnings": [],
+  "shots": [
+    {
+      "name": "entry",
+      "t": 56884.245,
+      "mode": "director",
+      "id": "lion",
+      "event": "第一轮重炮齐射",
+      "fps": 0,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "action",
+      "t": 56885.21149999996,
+      "mode": "director",
+      "id": "lion",
+      "event": "第一轮重炮齐射",
+      "fps": 0,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "action2",
+      "t": 56886.63509999986,
+      "mode": "director",
+      "id": "lion",
+      "event": "第一轮重炮齐射",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "orbit",
+      "t": 56886.71159999986,
+      "mode": "director",
+      "id": "lion",
+      "event": "第一轮重炮齐射",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "rail",
+      "t": 71610.00256386233,
+      "mode": "director",
+      "id": "s53",
+      "event": "雾里只看清一个字母",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "before",
+      "t": 59159,
+      "mode": "director",
+      "id": "queenmary",
+      "event": "火力汇向一艘舰",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "blast",
+      "t": 59163,
+      "mode": "director",
+      "id": "queenmary",
+      "event": "玛丽女王号爆炸",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "plume",
+      "t": 59175,
+      "mode": "director",
+      "id": "queenmary",
+      "event": "玛丽女王号爆炸",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "aft",
+      "t": 59213,
+      "mode": "director",
+      "id": "tiger",
+      "event": "从烟云里驶出来",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "break",
+      "t": 66662,
+      "mode": "follow",
+      "id": "invincible",
+      "event": "无敌号断裂",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "dusk",
+      "t": 72420,
+      "mode": "director",
+      "id": "inflexible",
+      "event": "落日",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "night",
+      "t": 80432,
+      "mode": "director",
+      "id": "dublin",
+      "event": "八百码",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "night2",
+      "t": 86436,
+      "mode": "director",
+      "id": "blackprince",
+      "event": "误入德国战列线",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "dawn",
+      "t": 96540,
+      "mode": "director",
+      "id": "fearless",
+      "event": "受伤旗舰旁的轻巡洋舰",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "line",
+      "t": 66120,
+      "mode": "director",
+      "id": "warrior",
+      "event": "防御号突入交火区",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "sea",
+      "t": 56890,
+      "mode": "sea",
+      "id": "lion",
+      "event": "第一轮重炮齐射",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "return",
+      "t": 59163,
+      "mode": "director",
+      "id": "queenmary",
+      "event": "玛丽女王号爆炸",
+      "fps": 121.14787612602328,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    },
+    {
+      "name": "live",
+      "t": 59163.138799999564,
+      "mode": "director",
+      "id": "queenmary",
+      "event": "玛丽女王号爆炸",
+      "fps": 143.99879372738224,
+      "level": 2,
+      "ratio": 1,
+      "sea": true
+    }
+  ],
+  "controls": [
+    "home",
+    "film",
+    "map",
+    "archive",
+    "history",
+    "sound",
+    "settings",
+    "clean",
+    "fullscreen",
+    "inspect",
+    "inspect",
+    "notes",
+    "begin",
+    "subject",
+    "view",
+    "real",
+    "enhance",
+    "layers",
+    "calendar",
+    "previous",
+    "back",
+    "play",
+    "forward",
+    "next",
+    "speed",
+    "chapters"
+  ],
+  "info": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4070 Laptop GPU (0x00002860) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "events": 229,
+    "chapters": 16,
+    "ships": 250
+  },
+  "perf": {
+    "frames": 735,
+    "ms": 5102.60000000149,
+    "t0": 59158.0208,
+    "t1": 59163.12499999956,
+    "fps": 143.99879372738224,
+    "level": 2,
+    "ratio": 1,
+    "peak": 0.5033513903617859,
+    "buffers": [
+      "impact",
+      "column",
+      "heavy",
+      "turbine",
+      "spray",
+      "north-sea"
+    ],
+    "buses": [
+      "ambient",
+      "music",
+      "action"
+    ],
+    "ctx": "running"
+  }
+}

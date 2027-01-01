@@ -1,0 +1,47 @@
+{
+  "errors": [],
+  "samples": [
+    {
+      "name": "23-caption",
+      "t": 59163,
+      "mode": "director",
+      "subject": "queenmary",
+      "aim": "seydlitz",
+      "deg": 0.031238702022154036,
+      "pos": [
+        -12382.42992119254,
+        74.019924,
+        31635.45697495115
+      ],
+      "head": "火焰穿过炮塔",
+      "copy": "英玛丽女王号前部升起火焰，烟柱吞没了舰身。紧随其后的英虎号来不及完全避开。英贝蒂带来的六艘战列巡洋舰只剩四艘。",
+      "fps": 0,
+      "running": false,
+      "speed": "guide",
+      "rate": 1,
+      "shell": true,
+      "fish": true
+    },
+    {
+      "name": "24-notes",
+      "t": 59163,
+      "mode": "director",
+      "subject": "queenmary",
+      "aim": "seydlitz",
+      "deg": 0.031238702022154036,
+      "pos": [
+        -12382.42992119254,
+        74.019924,
+        31635.45697495115
+      ],
+      "head": "火焰穿过炮塔",
+      "copy": "英玛丽女王号前部升起火焰，烟柱吞没了舰身。紧随其后的英虎号来不及完全避开。英贝蒂带来的六艘战列巡洋舰只剩四艘。",
+      "fps": 0,
+      "running": false,
+      "speed": "guide",
+      "rate": 1,
+      "shell": true,
+      "fish": true
+    }
+  ]
+}

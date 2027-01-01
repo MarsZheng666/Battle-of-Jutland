@@ -4,9 +4,13 @@
 
 ![狮号在向南奔驶阶段开火，网页实机截图](docs/screenshots/hero.jpg)
 
-**开发中**　`main` 保存已提交的开发进度。[第二轮审查版](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.2) 对应 `4fa76f4`，可[对照第一轮审查版](https://github.com/MarsZheng666/Battle-of-Jutland/compare/v1.0.0-alpha.1...v1.0.0-alpha.2)。各轮评审针对固定版本，当前仍在逐项校核。截图取自浏览器实测，展览没有把截图放进战场代替动画。
+**[下载预构建展览包](https://github.com/MarsZheng666/Battle-of-Jutland/archive/refs/tags/viewer-v1.0.0-alpha.3.1.zip)**　·　[固定源码](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.3.1)　·　[三维模型](https://github.com/MarsZheng666/Battle-of-Jutland/tree/models-v1.0.0-alpha.3)　·　[独立审查](reviews/README.md)
 
-## 本地运行
+解压展览包后，在装有 Node.js 22 或更新版本的 Windows 电脑上双击 **启动展览.cmd**。其他系统可在解压目录运行 `node tools/serve.mjs` 后打开 [本地展览](http://127.0.0.1:1918/)。预构建包无需 npm 安装。网页场景、模型、音效与文字均可离线运行，查看在线史料需要网络。
+
+本版收录 16 章、229 个叙事节点、250 艘参战舰艇、3 个附录对象、320 个炮战时段、100 条鱼雷轨迹和 681 条来源索引。一次射击时段可包括多轮齐射，轨迹条数不等于历史发射总数。第三轮抽样均分 **90.33/100**，尚未达到 95 分目标。[修订版核验与限制](docs/交付核验.md)列出实际测试范围与残留问题。
+
+## 从源码运行
 
 准备 Node.js 22.19 或兼容的更新版本和开启硬件加速的桌面浏览器。首次安装需要网络。构建所需的模型源码、海图、预编译航迹、纹理、影像和音频都在仓库内。
 
@@ -60,6 +64,7 @@ npm start
 | 事件及证据索引 | [时间轴](data/chronology.txt) · [来源](data/sources.json) · [射距校勘](data/ranges.txt) |
 | 编制及舰历 | [编队](data/formations.txt) · [舰级](data/classes.txt) · [舰厂](data/shipyards.json) · [舰艇名录](public/data/fleet.csv) |
 | 战场数据 | [航迹约束](data/stations.mjs) · [炮战](data/fire.txt) · [用弹对照](public/data/ammunition.csv) · [鱼雷](data/torpedoes.txt) · [战损](data/incidents.txt) |
+| 独立模型文件 | [导出、查表和验证](docs/模型导出.md) · [模型包下载](https://github.com/MarsZheng666/Battle-of-Jutland/archive/refs/tags/models-v1.0.0-alpha.3.zip) |
 | 运行资源 | [参数化舰体与构件](src/models/) · [场景与水面](src/scene/) · [声音](src/audio/) · [静态素材](public/) |
 | 交互与仿真 | [入口](src/main.mjs) · [战役状态](src/sim/) · [界面](src/ui/) |
 | 验证及修订 | [测试](tests/) · [实测数据](output/verification/) · [独立审查](reviews/) · [制作日志](docs/制作日志.md) · [版本记录](CHANGELOG.md) |

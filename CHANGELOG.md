@@ -1,6 +1,18 @@
 # 版本记录
 
-## 开发中
+## v1.0.0-alpha.3.1
+
+[修订源码 618e3fa](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.3.1) · [预构建版 ae59ac7](https://github.com/MarsZheng666/Battle-of-Jutland/tree/viewer-v1.0.0-alpha.3.1) · [交付检查](docs/交付核验.md)
+
+- 根据第三轮审查修正三艘战巡爆炸前航速、虎号分绕、吕措夫号自沉电报排序、断裂舰段火焰入水，以及小屏标签与章节编号。
+- 增加本机启动器及带许可清单的离线包。86 项测试、12 组浏览器回归通过，Chrome 和 Edge 打开解压包抽测通过。
+
+## v1.0.0-alpha.3
+
+[独立审查快照 31fb45c](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.3) · [模型集 aff6236](https://github.com/MarsZheng666/Battle-of-Jutland/tree/models-v1.0.0-alpha.3)
+
+- 229 个叙事节点与 681 条史料索引。复核前卫巡洋舰攻击、阿卡斯塔号拖带、拿骚号与喷火号接触。细化螺旋桨与舵、装甲巡洋舰和驱逐舰的上层建筑及武备。
+- 固定审查版 85 项测试通过。七份抽样报告均分 90.33，低于 95 分目标。
 
 可在 [提交历史](https://github.com/MarsZheng666/Battle-of-Jutland/commits/main/) 定位一个具体快照。以下记录按功能归组，完整校勘过程见 [制作日志](docs/制作日志.md)。
 

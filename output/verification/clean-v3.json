@@ -1,0 +1,44 @@
+{
+  "commit": "31fb45ce29946ab0a548a492f34d7304a1927886",
+  "tag": "v1.0.0-alpha.3",
+  "date": "2027-01-01T03:21:02.958Z",
+  "node": "v22.19.0",
+  "from": "https://github.com/MarsZheng666/Battle-of-Jutland.git",
+  "commands": [
+    "git clone --single-branch --depth 1 --branch v1.0.0-alpha.3",
+    "npm ci --no-audit --no-fund --prefer-offline",
+    "npm test",
+    "npm run build"
+  ],
+  "summary": [
+    "1..85",
+    "# tests 85",
+    "# suites 0",
+    "# pass 85",
+    "# fail 0",
+    "# cancelled 0",
+    "# skipped 0",
+    "# todo 0",
+    "# duration_ms 3874.7467"
+  ],
+  "comparison": [
+    "workspace",
+    "remote clean build",
+    "served review snapshot"
+  ],
+  "hash": "sha256 of sorted relative paths separated from file bytes by NUL, forward slashes",
+  "trees": [
+    [
+      302,
+      "28eac2098dd7297a74fd389b84c7dcccbbfdb4ffeeea3a07940338efc79eb76e"
+    ],
+    [
+      302,
+      "28eac2098dd7297a74fd389b84c7dcccbbfdb4ffeeea3a07940338efc79eb76e"
+    ],
+    [
+      302,
+      "28eac2098dd7297a74fd389b84c7dcccbbfdb4ffeeea3a07940338efc79eb76e"
+    ]
+  ]
+}
