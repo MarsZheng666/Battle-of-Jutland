@@ -90,6 +90,7 @@ select,input[type="time"],#dateForm button{border:1px solid var(--wire);backgrou
 .contents button{display:flex;align-items:center;text-align:left;justify-content:flex-start;padding:10px;gap:12px;width:100%;font-size:14px;letter-spacing:.03em}
 .contents button svg{margin-left:auto;color:#8f9da5;opacity:.75}
 .contents button small{font-size:12px;color:var(--frost);width:48px}
+.contents .chapterList button small{white-space:nowrap;flex-shrink:0;width:4.5em}
 .contents button.active,.contents button:hover{color:#f5d9a4;background:#e6c78716}
 .contents button.active small,.contents button.active svg{color:#e9c996}
 .eventsList{padding:6px 5px 3px 22px}

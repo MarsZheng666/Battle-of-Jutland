@@ -302,7 +302,10 @@ export class Chart{
          }
        }
     }
-    if(l.distance&&(!sea||s!==focus)){
+    // One reading suffices when the two ships target one another.
+    // Keep the range on the leader if the focus label is off screen.
+    const reciprocal=sea&&this.w<580&&q.target===focus&&focus.state.target===s&&this.points.get(focus.id)?.visible
+    if(l.distance&&(!sea||s!==focus)&&!reciprocal){
        const p=this.screen(mix(q.x,o.x,.46),mix(q.z,o.z,.46),8)
        const str=(range(q,o)/1000).toFixed(1)+' km'
        if(p.visible&&(hero||this.z>.023)&&this.reserve(p.x-39,p.y-12,78,22)){

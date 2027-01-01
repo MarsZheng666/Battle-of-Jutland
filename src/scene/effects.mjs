@@ -261,7 +261,6 @@ export class Effects{
       for(let j=0;j<9;j++)if(e>j*5&&e-j*5<8)this.splash(a.x,a.z,e-j*5,.11,j)
    }
    if(!leavesFlame(h)&&h.style!=='machinery'&&(h.style!=='minor'||h.kind==='repair'))return
-   const current=localPoint(s,base,extent,s.plan.top,0,temp)
    const q0=s.state
    const mary=h.style==='forward',detached=(h.ship==='pommern'||mary)&&h.kind==='lost'
    if(detached&&e>2&&e<58){
@@ -290,7 +289,20 @@ export class Effects{
       }
    }
    const aft=h.style==='double'||detached
-   const opacity=(aft?1-smooth(detached?7:4,15,e):1)*clamp(smooth(0,1,e)*(1-smooth(h.duration*.642,h.duration,e))*(1-smooth(.162,.57,q0.progress)))
+   // Use the moving deck at the rupture, including the separated bow.
+   // Smoke already released remains aloft after the fire is quenched.
+   const current=localPoint(s,base,extent,s.plan.top,0,temp)
+   if(major&&Math.abs(q0.split)>.0001){
+      const x=extent-q0.fracture*s.plan.h,y=current.y-q0.heave+q0.sink
+      const sign=x<0?-1:1,sternOnly=h.style==='double'
+      const a=sternOnly?(x<0?q0.split:0):sign*q0.split
+      const c=Math.cos(a),sn=Math.sin(a),dx=x*(c-1)-y*sn+sign*q0.gap
+      current.x+=Math.sin(q0.bearing)*dx
+      current.z-=Math.cos(q0.bearing)*dx
+      current.y+=x*sn+y*(c-1)+(q0.sections?.bow||0)-(sternOnly&&x<0?q0.split*27:0)
+   }
+   const wet=major?smooth(-.45,3.2,current.y):1
+   const opacity=wet*(aft?1-smooth(detached?7:4,15,e):1)*clamp(smooth(0,1,e)*(1-smooth(h.duration*.642,h.duration,e))*(1-smooth(.162,.57,q0.progress)))
    const small=h.style==='machinery'||h.style==='minor'
    if(!small&&opacity>.03){
      const burn=major?(1-.54*smooth(2,18,e)):.82-.13*smooth(2,46,e)
