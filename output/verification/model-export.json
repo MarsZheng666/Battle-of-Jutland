@@ -220,7 +220,7 @@
       "file": "original/canada.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 28,
+      "pivots": 44,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -229,7 +229,7 @@
       "file": "optimised/canada.glb",
       "boundsMm": 0.5973,
       "matrixDelta": 0,
-      "pivots": 28,
+      "pivots": 44,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -238,7 +238,7 @@
       "file": "medium/canada.glb",
       "boundsMm": 0.7326,
       "matrixDelta": 0,
-      "pivots": 28,
+      "pivots": 44,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -544,7 +544,7 @@
       "file": "original/agincourt.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 36,
+      "pivots": 56,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -553,7 +553,7 @@
       "file": "optimised/agincourt.glb",
       "boundsMm": 1.54322,
       "matrixDelta": 0,
-      "pivots": 36,
+      "pivots": 56,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -562,7 +562,7 @@
       "file": "medium/agincourt.glb",
       "boundsMm": 0.44348,
       "matrixDelta": 0,
-      "pivots": 36,
+      "pivots": 56,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -922,25 +922,25 @@
       "file": "original/defence.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 6,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "optimised/defence.glb",
-      "boundsMm": 0.47943,
+      "boundsMm": 1.1218,
       "matrixDelta": 0,
-      "pivots": 6,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "medium/defence.glb",
-      "boundsMm": 0.44714,
+      "boundsMm": 1.1218,
       "matrixDelta": 0,
-      "pivots": 6,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -949,25 +949,25 @@
       "file": "original/warrior.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 14,
+      "pivots": 22,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "optimised/warrior.glb",
-      "boundsMm": 1.04318,
+      "boundsMm": 1.05157,
       "matrixDelta": 0,
-      "pivots": 14,
+      "pivots": 22,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "medium/warrior.glb",
-      "boundsMm": 0.06011,
+      "boundsMm": 0.42124,
       "matrixDelta": 0,
-      "pivots": 14,
+      "pivots": 22,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -976,25 +976,25 @@
       "file": "original/dukeofedinburgh.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 14,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "optimised/dukeofedinburgh.glb",
-      "boundsMm": 1.04318,
+      "boundsMm": 0.91937,
       "matrixDelta": 0,
-      "pivots": 14,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "medium/dukeofedinburgh.glb",
-      "boundsMm": 0.06011,
+      "boundsMm": 0.57443,
       "matrixDelta": 0,
-      "pivots": 14,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1003,25 +1003,25 @@
       "file": "original/minotaur.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 6,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "optimised/minotaur.glb",
-      "boundsMm": 0.47943,
+      "boundsMm": 1.1218,
       "matrixDelta": 0,
-      "pivots": 6,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "medium/minotaur.glb",
-      "boundsMm": 0.44714,
+      "boundsMm": 1.1218,
       "matrixDelta": 0,
-      "pivots": 6,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1030,25 +1030,25 @@
       "file": "original/hampshire.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 10,
+      "pivots": 20,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "optimised/hampshire.glb",
-      "boundsMm": 0.16123,
+      "boundsMm": 0.06396,
       "matrixDelta": 0,
-      "pivots": 10,
+      "pivots": 20,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "medium/hampshire.glb",
-      "boundsMm": 0.78718,
+      "boundsMm": 0.71362,
       "matrixDelta": 0,
-      "pivots": 10,
+      "pivots": 20,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1057,25 +1057,25 @@
       "file": "original/shannon.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 6,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "optimised/shannon.glb",
-      "boundsMm": 0.47943,
+      "boundsMm": 1.1218,
       "matrixDelta": 0,
-      "pivots": 6,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
     },
     {
       "file": "medium/shannon.glb",
-      "boundsMm": 0.44714,
+      "boundsMm": 1.1218,
       "matrixDelta": 0,
-      "pivots": 6,
+      "pivots": 26,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1523,7 +1523,7 @@
     },
     {
       "file": "optimised/oak.glb",
-      "boundsMm": 0.51092,
+      "boundsMm": 0.3807,
       "matrixDelta": 0,
       "pivots": 8,
       "errors": 0,
@@ -1532,7 +1532,7 @@
     },
     {
       "file": "medium/oak.glb",
-      "boundsMm": 0.55266,
+      "boundsMm": 0.29936,
       "matrixDelta": 0,
       "pivots": 8,
       "errors": 0,
@@ -1562,6 +1562,60 @@
       "boundsMm": 0.51758,
       "matrixDelta": 0,
       "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/defender.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/defender.glb",
+      "boundsMm": 0.17066,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/defender.glb",
+      "boundsMm": 0.17066,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/acheron.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/acheron.glb",
+      "boundsMm": 0.28224,
+      "matrixDelta": 0,
+      "pivots": 8,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/acheron.glb",
+      "boundsMm": 0.20137,
+      "matrixDelta": 0,
+      "pivots": 8,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1621,6 +1675,60 @@
       "infos": 0
     },
     {
+      "file": "original/sparrowhawk.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/sparrowhawk.glb",
+      "boundsMm": 0.30178,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/sparrowhawk.glb",
+      "boundsMm": 0.28567,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/garland.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/garland.glb",
+      "boundsMm": 0.30178,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/garland.glb",
+      "boundsMm": 0.28567,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
       "file": "original/broke.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
@@ -1648,6 +1756,87 @@
       "infos": 0
     },
     {
+      "file": "original/ardent.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/ardent.glb",
+      "boundsMm": 0.30178,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/ardent.glb",
+      "boundsMm": 0.28567,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/fortune.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/fortune.glb",
+      "boundsMm": 0.30178,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/fortune.glb",
+      "boundsMm": 0.28567,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/shark.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/shark.glb",
+      "boundsMm": 0.30178,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/shark.glb",
+      "boundsMm": 0.28567,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
       "file": "original/ophelia.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
@@ -1658,7 +1847,7 @@
     },
     {
       "file": "optimised/ophelia.glb",
-      "boundsMm": 0.54339,
+      "boundsMm": 0.61731,
       "matrixDelta": 0,
       "pivots": 10,
       "errors": 0,
@@ -1667,7 +1856,7 @@
     },
     {
       "file": "medium/ophelia.glb",
-      "boundsMm": 0.54339,
+      "boundsMm": 0.61731,
       "matrixDelta": 0,
       "pivots": 10,
       "errors": 0,
@@ -1685,7 +1874,7 @@
     },
     {
       "file": "optimised/lydiard.glb",
-      "boundsMm": 0.46815,
+      "boundsMm": 0.45147,
       "matrixDelta": 0,
       "pivots": 10,
       "errors": 0,
@@ -1712,7 +1901,7 @@
     },
     {
       "file": "optimised/liberty.glb",
-      "boundsMm": 0.46815,
+      "boundsMm": 0.45147,
       "matrixDelta": 0,
       "pivots": 10,
       "errors": 0,
@@ -1722,6 +1911,33 @@
     {
       "file": "medium/liberty.glb",
       "boundsMm": 0.52862,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/moorsom.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/moorsom.glb",
+      "boundsMm": 0.61731,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/moorsom.glb",
+      "boundsMm": 0.61731,
       "matrixDelta": 0,
       "pivots": 10,
       "errors": 0,
@@ -1751,6 +1967,33 @@
       "boundsMm": 0.1539,
       "matrixDelta": 0,
       "pivots": 22,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "original/minion.glb",
+      "boundsMm": 0,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "optimised/minion.glb",
+      "boundsMm": 0.61731,
+      "matrixDelta": 0,
+      "pivots": 10,
+      "errors": 0,
+      "warnings": 0,
+      "infos": 0
+    },
+    {
+      "file": "medium/minion.glb",
+      "boundsMm": 0.61731,
+      "matrixDelta": 0,
+      "pivots": 10,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1793,7 +2036,7 @@
     },
     {
       "file": "optimised/moon.glb",
-      "boundsMm": 0.61464,
+      "boundsMm": 0.61699,
       "matrixDelta": 0,
       "pivots": 10,
       "errors": 0,
@@ -1802,7 +2045,7 @@
     },
     {
       "file": "medium/moon.glb",
-      "boundsMm": 0.61464,
+      "boundsMm": 0.61699,
       "matrixDelta": 0,
       "pivots": 10,
       "errors": 0,
@@ -1948,7 +2191,7 @@
       "file": "original/konig.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1957,7 +2200,7 @@
       "file": "optimised/konig.glb",
       "boundsMm": 0.44999,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1966,7 +2209,7 @@
       "file": "medium/konig.glb",
       "boundsMm": 0.44999,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1975,7 +2218,7 @@
       "file": "original/grosserkurfurst.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1984,7 +2227,7 @@
       "file": "optimised/grosserkurfurst.glb",
       "boundsMm": 0.44999,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -1993,7 +2236,7 @@
       "file": "medium/grosserkurfurst.glb",
       "boundsMm": 0.44999,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2002,7 +2245,7 @@
       "file": "original/kaiser.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2011,7 +2254,7 @@
       "file": "optimised/kaiser.glb",
       "boundsMm": 0.93462,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2020,7 +2263,7 @@
       "file": "medium/kaiser.glb",
       "boundsMm": 0.93462,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2029,7 +2272,7 @@
       "file": "original/prinzregentluitpold.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2038,7 +2281,7 @@
       "file": "optimised/prinzregentluitpold.glb",
       "boundsMm": 0.93462,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2047,7 +2290,7 @@
       "file": "medium/prinzregentluitpold.glb",
       "boundsMm": 0.93462,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2056,7 +2299,7 @@
       "file": "original/kaiserin.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2065,7 +2308,7 @@
       "file": "optimised/kaiserin.glb",
       "boundsMm": 0.93462,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2074,7 +2317,7 @@
       "file": "medium/kaiserin.glb",
       "boundsMm": 0.93462,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2083,7 +2326,7 @@
       "file": "original/friedrichdergrosse.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2092,7 +2335,7 @@
       "file": "optimised/friedrichdergrosse.glb",
       "boundsMm": 0.93462,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2101,7 +2344,7 @@
       "file": "medium/friedrichdergrosse.glb",
       "boundsMm": 0.93462,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 40,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2110,7 +2353,7 @@
       "file": "original/ostfriesland.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 28,
+      "pivots": 42,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2119,7 +2362,7 @@
       "file": "optimised/ostfriesland.glb",
       "boundsMm": 1.04612,
       "matrixDelta": 0,
-      "pivots": 28,
+      "pivots": 42,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2128,7 +2371,7 @@
       "file": "medium/ostfriesland.glb",
       "boundsMm": 1.04612,
       "matrixDelta": 0,
-      "pivots": 28,
+      "pivots": 42,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2137,7 +2380,7 @@
       "file": "original/thuringen.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 28,
+      "pivots": 42,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2146,7 +2389,7 @@
       "file": "optimised/thuringen.glb",
       "boundsMm": 1.04612,
       "matrixDelta": 0,
-      "pivots": 28,
+      "pivots": 42,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2155,7 +2398,7 @@
       "file": "medium/thuringen.glb",
       "boundsMm": 1.04612,
       "matrixDelta": 0,
-      "pivots": 28,
+      "pivots": 42,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2164,7 +2407,7 @@
       "file": "original/posen.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 38,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2173,7 +2416,7 @@
       "file": "optimised/posen.glb",
       "boundsMm": 0.51205,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 38,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2182,7 +2425,7 @@
       "file": "medium/posen.glb",
       "boundsMm": 0.51205,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 38,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2191,7 +2434,7 @@
       "file": "original/rheinland.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 38,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2200,7 +2443,7 @@
       "file": "optimised/rheinland.glb",
       "boundsMm": 0.51205,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 38,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2209,7 +2452,7 @@
       "file": "medium/rheinland.glb",
       "boundsMm": 0.51205,
       "matrixDelta": 0,
-      "pivots": 26,
+      "pivots": 38,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2225,7 +2468,7 @@
     },
     {
       "file": "optimised/deutschland.glb",
-      "boundsMm": 0.45315,
+      "boundsMm": 0.39986,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2234,7 +2477,7 @@
     },
     {
       "file": "medium/deutschland.glb",
-      "boundsMm": 0.21057,
+      "boundsMm": 0.89639,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2252,7 +2495,7 @@
     },
     {
       "file": "optimised/hessen.glb",
-      "boundsMm": 0.8064,
+      "boundsMm": 0.33514,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2261,7 +2504,7 @@
     },
     {
       "file": "medium/hessen.glb",
-      "boundsMm": 0.50822,
+      "boundsMm": 0.3006,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2279,7 +2522,7 @@
     },
     {
       "file": "optimised/pommern.glb",
-      "boundsMm": 0.45315,
+      "boundsMm": 0.39986,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2288,7 +2531,7 @@
     },
     {
       "file": "medium/pommern.glb",
-      "boundsMm": 0.21057,
+      "boundsMm": 0.89639,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2306,7 +2549,7 @@
     },
     {
       "file": "optimised/hannover.glb",
-      "boundsMm": 0.45315,
+      "boundsMm": 0.39986,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2315,7 +2558,7 @@
     },
     {
       "file": "medium/hannover.glb",
-      "boundsMm": 0.21057,
+      "boundsMm": 0.89639,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2333,7 +2576,7 @@
     },
     {
       "file": "optimised/schlesien.glb",
-      "boundsMm": 0.45315,
+      "boundsMm": 0.39986,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2342,7 +2585,7 @@
     },
     {
       "file": "medium/schlesien.glb",
-      "boundsMm": 0.21057,
+      "boundsMm": 0.89639,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2360,7 +2603,7 @@
     },
     {
       "file": "optimised/schleswigholstein.glb",
-      "boundsMm": 0.45315,
+      "boundsMm": 0.39986,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2369,7 +2612,7 @@
     },
     {
       "file": "medium/schleswigholstein.glb",
-      "boundsMm": 0.21057,
+      "boundsMm": 0.89639,
       "matrixDelta": 0,
       "pivots": 34,
       "errors": 0,
@@ -2380,7 +2623,7 @@
       "file": "original/lutzow.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 24,
+      "pivots": 38,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2389,7 +2632,7 @@
       "file": "optimised/lutzow.glb",
       "boundsMm": 1.58819,
       "matrixDelta": 0,
-      "pivots": 24,
+      "pivots": 38,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2398,7 +2641,7 @@
       "file": "medium/lutzow.glb",
       "boundsMm": 1.58819,
       "matrixDelta": 0,
-      "pivots": 24,
+      "pivots": 38,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2407,7 +2650,7 @@
       "file": "original/derfflinger.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 22,
+      "pivots": 34,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2416,7 +2659,7 @@
       "file": "optimised/derfflinger.glb",
       "boundsMm": 1.58819,
       "matrixDelta": 0,
-      "pivots": 22,
+      "pivots": 34,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2425,7 +2668,7 @@
       "file": "medium/derfflinger.glb",
       "boundsMm": 1.58819,
       "matrixDelta": 0,
-      "pivots": 22,
+      "pivots": 34,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2434,7 +2677,7 @@
       "file": "original/seydlitz.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 24,
+      "pivots": 36,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2443,7 +2686,7 @@
       "file": "optimised/seydlitz.glb",
       "boundsMm": 0.23708,
       "matrixDelta": 0,
-      "pivots": 24,
+      "pivots": 36,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2452,7 +2695,7 @@
       "file": "medium/seydlitz.glb",
       "boundsMm": 0.23708,
       "matrixDelta": 0,
-      "pivots": 24,
+      "pivots": 36,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2461,7 +2704,7 @@
       "file": "original/moltke.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 24,
+      "pivots": 36,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2470,7 +2713,7 @@
       "file": "optimised/moltke.glb",
       "boundsMm": 0.22605,
       "matrixDelta": 0,
-      "pivots": 24,
+      "pivots": 36,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2479,7 +2722,7 @@
       "file": "medium/moltke.glb",
       "boundsMm": 0.22605,
       "matrixDelta": 0,
-      "pivots": 24,
+      "pivots": 36,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2488,7 +2731,7 @@
       "file": "original/vondertann.glb",
       "boundsMm": 0,
       "matrixDelta": 0,
-      "pivots": 20,
+      "pivots": 30,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2497,7 +2740,7 @@
       "file": "optimised/vondertann.glb",
       "boundsMm": 1.12262,
       "matrixDelta": 0,
-      "pivots": 20,
+      "pivots": 30,
       "errors": 0,
       "warnings": 0,
       "infos": 0
@@ -2506,7 +2749,7 @@
       "file": "medium/vondertann.glb",
       "boundsMm": 1.12262,
       "matrixDelta": 0,
-      "pivots": 20,
+      "pivots": 30,
       "errors": 0,
       "warnings": 0,
       "infos": 0
