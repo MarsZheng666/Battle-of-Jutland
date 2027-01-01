@@ -1,0 +1,7755 @@
+{
+  "format": "glTF 2.0 binary",
+  "axis": "Y up, X bow, Z starboard. Metres.",
+  "editions": {
+    "original": "LOD 0 / 32-bit positions, UVs and vertex colours",
+    "optimised": "LOD 0 / Meshopt and position quantisation",
+    "medium": "LOD 1 / Meshopt and position quantisation"
+  },
+  "count": 136,
+  "ships": {
+    "kinggeorgev": {
+      "name": "乔治五世",
+      "native": "HMS King George V",
+      "class": "KGV",
+      "country": "GB",
+      "model": "kinggeorgev"
+    },
+    "ajax": {
+      "name": "阿贾克斯",
+      "native": "HMS Ajax",
+      "class": "KGV",
+      "country": "GB",
+      "model": "ajax"
+    },
+    "centurion": {
+      "name": "百夫长",
+      "native": "HMS Centurion",
+      "class": "KGV",
+      "country": "GB",
+      "model": "ajax"
+    },
+    "erin": {
+      "name": "爱尔兰",
+      "native": "HMS Erin",
+      "class": "Erin",
+      "country": "GB",
+      "model": "erin"
+    },
+    "orion": {
+      "name": "猎户座",
+      "native": "HMS Orion",
+      "class": "Orion",
+      "country": "GB",
+      "model": "orion"
+    },
+    "monarch": {
+      "name": "君主",
+      "native": "HMS Monarch",
+      "class": "Orion",
+      "country": "GB",
+      "model": "monarch"
+    },
+    "conqueror": {
+      "name": "征服者",
+      "native": "HMS Conqueror",
+      "class": "Orion",
+      "country": "GB",
+      "model": "monarch"
+    },
+    "thunderer": {
+      "name": "雷神",
+      "native": "HMS Thunderer",
+      "class": "Orion",
+      "country": "GB",
+      "model": "monarch"
+    },
+    "ironduke": {
+      "name": "铁公爵",
+      "native": "HMS Iron Duke",
+      "class": "IronDuke",
+      "country": "GB",
+      "model": "ironduke"
+    },
+    "royaloak": {
+      "name": "皇家橡树",
+      "native": "HMS Royal Oak",
+      "class": "Revenge",
+      "country": "GB",
+      "model": "royaloak"
+    },
+    "superb": {
+      "name": "卓越",
+      "native": "HMS Superb",
+      "class": "Bellerophon",
+      "country": "GB",
+      "model": "superb"
+    },
+    "canada": {
+      "name": "加拿大",
+      "native": "HMS Canada",
+      "class": "Canada",
+      "country": "GB",
+      "model": "canada"
+    },
+    "benbow": {
+      "name": "本鲍",
+      "native": "HMS Benbow",
+      "class": "IronDuke",
+      "country": "GB",
+      "model": "benbow"
+    },
+    "bellerophon": {
+      "name": "柏勒洛丰",
+      "native": "HMS Bellerophon",
+      "class": "Bellerophon",
+      "country": "GB",
+      "model": "bellerophon"
+    },
+    "temeraire": {
+      "name": "无畏勇士",
+      "native": "HMS Temeraire",
+      "class": "Bellerophon",
+      "country": "GB",
+      "model": "temeraire"
+    },
+    "vanguard": {
+      "name": "前卫",
+      "native": "HMS Vanguard",
+      "class": "StVincent",
+      "country": "GB",
+      "model": "vanguard"
+    },
+    "colossus": {
+      "name": "巨人",
+      "native": "HMS Colossus",
+      "class": "Colossus",
+      "country": "GB",
+      "model": "colossus"
+    },
+    "collingwood": {
+      "name": "科林伍德",
+      "native": "HMS Collingwood",
+      "class": "StVincent",
+      "country": "GB",
+      "model": "collingwood"
+    },
+    "neptune": {
+      "name": "海王星",
+      "native": "HMS Neptune",
+      "class": "Neptune",
+      "country": "GB",
+      "model": "neptune"
+    },
+    "stvincent": {
+      "name": "圣文森特",
+      "native": "HMS St. Vincent",
+      "class": "StVincent",
+      "country": "GB",
+      "model": "stvincent"
+    },
+    "marlborough": {
+      "name": "马尔伯勒",
+      "native": "HMS Marlborough",
+      "class": "IronDuke",
+      "country": "GB",
+      "model": "marlborough"
+    },
+    "revenge": {
+      "name": "复仇",
+      "native": "HMS Revenge",
+      "class": "Revenge",
+      "country": "GB",
+      "model": "revenge"
+    },
+    "hercules": {
+      "name": "赫拉克勒斯",
+      "native": "HMS Hercules",
+      "class": "Colossus",
+      "country": "GB",
+      "model": "hercules"
+    },
+    "agincourt": {
+      "name": "阿金库尔",
+      "native": "HMS Agincourt",
+      "class": "Agincourt",
+      "country": "GB",
+      "model": "agincourt"
+    },
+    "lion": {
+      "name": "狮",
+      "native": "HMS Lion",
+      "class": "Lion",
+      "country": "GB",
+      "model": "lion"
+    },
+    "princessroyal": {
+      "name": "皇家公主",
+      "native": "HMS Princess Royal",
+      "class": "Lion",
+      "country": "GB",
+      "model": "princessroyal"
+    },
+    "queenmary": {
+      "name": "玛丽女王",
+      "native": "HMS Queen Mary",
+      "class": "QueenMary",
+      "country": "GB",
+      "model": "queenmary"
+    },
+    "tiger": {
+      "name": "虎",
+      "native": "HMS Tiger",
+      "class": "Tiger",
+      "country": "GB",
+      "model": "tiger"
+    },
+    "newzealand": {
+      "name": "新西兰",
+      "native": "HMS New Zealand",
+      "class": "Indefatigable",
+      "country": "GB",
+      "model": "newzealand"
+    },
+    "indefatigable": {
+      "name": "不倦",
+      "native": "HMS Indefatigable",
+      "class": "Indefatigable",
+      "country": "GB",
+      "model": "indefatigable"
+    },
+    "invincible": {
+      "name": "无敌",
+      "native": "HMS Invincible",
+      "class": "Invincible",
+      "country": "GB",
+      "model": "invincible"
+    },
+    "inflexible": {
+      "name": "不屈",
+      "native": "HMS Inflexible",
+      "class": "Invincible",
+      "country": "GB",
+      "model": "inflexible"
+    },
+    "indomitable": {
+      "name": "不挠",
+      "native": "HMS Indomitable",
+      "class": "Invincible",
+      "country": "GB",
+      "model": "indomitable"
+    },
+    "barham": {
+      "name": "巴勒姆",
+      "native": "HMS Barham",
+      "class": "QE",
+      "country": "GB",
+      "model": "barham"
+    },
+    "valiant": {
+      "name": "英勇",
+      "native": "HMS Valiant",
+      "class": "QE",
+      "country": "GB",
+      "model": "valiant"
+    },
+    "warspite": {
+      "name": "厌战",
+      "native": "HMS Warspite",
+      "class": "QE",
+      "country": "GB",
+      "model": "warspite"
+    },
+    "malaya": {
+      "name": "马来亚",
+      "native": "HMS Malaya",
+      "class": "QE",
+      "country": "GB",
+      "model": "malaya"
+    },
+    "defence": {
+      "name": "防御",
+      "native": "HMS Defence",
+      "class": "Minotaur",
+      "country": "GB",
+      "model": "defence"
+    },
+    "warrior": {
+      "name": "武士",
+      "native": "HMS Warrior",
+      "class": "Warrior",
+      "country": "GB",
+      "model": "warrior"
+    },
+    "cochrane": {
+      "name": "科克伦",
+      "native": "HMS Cochrane",
+      "class": "Warrior",
+      "country": "GB",
+      "model": "warrior"
+    },
+    "dukeofedinburgh": {
+      "name": "爱丁堡公爵",
+      "native": "HMS Duke of Edinburgh",
+      "class": "Edinburgh",
+      "country": "GB",
+      "model": "dukeofedinburgh"
+    },
+    "blackprince": {
+      "name": "黑王子",
+      "native": "HMS Black Prince",
+      "class": "Edinburgh",
+      "country": "GB",
+      "model": "dukeofedinburgh"
+    },
+    "minotaur": {
+      "name": "弥诺陶洛斯",
+      "native": "HMS Minotaur",
+      "class": "Minotaur",
+      "country": "GB",
+      "model": "minotaur"
+    },
+    "hampshire": {
+      "name": "汉普郡",
+      "native": "HMS Hampshire",
+      "class": "Devonshire",
+      "country": "GB",
+      "model": "hampshire"
+    },
+    "shannon": {
+      "name": "香农",
+      "native": "HMS Shannon",
+      "class": "Minotaur",
+      "country": "GB",
+      "model": "shannon"
+    },
+    "galatea": {
+      "name": "加拉蒂亚",
+      "native": "HMS Galatea",
+      "class": "Arethusa",
+      "country": "GB",
+      "model": "galatea"
+    },
+    "phaeton": {
+      "name": "法厄同",
+      "native": "HMS Phaeton",
+      "class": "Arethusa",
+      "country": "GB",
+      "model": "phaeton"
+    },
+    "inconstant": {
+      "name": "无常",
+      "native": "HMS Inconstant",
+      "class": "Arethusa",
+      "country": "GB",
+      "model": "phaeton"
+    },
+    "royalist": {
+      "name": "保王党",
+      "native": "HMS Royalist",
+      "class": "Arethusa",
+      "country": "GB",
+      "model": "phaeton"
+    },
+    "cordelia": {
+      "name": "科迪莉亚",
+      "native": "HMS Cordelia",
+      "class": "Caroline",
+      "country": "GB",
+      "model": "cordelia"
+    },
+    "comus": {
+      "name": "科摩斯",
+      "native": "HMS Comus",
+      "class": "Caroline",
+      "country": "GB",
+      "model": "cordelia"
+    },
+    "caroline": {
+      "name": "卡罗琳",
+      "native": "HMS Caroline",
+      "class": "Caroline",
+      "country": "GB",
+      "model": "cordelia"
+    },
+    "southampton": {
+      "name": "南安普敦",
+      "native": "HMS Southampton",
+      "class": "Chatham",
+      "country": "GB",
+      "model": "southampton"
+    },
+    "birmingham": {
+      "name": "伯明翰",
+      "native": "HMS Birmingham",
+      "class": "Birmingham",
+      "country": "GB",
+      "model": "birmingham"
+    },
+    "nottingham": {
+      "name": "诺丁汉",
+      "native": "HMS Nottingham",
+      "class": "Birmingham",
+      "country": "GB",
+      "model": "birmingham"
+    },
+    "dublin": {
+      "name": "都柏林",
+      "native": "HMS Dublin",
+      "class": "Chatham",
+      "country": "GB",
+      "model": "dublin"
+    },
+    "falmouth": {
+      "name": "法尔茅斯",
+      "native": "HMS Falmouth",
+      "class": "Weymouth",
+      "country": "GB",
+      "model": "falmouth"
+    },
+    "yarmouth": {
+      "name": "雅茅斯",
+      "native": "HMS Yarmouth",
+      "class": "Weymouth",
+      "country": "GB",
+      "model": "yarmouth"
+    },
+    "birkenhead": {
+      "name": "伯肯黑德",
+      "native": "HMS Birkenhead",
+      "class": "Birkenhead",
+      "country": "GB",
+      "model": "birkenhead"
+    },
+    "chester": {
+      "name": "切斯特",
+      "native": "HMS Chester",
+      "class": "Birkenhead",
+      "country": "GB",
+      "model": "birkenhead"
+    },
+    "gloucester": {
+      "name": "格洛斯特",
+      "native": "HMS Gloucester",
+      "class": "Bristol",
+      "country": "GB",
+      "model": "gloucester"
+    },
+    "calliope": {
+      "name": "卡利俄佩",
+      "native": "HMS Calliope",
+      "class": "Calliope",
+      "country": "GB",
+      "model": "calliope"
+    },
+    "constance": {
+      "name": "坚定",
+      "native": "HMS Constance",
+      "class": "Cambrian",
+      "country": "GB",
+      "model": "constance"
+    },
+    "canterbury": {
+      "name": "坎特伯雷",
+      "native": "HMS Canterbury",
+      "class": "Cambrian",
+      "country": "GB",
+      "model": "constance"
+    },
+    "boadicea": {
+      "name": "布狄卡",
+      "native": "HMS Boadicea",
+      "class": "Boadicea",
+      "country": "GB",
+      "model": "boadicea"
+    },
+    "bellona": {
+      "name": "贝洛娜",
+      "native": "HMS Bellona",
+      "class": "Boadicea",
+      "country": "GB",
+      "model": "boadicea"
+    },
+    "active": {
+      "name": "主动",
+      "native": "HMS Active",
+      "class": "Active",
+      "country": "GB",
+      "model": "active"
+    },
+    "blanche": {
+      "name": "布兰奇",
+      "native": "HMS Blanche",
+      "class": "Blonde",
+      "country": "GB",
+      "model": "blanche"
+    },
+    "abdiel": {
+      "name": "阿卜迪尔",
+      "native": "HMS Abdiel",
+      "class": "Abdiel",
+      "country": "GB",
+      "model": "abdiel"
+    },
+    "oak": {
+      "name": "橡树",
+      "native": "HMS Oak",
+      "class": "Acheron",
+      "country": "GB",
+      "model": "oak"
+    },
+    "fearless": {
+      "name": "无畏惧",
+      "native": "HMS Fearless",
+      "class": "Active",
+      "country": "GB",
+      "model": "fearless"
+    },
+    "defender": {
+      "name": "保卫者",
+      "native": "HMS Defender",
+      "class": "Acheron",
+      "country": "GB",
+      "model": "defender"
+    },
+    "attack": {
+      "name": "进攻",
+      "native": "HMS Attack",
+      "class": "Acheron",
+      "country": "GB",
+      "model": "defender"
+    },
+    "hydra": {
+      "name": "九头蛇",
+      "native": "HMS Hydra",
+      "class": "Acheron",
+      "country": "GB",
+      "model": "defender"
+    },
+    "badger": {
+      "name": "獾",
+      "native": "HMS Badger",
+      "class": "Acheron",
+      "country": "GB",
+      "model": "defender"
+    },
+    "lizard": {
+      "name": "蜥蜴",
+      "native": "HMS Lizard",
+      "class": "Acheron",
+      "country": "GB",
+      "model": "defender"
+    },
+    "goshawk": {
+      "name": "苍鹰",
+      "native": "HMS Goshawk",
+      "class": "Acheron",
+      "country": "GB",
+      "model": "defender"
+    },
+    "lapwing": {
+      "name": "田凫",
+      "native": "HMS Lapwing",
+      "class": "Acheron",
+      "country": "GB",
+      "model": "defender"
+    },
+    "acheron": {
+      "name": "阿刻戎",
+      "native": "HMS Acheron",
+      "class": "Acheron",
+      "country": "GB",
+      "model": "acheron"
+    },
+    "ariel": {
+      "name": "爱丽儿",
+      "native": "HMS Ariel",
+      "class": "Acheron",
+      "country": "GB",
+      "model": "acheron"
+    },
+    "tipperary": {
+      "name": "蒂珀雷里",
+      "native": "HMS Tipperary",
+      "class": "Faulknor",
+      "country": "GB",
+      "model": "tipperary"
+    },
+    "spitfire": {
+      "name": "喷火",
+      "native": "HMS Spitfire",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "spitfire"
+    },
+    "sparrowhawk": {
+      "name": "雀鹰",
+      "native": "HMS Sparrowhawk",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "sparrowhawk"
+    },
+    "contest": {
+      "name": "竞逐",
+      "native": "HMS Contest",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "sparrowhawk"
+    },
+    "porpoise": {
+      "name": "鼠海豚",
+      "native": "HMS Porpoise",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "sparrowhawk"
+    },
+    "achates": {
+      "name": "阿卡忒斯",
+      "native": "HMS Achates",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "sparrowhawk"
+    },
+    "ambuscade": {
+      "name": "伏击",
+      "native": "HMS Ambuscade",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "sparrowhawk"
+    },
+    "christopher": {
+      "name": "克里斯托弗",
+      "native": "HMS Christopher",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "sparrowhawk"
+    },
+    "acasta": {
+      "name": "阿卡斯塔",
+      "native": "HMS Acasta",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "sparrowhawk"
+    },
+    "hardy": {
+      "name": "哈代",
+      "native": "HMS Hardy",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "sparrowhawk"
+    },
+    "midge": {
+      "name": "蠓",
+      "native": "HMS Midge",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "sparrowhawk"
+    },
+    "garland": {
+      "name": "花环",
+      "native": "HMS Garland",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "garland"
+    },
+    "unity": {
+      "name": "团结",
+      "native": "HMS Unity",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "garland"
+    },
+    "owl": {
+      "name": "猫头鹰",
+      "native": "HMS Owl",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "garland"
+    },
+    "broke": {
+      "name": "布罗克",
+      "native": "HMS Broke",
+      "class": "Faulknor",
+      "country": "GB",
+      "model": "broke"
+    },
+    "ardent": {
+      "name": "热忱",
+      "native": "HMS Ardent",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "ardent"
+    },
+    "fortune": {
+      "name": "幸运",
+      "native": "HMS Fortune",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "fortune"
+    },
+    "shark": {
+      "name": "鲨鱼",
+      "native": "HMS Shark",
+      "class": "Acasta",
+      "country": "GB",
+      "model": "shark"
+    },
+    "ophelia": {
+      "name": "奥菲莉娅",
+      "native": "HMS Ophelia",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "mischief": {
+      "name": "顽童",
+      "native": "HMS Mischief",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "ossory": {
+      "name": "奥索里",
+      "native": "HMS Ossory",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "martial": {
+      "name": "尚武",
+      "native": "HMS Martial",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "magic": {
+      "name": "魔法",
+      "native": "HMS Magic",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "mystic": {
+      "name": "神秘",
+      "native": "HMS Mystic",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "mons": {
+      "name": "蒙斯",
+      "native": "HMS Mons",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "mandate": {
+      "name": "命令",
+      "native": "HMS Mandate",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "marne": {
+      "name": "马恩",
+      "native": "HMS Marne",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "manners": {
+      "name": "曼纳斯",
+      "native": "HMS Manners",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "obedient": {
+      "name": "顺从",
+      "native": "HMS Obedient",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "mindful": {
+      "name": "留心",
+      "native": "HMS Mindful",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "marvel": {
+      "name": "奇迹",
+      "native": "HMS Marvel",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "onslaught": {
+      "name": "猛攻",
+      "native": "HMS Onslaught",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "maenad": {
+      "name": "迈那得",
+      "native": "HMS Maenad",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "narwhal": {
+      "name": "独角鲸",
+      "native": "HMS Narwhal",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "nessus": {
+      "name": "涅索斯",
+      "native": "HMS Nessus",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "noble": {
+      "name": "高贵",
+      "native": "HMS Noble",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "opal": {
+      "name": "蛋白石",
+      "native": "HMS Opal",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "nonsuch": {
+      "name": "无双",
+      "native": "HMS Nonsuch",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "menace": {
+      "name": "威胁",
+      "native": "HMS Menace",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "maryrose": {
+      "name": "玛丽玫瑰",
+      "native": "HMS Mary Rose",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "obdurate": {
+      "name": "坚决",
+      "native": "HMS Obdurate",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "moresby": {
+      "name": "莫尔兹比",
+      "native": "HMS Moresby",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "nestor": {
+      "name": "涅斯托尔",
+      "native": "HMS Nestor",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "nomad": {
+      "name": "游牧民",
+      "native": "HMS Nomad",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "nicator": {
+      "name": "尼卡托尔",
+      "native": "HMS Nicator",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "onslow": {
+      "name": "昂斯洛",
+      "native": "HMS Onslow",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "narborough": {
+      "name": "纳伯勒",
+      "native": "HMS Narborough",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "pelican": {
+      "name": "鹈鹕",
+      "native": "HMS Pelican",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "petard": {
+      "name": "爆破筒",
+      "native": "HMS Petard",
+      "class": "M",
+      "country": "GB",
+      "model": "ophelia"
+    },
+    "lydiard": {
+      "name": "利迪亚德",
+      "native": "HMS Lydiard",
+      "class": "Laforey",
+      "country": "GB",
+      "model": "lydiard"
+    },
+    "liberty": {
+      "name": "自由",
+      "native": "HMS Liberty",
+      "class": "Laforey",
+      "country": "GB",
+      "model": "liberty"
+    },
+    "landrail": {
+      "name": "秧鸡",
+      "native": "HMS Landrail",
+      "class": "Laforey",
+      "country": "GB",
+      "model": "liberty"
+    },
+    "laurel": {
+      "name": "月桂",
+      "native": "HMS Laurel",
+      "class": "Laforey",
+      "country": "GB",
+      "model": "liberty"
+    },
+    "moorsom": {
+      "name": "穆尔瑟姆",
+      "native": "HMS Moorsom",
+      "class": "M",
+      "country": "GB",
+      "model": "moorsom"
+    },
+    "morris": {
+      "name": "莫里斯",
+      "native": "HMS Morris",
+      "class": "M",
+      "country": "GB",
+      "model": "moorsom"
+    },
+    "castor": {
+      "name": "卡斯托尔",
+      "native": "HMS Castor",
+      "class": "Cambrian",
+      "country": "GB",
+      "model": "castor"
+    },
+    "minion": {
+      "name": "宠臣",
+      "native": "HMS Minion",
+      "class": "M",
+      "country": "GB",
+      "model": "minion"
+    },
+    "michael": {
+      "name": "迈克尔",
+      "native": "HMS Michael",
+      "class": "M",
+      "country": "GB",
+      "model": "minion"
+    },
+    "milbrook": {
+      "name": "米尔布鲁克",
+      "native": "HMS Milbrook",
+      "class": "M",
+      "country": "GB",
+      "model": "minion"
+    },
+    "munster": {
+      "name": "芒斯特",
+      "native": "HMS Munster",
+      "class": "M",
+      "country": "GB",
+      "model": "minion"
+    },
+    "kempenfelt": {
+      "name": "肯彭费尔特",
+      "native": "HMS Kempenfelt",
+      "class": "Marksman",
+      "country": "GB",
+      "model": "kempenfelt"
+    },
+    "moon": {
+      "name": "月亮",
+      "native": "HMS Moon",
+      "class": "Yarrow",
+      "country": "GB",
+      "model": "moon"
+    },
+    "mounsey": {
+      "name": "芒西",
+      "native": "HMS Mounsey",
+      "class": "Yarrow",
+      "country": "GB",
+      "model": "moon"
+    },
+    "morningstar": {
+      "name": "晨星",
+      "native": "HMS Morning Star",
+      "class": "Yarrow",
+      "country": "GB",
+      "model": "moon"
+    },
+    "nerissa": {
+      "name": "涅里莎",
+      "native": "HMS Nerissa",
+      "class": "Yarrow",
+      "country": "GB",
+      "model": "moon"
+    },
+    "faulknor": {
+      "name": "福克纳",
+      "native": "HMS Faulknor",
+      "class": "Faulknor",
+      "country": "GB",
+      "model": "faulknor"
+    },
+    "marksman": {
+      "name": "神射手",
+      "native": "HMS Marksman",
+      "class": "Marksman",
+      "country": "GB",
+      "model": "marksman"
+    },
+    "champion": {
+      "name": "冠军",
+      "native": "HMS Champion",
+      "class": "Calliope",
+      "country": "GB",
+      "model": "champion"
+    },
+    "termagant": {
+      "name": "悍妇",
+      "native": "HMS Termagant",
+      "class": "Talisman",
+      "country": "GB",
+      "model": "termagant"
+    },
+    "turbulent": {
+      "name": "骚动",
+      "native": "HMS Turbulent",
+      "class": "Talisman",
+      "country": "GB",
+      "model": "termagant"
+    },
+    "engadine": {
+      "name": "恩加丁",
+      "native": "HMS Engadine",
+      "class": "Engadine",
+      "country": "GB",
+      "model": "engadine"
+    },
+    "konig": {
+      "name": "国王",
+      "native": "SMS König",
+      "class": "Konig",
+      "country": "DE",
+      "model": "konig"
+    },
+    "grosserkurfurst": {
+      "name": "大选帝侯",
+      "native": "SMS Großer Kurfürst",
+      "class": "Konig",
+      "country": "DE",
+      "model": "grosserkurfurst"
+    },
+    "markgraf": {
+      "name": "边境伯爵",
+      "native": "SMS Markgraf",
+      "class": "Konig",
+      "country": "DE",
+      "model": "grosserkurfurst"
+    },
+    "kronprinz": {
+      "name": "皇储",
+      "native": "SMS Kronprinz",
+      "class": "Konig",
+      "country": "DE",
+      "model": "grosserkurfurst"
+    },
+    "kaiser": {
+      "name": "皇帝",
+      "native": "SMS Kaiser",
+      "class": "Kaiser",
+      "country": "DE",
+      "model": "kaiser"
+    },
+    "prinzregentluitpold": {
+      "name": "柳特波德摄政王",
+      "native": "SMS Prinzregent Luitpold",
+      "class": "Kaiser",
+      "country": "DE",
+      "model": "prinzregentluitpold"
+    },
+    "kaiserin": {
+      "name": "皇后",
+      "native": "SMS Kaiserin",
+      "class": "Kaiser",
+      "country": "DE",
+      "model": "kaiserin"
+    },
+    "friedrichdergrosse": {
+      "name": "腓特烈大帝",
+      "native": "SMS Friedrich der Große",
+      "class": "Kaiser",
+      "country": "DE",
+      "model": "friedrichdergrosse"
+    },
+    "ostfriesland": {
+      "name": "东弗里斯兰",
+      "native": "SMS Ostfriesland",
+      "class": "Helgoland",
+      "country": "DE",
+      "model": "ostfriesland"
+    },
+    "thuringen": {
+      "name": "图林根",
+      "native": "SMS Thüringen",
+      "class": "Helgoland",
+      "country": "DE",
+      "model": "thuringen"
+    },
+    "helgoland": {
+      "name": "黑尔戈兰",
+      "native": "SMS Helgoland",
+      "class": "Helgoland",
+      "country": "DE",
+      "model": "thuringen"
+    },
+    "oldenburg": {
+      "name": "奥尔登堡",
+      "native": "SMS Oldenburg",
+      "class": "Helgoland",
+      "country": "DE",
+      "model": "thuringen"
+    },
+    "posen": {
+      "name": "波森",
+      "native": "SMS Posen",
+      "class": "Nassau",
+      "country": "DE",
+      "model": "posen"
+    },
+    "rheinland": {
+      "name": "莱茵兰",
+      "native": "SMS Rheinland",
+      "class": "Nassau",
+      "country": "DE",
+      "model": "rheinland"
+    },
+    "nassau": {
+      "name": "拿骚",
+      "native": "SMS Nassau",
+      "class": "Nassau",
+      "country": "DE",
+      "model": "rheinland"
+    },
+    "westfalen": {
+      "name": "威斯特法伦",
+      "native": "SMS Westfalen",
+      "class": "Nassau",
+      "country": "DE",
+      "model": "rheinland"
+    },
+    "deutschland": {
+      "name": "德意志",
+      "native": "SMS Deutschland",
+      "class": "Deutschland",
+      "country": "DE",
+      "model": "deutschland"
+    },
+    "hessen": {
+      "name": "黑森",
+      "native": "SMS Hessen",
+      "class": "Braunschweig",
+      "country": "DE",
+      "model": "hessen"
+    },
+    "pommern": {
+      "name": "波美拉尼亚",
+      "native": "SMS Pommern",
+      "class": "Deutschland",
+      "country": "DE",
+      "model": "pommern"
+    },
+    "hannover": {
+      "name": "汉诺威",
+      "native": "SMS Hannover",
+      "class": "Deutschland",
+      "country": "DE",
+      "model": "hannover"
+    },
+    "schlesien": {
+      "name": "西里西亚",
+      "native": "SMS Schlesien",
+      "class": "Deutschland",
+      "country": "DE",
+      "model": "schlesien"
+    },
+    "schleswigholstein": {
+      "name": "石勒苏益格-荷尔斯泰因",
+      "native": "SMS Schleswig-Holstein",
+      "class": "Deutschland",
+      "country": "DE",
+      "model": "schleswigholstein"
+    },
+    "lutzow": {
+      "name": "吕措夫",
+      "native": "SMS Lützow",
+      "class": "Lutzow",
+      "country": "DE",
+      "model": "lutzow"
+    },
+    "derfflinger": {
+      "name": "德弗林格",
+      "native": "SMS Derfflinger",
+      "class": "Derfflinger",
+      "country": "DE",
+      "model": "derfflinger"
+    },
+    "seydlitz": {
+      "name": "塞德利茨",
+      "native": "SMS Seydlitz",
+      "class": "Seydlitz",
+      "country": "DE",
+      "model": "seydlitz"
+    },
+    "moltke": {
+      "name": "毛奇",
+      "native": "SMS Moltke",
+      "class": "Moltke",
+      "country": "DE",
+      "model": "moltke"
+    },
+    "vondertann": {
+      "name": "冯·德·坦恩",
+      "native": "SMS Von der Tann",
+      "class": "VonDerTann",
+      "country": "DE",
+      "model": "vondertann"
+    },
+    "frankfurt": {
+      "name": "法兰克福",
+      "native": "SMS Frankfurt",
+      "class": "Wiesbaden",
+      "country": "DE",
+      "model": "frankfurt"
+    },
+    "elbing": {
+      "name": "埃尔宾",
+      "native": "SMS Elbing",
+      "class": "Pillau",
+      "country": "DE",
+      "model": "elbing"
+    },
+    "pillau": {
+      "name": "皮劳",
+      "native": "SMS Pillau",
+      "class": "Pillau",
+      "country": "DE",
+      "model": "elbing"
+    },
+    "wiesbaden": {
+      "name": "威斯巴登",
+      "native": "SMS Wiesbaden",
+      "class": "Wiesbaden",
+      "country": "DE",
+      "model": "wiesbaden"
+    },
+    "stettin": {
+      "name": "斯德丁",
+      "native": "SMS Stettin",
+      "class": "Konigsberg",
+      "country": "DE",
+      "model": "stettin"
+    },
+    "munchen": {
+      "name": "慕尼黑",
+      "native": "SMS München",
+      "class": "Bremen",
+      "country": "DE",
+      "model": "munchen"
+    },
+    "hamburg": {
+      "name": "汉堡",
+      "native": "SMS Hamburg",
+      "class": "Bremen",
+      "country": "DE",
+      "model": "munchen"
+    },
+    "frauenlob": {
+      "name": "弗劳恩洛布",
+      "native": "SMS Frauenlob",
+      "class": "Gazelle",
+      "country": "DE",
+      "model": "frauenlob"
+    },
+    "stuttgart": {
+      "name": "斯图加特",
+      "native": "SMS Stuttgart",
+      "class": "Konigsberg",
+      "country": "DE",
+      "model": "stuttgart"
+    },
+    "rostock": {
+      "name": "罗斯托克",
+      "native": "SMS Rostock",
+      "class": "Karlsruhe",
+      "country": "DE",
+      "model": "rostock"
+    },
+    "regensburg": {
+      "name": "雷根斯堡",
+      "native": "SMS Regensburg",
+      "class": "Graudenz",
+      "country": "DE",
+      "model": "regensburg"
+    },
+    "g39": {
+      "name": "G39",
+      "native": "SMS G39",
+      "class": "G37",
+      "country": "DE",
+      "model": "g39"
+    },
+    "g40": {
+      "name": "G40",
+      "native": "SMS G40",
+      "class": "G37",
+      "country": "DE",
+      "model": "g40"
+    },
+    "g38": {
+      "name": "G38",
+      "native": "SMS G38",
+      "class": "G37",
+      "country": "DE",
+      "model": "g40"
+    },
+    "g37": {
+      "name": "G37",
+      "native": "SMS G37",
+      "class": "G37",
+      "country": "DE",
+      "model": "g40"
+    },
+    "s32": {
+      "name": "S32",
+      "native": "SMS S32",
+      "class": "S31",
+      "country": "DE",
+      "model": "s32"
+    },
+    "s36": {
+      "name": "S36",
+      "native": "SMS S36",
+      "class": "S31",
+      "country": "DE",
+      "model": "s32"
+    },
+    "s34": {
+      "name": "S34",
+      "native": "SMS S34",
+      "class": "S31",
+      "country": "DE",
+      "model": "s32"
+    },
+    "s33": {
+      "name": "S33",
+      "native": "SMS S33",
+      "class": "S31",
+      "country": "DE",
+      "model": "s32"
+    },
+    "s35": {
+      "name": "S35",
+      "native": "SMS S35",
+      "class": "S31",
+      "country": "DE",
+      "model": "s32"
+    },
+    "b98": {
+      "name": "B98",
+      "native": "SMS B98",
+      "class": "B97",
+      "country": "DE",
+      "model": "b98"
+    },
+    "g101": {
+      "name": "G101",
+      "native": "SMS G101",
+      "class": "G101",
+      "country": "DE",
+      "model": "g101"
+    },
+    "g102": {
+      "name": "G102",
+      "native": "SMS G102",
+      "class": "G101",
+      "country": "DE",
+      "model": "g101"
+    },
+    "g103": {
+      "name": "G103",
+      "native": "SMS G103",
+      "class": "G101",
+      "country": "DE",
+      "model": "g101"
+    },
+    "g104": {
+      "name": "G104",
+      "native": "SMS G104",
+      "class": "G101",
+      "country": "DE",
+      "model": "g101"
+    },
+    "b112": {
+      "name": "B112",
+      "native": "SMS B112",
+      "class": "B97",
+      "country": "DE",
+      "model": "b112"
+    },
+    "b97": {
+      "name": "B97",
+      "native": "SMS B97",
+      "class": "B97",
+      "country": "DE",
+      "model": "b112"
+    },
+    "b109": {
+      "name": "B109",
+      "native": "SMS B109",
+      "class": "B97",
+      "country": "DE",
+      "model": "b112"
+    },
+    "b110": {
+      "name": "B110",
+      "native": "SMS B110",
+      "class": "B97",
+      "country": "DE",
+      "model": "b112"
+    },
+    "b111": {
+      "name": "B111",
+      "native": "SMS B111",
+      "class": "B97",
+      "country": "DE",
+      "model": "b112"
+    },
+    "s53": {
+      "name": "S53",
+      "native": "SMS S53",
+      "class": "S49",
+      "country": "DE",
+      "model": "s53"
+    },
+    "v71": {
+      "name": "V71",
+      "native": "SMS V71",
+      "class": "V67",
+      "country": "DE",
+      "model": "v71"
+    },
+    "v73": {
+      "name": "V73",
+      "native": "SMS V73",
+      "class": "V67",
+      "country": "DE",
+      "model": "v71"
+    },
+    "v69": {
+      "name": "V69",
+      "native": "SMS V69",
+      "class": "V67",
+      "country": "DE",
+      "model": "v71"
+    },
+    "g88": {
+      "name": "G88",
+      "native": "SMS G88",
+      "class": "G85",
+      "country": "DE",
+      "model": "g88"
+    },
+    "g87": {
+      "name": "G87",
+      "native": "SMS G87",
+      "class": "G85",
+      "country": "DE",
+      "model": "g88"
+    },
+    "g86": {
+      "name": "G86",
+      "native": "SMS G86",
+      "class": "G85",
+      "country": "DE",
+      "model": "g88"
+    },
+    "v48": {
+      "name": "V48",
+      "native": "SMS V48",
+      "class": "V48",
+      "country": "DE",
+      "model": "v48"
+    },
+    "s54": {
+      "name": "S54",
+      "native": "SMS S54",
+      "class": "S49",
+      "country": "DE",
+      "model": "s54"
+    },
+    "s50": {
+      "name": "S50",
+      "native": "SMS S50",
+      "class": "S49",
+      "country": "DE",
+      "model": "s54"
+    },
+    "s51": {
+      "name": "S51",
+      "native": "SMS S51",
+      "class": "S49",
+      "country": "DE",
+      "model": "s54"
+    },
+    "s52": {
+      "name": "S52",
+      "native": "SMS S52",
+      "class": "S49",
+      "country": "DE",
+      "model": "s54"
+    },
+    "g42": {
+      "name": "G42",
+      "native": "SMS G42",
+      "class": "G41",
+      "country": "DE",
+      "model": "g42"
+    },
+    "g11": {
+      "name": "G11",
+      "native": "SMS G11",
+      "class": "G7",
+      "country": "DE",
+      "model": "g11"
+    },
+    "v2": {
+      "name": "V2",
+      "native": "SMS V2",
+      "class": "V1",
+      "country": "DE",
+      "model": "v2"
+    },
+    "v4": {
+      "name": "V4",
+      "native": "SMS V4",
+      "class": "V1",
+      "country": "DE",
+      "model": "v2"
+    },
+    "v6": {
+      "name": "V6",
+      "native": "SMS V6",
+      "class": "V1",
+      "country": "DE",
+      "model": "v2"
+    },
+    "v1": {
+      "name": "V1",
+      "native": "SMS V1",
+      "class": "V1",
+      "country": "DE",
+      "model": "v2"
+    },
+    "v3": {
+      "name": "V3",
+      "native": "SMS V3",
+      "class": "V1",
+      "country": "DE",
+      "model": "v2"
+    },
+    "v5": {
+      "name": "V5",
+      "native": "SMS V5",
+      "class": "V1",
+      "country": "DE",
+      "model": "v2"
+    },
+    "g8": {
+      "name": "G8",
+      "native": "SMS G8",
+      "class": "G7",
+      "country": "DE",
+      "model": "g8"
+    },
+    "g7": {
+      "name": "G7",
+      "native": "SMS G7",
+      "class": "G7",
+      "country": "DE",
+      "model": "g8"
+    },
+    "g9": {
+      "name": "G9",
+      "native": "SMS G9",
+      "class": "G7",
+      "country": "DE",
+      "model": "g8"
+    },
+    "g10": {
+      "name": "G10",
+      "native": "SMS G10",
+      "class": "G7",
+      "country": "DE",
+      "model": "g8"
+    },
+    "g41": {
+      "name": "G41",
+      "native": "SMS G41",
+      "class": "G41",
+      "country": "DE",
+      "model": "g41"
+    },
+    "v44": {
+      "name": "V44",
+      "native": "SMS V44",
+      "class": "V43",
+      "country": "DE",
+      "model": "v44"
+    },
+    "v45": {
+      "name": "V45",
+      "native": "SMS V45",
+      "class": "V43",
+      "country": "DE",
+      "model": "v44"
+    },
+    "v46": {
+      "name": "V46",
+      "native": "SMS V46",
+      "class": "V43",
+      "country": "DE",
+      "model": "v44"
+    },
+    "s24": {
+      "name": "S24",
+      "native": "SMS S24",
+      "class": "S13",
+      "country": "DE",
+      "model": "s24"
+    },
+    "s15": {
+      "name": "S15",
+      "native": "SMS S15",
+      "class": "S13",
+      "country": "DE",
+      "model": "s15"
+    },
+    "s17": {
+      "name": "S17",
+      "native": "SMS S17",
+      "class": "S13",
+      "country": "DE",
+      "model": "s15"
+    },
+    "s20": {
+      "name": "S20",
+      "native": "SMS S20",
+      "class": "S13",
+      "country": "DE",
+      "model": "s15"
+    },
+    "s16": {
+      "name": "S16",
+      "native": "SMS S16",
+      "class": "S13",
+      "country": "DE",
+      "model": "s15"
+    },
+    "s18": {
+      "name": "S18",
+      "native": "SMS S18",
+      "class": "S13",
+      "country": "DE",
+      "model": "s15"
+    },
+    "s19": {
+      "name": "S19",
+      "native": "SMS S19",
+      "class": "S13",
+      "country": "DE",
+      "model": "s15"
+    },
+    "s23": {
+      "name": "S23",
+      "native": "SMS S23",
+      "class": "S13",
+      "country": "DE",
+      "model": "s15"
+    },
+    "v189": {
+      "name": "V189",
+      "native": "SMS V189",
+      "class": "V189",
+      "country": "DE",
+      "model": "v189"
+    },
+    "v28": {
+      "name": "V28",
+      "native": "SMS V28",
+      "class": "V25",
+      "country": "DE",
+      "model": "v28"
+    },
+    "v27": {
+      "name": "V27",
+      "native": "SMS V27",
+      "class": "V25",
+      "country": "DE",
+      "model": "v27"
+    },
+    "v26": {
+      "name": "V26",
+      "native": "SMS V26",
+      "class": "V25",
+      "country": "DE",
+      "model": "v27"
+    },
+    "v30": {
+      "name": "V30",
+      "native": "SMS V30",
+      "class": "V25",
+      "country": "DE",
+      "model": "v27"
+    },
+    "v29": {
+      "name": "V29",
+      "native": "SMS V29",
+      "class": "V25",
+      "country": "DE",
+      "model": "v27"
+    },
+    "fjord": {
+      "name": "N. J. Fjord",
+      "native": "N. J. Fjord",
+      "class": "Fjord",
+      "country": "DK",
+      "model": "fjord"
+    },
+    "short184": {
+      "name": "肖特 184 · 8359",
+      "native": "Short 184 · 8359",
+      "class": "Short184",
+      "country": "GB",
+      "model": "short184"
+    },
+    "l11": {
+      "name": "L 11 号飞艇",
+      "native": "L 11 · LZ 41",
+      "class": "LZ41",
+      "country": "DE",
+      "model": "l11"
+    }
+  },
+  "models": {
+    "kinggeorgev": {
+      "key": "kinggeorgev@0",
+      "represents": [
+        "kinggeorgev"
+      ],
+      "model": {
+        "vertices": 90452,
+        "triangles": 75208,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -91.05,
+        -8.7,
+        -14.16336,
+        91.05,
+        50.23259,
+        15.25848
+      ],
+      "original": {
+        "file": "original/kinggeorgev.glb",
+        "bytes": 4439464,
+        "sha256": "87be42c43e4cc606b7851e72cb21ade436fe7467ad16c659ec79c5a2002934bc"
+      },
+      "optimised": {
+        "file": "optimised/kinggeorgev.glb",
+        "bytes": 915828,
+        "sha256": "6477c265dcf392f723a3844f10d77fdd0b47279c20b8a433b4ebaae06684a265"
+      },
+      "mediumModel": {
+        "vertices": 28358,
+        "triangles": 22640,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/kinggeorgev.glb",
+        "bytes": 380960,
+        "sha256": "ad9a60f221e8890ed888ef51c73cc1d742ac438b73a6c64647c626f147226250"
+      }
+    },
+    "ajax": {
+      "key": "KGV@0",
+      "represents": [
+        "ajax",
+        "centurion"
+      ],
+      "model": {
+        "vertices": 90384,
+        "triangles": 75174,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -91.05,
+        -8.7,
+        -14.16336,
+        91.05,
+        50.23259,
+        15.25848
+      ],
+      "original": {
+        "file": "original/ajax.glb",
+        "bytes": 4437060,
+        "sha256": "67736454e9e0a6574f72d194dabc6f68b7b411a483b8a10d697829bfe7d92039"
+      },
+      "optimised": {
+        "file": "optimised/ajax.glb",
+        "bytes": 915168,
+        "sha256": "d1a50e9e8af6079105d3c5ecf9155d74abca4cc337656d65a1b5de93967c4003"
+      },
+      "mediumModel": {
+        "vertices": 28330,
+        "triangles": 22626,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/ajax.glb",
+        "bytes": 380656,
+        "sha256": "83e1cc2a5d801a30391ea714f24c26127585201dc1b56b1c234571338e0be102"
+      }
+    },
+    "erin": {
+      "key": "Erin@0",
+      "represents": [
+        "erin"
+      ],
+      "model": {
+        "vertices": 91188,
+        "triangles": 74894,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -85.25,
+        -8.7,
+        -18.69013,
+        85.25,
+        50.14274,
+        18.69013
+      ],
+      "original": {
+        "file": "original/erin.glb",
+        "bytes": 4473748,
+        "sha256": "81119be297a979d89cfdca7579e190bd9d5585791b4051935321c3143e5c765c"
+      },
+      "optimised": {
+        "file": "optimised/erin.glb",
+        "bytes": 923384,
+        "sha256": "8df940e4ea3cb933824d94c90aabc3447c7382498fa6f8b072dddda02316c1e7"
+      },
+      "mediumModel": {
+        "vertices": 30934,
+        "triangles": 24086,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/erin.glb",
+        "bytes": 411788,
+        "sha256": "dbe2090693802d46c0ca6e4084335fc7f6d9d7a1f1942a31c8b75540d08e6a08"
+      }
+    },
+    "orion": {
+      "key": "orion@0",
+      "represents": [
+        "orion"
+      ],
+      "model": {
+        "vertices": 85256,
+        "triangles": 70584,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -88.55,
+        -8.4,
+        -14.05936,
+        88.55,
+        48.63277,
+        15.25848
+      ],
+      "original": {
+        "file": "original/orion.glb",
+        "bytes": 4193560,
+        "sha256": "5774189e99904b737c4d31d81ed629e348e7a5300d69e830c73aa1a3d347d464"
+      },
+      "optimised": {
+        "file": "optimised/orion.glb",
+        "bytes": 923380,
+        "sha256": "5f654916abdb3a2a82a54c5661268239ce76882dce4a5cae5712f3dd37c436c5"
+      },
+      "mediumModel": {
+        "vertices": 27434,
+        "triangles": 21900,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/orion.glb",
+        "bytes": 392216,
+        "sha256": "aadd579ba3b6cfe47d86fef33d8b87cc273222e38e342a90dbdb38b41da767db"
+      }
+    },
+    "monarch": {
+      "key": "Orion@0",
+      "represents": [
+        "monarch",
+        "conqueror",
+        "thunderer"
+      ],
+      "model": {
+        "vertices": 85188,
+        "triangles": 70550,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -88.55,
+        -8.4,
+        -14.05936,
+        88.55,
+        48.63277,
+        15.25848
+      ],
+      "original": {
+        "file": "original/monarch.glb",
+        "bytes": 4191176,
+        "sha256": "1eb9a3a3c9be1604a606215cce29c288699a75d23822348e88ee527a498f14a5"
+      },
+      "optimised": {
+        "file": "optimised/monarch.glb",
+        "bytes": 922736,
+        "sha256": "f10f6a08b16e8a51d1316c4a4ba15a729dff9ec2193aed8644bae1d2a215b024"
+      },
+      "mediumModel": {
+        "vertices": 27406,
+        "triangles": 21886,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/monarch.glb",
+        "bytes": 391932,
+        "sha256": "f2324ec1751bbace55d12a082767f0938925d81db3c5cab05d1d455abe43df68"
+      }
+    },
+    "ironduke": {
+      "key": "ironduke@0",
+      "represents": [
+        "ironduke"
+      ],
+      "model": {
+        "vertices": 114961,
+        "triangles": 97025,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -96.5499,
+        -9,
+        -16.97013,
+        94.9,
+        51.13251,
+        16.97013
+      ],
+      "original": {
+        "file": "original/ironduke.glb",
+        "bytes": 6026552,
+        "sha256": "5058d4223aad462f7aa1a4274923a8867efa4e04317f47136a7a9d3e567e97ba"
+      },
+      "optimised": {
+        "file": "optimised/ironduke.glb",
+        "bytes": 1189160,
+        "sha256": "74c18f510ad864647c2e07fa0bb56f4f75c8330798836ec32030a1cd08ddf859"
+      },
+      "mediumModel": {
+        "vertices": 35906,
+        "triangles": 29672,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/ironduke.glb",
+        "bytes": 476020,
+        "sha256": "8fb8d400822b4dd69f34e34016b1ff60b741636dace54eec164e5cbd055b0028"
+      }
+    },
+    "royaloak": {
+      "key": "Revenge@0",
+      "represents": [
+        "royaloak"
+      ],
+      "model": {
+        "vertices": 106754,
+        "triangles": 90444,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -94.6,
+        -9.3,
+        -17.08573,
+        94.6,
+        46.4931,
+        17.08573
+      ],
+      "original": {
+        "file": "original/royaloak.glb",
+        "bytes": 5620144,
+        "sha256": "edb57b5b982587bdc7101e9393024f8b71e3c6db743d6aa1204df7f0423a72c2"
+      },
+      "optimised": {
+        "file": "optimised/royaloak.glb",
+        "bytes": 1147812,
+        "sha256": "2ef697d08bdaf6b0adac9f33fef307e2cd371a4bb97ed05d4b7ef10124e31133"
+      },
+      "mediumModel": {
+        "vertices": 34402,
+        "triangles": 28734,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/royaloak.glb",
+        "bytes": 474500,
+        "sha256": "703e424b32c6889d06e4e3cf777cfdd7b0a4d8df1cc8a9efb1ace201eea597bd"
+      }
+    },
+    "superb": {
+      "key": "superb@0",
+      "represents": [
+        "superb"
+      ],
+      "model": {
+        "vertices": 89255,
+        "triangles": 75411,
+        "nodes": 36,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -80.15,
+        -8.2,
+        -21.93807,
+        80.15,
+        47.44241,
+        21.93807
+      ],
+      "original": {
+        "file": "original/superb.glb",
+        "bytes": 4443828,
+        "sha256": "d1535eeb48230451f967b0aaef8f85892f092851ce6f241037ff305bb1b0e6e1"
+      },
+      "optimised": {
+        "file": "optimised/superb.glb",
+        "bytes": 919456,
+        "sha256": "c60cad69da111c6787dfe98dc0ce364553bf645e946330a087f3f5e802cf2735"
+      },
+      "mediumModel": {
+        "vertices": 29687,
+        "triangles": 23531,
+        "nodes": 36,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/superb.glb",
+        "bytes": 376036,
+        "sha256": "2b87b2bfa84beb462ca8cfdb928b373791122e55712a56d6f04e206f2713eb8f"
+      }
+    },
+    "canada": {
+      "key": "Canada@0",
+      "represents": [
+        "canada"
+      ],
+      "model": {
+        "vertices": 100852,
+        "triangles": 82374,
+        "nodes": 44,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -100.7,
+        -8.8,
+        -18.90382,
+        100.7,
+        49.63289,
+        18.90348
+      ],
+      "original": {
+        "file": "original/canada.glb",
+        "bytes": 4974804,
+        "sha256": "29e571e4c5cceb45ea42bf558dbf68291fd839e1366f3f641a3ed3d19e821e19"
+      },
+      "optimised": {
+        "file": "optimised/canada.glb",
+        "bytes": 932440,
+        "sha256": "c5846d529ebb58592090415ea5b90b90e8b5beb026025c60406201a01b6f135e"
+      },
+      "mediumModel": {
+        "vertices": 35344,
+        "triangles": 27116,
+        "nodes": 44,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/canada.glb",
+        "bytes": 406580,
+        "sha256": "41a4904112c76370de408b6773a3496e7ef6d0e060f8e8fa4d337b1251e8da6c"
+      }
+    },
+    "benbow": {
+      "key": "benbow@0",
+      "represents": [
+        "benbow"
+      ],
+      "model": {
+        "vertices": 114763,
+        "triangles": 96867,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -96.5499,
+        -9,
+        -16.97013,
+        94.9,
+        51.13251,
+        16.97013
+      ],
+      "original": {
+        "file": "original/benbow.glb",
+        "bytes": 6015932,
+        "sha256": "7d77318a9dca5fc56c8bbf299aa4b1ebc4859e819ccec3996936cc347732e52e"
+      },
+      "optimised": {
+        "file": "optimised/benbow.glb",
+        "bytes": 1185948,
+        "sha256": "02d0e636cf746dd9a72017368e64dfaef50efcd49ba6faa20da36ea4648b5a3d"
+      },
+      "mediumModel": {
+        "vertices": 35786,
+        "triangles": 29592,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/benbow.glb",
+        "bytes": 475024,
+        "sha256": "0c5d762fa7914cc2cd910b94ab364bce4d7adc7778dfe5d51ffb9108721bbdb6"
+      }
+    },
+    "bellerophon": {
+      "key": "bellerophon@0",
+      "represents": [
+        "bellerophon"
+      ],
+      "model": {
+        "vertices": 89187,
+        "triangles": 75377,
+        "nodes": 36,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -80.15,
+        -8.2,
+        -21.93807,
+        80.15,
+        47.44241,
+        21.93807
+      ],
+      "original": {
+        "file": "original/bellerophon.glb",
+        "bytes": 4441472,
+        "sha256": "6a70a1897f9618cca5a97eb6bc043e211d49e45837bb6c9c0f3abe5d4ce17f64"
+      },
+      "optimised": {
+        "file": "optimised/bellerophon.glb",
+        "bytes": 918824,
+        "sha256": "497612dd65ee03268fcfbac0ff24b4ab76a2f0145412fd6efdcdb2621655f9e1"
+      },
+      "mediumModel": {
+        "vertices": 29659,
+        "triangles": 23517,
+        "nodes": 36,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/bellerophon.glb",
+        "bytes": 375768,
+        "sha256": "d12a4f880df5b63ae242c85c241002d39c15931775622bbbff09216881ffc8ea"
+      }
+    },
+    "temeraire": {
+      "key": "temeraire@0",
+      "represents": [
+        "temeraire"
+      ],
+      "model": {
+        "vertices": 89187,
+        "triangles": 75377,
+        "nodes": 36,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -80.15,
+        -8.2,
+        -21.93807,
+        80.15,
+        47.44241,
+        21.93807
+      ],
+      "original": {
+        "file": "original/temeraire.glb",
+        "bytes": 4441468,
+        "sha256": "0dadd1118bb6bd250c3c5b8184a738e69cc13d20b5e6bbdc39c6d9e7c7534da4"
+      },
+      "optimised": {
+        "file": "optimised/temeraire.glb",
+        "bytes": 918816,
+        "sha256": "f1a19ecf77821122259c9d89bfbf278df54e2a6e76ddd4b46462e1f2f3ef800c"
+      },
+      "mediumModel": {
+        "vertices": 29659,
+        "triangles": 23517,
+        "nodes": 36,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/temeraire.glb",
+        "bytes": 375760,
+        "sha256": "d4d6672dcb9ee35e83da140dbf086b063113b5dd561bfb187f41556186b977d2"
+      }
+    },
+    "vanguard": {
+      "key": "vanguard@0",
+      "represents": [
+        "vanguard"
+      ],
+      "model": {
+        "vertices": 94271,
+        "triangles": 79399,
+        "nodes": 40,
+        "omitted": 4,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -81.7,
+        -8.5,
+        -22.28807,
+        81.7,
+        47.29259,
+        22.28807
+      ],
+      "original": {
+        "file": "original/vanguard.glb",
+        "bytes": 4692444,
+        "sha256": "dc7b178e65176557da227b0f5322136fd4e332e1fe578538a7c46c02eaaa9270"
+      },
+      "optimised": {
+        "file": "optimised/vanguard.glb",
+        "bytes": 897788,
+        "sha256": "ef9a93c38eea7f1d69a953f92a32b988faa7164d312e8985ed5ec9d90670b2eb"
+      },
+      "mediumModel": {
+        "vertices": 31821,
+        "triangles": 25131,
+        "nodes": 40,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/vanguard.glb",
+        "bytes": 372636,
+        "sha256": "07ad8c23b70ad25255d332cc56c9e229c0b82472823b3944a1684987fb26644f"
+      }
+    },
+    "colossus": {
+      "key": "colossus@0",
+      "represents": [
+        "colossus"
+      ],
+      "model": {
+        "vertices": 91405,
+        "triangles": 76909,
+        "nodes": 44,
+        "omitted": 4,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -85.37565,
+        -8.2,
+        -22.00807,
+        83.15,
+        51.14209,
+        21.92047
+      ],
+      "original": {
+        "file": "original/colossus.glb",
+        "bytes": 4562308,
+        "sha256": "d6251b7d924e3012c15462b279ffd5792a59747251759cc264c797e1da1e6320"
+      },
+      "optimised": {
+        "file": "optimised/colossus.glb",
+        "bytes": 871340,
+        "sha256": "04dc1dd5bd7bca75cdf902ccbc0ebd7aef83a5ef3464c0769255b53cc08322fc"
+      },
+      "mediumModel": {
+        "vertices": 31681,
+        "triangles": 24899,
+        "nodes": 44,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/colossus.glb",
+        "bytes": 367576,
+        "sha256": "8459bc37c8158d0a2daa74f76e4e91b779288efa90557756acf9aeaa0548bae4"
+      }
+    },
+    "collingwood": {
+      "key": "collingwood@0",
+      "represents": [
+        "collingwood"
+      ],
+      "model": {
+        "vertices": 94271,
+        "triangles": 79399,
+        "nodes": 40,
+        "omitted": 4,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -81.7,
+        -8.5,
+        -22.28807,
+        81.7,
+        47.29259,
+        22.28807
+      ],
+      "original": {
+        "file": "original/collingwood.glb",
+        "bytes": 4692464,
+        "sha256": "1d8a49342c3ac55a93d5bc2c0b27f4a443288c36dfaecd84c83ddea7eb49e221"
+      },
+      "optimised": {
+        "file": "optimised/collingwood.glb",
+        "bytes": 897808,
+        "sha256": "c8b813336ef0ad7a343c3cbfa0fa857c13217559887a834cf070002e2d97f789"
+      },
+      "mediumModel": {
+        "vertices": 31821,
+        "triangles": 25131,
+        "nodes": 40,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/collingwood.glb",
+        "bytes": 372656,
+        "sha256": "5656265b5d991c21e206aa444c0ba172f99d39642f582078368b430d0fa36a3d"
+      }
+    },
+    "neptune": {
+      "key": "Neptune@0",
+      "represents": [
+        "neptune"
+      ],
+      "model": {
+        "vertices": 92215,
+        "triangles": 77595,
+        "nodes": 44,
+        "omitted": 4,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -83.2,
+        -8.5,
+        -21.84807,
+        83.2,
+        48.06255,
+        21.76047
+      ],
+      "original": {
+        "file": "original/neptune.glb",
+        "bytes": 4601652,
+        "sha256": "209076bd815393e23de38bfd5cf4b9f77caa18f48ba7fedd1f43a6219d823df7"
+      },
+      "optimised": {
+        "file": "optimised/neptune.glb",
+        "bytes": 921084,
+        "sha256": "6a2887de94d43f88a837bd5fc9c89728f3391570081cd319142547e53f99def3"
+      },
+      "mediumModel": {
+        "vertices": 31721,
+        "triangles": 24889,
+        "nodes": 44,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/neptune.glb",
+        "bytes": 380884,
+        "sha256": "b1b96b07b9e4f6fade61cbeeac2fcd5db835cc93c84724673bb9d8542924dcc8"
+      }
+    },
+    "stvincent": {
+      "key": "stvincent@0",
+      "represents": [
+        "stvincent"
+      ],
+      "model": {
+        "vertices": 94271,
+        "triangles": 79399,
+        "nodes": 40,
+        "omitted": 4,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -81.7,
+        -8.5,
+        -22.28807,
+        81.7,
+        47.29259,
+        22.28807
+      ],
+      "original": {
+        "file": "original/stvincent.glb",
+        "bytes": 4692456,
+        "sha256": "93b5ea03b047b5bf98624c10d9d5d809885dbb1b34a93a7604baffa2ef7fe0be"
+      },
+      "optimised": {
+        "file": "optimised/stvincent.glb",
+        "bytes": 897804,
+        "sha256": "afe0d426c4e39aff60b7789e4b0f461c59455b451ebc62328b6ae68493811a5b"
+      },
+      "mediumModel": {
+        "vertices": 31821,
+        "triangles": 25131,
+        "nodes": 40,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/stvincent.glb",
+        "bytes": 372648,
+        "sha256": "a466328f307dbe9763955228d2cf5bc3d0dee2cdf38b27949f18d69c3c421619"
+      }
+    },
+    "marlborough": {
+      "key": "marlborough@0",
+      "represents": [
+        "marlborough"
+      ],
+      "model": {
+        "vertices": 114763,
+        "triangles": 96867,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -96.5499,
+        -9,
+        -16.97013,
+        94.9,
+        51.13251,
+        16.97013
+      ],
+      "original": {
+        "file": "original/marlborough.glb",
+        "bytes": 6015956,
+        "sha256": "7c4e045f5407b40a18e94dd3b6ee1088a75e7fff3c39d1719a3ee704038b514d"
+      },
+      "optimised": {
+        "file": "optimised/marlborough.glb",
+        "bytes": 1185976,
+        "sha256": "5d096f27dc39c4eec5373ba9565750f92e5712bbde5d97b271913f67f210b5b7"
+      },
+      "mediumModel": {
+        "vertices": 35786,
+        "triangles": 29592,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/marlborough.glb",
+        "bytes": 475044,
+        "sha256": "a940081a830a8aa84a092c8b33eac7333c0c73efdfc58ab8c8af99e5dc327d56"
+      }
+    },
+    "revenge": {
+      "key": "revenge@0",
+      "represents": [
+        "revenge"
+      ],
+      "model": {
+        "vertices": 106870,
+        "triangles": 90522,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -94.6,
+        -9.3,
+        -17.08573,
+        94.6,
+        46.4931,
+        17.08573
+      ],
+      "original": {
+        "file": "original/revenge.glb",
+        "bytes": 5625152,
+        "sha256": "c3c9d8b849f839fb16fab41eb3b7bbb19db1442a965439be5e442331fe9476de"
+      },
+      "optimised": {
+        "file": "optimised/revenge.glb",
+        "bytes": 1149076,
+        "sha256": "6c43f6cf052b57ab97a9e8fadc1d137efc73606d054de6fdd7f8b2fc632909ee"
+      },
+      "mediumModel": {
+        "vertices": 34466,
+        "triangles": 28782,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/revenge.glb",
+        "bytes": 475236,
+        "sha256": "43f06ee08a3c81506fbb0e6e82cd9aefe1bd8d7e8567ff2bef84c94144c13f88"
+      }
+    },
+    "hercules": {
+      "key": "hercules@0",
+      "represents": [
+        "hercules"
+      ],
+      "model": {
+        "vertices": 91817,
+        "triangles": 77275,
+        "nodes": 44,
+        "omitted": 4,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -85.37565,
+        -8.2,
+        -22.00807,
+        83.15,
+        51.14209,
+        21.92047
+      ],
+      "original": {
+        "file": "original/hercules.glb",
+        "bytes": 4582888,
+        "sha256": "898b904347cfd70915bfc9c727a5d9e870c56de3d4404fa39c5fdbdd59412588"
+      },
+      "optimised": {
+        "file": "optimised/hercules.glb",
+        "bytes": 918348,
+        "sha256": "b8aefd24c0250b6e25b3dec75d5ed4e8525e0df53d9dc48545a7861148030ccc"
+      },
+      "mediumModel": {
+        "vertices": 31791,
+        "triangles": 24993,
+        "nodes": 44,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/hercules.glb",
+        "bytes": 382236,
+        "sha256": "056d524ba54678f9b4a2c0bdcebf8c329ad827d6eb1ff0cda0ba24d3ceb7b017"
+      }
+    },
+    "agincourt": {
+      "key": "Agincourt@0",
+      "represents": [
+        "agincourt"
+      ],
+      "model": {
+        "vertices": 109568,
+        "triangles": 89520,
+        "nodes": 56,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -102.35,
+        -9.1,
+        -18.46603,
+        102.35,
+        48.93276,
+        18.4657
+      ],
+      "original": {
+        "file": "original/agincourt.glb",
+        "bytes": 5412820,
+        "sha256": "264d026393f208bf3101b48eed7d73ab251a89bb9508c575d28eb3c6dfe55c91"
+      },
+      "optimised": {
+        "file": "optimised/agincourt.glb",
+        "bytes": 974012,
+        "sha256": "ae3843645e901d7a3f83f294d690d1f9e217cead67d886d1fbc4af4904268c59"
+      },
+      "mediumModel": {
+        "vertices": 39648,
+        "triangles": 30080,
+        "nodes": 56,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/agincourt.glb",
+        "bytes": 437324,
+        "sha256": "5ecc7a0b1062298ffc2aeaed639e2505291db837f3b50526a51686a07937cb98"
+      }
+    },
+    "lion": {
+      "key": "lion@0",
+      "represents": [
+        "lion"
+      ],
+      "model": {
+        "vertices": 111095,
+        "triangles": 93923,
+        "nodes": 10,
+        "omitted": 12,
+        "materialCount": 7
+      },
+      "boundsMetres": [
+        -106.7,
+        -9.9,
+        -14.4291,
+        106.7,
+        47.33297,
+        14.42907
+      ],
+      "original": {
+        "file": "original/lion.glb",
+        "bytes": 5864844,
+        "sha256": "9974a6bc1bee49c4dab9de22bd639a2ad50f3d0e1098212fee001bd7b4e482bb"
+      },
+      "optimised": {
+        "file": "optimised/lion.glb",
+        "bytes": 1288460,
+        "sha256": "1e00b7e0594e5af9fbadcaa4c92c8ffb0b5d55534b4dee66db2d72777aabd8cd"
+      },
+      "mediumModel": {
+        "vertices": 29810,
+        "triangles": 24242,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 7
+      },
+      "medium": {
+        "file": "medium/lion.glb",
+        "bytes": 432244,
+        "sha256": "3f58a6d285553d5e7a2cb27cebf7cfbd795ce11b0f5a5daadd6f1b7b131ebc9a"
+      }
+    },
+    "princessroyal": {
+      "key": "princessroyal@0",
+      "represents": [
+        "princessroyal"
+      ],
+      "model": {
+        "vertices": 111299,
+        "triangles": 94127,
+        "nodes": 10,
+        "omitted": 12,
+        "materialCount": 7
+      },
+      "boundsMetres": [
+        -106.7,
+        -9.9,
+        -14.4291,
+        106.7,
+        47.33297,
+        14.42907
+      ],
+      "original": {
+        "file": "original/princessroyal.glb",
+        "bytes": 5876312,
+        "sha256": "d68c8c75a2deb482279ef29dee60e0a5f2c5a108f67ff7a18fb4db498e429342"
+      },
+      "optimised": {
+        "file": "optimised/princessroyal.glb",
+        "bytes": 1292068,
+        "sha256": "1d3575522acc249cec31239258940c41a249d018087fd000c1491b020c971051"
+      },
+      "mediumModel": {
+        "vertices": 29858,
+        "triangles": 24290,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 7
+      },
+      "medium": {
+        "file": "medium/princessroyal.glb",
+        "bytes": 432944,
+        "sha256": "0e18da0f32f7251c52bc4328e4670f3150cf81ec7d1e9cda5e1d72ba9ccf634d"
+      }
+    },
+    "queenmary": {
+      "key": "QueenMary@0",
+      "represents": [
+        "queenmary"
+      ],
+      "model": {
+        "vertices": 112898,
+        "triangles": 95388,
+        "nodes": 10,
+        "omitted": 12,
+        "materialCount": 7
+      },
+      "boundsMetres": [
+        -106.7,
+        -9.9,
+        -14.20298,
+        106.7,
+        47.19304,
+        14.20341
+      ],
+      "original": {
+        "file": "original/queenmary.glb",
+        "bytes": 5956044,
+        "sha256": "79a59c5df0995494358ce45dfbd6d6122c5e693fb3891a9ed9cfbdfaa390afb2"
+      },
+      "optimised": {
+        "file": "optimised/queenmary.glb",
+        "bytes": 1257644,
+        "sha256": "1725b8225bebc31d9a8e540f25db8369b5a9f9dda8928bcf8af2eb4246d10702"
+      },
+      "mediumModel": {
+        "vertices": 30447,
+        "triangles": 24751,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 7
+      },
+      "medium": {
+        "file": "medium/queenmary.glb",
+        "bytes": 422716,
+        "sha256": "f0417b150c3b3c4dd0b583a71f555170427090eb07df7c27b2ff91fe1072b8e8"
+      }
+    },
+    "tiger": {
+      "key": "Tiger@0",
+      "represents": [
+        "tiger"
+      ],
+      "model": {
+        "vertices": 100099,
+        "triangles": 83605,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -108.3423,
+        -9.9,
+        -18.64516,
+        107.3,
+        48.183,
+        18.64516
+      ],
+      "original": {
+        "file": "original/tiger.glb",
+        "bytes": 5265984,
+        "sha256": "d9fe26fcd24eadb5b87bac42a5567a8e7a4d2f1b05d383280227b775cf3984bd"
+      },
+      "optimised": {
+        "file": "optimised/tiger.glb",
+        "bytes": 1093788,
+        "sha256": "b4e8475cce5ff59870487af92273e5fee2efcfe4405ff5fa4f26109c23a109c4"
+      },
+      "mediumModel": {
+        "vertices": 31629,
+        "triangles": 25081,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/tiger.glb",
+        "bytes": 432284,
+        "sha256": "374b0b06db2765fbf60a32b2ccc394d94e10305a31e1fcccc64523c074befd8a"
+      }
+    },
+    "newzealand": {
+      "key": "newzealand@0",
+      "represents": [
+        "newzealand"
+      ],
+      "model": {
+        "vertices": 95539,
+        "triangles": 79995,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -89.9,
+        -9.1,
+        -20.10807,
+        89.9,
+        52.23,
+        19.98047
+      ],
+      "original": {
+        "file": "original/newzealand.glb",
+        "bytes": 5036020,
+        "sha256": "7367b3321d75c222c513d0dd8fb5d3554713ebea4e749f2e32d0627b8f8ac082"
+      },
+      "optimised": {
+        "file": "optimised/newzealand.glb",
+        "bytes": 1107428,
+        "sha256": "1593f5c9faea02d6713c3494586062218efb282beebf1c2145c0de8345365fe2"
+      },
+      "mediumModel": {
+        "vertices": 27271,
+        "triangles": 22099,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/newzealand.glb",
+        "bytes": 405672,
+        "sha256": "21eecb64604b1faf4c847290eeaa689bf32a7a135e318d1c9d20754e7ee76687"
+      }
+    },
+    "indefatigable": {
+      "key": "indefatigable@0",
+      "represents": [
+        "indefatigable"
+      ],
+      "model": {
+        "vertices": 94543,
+        "triangles": 78961,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -89.9,
+        -9.1,
+        -20.10807,
+        89.9,
+        52.23,
+        19.98047
+      ],
+      "original": {
+        "file": "original/indefatigable.glb",
+        "bytes": 4978920,
+        "sha256": "0b6d534e49f33d6fef72776bac9a33391835483d0f9934db331a7417532febba"
+      },
+      "optimised": {
+        "file": "optimised/indefatigable.glb",
+        "bytes": 1091452,
+        "sha256": "60a1b2b42e3f44bfaf184a8afdb4187f63afb34242220d4150de5052d6dfa7af"
+      },
+      "mediumModel": {
+        "vertices": 27255,
+        "triangles": 22081,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/indefatigable.glb",
+        "bytes": 404732,
+        "sha256": "b7add67481ae9f22796b4933f8ced4d9b5044faed9a31ad0644cca9a1b831d64"
+      }
+    },
+    "invincible": {
+      "key": "invincible@0",
+      "represents": [
+        "invincible"
+      ],
+      "model": {
+        "vertices": 92457,
+        "triangles": 77709,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -86.4,
+        -9.1,
+        -12.70783,
+        86.4,
+        47.33204,
+        12.70783
+      ],
+      "original": {
+        "file": "original/invincible.glb",
+        "bytes": 4548700,
+        "sha256": "5f0164d9586e9e5b1b119c0871c4bdf5d821307efc6692dd5f7c5907d3357e68"
+      },
+      "optimised": {
+        "file": "optimised/invincible.glb",
+        "bytes": 1067780,
+        "sha256": "d4f1addabb6a1d11238b0ced9feae33ef2ca71f0cbd613a055a5fefb24230253"
+      },
+      "mediumModel": {
+        "vertices": 26487,
+        "triangles": 21553,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/invincible.glb",
+        "bytes": 395704,
+        "sha256": "aa90249aff9bdc7a22d13ee203d96df8057096d42e2991c21ce2cbdf9ad51cef"
+      }
+    },
+    "inflexible": {
+      "key": "inflexible@0",
+      "represents": [
+        "inflexible"
+      ],
+      "model": {
+        "vertices": 92125,
+        "triangles": 77467,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -86.4,
+        -9.1,
+        -12.70783,
+        86.4,
+        47.33204,
+        12.70783
+      ],
+      "original": {
+        "file": "original/inflexible.glb",
+        "bytes": 4533444,
+        "sha256": "09929f2f7a24dfe1a3040f5a15dcc4cd6c6e047338e15f7373ba8d2ce4f43d48"
+      },
+      "optimised": {
+        "file": "optimised/inflexible.glb",
+        "bytes": 1064788,
+        "sha256": "3b160ed0e56940515959233a18151d8a5c035327322e9c9c2a36e65a08ba8e59"
+      },
+      "mediumModel": {
+        "vertices": 26219,
+        "triangles": 21349,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/inflexible.glb",
+        "bytes": 392328,
+        "sha256": "578f4202ed1fcdc554a0e9f2f3c0e95b9be3c2b09cd591c2c2fefe2c50160569"
+      }
+    },
+    "indomitable": {
+      "key": "indomitable@0",
+      "represents": [
+        "indomitable"
+      ],
+      "model": {
+        "vertices": 94183,
+        "triangles": 78965,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -86.4,
+        -9.1,
+        -12.70783,
+        86.4,
+        47.33204,
+        12.70783
+      ],
+      "original": {
+        "file": "original/indomitable.glb",
+        "bytes": 4633880,
+        "sha256": "4187fcef65a1227831ff33bbd7aac2a3feb5ab3217e0c0a71eb311711c571268"
+      },
+      "optimised": {
+        "file": "optimised/indomitable.glb",
+        "bytes": 1110904,
+        "sha256": "42220f71d2b85e87b6ed8def89bc42a5d5ae4955000e3f889863e795f5676191"
+      },
+      "mediumModel": {
+        "vertices": 27073,
+        "triangles": 21981,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/indomitable.glb",
+        "bytes": 408512,
+        "sha256": "4fbc7325c647ca45ec16d1339214a07619bef0e60f5d5d0675da440e92162b1a"
+      }
+    },
+    "barham": {
+      "key": "barham@0",
+      "represents": [
+        "barham"
+      ],
+      "model": {
+        "vertices": 117960,
+        "triangles": 99814,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -98.1,
+        -9.3,
+        -17.23635,
+        98.1,
+        46.71321,
+        17.23635
+      ],
+      "original": {
+        "file": "original/barham.glb",
+        "bytes": 6220236,
+        "sha256": "d465efeb80c25badbd3ecbd8ef7d75508ae429ae1d7e00caccd09671d5cf44a3"
+      },
+      "optimised": {
+        "file": "optimised/barham.glb",
+        "bytes": 1286128,
+        "sha256": "02f0ee2d83f69f7c170b37c3a8953e96492a8dc22d434c8b47e024bd7b59bbb8"
+      },
+      "mediumModel": {
+        "vertices": 37844,
+        "triangles": 31550,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/barham.glb",
+        "bytes": 518004,
+        "sha256": "e7fcad2c43e8b8183110a7bfe7585f1166303a6952379886d56e86d807e98bff"
+      }
+    },
+    "valiant": {
+      "key": "valiant@0",
+      "represents": [
+        "valiant"
+      ],
+      "model": {
+        "vertices": 116356,
+        "triangles": 98476,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -98.1,
+        -9.3,
+        -17.23635,
+        98.1,
+        46.71321,
+        17.23635
+      ],
+      "original": {
+        "file": "original/valiant.glb",
+        "bytes": 6136140,
+        "sha256": "33c404c159f68625d5c1722a4d0d0897d716f6645d0db2a185b8a9c99440a878"
+      },
+      "optimised": {
+        "file": "optimised/valiant.glb",
+        "bytes": 1265420,
+        "sha256": "71f8c9d20aa62de4a39377a4afb7372f4fb6da1b1bf6a7698724b0d55f78da24"
+      },
+      "mediumModel": {
+        "vertices": 36930,
+        "triangles": 30814,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/valiant.glb",
+        "bytes": 506956,
+        "sha256": "4f54f86f635b31665ec4a12dea3913d939fd943868ddb7bd36e5ad43ed726f58"
+      }
+    },
+    "warspite": {
+      "key": "warspite@0",
+      "represents": [
+        "warspite"
+      ],
+      "model": {
+        "vertices": 116308,
+        "triangles": 98432,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -98.1,
+        -9.3,
+        -17.23635,
+        98.1,
+        46.71321,
+        17.23635
+      ],
+      "original": {
+        "file": "original/warspite.glb",
+        "bytes": 6133504,
+        "sha256": "92974879bf63e497fcbc18bc6ce12952a1a5dbade46b0063361bab5144f42b6b"
+      },
+      "optimised": {
+        "file": "optimised/warspite.glb",
+        "bytes": 1264224,
+        "sha256": "f37cebdfdd976e4a7bcd9c3b4179c7a728b45d73c715c3d984a507f2562e27c6"
+      },
+      "mediumModel": {
+        "vertices": 36894,
+        "triangles": 30780,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/warspite.glb",
+        "bytes": 506340,
+        "sha256": "efc5f533d2ca9a789f5b6d90b4be07357130fa237a7bca859d2ca964e852ee68"
+      }
+    },
+    "malaya": {
+      "key": "malaya@0",
+      "represents": [
+        "malaya"
+      ],
+      "model": {
+        "vertices": 116424,
+        "triangles": 98510,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -98.1,
+        -9.3,
+        -17.23635,
+        98.1,
+        46.71321,
+        17.23635
+      ],
+      "original": {
+        "file": "original/malaya.glb",
+        "bytes": 6138524,
+        "sha256": "bbda9ccf348f414cf8cd7cd6abdbcd17c9290e4bf1f8505062f49c20cc3727a8"
+      },
+      "optimised": {
+        "file": "optimised/malaya.glb",
+        "bytes": 1266016,
+        "sha256": "11004b25e3b7304c9d56cc3a87ace57fa17373a906cd723ad285cf7c90e1d6de"
+      },
+      "mediumModel": {
+        "vertices": 36958,
+        "triangles": 30828,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/malaya.glb",
+        "bytes": 507196,
+        "sha256": "a1833d0788e8a214a19832f8aa8dbb0badfbea4d2481d619060b294c2464a83c"
+      }
+    },
+    "defence": {
+      "key": "defence@0",
+      "represents": [
+        "defence"
+      ],
+      "model": {
+        "vertices": 86491,
+        "triangles": 70765,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -79.1,
+        -7.9,
+        -16.94517,
+        78.89435,
+        49.52,
+        16.94517
+      ],
+      "original": {
+        "file": "original/defence.glb",
+        "bytes": 4323516,
+        "sha256": "233041e74bc93959ed75dbb1d54d5b0729aecf2f1f311a4d1a483f65cb560dfe"
+      },
+      "optimised": {
+        "file": "optimised/defence.glb",
+        "bytes": 886420,
+        "sha256": "d9d594ab42785c66ceec05f93f88a7900e5e5134cc57bf9600e5a749b9935f05"
+      },
+      "mediumModel": {
+        "vertices": 29457,
+        "triangles": 23463,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/defence.glb",
+        "bytes": 380800,
+        "sha256": "8cd56e862fdb2d6b4249c9cb1e4297dd3494d07d32e9beea4c309cbf6a87ebdd"
+      }
+    },
+    "warrior": {
+      "key": "Warrior@0",
+      "represents": [
+        "warrior",
+        "cochrane"
+      ],
+      "model": {
+        "vertices": 80875,
+        "triangles": 66311,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -77,
+        -8.2,
+        -17.06654,
+        76.7998,
+        44.60199,
+        17.06654
+      ],
+      "original": {
+        "file": "original/warrior.glb",
+        "bytes": 4038988,
+        "sha256": "9644e13339bf855b7624e9d18db01667bf20ad09655baeaa462dd17e325b5beb"
+      },
+      "optimised": {
+        "file": "optimised/warrior.glb",
+        "bytes": 862116,
+        "sha256": "4f05cab6e2f150603528910a794a4ba2b8333258fb92a6f60fdd30da2baa9493"
+      },
+      "mediumModel": {
+        "vertices": 27333,
+        "triangles": 21953,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/warrior.glb",
+        "bytes": 370608,
+        "sha256": "1d9b4b3a4e9c34e75e022f99f42e8ca42a2da80cc8abef667c80969d0142adf2"
+      }
+    },
+    "dukeofedinburgh": {
+      "key": "Edinburgh@0",
+      "represents": [
+        "dukeofedinburgh",
+        "blackprince"
+      ],
+      "model": {
+        "vertices": 87163,
+        "triangles": 71559,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -77,
+        -8.2,
+        -17.07654,
+        76.7998,
+        44.98192,
+        17.07654
+      ],
+      "original": {
+        "file": "original/dukeofedinburgh.glb",
+        "bytes": 4355584,
+        "sha256": "feb3d8e5064f091f6f70afb59ff2e79a8cfa22739cf39ddf5de7200bfa54aec9"
+      },
+      "optimised": {
+        "file": "optimised/dukeofedinburgh.glb",
+        "bytes": 909936,
+        "sha256": "024b20e5a9a54b5eb3356c6ae8c5fd952f65450feba4b8393d563cf73366c5c5"
+      },
+      "mediumModel": {
+        "vertices": 27757,
+        "triangles": 22545,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/dukeofedinburgh.glb",
+        "bytes": 381532,
+        "sha256": "bb36211f625ed95096967fc9d8ae45858e355bafb22a1feef4017866ccf03b5c"
+      }
+    },
+    "minotaur": {
+      "key": "minotaur@0",
+      "represents": [
+        "minotaur"
+      ],
+      "model": {
+        "vertices": 86491,
+        "triangles": 70765,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -79.1,
+        -7.9,
+        -16.94517,
+        78.89435,
+        49.52,
+        16.94517
+      ],
+      "original": {
+        "file": "original/minotaur.glb",
+        "bytes": 4323540,
+        "sha256": "481f7cce3f5e1ffcdcf0ce960bc0857cb2895ad15eb476ac04bda3f8771925f4"
+      },
+      "optimised": {
+        "file": "optimised/minotaur.glb",
+        "bytes": 886440,
+        "sha256": "87d06484c8ab68b1ffbf1f7f4642bd3899ae645fe8c27c929370cd08273c4bbd"
+      },
+      "mediumModel": {
+        "vertices": 29457,
+        "triangles": 23463,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/minotaur.glb",
+        "bytes": 380820,
+        "sha256": "fd864b667021181675c06ebba681d3bfb2eccbb1210f8107bdb970910eca1ac2"
+      }
+    },
+    "hampshire": {
+      "key": "Devonshire@0",
+      "represents": [
+        "hampshire"
+      ],
+      "model": {
+        "vertices": 77327,
+        "triangles": 63543,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -72.15,
+        -7.3,
+        -14.31429,
+        71.96242,
+        42.30186,
+        14.31429
+      ],
+      "original": {
+        "file": "original/hampshire.glb",
+        "bytes": 3863768,
+        "sha256": "e9b7d1ff68a39bf0eb630512c68d74b731d9c9ed9cdc668748904d3b4782912e"
+      },
+      "optimised": {
+        "file": "optimised/hampshire.glb",
+        "bytes": 886452,
+        "sha256": "530550f6850e6a9ca64a73726f268449e3b8c3d1187cad55a2e56187ce94a9fe"
+      },
+      "mediumModel": {
+        "vertices": 25711,
+        "triangles": 21047,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/hampshire.glb",
+        "bytes": 386312,
+        "sha256": "6ebc008d74d017022888cf688f1c95b4ca92f2c5e798c71ebd0e44a84b45665b"
+      }
+    },
+    "shannon": {
+      "key": "Minotaur@0",
+      "represents": [
+        "shannon"
+      ],
+      "model": {
+        "vertices": 86423,
+        "triangles": 70731,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -79.1,
+        -7.9,
+        -16.94517,
+        78.89435,
+        49.52,
+        16.94517
+      ],
+      "original": {
+        "file": "original/shannon.glb",
+        "bytes": 4321128,
+        "sha256": "c4a14e53fdf204cb6504c32f228191770f70f27e88360a45f1f7e7b7c565f797"
+      },
+      "optimised": {
+        "file": "optimised/shannon.glb",
+        "bytes": 885784,
+        "sha256": "c364032b792fb0625b79e73399d103146eb274c5dc023a89cca179b1002f72d3"
+      },
+      "mediumModel": {
+        "vertices": 29429,
+        "triangles": 23449,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/shannon.glb",
+        "bytes": 380516,
+        "sha256": "2fcdbd6d6f0391f32aec324e1d79e6dc4b048fbde2784b4d42dee796675e373e"
+      }
+    },
+    "galatea": {
+      "key": "galatea@0",
+      "represents": [
+        "galatea"
+      ],
+      "model": {
+        "vertices": 58150,
+        "triangles": 48536,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -66.45,
+        -4.6,
+        -7.83918,
+        66.45,
+        36.5475,
+        7.83883
+      ],
+      "original": {
+        "file": "original/galatea.glb",
+        "bytes": 2939852,
+        "sha256": "a4094be3a062588aa427ad4c09b69fc06dde1613f53c0e43a046e8c030a565a2"
+      },
+      "optimised": {
+        "file": "optimised/galatea.glb",
+        "bytes": 711284,
+        "sha256": "cfbf410b9d1235f4641982581c32fec17548bec5685b3d07a47ff25d32d76dd2"
+      },
+      "mediumModel": {
+        "vertices": 20109,
+        "triangles": 16393,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/galatea.glb",
+        "bytes": 312536,
+        "sha256": "f6ae1b7a3faf4b435ad397f77a0710cae4c74159a76bebdc1ffc1461c1f61082"
+      }
+    },
+    "phaeton": {
+      "key": "Arethusa@0",
+      "represents": [
+        "phaeton",
+        "inconstant",
+        "royalist"
+      ],
+      "model": {
+        "vertices": 58150,
+        "triangles": 48536,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -66.45,
+        -4.6,
+        -7.83918,
+        66.45,
+        36.5475,
+        7.83883
+      ],
+      "original": {
+        "file": "original/phaeton.glb",
+        "bytes": 2939848,
+        "sha256": "45a3e3c33939accf799edd0778c18bc2b2e781d5a7a6636ab9a09e60ead608dd"
+      },
+      "optimised": {
+        "file": "optimised/phaeton.glb",
+        "bytes": 711276,
+        "sha256": "adb017291fa3f94a6486ec629a20fe1c3574cd8eb5f22b783c0e761cfbb3b8d9"
+      },
+      "mediumModel": {
+        "vertices": 20109,
+        "triangles": 16393,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/phaeton.glb",
+        "bytes": 312528,
+        "sha256": "2f73921825be76fb03cf1d2c441f8cd2b97bf91d6fa44d7cc5d05d82d4849a45"
+      }
+    },
+    "cordelia": {
+      "key": "Caroline@0",
+      "represents": [
+        "cordelia",
+        "comus",
+        "caroline"
+      ],
+      "model": {
+        "vertices": 61652,
+        "triangles": 51888,
+        "nodes": 24,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -68,
+        -4.9,
+        -8.0265,
+        68,
+        37.4,
+        8.0261
+      ],
+      "original": {
+        "file": "original/cordelia.glb",
+        "bytes": 3120688,
+        "sha256": "41605a92813b28e00ff2cc4fafe635cfc074e1e86192952b684b39459ecdd193"
+      },
+      "optimised": {
+        "file": "optimised/cordelia.glb",
+        "bytes": 741712,
+        "sha256": "ee9b054c259fb0f42d44719b90f4bcfecbdfbd68f565a8c573073c5d29b2792d"
+      },
+      "mediumModel": {
+        "vertices": 21393,
+        "triangles": 17391,
+        "nodes": 24,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/cordelia.glb",
+        "bytes": 319376,
+        "sha256": "29c365c6a2770d84ec8b70223600ee3950dc731dbd3fd2aac3f5d281b533bfd2"
+      }
+    },
+    "southampton": {
+      "key": "southampton@0",
+      "represents": [
+        "southampton"
+      ],
+      "model": {
+        "vertices": 79752,
+        "triangles": 66212,
+        "nodes": 18,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -69.55,
+        -4.9,
+        -11.33883,
+        69.55,
+        38.2525,
+        11.33883
+      ],
+      "original": {
+        "file": "original/southampton.glb",
+        "bytes": 3993044,
+        "sha256": "3d07bcc6cc4d350249f622cf353237575539181861fe76b705b5bb550c4a8b2e"
+      },
+      "optimised": {
+        "file": "optimised/southampton.glb",
+        "bytes": 747632,
+        "sha256": "7a9844308ec5cc8c8e584af9d74a59cafd7659d22b9e967d10d171b168b44669"
+      },
+      "mediumModel": {
+        "vertices": 27213,
+        "triangles": 22027,
+        "nodes": 18,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/southampton.glb",
+        "bytes": 305680,
+        "sha256": "4e443e830ba6a37a475e2cc64fef3f751521cb2f5aea986fa347fd01bbeb90ba"
+      }
+    },
+    "birmingham": {
+      "key": "Birmingham@0",
+      "represents": [
+        "birmingham",
+        "nottingham"
+      ],
+      "model": {
+        "vertices": 83181,
+        "triangles": 69243,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -69.65,
+        -4.9,
+        -11.45163,
+        69.65,
+        38.3075,
+        11.45163
+      ],
+      "original": {
+        "file": "original/birmingham.glb",
+        "bytes": 4165916,
+        "sha256": "9552e1cdd543ea79875e5b23526fc3a8ccdec4239f13f5c4178c8f4e31a26f31"
+      },
+      "optimised": {
+        "file": "optimised/birmingham.glb",
+        "bytes": 750520,
+        "sha256": "2639a92a92ee223f83572a998cd0823918ae2183bf01c965b5118253254f4ffc"
+      },
+      "mediumModel": {
+        "vertices": 28983,
+        "triangles": 23445,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/birmingham.glb",
+        "bytes": 309420,
+        "sha256": "c560a905eff324f563c3b867187db2672a5cc586c705eb6e80796316a876e3e3"
+      }
+    },
+    "dublin": {
+      "key": "Chatham@0",
+      "represents": [
+        "dublin"
+      ],
+      "model": {
+        "vertices": 79752,
+        "triangles": 66212,
+        "nodes": 18,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -69.55,
+        -4.9,
+        -11.33883,
+        69.55,
+        38.2525,
+        11.33883
+      ],
+      "original": {
+        "file": "original/dublin.glb",
+        "bytes": 3993024,
+        "sha256": "decfae33ee1adc416f92a3275039544c077505da97681a3ca20033cac8044565"
+      },
+      "optimised": {
+        "file": "optimised/dublin.glb",
+        "bytes": 747612,
+        "sha256": "b7be318b54c38e4c20d210426c4dfbb3281f7016eb08677fee87a031cddd52b3"
+      },
+      "mediumModel": {
+        "vertices": 27213,
+        "triangles": 22027,
+        "nodes": 18,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/dublin.glb",
+        "bytes": 305660,
+        "sha256": "25e7bae5ef8f8ee14ab133eb2a9dc62e669fc299830ee224c0d8d2f089e455a1"
+      }
+    },
+    "falmouth": {
+      "key": "falmouth@0",
+      "represents": [
+        "falmouth"
+      ],
+      "model": {
+        "vertices": 79688,
+        "triangles": 66164,
+        "nodes": 18,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -69.05,
+        -4.7,
+        -11.18843,
+        69.05,
+        37.9775,
+        11.18843
+      ],
+      "original": {
+        "file": "original/falmouth.glb",
+        "bytes": 3989928,
+        "sha256": "f42d1f83388aed95c44aa5a0c6c86dd95f9d3e83a32bc41a5e6be58f59c8d5fb"
+      },
+      "optimised": {
+        "file": "optimised/falmouth.glb",
+        "bytes": 746644,
+        "sha256": "c65bcf76d05538dd99c69fb9007924499f8f80bf41a2fe595045c3dc96526ddf"
+      },
+      "mediumModel": {
+        "vertices": 27213,
+        "triangles": 22027,
+        "nodes": 18,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/falmouth.glb",
+        "bytes": 305336,
+        "sha256": "020afa271c5f8720a56139ee55ba4db7936adf2567cc5a6c4d50d61f8ebcaf21"
+      }
+    },
+    "yarmouth": {
+      "key": "Weymouth@0",
+      "represents": [
+        "yarmouth"
+      ],
+      "model": {
+        "vertices": 79688,
+        "triangles": 66164,
+        "nodes": 18,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -69.05,
+        -4.7,
+        -11.18843,
+        69.05,
+        37.9775,
+        11.18843
+      ],
+      "original": {
+        "file": "original/yarmouth.glb",
+        "bytes": 3989920,
+        "sha256": "f35409b1c3cf471c72c6ffa7a41ac4a6525aef53e21f5ce2425ebc357a0c992f"
+      },
+      "optimised": {
+        "file": "optimised/yarmouth.glb",
+        "bytes": 746636,
+        "sha256": "68e6cf727fc3ab7f754a27afb360c503272a0593302285f521f787a68822a6b4"
+      },
+      "mediumModel": {
+        "vertices": 27213,
+        "triangles": 22027,
+        "nodes": 18,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/yarmouth.glb",
+        "bytes": 305332,
+        "sha256": "1049c8aff666d29f657405eb2ea4bd8c5f21c3859084cedc4bbd9f17bbe2ae73"
+      }
+    },
+    "birkenhead": {
+      "key": "Birkenhead@0",
+      "represents": [
+        "birkenhead",
+        "chester"
+      ],
+      "model": {
+        "vertices": 84878,
+        "triangles": 70320,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -69.55,
+        -4.9,
+        -11.01357,
+        69.55,
+        38.2525,
+        11.01357
+      ],
+      "original": {
+        "file": "original/birkenhead.glb",
+        "bytes": 4250108,
+        "sha256": "0ac40531eb31be419dfd9f1996ebb465152a2b521cc6b69dd5c4b9626cef9e38"
+      },
+      "optimised": {
+        "file": "optimised/birkenhead.glb",
+        "bytes": 723252,
+        "sha256": "c5860272654156051cb78d785ba80ac5aaabe3a5305077fae02ca543bf2dd997"
+      },
+      "mediumModel": {
+        "vertices": 29585,
+        "triangles": 23753,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/birkenhead.glb",
+        "bytes": 296296,
+        "sha256": "54fbc1f33d54f1d6ab2f528404e9c6a0b8eb2f9963730c7e199d7bd6d12a746f"
+      }
+    },
+    "gloucester": {
+      "key": "Bristol@0",
+      "represents": [
+        "gloucester"
+      ],
+      "model": {
+        "vertices": 59908,
+        "triangles": 49996,
+        "nodes": 6,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -69.05,
+        -4.7,
+        -8.75092,
+        69.05,
+        37.9775,
+        8.75092
+      ],
+      "original": {
+        "file": "original/gloucester.glb",
+        "bytes": 3002396,
+        "sha256": "22de95c0aecf93558be0804d5e15c08a766da6b95dd05c87b61e5d4a64843852"
+      },
+      "optimised": {
+        "file": "optimised/gloucester.glb",
+        "bytes": 775532,
+        "sha256": "930466a16d954fe063394d7a087424b7587fd2acb1fbde4a5ea9eb558516ebfa"
+      },
+      "mediumModel": {
+        "vertices": 19975,
+        "triangles": 16333,
+        "nodes": 6,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/gloucester.glb",
+        "bytes": 328832,
+        "sha256": "b4a245e01a7c2f7c994668459a81011a30281a9413ec1840957d84cecc6ac963"
+      }
+    },
+    "calliope": {
+      "key": "calliope@0",
+      "represents": [
+        "calliope"
+      ],
+      "model": {
+        "vertices": 59776,
+        "triangles": 50234,
+        "nodes": 24,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -67.95,
+        -4.5,
+        -8.0265,
+        67.95,
+        37.3725,
+        8.0261
+      ],
+      "original": {
+        "file": "original/calliope.glb",
+        "bytes": 3028320,
+        "sha256": "afdccce121988eb44e5e5eccac7743cdf30e538c43d909030f86128e610329f2"
+      },
+      "optimised": {
+        "file": "optimised/calliope.glb",
+        "bytes": 718420,
+        "sha256": "a129fd8dbe997e3f05d5b7d2c00b31753b5703a761f5e81741ffc05e29820ebe"
+      },
+      "mediumModel": {
+        "vertices": 20865,
+        "triangles": 16913,
+        "nodes": 24,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/calliope.glb",
+        "bytes": 312472,
+        "sha256": "4fbf6c72bc46091d4be102b7c0f2efba849d2bd4629e37c3ac6cef330265832e"
+      }
+    },
+    "constance": {
+      "key": "Cambrian@0",
+      "represents": [
+        "constance",
+        "canterbury"
+      ],
+      "model": {
+        "vertices": 60691,
+        "triangles": 50781,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -67.95,
+        -4.5,
+        -8.0265,
+        67.95,
+        37.3725,
+        8.0261
+      ],
+      "original": {
+        "file": "original/constance.glb",
+        "bytes": 3068168,
+        "sha256": "280f8ebc7837cc512143b00688ff1ba56d1eea04f377bbb38ea0b68848d9ca66"
+      },
+      "optimised": {
+        "file": "optimised/constance.glb",
+        "bytes": 701240,
+        "sha256": "8a811448e72dbc4938936c7ab5d3a25a0090160d3d11338afc67b1048ea1507c"
+      },
+      "mediumModel": {
+        "vertices": 21411,
+        "triangles": 17389,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/constance.glb",
+        "bytes": 309648,
+        "sha256": "ef9deb439808521b4a6482d7a8e60031a1e447e4536b0dce97485e8285771a44"
+      }
+    },
+    "boadicea": {
+      "key": "Boadicea@0",
+      "represents": [
+        "boadicea",
+        "bellona"
+      ],
+      "model": {
+        "vertices": 65794,
+        "triangles": 54406,
+        "nodes": 14,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -61.7,
+        -4.3,
+        -8.57773,
+        61.7,
+        33.935,
+        8.57773
+      ],
+      "original": {
+        "file": "original/boadicea.glb",
+        "bytes": 3303284,
+        "sha256": "9f7f624511f21dcc320386b5ca7b31d0728dae4c313f6b1d5541bb4f0c4fff14"
+      },
+      "optimised": {
+        "file": "optimised/boadicea.glb",
+        "bytes": 672912,
+        "sha256": "3dda373b867ef91fb11a43cb14b7f4462f5807ab7a32edb047191cdeda08a525"
+      },
+      "mediumModel": {
+        "vertices": 23017,
+        "triangles": 18715,
+        "nodes": 14,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/boadicea.glb",
+        "bytes": 292896,
+        "sha256": "2204643d7f27663fd73f9f6d661f9f79b5769127c85b17e85d1f8aa4ed63f718"
+      }
+    },
+    "active": {
+      "key": "Active@0",
+      "represents": [
+        "active"
+      ],
+      "model": {
+        "vertices": 80238,
+        "triangles": 66242,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -61.7,
+        -4.3,
+        -8.61533,
+        61.7,
+        33.935,
+        8.61533
+      ],
+      "original": {
+        "file": "original/active.glb",
+        "bytes": 4023364,
+        "sha256": "55d3d85591803360a1071ac84e579c8792ea4c700a7d33b7fb5efdddaa6480b3"
+      },
+      "optimised": {
+        "file": "optimised/active.glb",
+        "bytes": 673368,
+        "sha256": "39d349633c69e22ff9d8f0867bf2cebb931908359da8aee8536cabcc13f2ce4d"
+      },
+      "mediumModel": {
+        "vertices": 28721,
+        "triangles": 23075,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/active.glb",
+        "bytes": 288128,
+        "sha256": "a4ae923f6357eff37f64469733eebd7495fe51997585ddf1ee81689b6d980705"
+      }
+    },
+    "blanche": {
+      "key": "Blonde@0",
+      "represents": [
+        "blanche"
+      ],
+      "model": {
+        "vertices": 80142,
+        "triangles": 66186,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -61.7,
+        -4.4,
+        -8.57773,
+        61.7,
+        33.935,
+        8.57773
+      ],
+      "original": {
+        "file": "original/blanche.glb",
+        "bytes": 4018788,
+        "sha256": "8e8dff92281c3aacdc0a81134705587296494b25776cb37631b418e5d1731d91"
+      },
+      "optimised": {
+        "file": "optimised/blanche.glb",
+        "bytes": 672856,
+        "sha256": "3997bc400e86dc8fc5d2e936e02a97cab93deba478dea9d8aa0575fb099f37a5"
+      },
+      "mediumModel": {
+        "vertices": 28721,
+        "triangles": 23075,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/blanche.glb",
+        "bytes": 288060,
+        "sha256": "8b6da88c7e7622cf5b05398dda3e6503fc7a25cde992e59a8009a4b34fd53e16"
+      }
+    },
+    "abdiel": {
+      "key": "Abdiel@0",
+      "represents": [
+        "abdiel"
+      ],
+      "model": {
+        "vertices": 40982,
+        "triangles": 33608,
+        "nodes": 6,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -50.465,
+        -3,
+        -5.06336,
+        49.5,
+        33.1,
+        5.06336
+      ],
+      "original": {
+        "file": "original/abdiel.glb",
+        "bytes": 2070256,
+        "sha256": "6c9c8fec43643ecd7026d11f475d28431840b2ecbbbacff0f0b8a435e5fde138"
+      },
+      "optimised": {
+        "file": "optimised/abdiel.glb",
+        "bytes": 597380,
+        "sha256": "438a2fd009d0bec2facd71110dd2d4054b448bd94c36d8e385140f6608cc3f01"
+      },
+      "mediumModel": {
+        "vertices": 19770,
+        "triangles": 16080,
+        "nodes": 6,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/abdiel.glb",
+        "bytes": 332900,
+        "sha256": "57b52043074878596b83872a34004f75cb01a849edc1448798199e037bc7e5be"
+      }
+    },
+    "oak": {
+      "key": "YarrowI@0",
+      "represents": [
+        "oak"
+      ],
+      "model": {
+        "vertices": 33322,
+        "triangles": 27416,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -37.5,
+        -2.7,
+        -5.43191,
+        37.5,
+        21.78,
+        5.43191
+      ],
+      "original": {
+        "file": "original/oak.glb",
+        "bytes": 1699992,
+        "sha256": "b4a55a56de6b44764c766f7e0436bc7bf40ba00f8ae4aecfae300c422c4ba63f"
+      },
+      "optimised": {
+        "file": "optimised/oak.glb",
+        "bytes": 495888,
+        "sha256": "1f4738786f62c162c37abc0ffabce27d1eacd0a5e6537868932d1b1a029408c0"
+      },
+      "mediumModel": {
+        "vertices": 16708,
+        "triangles": 13714,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/oak.glb",
+        "bytes": 297824,
+        "sha256": "a739b2fe5bf43f8d94e65acdeee9dfb7b93291d941c526a9c74b23f2828ed610"
+      }
+    },
+    "fearless": {
+      "key": "fearless@0",
+      "represents": [
+        "fearless"
+      ],
+      "model": {
+        "vertices": 80238,
+        "triangles": 66242,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -61.7,
+        -4.3,
+        -8.61533,
+        61.7,
+        33.935,
+        8.61533
+      ],
+      "original": {
+        "file": "original/fearless.glb",
+        "bytes": 4023376,
+        "sha256": "305f767b012435f4bb030e201d60d60872d6b30beaa120dac40f607a78d11adb"
+      },
+      "optimised": {
+        "file": "optimised/fearless.glb",
+        "bytes": 673380,
+        "sha256": "ab474b31195b914a1d45e853ce4318836a451ef327aa9e763484fb68d4741080"
+      },
+      "mediumModel": {
+        "vertices": 28721,
+        "triangles": 23075,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/fearless.glb",
+        "bytes": 288140,
+        "sha256": "e2e7a94583281c9d676b8c7d77bdcb4896994d26fb5db28bc3227104066d46d8"
+      }
+    },
+    "defender": {
+      "key": "Acheron@0",
+      "represents": [
+        "defender",
+        "attack",
+        "hydra",
+        "badger",
+        "lizard",
+        "goshawk",
+        "lapwing"
+      ],
+      "model": {
+        "vertices": 33322,
+        "triangles": 27416,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -37.5,
+        -2.7,
+        -5.42688,
+        37.5,
+        21.78,
+        5.42688
+      ],
+      "original": {
+        "file": "original/defender.glb",
+        "bytes": 1700008,
+        "sha256": "d13d709d17e65f31215ae8a0a73d8ae75a6598f55b10007d39c59877cb6b260c"
+      },
+      "optimised": {
+        "file": "optimised/defender.glb",
+        "bytes": 496068,
+        "sha256": "e01eee2e1bad0e22c46411fb3db4ef2e4afdab6c5e9f583bff5fb7a933f60dd5"
+      },
+      "mediumModel": {
+        "vertices": 16708,
+        "triangles": 13714,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/defender.glb",
+        "bytes": 297792,
+        "sha256": "9ec44462d4c8b891f60945aa3bf9c3e86df2d4d6733d421003397e7c141edbf7"
+      }
+    },
+    "acheron": {
+      "key": "ThornycroftI@0",
+      "represents": [
+        "acheron",
+        "ariel"
+      ],
+      "model": {
+        "vertices": 33322,
+        "triangles": 27416,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -37.5,
+        -2.7,
+        -5.4238,
+        37.5,
+        21.78,
+        5.4238
+      ],
+      "original": {
+        "file": "original/acheron.glb",
+        "bytes": 1700012,
+        "sha256": "dc3556aac567e4e60b0c660b1ab33a0e58fae231f558d8807fef39c6163bb182"
+      },
+      "optimised": {
+        "file": "optimised/acheron.glb",
+        "bytes": 495936,
+        "sha256": "d81a03d85be410d9bddfde5d1fc4c5f2070cc884c6cfaeda2a25858ac1218a91"
+      },
+      "mediumModel": {
+        "vertices": 16708,
+        "triangles": 13714,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/acheron.glb",
+        "bytes": 297864,
+        "sha256": "82ae20df6d88b77331c80ec4c626348f8aa01b51806847239e22fdf78f530116"
+      }
+    },
+    "tipperary": {
+      "key": "tipperary@0",
+      "represents": [
+        "tipperary"
+      ],
+      "model": {
+        "vertices": 51584,
+        "triangles": 42482,
+        "nodes": 16,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -50.485,
+        -3.6,
+        -6.94209,
+        50.485,
+        25.84832,
+        6.94209
+      ],
+      "original": {
+        "file": "original/tipperary.glb",
+        "bytes": 2603456,
+        "sha256": "fbd9658579bff7e77e6a8bcf79b9186c5d7a81b49d2d70f40d1972ea2c079754"
+      },
+      "optimised": {
+        "file": "optimised/tipperary.glb",
+        "bytes": 581508,
+        "sha256": "c4df8980b1accff2273688849ff43a7bf14e69989404ad1f2493a95a13ce9168"
+      },
+      "mediumModel": {
+        "vertices": 22864,
+        "triangles": 18686,
+        "nodes": 16,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/tipperary.glb",
+        "bytes": 319508,
+        "sha256": "d5701e118e7a24e7923c857c361a7f3064c472d6f413a3b1985ceec0c1745dac"
+      }
+    },
+    "spitfire": {
+      "key": "SpitfireK@0",
+      "represents": [
+        "spitfire"
+      ],
+      "model": {
+        "vertices": 38027,
+        "triangles": 31369,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -40.75,
+        -3.2,
+        -4.28336,
+        40.75,
+        21.78,
+        4.28336
+      ],
+      "original": {
+        "file": "original/spitfire.glb",
+        "bytes": 1933604,
+        "sha256": "7672ad64e6e267772670a4cacef89df31bfce132ff22ff291495368eb35f9127"
+      },
+      "optimised": {
+        "file": "optimised/spitfire.glb",
+        "bytes": 525940,
+        "sha256": "35505976debf58fc36543b0ddbb3fab1e9f8b0772a9f59ff09d9fe2a2083ed11"
+      },
+      "mediumModel": {
+        "vertices": 18280,
+        "triangles": 15036,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/spitfire.glb",
+        "bytes": 306780,
+        "sha256": "1ec9100801a96ca66ad8ca7b02f6b7dc5dcb9ea01e3efc5ee6d2658dc863e96d"
+      }
+    },
+    "sparrowhawk": {
+      "key": "Acasta@0",
+      "represents": [
+        "sparrowhawk",
+        "contest",
+        "porpoise",
+        "achates",
+        "ambuscade",
+        "christopher",
+        "acasta",
+        "hardy",
+        "midge"
+      ],
+      "model": {
+        "vertices": 38115,
+        "triangles": 31461,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -40.75,
+        -3.2,
+        -4.28336,
+        40.75,
+        21.78,
+        4.28336
+      ],
+      "original": {
+        "file": "original/sparrowhawk.glb",
+        "bytes": 1937516,
+        "sha256": "f44aa9eca3651b6b4f078f7922c8ff219b3fdf8f1eef734cef0dbb9ff4617856"
+      },
+      "optimised": {
+        "file": "optimised/sparrowhawk.glb",
+        "bytes": 527320,
+        "sha256": "afab086408709e5bef3abde3dafb1b2e82e7024b60521306625eeebbde0cecee"
+      },
+      "mediumModel": {
+        "vertices": 18264,
+        "triangles": 15036,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/sparrowhawk.glb",
+        "bytes": 306016,
+        "sha256": "68772bfffd26c6462b4115e9d3d2e7f261f09f208f5dc9eed28d8e35d9d48880"
+      }
+    },
+    "garland": {
+      "key": "QFK@0",
+      "represents": [
+        "garland",
+        "unity",
+        "owl"
+      ],
+      "model": {
+        "vertices": 38067,
+        "triangles": 31317,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -40.75,
+        -3.2,
+        -4.28336,
+        40.75,
+        21.78,
+        4.28336
+      ],
+      "original": {
+        "file": "original/garland.glb",
+        "bytes": 1934532,
+        "sha256": "dd441bb938aabc51d59ed2b2ad57c701c225623edbef35db4feb38757b6d2db6"
+      },
+      "optimised": {
+        "file": "optimised/garland.glb",
+        "bytes": 527072,
+        "sha256": "09689805b48ebcb25ecd1392b37eeb1d2627f0d46ccb0cbad8d034c4a441d892"
+      },
+      "mediumModel": {
+        "vertices": 18372,
+        "triangles": 15036,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/garland.glb",
+        "bytes": 306464,
+        "sha256": "f5b75b3f410e7c5fee82ab61a4edeeda9e8c8ec6a6198e32d32dff42e5d62216"
+      }
+    },
+    "broke": {
+      "key": "broke@0",
+      "represents": [
+        "broke"
+      ],
+      "model": {
+        "vertices": 51584,
+        "triangles": 42482,
+        "nodes": 16,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -50.485,
+        -3.6,
+        -6.94209,
+        50.485,
+        25.84832,
+        6.94209
+      ],
+      "original": {
+        "file": "original/broke.glb",
+        "bytes": 2603436,
+        "sha256": "9e37e8c60787e473bd8161cb22ffcac261757faee97535f91ee38f50a3665323"
+      },
+      "optimised": {
+        "file": "optimised/broke.glb",
+        "bytes": 581488,
+        "sha256": "8ad29913e14a8c4a1450e6a02802370dc69f16851848d9771bcc343ced2b239e"
+      },
+      "mediumModel": {
+        "vertices": 22864,
+        "triangles": 18686,
+        "nodes": 16,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/broke.glb",
+        "bytes": 319492,
+        "sha256": "4216d6edbd9aab94a1ecb0147694cc79c9dd4d426d7b695601f26d72143d36d5"
+      }
+    },
+    "ardent": {
+      "key": "ArdentK@0",
+      "represents": [
+        "ardent"
+      ],
+      "model": {
+        "vertices": 35911,
+        "triangles": 29483,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -40.75,
+        -3.2,
+        -4.28336,
+        40.75,
+        21.78,
+        4.28336
+      ],
+      "original": {
+        "file": "original/ardent.glb",
+        "bytes": 1828664,
+        "sha256": "e7f057afee8c3fba5d3c06d77fe08126658950a0003dbe569c8fa31b20218ab4"
+      },
+      "optimised": {
+        "file": "optimised/ardent.glb",
+        "bytes": 499528,
+        "sha256": "085510833a531fd4cac4a52502dc8808b3eedeb6dc67d08c13fab729f096f50f"
+      },
+      "mediumModel": {
+        "vertices": 17604,
+        "triangles": 14370,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/ardent.glb",
+        "bytes": 296432,
+        "sha256": "5811ee2455d86faa8bf2da55caee6b9d8217c7ec2fa45729fd8d5e8e59ce504c"
+      }
+    },
+    "fortune": {
+      "key": "FortuneK@0",
+      "represents": [
+        "fortune"
+      ],
+      "model": {
+        "vertices": 39331,
+        "triangles": 32289,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -40.75,
+        -3.2,
+        -4.28336,
+        40.75,
+        21.78,
+        4.28336
+      ],
+      "original": {
+        "file": "original/fortune.glb",
+        "bytes": 1996956,
+        "sha256": "a79ca8ea87e296cfbd654a6054e18003913ff1fe0b3748a826044433d9586225"
+      },
+      "optimised": {
+        "file": "optimised/fortune.glb",
+        "bytes": 525832,
+        "sha256": "3609e3238e1643996e6f9375a0bffbc8aeed4acf457f5f198d8bf1d69ae45e47"
+      },
+      "mediumModel": {
+        "vertices": 18942,
+        "triangles": 15450,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/fortune.glb",
+        "bytes": 306756,
+        "sha256": "904d485675f6278aecf6834959f1cfadc2d93ae4dbcc0953e62b2d162d80430a"
+      }
+    },
+    "shark": {
+      "key": "SharkK@0",
+      "represents": [
+        "shark"
+      ],
+      "model": {
+        "vertices": 38067,
+        "triangles": 31317,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -40.75,
+        -3.2,
+        -4.28336,
+        40.75,
+        21.78,
+        4.28336
+      ],
+      "original": {
+        "file": "original/shark.glb",
+        "bytes": 1934532,
+        "sha256": "bcd220e30d4d601e52cbb2322bc6531458fb851a08c64b0e9198fadd9e3340d7"
+      },
+      "optimised": {
+        "file": "optimised/shark.glb",
+        "bytes": 527072,
+        "sha256": "88381579e18c245db129d920a89c7af33162d12c570204a1c2c0163dbbcba62d"
+      },
+      "mediumModel": {
+        "vertices": 18372,
+        "triangles": 15036,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/shark.glb",
+        "bytes": 306464,
+        "sha256": "3789651fed8a5c4020c67b4fccacd534bf19ef209380e6b17c6d40c187510b2d"
+      }
+    },
+    "ophelia": {
+      "key": "M@0",
+      "represents": [
+        "ophelia",
+        "mischief",
+        "ossory",
+        "martial",
+        "magic",
+        "mystic",
+        "mons",
+        "mandate",
+        "marne",
+        "manners",
+        "obedient",
+        "mindful",
+        "marvel",
+        "onslaught",
+        "maenad",
+        "narwhal",
+        "nessus",
+        "noble",
+        "opal",
+        "nonsuch",
+        "menace",
+        "maryrose",
+        "obdurate",
+        "moresby",
+        "nestor",
+        "nomad",
+        "nicator",
+        "onslow",
+        "narborough",
+        "pelican",
+        "petard"
+      ],
+      "model": {
+        "vertices": 40101,
+        "triangles": 33019,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -41.65,
+        -2.7,
+        -4.28336,
+        41.65,
+        21.78,
+        4.28336
+      ],
+      "original": {
+        "file": "original/ophelia.glb",
+        "bytes": 2034308,
+        "sha256": "a4b74ca59faa788b64fb8b33fa07520d4603c4f174432fba29d844146da1205b"
+      },
+      "optimised": {
+        "file": "optimised/ophelia.glb",
+        "bytes": 546724,
+        "sha256": "f31bcb1c934b90dfcaf7afc9eab64d8e17fc27b8694134d1601d2c6cfda06ebc"
+      },
+      "mediumModel": {
+        "vertices": 18978,
+        "triangles": 15590,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/ophelia.glb",
+        "bytes": 314320,
+        "sha256": "a7d25ba761f2f3ac18a88678d58fb459c75e495b1cec28e78b475a49b5c6453b"
+      }
+    },
+    "lydiard": {
+      "key": "lydiard@0",
+      "represents": [
+        "lydiard"
+      ],
+      "model": {
+        "vertices": 38839,
+        "triangles": 32049,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -40.95,
+        -3.2,
+        -4.38736,
+        40.95,
+        21.78,
+        4.38736
+      ],
+      "original": {
+        "file": "original/lydiard.glb",
+        "bytes": 1972980,
+        "sha256": "6ec28de9561302740834d322d943cf8265ac73e80cbd5821298a1e9cb4d97a5c"
+      },
+      "optimised": {
+        "file": "optimised/lydiard.glb",
+        "bytes": 531148,
+        "sha256": "c2e9c2db817015beaeb99a219a2db8bd3baca8b409de5f15ea1b84ec54fb0a9b"
+      },
+      "mediumModel": {
+        "vertices": 18378,
+        "triangles": 15070,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/lydiard.glb",
+        "bytes": 306476,
+        "sha256": "0b82c8be9b6b7f4d96577a312f41faf5af5a8f7e62c8555e95c593a9799bb29b"
+      }
+    },
+    "liberty": {
+      "key": "Laforey@0",
+      "represents": [
+        "liberty",
+        "landrail",
+        "laurel"
+      ],
+      "model": {
+        "vertices": 36851,
+        "triangles": 30367,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -40.95,
+        -3.2,
+        -4.38736,
+        40.95,
+        21.78,
+        4.38736
+      ],
+      "original": {
+        "file": "original/liberty.glb",
+        "bytes": 1875408,
+        "sha256": "5f9ab58b3d570ea7cf0769f803b3c4131d15753bea1582222c92fb7be8e918d9"
+      },
+      "optimised": {
+        "file": "optimised/liberty.glb",
+        "bytes": 506404,
+        "sha256": "d98b483438ad978be80fa1c6ca15862533cc5c507b14f2b82f8248984b0aa9ba"
+      },
+      "mediumModel": {
+        "vertices": 17610,
+        "triangles": 14404,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/liberty.glb",
+        "bytes": 296216,
+        "sha256": "3437f293586c89560870a94a809b42ee4e9f5fed4c743a558446df5f6479cf5d"
+      }
+    },
+    "moorsom": {
+      "key": "OriginalM@0",
+      "represents": [
+        "moorsom",
+        "morris"
+      ],
+      "model": {
+        "vertices": 39525,
+        "triangles": 32665,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -41.65,
+        -2.7,
+        -4.28336,
+        41.65,
+        21.78,
+        4.28336
+      ],
+      "original": {
+        "file": "original/moorsom.glb",
+        "bytes": 2006852,
+        "sha256": "2fe8786cb953bdbb0850ec934657b86174664502e67904c4bec31a5c9fc7a735"
+      },
+      "optimised": {
+        "file": "optimised/moorsom.glb",
+        "bytes": 540604,
+        "sha256": "9a332db799f86eee8be5b3829c84e9d971a1396fc9e27a51093c2e93f23a7a27"
+      },
+      "mediumModel": {
+        "vertices": 18900,
+        "triangles": 15534,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/moorsom.glb",
+        "bytes": 313368,
+        "sha256": "d8905b0bf88122ff82e6764dbebd421239a90f1e61bc10b5e6b1e62a79ea0535"
+      }
+    },
+    "castor": {
+      "key": "castor@0",
+      "represents": [
+        "castor"
+      ],
+      "model": {
+        "vertices": 60691,
+        "triangles": 50781,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -67.95,
+        -4.5,
+        -8.0265,
+        67.95,
+        37.3725,
+        8.0261
+      ],
+      "original": {
+        "file": "original/castor.glb",
+        "bytes": 3068172,
+        "sha256": "041300859320c9ff1093c5918dacf0ed6e6e17c11743b98f9dcc6a75e3458099"
+      },
+      "optimised": {
+        "file": "optimised/castor.glb",
+        "bytes": 701244,
+        "sha256": "3272a6f16e8bf8e8b3e98c95b4287f7231f3e36c53bb25ca57da7702acb7b2b4"
+      },
+      "mediumModel": {
+        "vertices": 21411,
+        "triangles": 17389,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/castor.glb",
+        "bytes": 309652,
+        "sha256": "6e70e99df256d643251bad09b7457c96b971241649a9a80e7e1853087cb9cde6"
+      }
+    },
+    "minion": {
+      "key": "ThornycroftM@0",
+      "represents": [
+        "minion",
+        "michael",
+        "milbrook",
+        "munster"
+      ],
+      "model": {
+        "vertices": 40133,
+        "triangles": 33043,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -41.65,
+        -2.7,
+        -4.28336,
+        41.65,
+        21.78,
+        4.28336
+      ],
+      "original": {
+        "file": "original/minion.glb",
+        "bytes": 2035844,
+        "sha256": "25c8bdfe6d882e64e9c84f97baa0e7783225b23293bad5b2028b04c9d9fd15ff"
+      },
+      "optimised": {
+        "file": "optimised/minion.glb",
+        "bytes": 547172,
+        "sha256": "8e78ceb282d6141260c46ed3a48f4d843dc76a7e518e38c50e91c60932b65713"
+      },
+      "mediumModel": {
+        "vertices": 18978,
+        "triangles": 15590,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/minion.glb",
+        "bytes": 314324,
+        "sha256": "6759cdb71cefff1a72d626acd1dce973bb4b02e224127278430e13f1a1da8401"
+      }
+    },
+    "kempenfelt": {
+      "key": "kempenfelt@0",
+      "represents": [
+        "kempenfelt"
+      ],
+      "model": {
+        "vertices": 43378,
+        "triangles": 36220,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -49.5,
+        -3,
+        -5.06336,
+        49.5,
+        27.6,
+        5.06336
+      ],
+      "original": {
+        "file": "original/kempenfelt.glb",
+        "bytes": 2198888,
+        "sha256": "1ba6db284d3d2e3a77e79f15453e37f9306f616faba013a068e4dfda223ac065"
+      },
+      "optimised": {
+        "file": "optimised/kempenfelt.glb",
+        "bytes": 559896,
+        "sha256": "373115e55672d32253b9125a2267cad7c2b7f8395dc80d8dbdf700419b87fb8b"
+      },
+      "mediumModel": {
+        "vertices": 19544,
+        "triangles": 16166,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/kempenfelt.glb",
+        "bytes": 309096,
+        "sha256": "632dacc02d9e64939a9df269be7c52871bd4d2304b0540a3edc43be2a715f31e"
+      }
+    },
+    "moon": {
+      "key": "Yarrow@0",
+      "represents": [
+        "moon",
+        "mounsey",
+        "morningstar",
+        "nerissa"
+      ],
+      "model": {
+        "vertices": 36779,
+        "triangles": 30319,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -41.375,
+        -2.7,
+        -4.23136,
+        41.375,
+        21.78,
+        4.23136
+      ],
+      "original": {
+        "file": "original/moon.glb",
+        "bytes": 1871952,
+        "sha256": "d811cf800f38fb1fe1c76b4b390ab4c6178f42013ae0c1d8d3d99cb9c812ef59"
+      },
+      "optimised": {
+        "file": "optimised/moon.glb",
+        "bytes": 504920,
+        "sha256": "90ae95d505cd7f6f3db28b5b8e13ac480f1da7f74c5ef42bf68c72be6f59697b"
+      },
+      "mediumModel": {
+        "vertices": 17548,
+        "triangles": 14362,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/moon.glb",
+        "bytes": 295292,
+        "sha256": "ead1440941e0020e26c9acbafd8001885a76c09985527a64643cb780378f1f7b"
+      }
+    },
+    "faulknor": {
+      "key": "faulknor@0",
+      "represents": [
+        "faulknor"
+      ],
+      "model": {
+        "vertices": 51584,
+        "triangles": 42482,
+        "nodes": 16,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -50.485,
+        -3.6,
+        -6.94209,
+        50.485,
+        25.84832,
+        6.94209
+      ],
+      "original": {
+        "file": "original/faulknor.glb",
+        "bytes": 2603448,
+        "sha256": "4486e3e1328e221c27270308a6161b5deb8b02358a5cfd4f62fbbc4983de13f1"
+      },
+      "optimised": {
+        "file": "optimised/faulknor.glb",
+        "bytes": 581500,
+        "sha256": "2143693fce0ffc50781bc6b0cd5239d650a4aff2c3aa3f5c610d80e5959059e5"
+      },
+      "mediumModel": {
+        "vertices": 22864,
+        "triangles": 18686,
+        "nodes": 16,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/faulknor.glb",
+        "bytes": 319500,
+        "sha256": "e5fbdc19400a5cd72da565179e3cf46c62ebce843cc7218de9f171180cdb6a1d"
+      }
+    },
+    "marksman": {
+      "key": "marksman@0",
+      "represents": [
+        "marksman"
+      ],
+      "model": {
+        "vertices": 43378,
+        "triangles": 36220,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -49.5,
+        -3,
+        -5.06336,
+        49.5,
+        27.6,
+        5.06336
+      ],
+      "original": {
+        "file": "original/marksman.glb",
+        "bytes": 2198868,
+        "sha256": "c50ab2c9c8602430d94b85bca306226f0bf8db17bc599d0fb88a3df9c465ecca"
+      },
+      "optimised": {
+        "file": "optimised/marksman.glb",
+        "bytes": 559880,
+        "sha256": "dfa10f58f41a5712a4bf4e0a8652c1c0024d7f54f89ae60f512ce39a4d63af94"
+      },
+      "mediumModel": {
+        "vertices": 19544,
+        "triangles": 16166,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/marksman.glb",
+        "bytes": 309080,
+        "sha256": "52d1ce7d37c7e933133155dfa3249483a8e0f1c5f0defe9fbf197a9e909f8a5f"
+      }
+    },
+    "champion": {
+      "key": "champion@0",
+      "represents": [
+        "champion"
+      ],
+      "model": {
+        "vertices": 59776,
+        "triangles": 50234,
+        "nodes": 24,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -67.95,
+        -4.5,
+        -8.0265,
+        67.95,
+        37.3725,
+        8.0261
+      ],
+      "original": {
+        "file": "original/champion.glb",
+        "bytes": 3028308,
+        "sha256": "8abf0344189de6a12b952769b715c5d6710616cf908fd847cda083000b98f7a0"
+      },
+      "optimised": {
+        "file": "optimised/champion.glb",
+        "bytes": 718408,
+        "sha256": "3f0313fd9ba70cf15e6e7ed1a10f36753259c0e4022466afc8a9f44a03026b43"
+      },
+      "mediumModel": {
+        "vertices": 20865,
+        "triangles": 16913,
+        "nodes": 24,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/champion.glb",
+        "bytes": 312460,
+        "sha256": "800f9fc0772378ccc7adec6ed9055cf170b8886043470eeba676efd3be9452e6"
+      }
+    },
+    "termagant": {
+      "key": "Talisman@0",
+      "represents": [
+        "termagant",
+        "turbulent"
+      ],
+      "model": {
+        "vertices": 46739,
+        "triangles": 38507,
+        "nodes": 14,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -47.25,
+        -3.1,
+        -6.36309,
+        47.25,
+        24.192,
+        6.36309
+      ],
+      "original": {
+        "file": "original/termagant.glb",
+        "bytes": 2364112,
+        "sha256": "466f06206399dab123cb7660d287955a24649c06059525983560a08a2ff30366"
+      },
+      "optimised": {
+        "file": "optimised/termagant.glb",
+        "bytes": 552112,
+        "sha256": "b9cf3c573eadf24baa707bea43df355e9545f900696ad9a267ec9d6cf5e176e2"
+      },
+      "mediumModel": {
+        "vertices": 21330,
+        "triangles": 17408,
+        "nodes": 14,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/termagant.glb",
+        "bytes": 311536,
+        "sha256": "d826bfc58dbc04550443896192cda50d52cfb3c2697ac2a3f10d13d714eae93d"
+      }
+    },
+    "engadine": {
+      "key": "Engadine@0",
+      "represents": [
+        "engadine"
+      ],
+      "model": {
+        "vertices": 56370,
+        "triangles": 46174,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -49.25,
+        -4.2,
+        -6.51936,
+        49.25,
+        27.2845,
+        6.51936
+      ],
+      "original": {
+        "file": "original/engadine.glb",
+        "bytes": 2836612,
+        "sha256": "5ab83dbb6890d13d508a984504a1a0d5b391f44b229e18a69ffa5f81e324f037"
+      },
+      "optimised": {
+        "file": "optimised/engadine.glb",
+        "bytes": 650160,
+        "sha256": "fb99a80c14e51f9e1b469b4e5a69584d32728558471110b1c0bf4e31f7314d13"
+      },
+      "mediumModel": {
+        "vertices": 20274,
+        "triangles": 16174,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/engadine.glb",
+        "bytes": 295408,
+        "sha256": "93b39ca7cfc1da2226dcd9275559d7d4f10ec51f5c176e82e676e54d3ae5909e"
+      }
+    },
+    "konig": {
+      "key": "konig@0",
+      "represents": [
+        "konig"
+      ],
+      "model": {
+        "vertices": 106736,
+        "triangles": 89232,
+        "nodes": 40,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -87.7,
+        -9.2,
+        -19.59603,
+        88.3139,
+        43.78,
+        19.5957
+      ],
+      "original": {
+        "file": "original/konig.glb",
+        "bytes": 5628992,
+        "sha256": "ab911c2ef17c1bfff5948b62106493ef012a3e2435e61f4c65840c2661714233"
+      },
+      "optimised": {
+        "file": "optimised/konig.glb",
+        "bytes": 1138520,
+        "sha256": "c3be8cbb1065d04640786fb8436dfee25c10a8decd968acfeb2e7605955735a4"
+      },
+      "mediumModel": {
+        "vertices": 36565,
+        "triangles": 28947,
+        "nodes": 40,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/konig.glb",
+        "bytes": 468400,
+        "sha256": "f8d851dc441c05d482552e94a46355b7d29662a91827a94351f458645d145eca"
+      }
+    },
+    "grosserkurfurst": {
+      "key": "Konig@0",
+      "represents": [
+        "grosserkurfurst",
+        "markgraf",
+        "kronprinz"
+      ],
+      "model": {
+        "vertices": 106476,
+        "triangles": 89086,
+        "nodes": 40,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -87.7,
+        -9.2,
+        -19.59603,
+        88.3139,
+        43.78,
+        19.5957
+      ],
+      "original": {
+        "file": "original/grosserkurfurst.glb",
+        "bytes": 5616844,
+        "sha256": "bce1ffc25b7c4e5634a972ef976fa60dbff9194f6770ce8798fdc3f3ed6bd508"
+      },
+      "optimised": {
+        "file": "optimised/grosserkurfurst.glb",
+        "bytes": 1136276,
+        "sha256": "90ec9f3d8d514fbcc8389482a7cb1eae87db8632d64d5bb0a8a785b761af44b0"
+      },
+      "mediumModel": {
+        "vertices": 36537,
+        "triangles": 28933,
+        "nodes": 40,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/grosserkurfurst.glb",
+        "bytes": 468168,
+        "sha256": "c893bc5fa0adf4dda74cf47eb42dfe11af83f9024006369e9bde674773e28969"
+      }
+    },
+    "kaiser": {
+      "key": "kaiser@0",
+      "represents": [
+        "kaiser"
+      ],
+      "model": {
+        "vertices": 104966,
+        "triangles": 87378,
+        "nodes": 40,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -86.2,
+        -9.1,
+        -23.4053,
+        86.8034,
+        43.89,
+        23.50226
+      ],
+      "original": {
+        "file": "original/kaiser.glb",
+        "bytes": 5528292,
+        "sha256": "5a51191ed51cdbc0473c3fec4a8975995413e4b1862e015d3c228562ce54ebd5"
+      },
+      "optimised": {
+        "file": "optimised/kaiser.glb",
+        "bytes": 1117932,
+        "sha256": "7d1cdc748fbf9358012aa64315decf872aa2f69a391a11186616c1432b841dbf"
+      },
+      "mediumModel": {
+        "vertices": 36509,
+        "triangles": 28775,
+        "nodes": 40,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/kaiser.glb",
+        "bytes": 469024,
+        "sha256": "7585e06a252a826294d11a46b72d5e3ec26fcc68d34252e61eea8db1bae7c2e1"
+      }
+    },
+    "prinzregentluitpold": {
+      "key": "prinzregentluitpold@0",
+      "represents": [
+        "prinzregentluitpold"
+      ],
+      "model": {
+        "vertices": 104496,
+        "triangles": 86964,
+        "nodes": 40,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -86.2,
+        -9.1,
+        -23.4053,
+        86.8034,
+        43.89,
+        23.50226
+      ],
+      "original": {
+        "file": "original/prinzregentluitpold.glb",
+        "bytes": 5503724,
+        "sha256": "1635b1c40d9e71e1f9070054cef03e4a5f929fc4427b6f36b0716ff175472ebd"
+      },
+      "optimised": {
+        "file": "optimised/prinzregentluitpold.glb",
+        "bytes": 1111612,
+        "sha256": "df7db2b2f5214545c0e77284c4647d41d7ca5cbc05ff6b1474fbeaa41b3c5ae6"
+      },
+      "mediumModel": {
+        "vertices": 36121,
+        "triangles": 28415,
+        "nodes": 40,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/prinzregentluitpold.glb",
+        "bytes": 464392,
+        "sha256": "21fd4fe9b12ec87f1e2eda9b4dd138a568121743efc407090397e7a966925910"
+      }
+    },
+    "kaiserin": {
+      "key": "kaiserin@0",
+      "represents": [
+        "kaiserin"
+      ],
+      "model": {
+        "vertices": 104898,
+        "triangles": 87344,
+        "nodes": 40,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -86.2,
+        -9.1,
+        -23.4053,
+        86.8034,
+        43.89,
+        23.50226
+      ],
+      "original": {
+        "file": "original/kaiserin.glb",
+        "bytes": 5525912,
+        "sha256": "e1cfe173da18e91640ba0e992ff0a549ed8edec450135eccb4e276cf67d0395e"
+      },
+      "optimised": {
+        "file": "optimised/kaiserin.glb",
+        "bytes": 1117304,
+        "sha256": "1cab825afd32ffd6c4e4314ab7ae51ce5ff050aa6a9dbe715c859622805dba20"
+      },
+      "mediumModel": {
+        "vertices": 36481,
+        "triangles": 28761,
+        "nodes": 40,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/kaiserin.glb",
+        "bytes": 468744,
+        "sha256": "8cd7434f144c05596519af6dc799b06670b94b02415f51cb9d95c9932e8f400a"
+      }
+    },
+    "friedrichdergrosse": {
+      "key": "friedrichdergrosse@0",
+      "represents": [
+        "friedrichdergrosse"
+      ],
+      "model": {
+        "vertices": 105062,
+        "triangles": 87434,
+        "nodes": 40,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -86.2,
+        -9.1,
+        -23.4053,
+        86.8034,
+        43.89,
+        23.50226
+      ],
+      "original": {
+        "file": "original/friedrichdergrosse.glb",
+        "bytes": 5533244,
+        "sha256": "c979abead389689b44522ba90b46e1463c6fd1f30b833df4ea8c759c70cc29f7"
+      },
+      "optimised": {
+        "file": "optimised/friedrichdergrosse.glb",
+        "bytes": 1118756,
+        "sha256": "e51c7d63f2fc6d4a48bc03d563549259465fc390ec766001013e9661a060525d"
+      },
+      "mediumModel": {
+        "vertices": 36509,
+        "triangles": 28775,
+        "nodes": 40,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/friedrichdergrosse.glb",
+        "bytes": 469092,
+        "sha256": "f716425aa8a21f126719ff2db8d9f8fe25bb19afb909e7cfcf076228a708681c"
+      }
+    },
+    "ostfriesland": {
+      "key": "ostfriesland@0",
+      "represents": [
+        "ostfriesland"
+      ],
+      "model": {
+        "vertices": 106486,
+        "triangles": 89104,
+        "nodes": 42,
+        "omitted": 4,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -83.6,
+        -8.9,
+        -24.06226,
+        84.1852,
+        43.47,
+        24.06226
+      ],
+      "original": {
+        "file": "original/ostfriesland.glb",
+        "bytes": 5268228,
+        "sha256": "eec6fbd376876ee8cf4454d02a9cde522f2be72a8cb4b45227687946e0a38dea"
+      },
+      "optimised": {
+        "file": "optimised/ostfriesland.glb",
+        "bytes": 1089732,
+        "sha256": "d2e95d654e6bf3da03f068cac54952e066d5f2f9c67865ffdacd5bcad3664685"
+      },
+      "mediumModel": {
+        "vertices": 36400,
+        "triangles": 28752,
+        "nodes": 42,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/ostfriesland.glb",
+        "bytes": 457376,
+        "sha256": "e79ef379a7adcc7d9075f782dbe6fdc86bdebaf9e215a3749c5880a6280a329d"
+      }
+    },
+    "thuringen": {
+      "key": "Helgoland@0",
+      "represents": [
+        "thuringen",
+        "helgoland",
+        "oldenburg"
+      ],
+      "model": {
+        "vertices": 106418,
+        "triangles": 89070,
+        "nodes": 42,
+        "omitted": 4,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -83.6,
+        -8.9,
+        -24.06226,
+        84.1852,
+        43.47,
+        24.06226
+      ],
+      "original": {
+        "file": "original/thuringen.glb",
+        "bytes": 5265828,
+        "sha256": "ea8afcd7edb208e037ed5f660e0541b006ffb7bb58ebec189147db8346c49697"
+      },
+      "optimised": {
+        "file": "optimised/thuringen.glb",
+        "bytes": 1089076,
+        "sha256": "0a4352738adaefe09ae6bd7ace4834e94cacd0a1b9e5a3c3f0f1beaf87acce15"
+      },
+      "mediumModel": {
+        "vertices": 36372,
+        "triangles": 28738,
+        "nodes": 42,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/thuringen.glb",
+        "bytes": 457072,
+        "sha256": "bf31193d6767fe1b39703aced1fe25a74117caf9bf92b0482b40d7aa40cd66d3"
+      }
+    },
+    "posen": {
+      "key": "posen@0",
+      "represents": [
+        "posen"
+      ],
+      "model": {
+        "vertices": 99860,
+        "triangles": 83366,
+        "nodes": 38,
+        "omitted": 4,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -73.05,
+        -8.9,
+        -22.39106,
+        73.56135,
+        44.93,
+        22.39106
+      ],
+      "original": {
+        "file": "original/posen.glb",
+        "bytes": 4940536,
+        "sha256": "a4ede946f6adf66b3746ba7893b98663960de7493c244b3ca9a1475a051ec650"
+      },
+      "optimised": {
+        "file": "optimised/posen.glb",
+        "bytes": 1008328,
+        "sha256": "7abc5a95b15d32ec312a02f99948a3a05d563b072219dce8567eb08eb2e228dc"
+      },
+      "mediumModel": {
+        "vertices": 34875,
+        "triangles": 27645,
+        "nodes": 38,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/posen.glb",
+        "bytes": 441584,
+        "sha256": "b8d1ee613f50b91d3dc0898ec3b1c7b410b9cc9ff8a78957e266421aa62592af"
+      }
+    },
+    "rheinland": {
+      "key": "Nassau@0",
+      "represents": [
+        "rheinland",
+        "nassau",
+        "westfalen"
+      ],
+      "model": {
+        "vertices": 99792,
+        "triangles": 83332,
+        "nodes": 38,
+        "omitted": 4,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -73.05,
+        -8.9,
+        -22.39106,
+        73.56135,
+        44.93,
+        22.39106
+      ],
+      "original": {
+        "file": "original/rheinland.glb",
+        "bytes": 4938164,
+        "sha256": "04866b951af62858dbdeda5bc6c922428b0a9d8a69ab7ed2daea2e8023d891d1"
+      },
+      "optimised": {
+        "file": "optimised/rheinland.glb",
+        "bytes": 1007708,
+        "sha256": "3e88396585729e77f329c2519ec497a1bf68d9e896541d970e0ad0fa0d262a7d"
+      },
+      "mediumModel": {
+        "vertices": 34847,
+        "triangles": 27631,
+        "nodes": 38,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/rheinland.glb",
+        "bytes": 441312,
+        "sha256": "a976ef5af42976cd177fd97465a618911dd69a8ae794a2f54d8d0ff9d67ac39e"
+      }
+    },
+    "deutschland": {
+      "key": "deutschland@0",
+      "represents": [
+        "deutschland"
+      ],
+      "model": {
+        "vertices": 92144,
+        "triangles": 76398,
+        "nodes": 34,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -63.86635,
+        -8.2,
+        -17.3478,
+        64.2466,
+        41.32253,
+        17.3478
+      ],
+      "original": {
+        "file": "original/deutschland.glb",
+        "bytes": 4937640,
+        "sha256": "bd8c63d0df182ceefd21f870aa58e3d2229a29f281e9bff9f86ea212dbaa7d0f"
+      },
+      "optimised": {
+        "file": "optimised/deutschland.glb",
+        "bytes": 1095796,
+        "sha256": "6fc465f35566f7392f232b6f956aa93f1cedc58046b815df50f2051b2e19ce1f"
+      },
+      "mediumModel": {
+        "vertices": 31608,
+        "triangles": 25558,
+        "nodes": 34,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/deutschland.glb",
+        "bytes": 453060,
+        "sha256": "29f795e0bf72e0fecce96139d318b1239256cebfda65beefe1b2a8ea5188ac2d"
+      }
+    },
+    "hessen": {
+      "key": "Braunschweig@0",
+      "represents": [
+        "hessen"
+      ],
+      "model": {
+        "vertices": 93076,
+        "triangles": 76784,
+        "nodes": 34,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -63.9164,
+        -8.1,
+        -17.35031,
+        64.29695,
+        41.61248,
+        17.35031
+      ],
+      "original": {
+        "file": "original/hessen.glb",
+        "bytes": 4976152,
+        "sha256": "1d7ac30a78b6e46793b6c585ecc0b0ae18626cd83b5c4c79ae4fec1848178ac1"
+      },
+      "optimised": {
+        "file": "optimised/hessen.glb",
+        "bytes": 1093928,
+        "sha256": "818b807820fd8f70a8d5a24676f392e2732a2f6a1ddfcd0624538cf7b08b3671"
+      },
+      "mediumModel": {
+        "vertices": 32984,
+        "triangles": 26280,
+        "nodes": 34,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/hessen.glb",
+        "bytes": 455816,
+        "sha256": "1dfcd109064314064f26083b80154fb59e6d455febfc4a819223ebed9776187b"
+      }
+    },
+    "pommern": {
+      "key": "pommern@0",
+      "represents": [
+        "pommern"
+      ],
+      "model": {
+        "vertices": 91580,
+        "triangles": 75880,
+        "nodes": 34,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -63.86635,
+        -8.2,
+        -17.3478,
+        64.2466,
+        41.32253,
+        17.3478
+      ],
+      "original": {
+        "file": "original/pommern.glb",
+        "bytes": 4907628,
+        "sha256": "ce3097176226d31785561102365156d199b0814287729a6a63ee750ad9528739"
+      },
+      "optimised": {
+        "file": "optimised/pommern.glb",
+        "bytes": 1089288,
+        "sha256": "4161f220c14848d48da65fea69a8a9e0999a78721a1c222485e1ab004c991c31"
+      },
+      "mediumModel": {
+        "vertices": 31580,
+        "triangles": 25484,
+        "nodes": 34,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/pommern.glb",
+        "bytes": 452692,
+        "sha256": "73c14cbab07f4ef187044d0898974c2c66ce030a6237935a11b78456cbe6d2f6"
+      }
+    },
+    "hannover": {
+      "key": "hannover@0",
+      "represents": [
+        "hannover"
+      ],
+      "model": {
+        "vertices": 91648,
+        "triangles": 75914,
+        "nodes": 34,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -63.86635,
+        -8.2,
+        -17.3478,
+        64.2466,
+        41.32253,
+        17.3478
+      ],
+      "original": {
+        "file": "original/hannover.glb",
+        "bytes": 4910000,
+        "sha256": "1333dda8b368a18b6144ad0a1c15c3462353ea30d8219992825924a705d39a88"
+      },
+      "optimised": {
+        "file": "optimised/hannover.glb",
+        "bytes": 1089916,
+        "sha256": "d5503f3806e485a17aa5da1015208d0c079a8bfad925081259552e81d269d60f"
+      },
+      "mediumModel": {
+        "vertices": 31608,
+        "triangles": 25498,
+        "nodes": 34,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/hannover.glb",
+        "bytes": 452956,
+        "sha256": "d4b82d1aada38f18634165575e59ba75f1e29834be5503380aa8061b56bf5d39"
+      }
+    },
+    "schlesien": {
+      "key": "schlesien@0",
+      "represents": [
+        "schlesien"
+      ],
+      "model": {
+        "vertices": 91580,
+        "triangles": 75880,
+        "nodes": 34,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -63.86635,
+        -8.2,
+        -17.3478,
+        64.2466,
+        41.32253,
+        17.3478
+      ],
+      "original": {
+        "file": "original/schlesien.glb",
+        "bytes": 4907628,
+        "sha256": "e166f8d4896a35d1bd315f81fb72cbe334fa5a9a897e15f3eccba69e00486cfb"
+      },
+      "optimised": {
+        "file": "optimised/schlesien.glb",
+        "bytes": 1089288,
+        "sha256": "664eddc7a030fc86ea57be16e0bdb250175ff3604cf1944da34d8549c62aa268"
+      },
+      "mediumModel": {
+        "vertices": 31580,
+        "triangles": 25484,
+        "nodes": 34,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/schlesien.glb",
+        "bytes": 452692,
+        "sha256": "5381abb0cc43bd97048bcca90e08dd5d255a0b40fc8c5a1f340b34eb5fcc0a1b"
+      }
+    },
+    "schleswigholstein": {
+      "key": "schleswigholstein@0",
+      "represents": [
+        "schleswigholstein"
+      ],
+      "model": {
+        "vertices": 91580,
+        "triangles": 75880,
+        "nodes": 34,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -63.86635,
+        -8.2,
+        -17.3478,
+        64.2466,
+        41.32253,
+        17.3478
+      ],
+      "original": {
+        "file": "original/schleswigholstein.glb",
+        "bytes": 4907688,
+        "sha256": "5aa68801ede77a7435ccc0cf6ef8765f145ce5074894221f6793467e49d037cd"
+      },
+      "optimised": {
+        "file": "optimised/schleswigholstein.glb",
+        "bytes": 1089352,
+        "sha256": "ab381c7452bcf22a7ad15191474e80cb67ee9fab7696e8c3bec99c493ede4901"
+      },
+      "mediumModel": {
+        "vertices": 31580,
+        "triangles": 25484,
+        "nodes": 34,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/schleswigholstein.glb",
+        "bytes": 452756,
+        "sha256": "335c5250fb4fc949f19d7d975c0bf2e34f90a3d3157c5583aff77233861780dc"
+      }
+    },
+    "lutzow": {
+      "key": "lutzow@0",
+      "represents": [
+        "lutzow"
+      ],
+      "model": {
+        "vertices": 110530,
+        "triangles": 91976,
+        "nodes": 38,
+        "omitted": 12,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -105.2,
+        -9.2,
+        -19.33163,
+        105.9364,
+        46.83,
+        19.3313
+      ],
+      "original": {
+        "file": "original/lutzow.glb",
+        "bytes": 5839696,
+        "sha256": "78b5d3afb3df0d43cea359c93b5bf63bfb27e4c63f17c8c4828dc579be46a379"
+      },
+      "optimised": {
+        "file": "optimised/lutzow.glb",
+        "bytes": 1181696,
+        "sha256": "6b83b70c61a2247d2254abaeccfc3532c54c6563fad427113c3d4a8c8ab6c2b8"
+      },
+      "mediumModel": {
+        "vertices": 36630,
+        "triangles": 28908,
+        "nodes": 38,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/lutzow.glb",
+        "bytes": 466632,
+        "sha256": "3e6b5cb6a3882395b8d9eb7575b2859b4b28452137a80b801ab3399d18a55e08"
+      }
+    },
+    "derfflinger": {
+      "key": "Derfflinger@0",
+      "represents": [
+        "derfflinger"
+      ],
+      "model": {
+        "vertices": 108490,
+        "triangles": 90586,
+        "nodes": 34,
+        "omitted": 12,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -105.2,
+        -9.2,
+        -19.33383,
+        105.9364,
+        46.83,
+        19.3335
+      ],
+      "original": {
+        "file": "original/derfflinger.glb",
+        "bytes": 5733396,
+        "sha256": "4ad6659e547005e5854972b2b5899d4a636ff7c5d20fdb76179200cd999ab4c1"
+      },
+      "optimised": {
+        "file": "optimised/derfflinger.glb",
+        "bytes": 1169504,
+        "sha256": "6d60d5cdebc510efee471fb22d122688bada16321397ca15041c7a03a5595fd1"
+      },
+      "mediumModel": {
+        "vertices": 35338,
+        "triangles": 28070,
+        "nodes": 34,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/derfflinger.glb",
+        "bytes": 458712,
+        "sha256": "05bdb018c4f2103e3cd2452712247c5e9837d3de7ea1e1fb68602bbd0bd384da"
+      }
+    },
+    "seydlitz": {
+      "key": "Seydlitz@0",
+      "represents": [
+        "seydlitz"
+      ],
+      "model": {
+        "vertices": 104674,
+        "triangles": 87834,
+        "nodes": 36,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -100.3,
+        -9.3,
+        -21.92291,
+        101.0021,
+        45.37,
+        22.01106
+      ],
+      "original": {
+        "file": "original/seydlitz.glb",
+        "bytes": 5515752,
+        "sha256": "74397a77a8dcd27d53f863a807ef03d5dba9b31b94f752f34962e82981416bfd"
+      },
+      "optimised": {
+        "file": "optimised/seydlitz.glb",
+        "bytes": 1118904,
+        "sha256": "178cbf186b6c47ee5c10ef067f1b8c0ddfe03d4593c02c9887084836d37d55bf"
+      },
+      "mediumModel": {
+        "vertices": 35241,
+        "triangles": 28071,
+        "nodes": 36,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/seydlitz.glb",
+        "bytes": 457172,
+        "sha256": "b528b419f9ba90a9234e862c404180e75edd1b526473bc55997744d83c07c244"
+      }
+    },
+    "moltke": {
+      "key": "Moltke@0",
+      "represents": [
+        "moltke"
+      ],
+      "model": {
+        "vertices": 105318,
+        "triangles": 88036,
+        "nodes": 36,
+        "omitted": 8,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -93.3,
+        -9.2,
+        -22.12291,
+        93.9531,
+        45.57,
+        22.21106
+      ],
+      "original": {
+        "file": "original/moltke.glb",
+        "bytes": 5546876,
+        "sha256": "4b942db1c1f9e057e47681597e8fd6c35345f622ecc1340ae526bd065bc44966"
+      },
+      "optimised": {
+        "file": "optimised/moltke.glb",
+        "bytes": 1135812,
+        "sha256": "be1b4f9d34cc1f1529f596e3ad0309221cf062fbeb07dfdb6457cb14e53778be"
+      },
+      "mediumModel": {
+        "vertices": 35835,
+        "triangles": 28483,
+        "nodes": 36,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/moltke.glb",
+        "bytes": 469548,
+        "sha256": "64db7b6ebc52806993352c6b436bffb38df60c8a2f8aecbb188ac53eab08815e"
+      }
+    },
+    "vondertann": {
+      "key": "VonDerTann@0",
+      "represents": [
+        "vondertann"
+      ],
+      "model": {
+        "vertices": 96894,
+        "triangles": 81324,
+        "nodes": 30,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "boundsMetres": [
+        -85.85,
+        -9.2,
+        -18.22282,
+        86.45095,
+        42.96,
+        21.24106
+      ],
+      "original": {
+        "file": "original/vondertann.glb",
+        "bytes": 4788640,
+        "sha256": "bdeaba16c5ddbc0882bdd5850468acce63eff2a77ae0b3ca428d62105a7e7d27"
+      },
+      "optimised": {
+        "file": "optimised/vondertann.glb",
+        "bytes": 1081940,
+        "sha256": "f8b489d2b4d2416e43f07820d2640ec07152dc3f7577ce2a59e6a164718417a8"
+      },
+      "mediumModel": {
+        "vertices": 32913,
+        "triangles": 26359,
+        "nodes": 30,
+        "omitted": 0,
+        "materialCount": 6
+      },
+      "medium": {
+        "file": "medium/vondertann.glb",
+        "bytes": 446472,
+        "sha256": "c908e34d315b168c165f5ba3bea7b498ea1229341d52d492d6a59c16d6238d1a"
+      }
+    },
+    "frankfurt": {
+      "key": "frankfurt@0",
+      "represents": [
+        "frankfurt"
+      ],
+      "model": {
+        "vertices": 80342,
+        "triangles": 67520,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -72.65,
+        -5.8,
+        -11.46298,
+        72.65,
+        40.2481,
+        11.46298
+      ],
+      "original": {
+        "file": "original/frankfurt.glb",
+        "bytes": 4028252,
+        "sha256": "b736b0e2a75097f8312706503bc267894bf73ca03710687da4c6d9e6e993ebcd"
+      },
+      "optimised": {
+        "file": "optimised/frankfurt.glb",
+        "bytes": 757120,
+        "sha256": "64e20816dbe67f14618db1fa9318df5b8f9080b4559d676094f82ca7b4d3a23f"
+      },
+      "mediumModel": {
+        "vertices": 26653,
+        "triangles": 21513,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/frankfurt.glb",
+        "bytes": 297972,
+        "sha256": "75700cc6023f1b767e7fb295249cfd2c673c9ded90badc78e541bf266eed95a8"
+      }
+    },
+    "elbing": {
+      "key": "Pillau@0",
+      "represents": [
+        "elbing",
+        "pillau"
+      ],
+      "model": {
+        "vertices": 78986,
+        "triangles": 66122,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -67.65,
+        -5.98,
+        -11.34058,
+        67.65,
+        37.4781,
+        11.34058
+      ],
+      "original": {
+        "file": "original/elbing.glb",
+        "bytes": 3961708,
+        "sha256": "8769e797088ba532be0059d6df7e1e4ceae84afaea30a57c09f4cb0517efb55f"
+      },
+      "optimised": {
+        "file": "optimised/elbing.glb",
+        "bytes": 738712,
+        "sha256": "fceba65dc803bef1a8a50f0186a408782302540ed9a39ea296d9cb62c4da8816"
+      },
+      "mediumModel": {
+        "vertices": 26153,
+        "triangles": 21071,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/elbing.glb",
+        "bytes": 292224,
+        "sha256": "7363a6a287beab7571181cdc4fe5775d3cd44d18b5b88944022a094c5a90bb83"
+      }
+    },
+    "wiesbaden": {
+      "key": "Wiesbaden@0",
+      "represents": [
+        "wiesbaden"
+      ],
+      "model": {
+        "vertices": 80274,
+        "triangles": 67486,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -72.65,
+        -5.8,
+        -11.46298,
+        72.65,
+        40.2481,
+        11.46298
+      ],
+      "original": {
+        "file": "original/wiesbaden.glb",
+        "bytes": 4025864,
+        "sha256": "737629cdc82e98fc3d0185acec583aa62241e9c03d5c132e27eb7046cf53387b"
+      },
+      "optimised": {
+        "file": "optimised/wiesbaden.glb",
+        "bytes": 756480,
+        "sha256": "81a43558a3260e8f6490d3c2313f62eb90bb7b712ac1b9740006c8fd731372e8"
+      },
+      "mediumModel": {
+        "vertices": 26625,
+        "triangles": 21499,
+        "nodes": 20,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/wiesbaden.glb",
+        "bytes": 297692,
+        "sha256": "fc0f2faa6c7903f589cb4bb04cbda6ea7894a406e78c4eae0368625e813c7d9a"
+      }
+    },
+    "stettin": {
+      "key": "stettin@0",
+      "represents": [
+        "stettin"
+      ],
+      "model": {
+        "vertices": 82306,
+        "triangles": 68466,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -57.65,
+        -5.3,
+        -9.46269,
+        57.65,
+        31.9381,
+        9.46269
+      ],
+      "original": {
+        "file": "original/stettin.glb",
+        "bytes": 4129788,
+        "sha256": "eb2c688d0d2c07effe77ff4daee99d5de9c862a9d364b90d1b8782b49550ebe1"
+      },
+      "optimised": {
+        "file": "optimised/stettin.glb",
+        "bytes": 709864,
+        "sha256": "91b5d8d56e77fc56c6721021b144d20dab1302e9f670be129ae39b49bbf8c9dc"
+      },
+      "mediumModel": {
+        "vertices": 29217,
+        "triangles": 23607,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/stettin.glb",
+        "bytes": 298648,
+        "sha256": "1ab2906043d73a7b6993642abfea10766c6db0c7df8786b0d7c1e8b984b37e4a"
+      }
+    },
+    "munchen": {
+      "key": "Bremen@0",
+      "represents": [
+        "munchen",
+        "hamburg"
+      ],
+      "model": {
+        "vertices": 79258,
+        "triangles": 65570,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -55.55,
+        -5.6,
+        -9.50349,
+        55.55,
+        30.7747,
+        9.50349
+      ],
+      "original": {
+        "file": "original/munchen.glb",
+        "bytes": 3978728,
+        "sha256": "c7248882773262448b102165a163726cb2ea643033915ca491e9eef76f49b965"
+      },
+      "optimised": {
+        "file": "optimised/munchen.glb",
+        "bytes": 668232,
+        "sha256": "1fcf48f171c7486a70d523cbbd80df1967f4b60a2c9d4c94c51416c52265d30e"
+      },
+      "mediumModel": {
+        "vertices": 28569,
+        "triangles": 22951,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/munchen.glb",
+        "bytes": 289296,
+        "sha256": "89b729c27f3884599b11c8891e81998e922efe87d72b69396dc38f3e13bfae34"
+      }
+    },
+    "frauenlob": {
+      "key": "Gazelle@0",
+      "represents": [
+        "frauenlob"
+      ],
+      "model": {
+        "vertices": 77858,
+        "triangles": 64504,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -52.5,
+        -5.4,
+        -9.13629,
+        52.5,
+        29.085,
+        9.13629
+      ],
+      "original": {
+        "file": "original/frauenlob.glb",
+        "bytes": 3911620,
+        "sha256": "75ddfa7d1c4262fa29322790aa90cc8634eec52eb8e1588d81715c369e4e5d71"
+      },
+      "optimised": {
+        "file": "optimised/frauenlob.glb",
+        "bytes": 654568,
+        "sha256": "9f1a4c5a8c152e2ee01e64231b9ffa3449dd284ffaacae60d2753c3168116afa"
+      },
+      "mediumModel": {
+        "vertices": 27645,
+        "triangles": 22181,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/frauenlob.glb",
+        "bytes": 277000,
+        "sha256": "6aa7df5aa15a474cd200ddd651c87fc0f92c1b5d9965fff83d7d2e833b83bf04"
+      }
+    },
+    "stuttgart": {
+      "key": "Konigsberg@0",
+      "represents": [
+        "stuttgart"
+      ],
+      "model": {
+        "vertices": 81406,
+        "triangles": 67626,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -57.65,
+        -5.3,
+        -9.46269,
+        57.65,
+        31.9381,
+        9.46269
+      ],
+      "original": {
+        "file": "original/stuttgart.glb",
+        "bytes": 4085160,
+        "sha256": "3945b98b81702b67002ea92e2ae66f659f8dbd1e1e27ff01e00a23dc009f818b"
+      },
+      "optimised": {
+        "file": "optimised/stuttgart.glb",
+        "bytes": 695632,
+        "sha256": "de44927a9266ce06126c71f5f0be2351501acddad1b6ec958d5eb08b6f972216"
+      },
+      "mediumModel": {
+        "vertices": 28425,
+        "triangles": 22851,
+        "nodes": 22,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/stuttgart.glb",
+        "bytes": 286780,
+        "sha256": "b7147a152bf392f343740a274e7081826790e1272198c0f663f8d351161c6a8b"
+      }
+    },
+    "rostock": {
+      "key": "rostock@0",
+      "represents": [
+        "rostock"
+      ],
+      "model": {
+        "vertices": 96472,
+        "triangles": 80410,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -71.1,
+        -5.4,
+        -9.66669,
+        71.1,
+        39.3894,
+        9.66669
+      ],
+      "original": {
+        "file": "original/rostock.glb",
+        "bytes": 4827480,
+        "sha256": "24feca99e20febd9511a8eebb1e30e805ca3fee69f1b1460f87f24dd48fdb856"
+      },
+      "optimised": {
+        "file": "optimised/rostock.glb",
+        "bytes": 782500,
+        "sha256": "425010e2ccabfc74f366a050466251e450ebe7589435653b09fb37f38a61e68f"
+      },
+      "mediumModel": {
+        "vertices": 32525,
+        "triangles": 26121,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/rostock.glb",
+        "bytes": 298964,
+        "sha256": "010bdd07a1c891c5742c55f0adf52512fa628bf104818e489cc891b59fa09c7c"
+      }
+    },
+    "regensburg": {
+      "key": "regensburg@0",
+      "represents": [
+        "regensburg"
+      ],
+      "model": {
+        "vertices": 94416,
+        "triangles": 78616,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -71.35,
+        -5.8,
+        -9.70749,
+        71.35,
+        39.5279,
+        9.70749
+      ],
+      "original": {
+        "file": "original/regensburg.glb",
+        "bytes": 4726128,
+        "sha256": "e054ba1be2d1e56f5ed019718b37f23f836acbe27698f3ebec232b70b71febb2"
+      },
+      "optimised": {
+        "file": "optimised/regensburg.glb",
+        "bytes": 755284,
+        "sha256": "34fd372269ec0b40c8c19e16efd125a98e5a9fcb8b638200b9c43e3b51ec52ad"
+      },
+      "mediumModel": {
+        "vertices": 31793,
+        "triangles": 25487,
+        "nodes": 26,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/regensburg.glb",
+        "bytes": 289196,
+        "sha256": "aba72806c9cbb402c533ba3e1fc019d1ff2d2ffed715e5437747fa0a9380aced"
+      }
+    },
+    "g39": {
+      "key": "g39@0",
+      "represents": [
+        "g39"
+      ],
+      "model": {
+        "vertices": 37491,
+        "triangles": 30895,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -39.75,
+        -3.5,
+        -4.33104,
+        39.75,
+        20.352,
+        4.33104
+      ],
+      "original": {
+        "file": "original/g39.glb",
+        "bytes": 1906248,
+        "sha256": "db95214cfe4dd7fbfa752cadceb2c5e8388b6cb7f71dd44e6f8396ab9ee0ee35"
+      },
+      "optimised": {
+        "file": "optimised/g39.glb",
+        "bytes": 488568,
+        "sha256": "6a7ef0120ad3b5420fb9766eb660be96247b071d2696076892d7f42c34572934"
+      },
+      "mediumModel": {
+        "vertices": 17326,
+        "triangles": 14212,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/g39.glb",
+        "bytes": 280596,
+        "sha256": "2abd32ce718265e910a95fcedc4fb3f568a3a1e14c4108fdc6cb8175cdb4cfe1"
+      }
+    },
+    "g40": {
+      "key": "G37@0",
+      "represents": [
+        "g40",
+        "g38",
+        "g37"
+      ],
+      "model": {
+        "vertices": 37491,
+        "triangles": 30895,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -39.75,
+        -3.5,
+        -4.33104,
+        39.75,
+        20.352,
+        4.33104
+      ],
+      "original": {
+        "file": "original/g40.glb",
+        "bytes": 1906248,
+        "sha256": "5b4f6f810693a4c14da5391778830718e629bd4e5ccf6d54b294564d72f13474"
+      },
+      "optimised": {
+        "file": "optimised/g40.glb",
+        "bytes": 488568,
+        "sha256": "9112ef1250de408ebba3d6ce8fbd9f192c21ca88b593f935372a6953e9a015df"
+      },
+      "mediumModel": {
+        "vertices": 17326,
+        "triangles": 14212,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/g40.glb",
+        "bytes": 280596,
+        "sha256": "7011b5032c686c36b6bce241aee295f41f0eb97badfacb35de6cc0300db64ad7"
+      }
+    },
+    "s32": {
+      "key": "S31@0",
+      "represents": [
+        "s32",
+        "s36",
+        "s34",
+        "s33",
+        "s35"
+      ],
+      "model": {
+        "vertices": 37527,
+        "triangles": 30931,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -39.8,
+        -3.64,
+        -4.34211,
+        39.8,
+        20.3776,
+        4.34211
+      ],
+      "original": {
+        "file": "original/s32.glb",
+        "bytes": 1908152,
+        "sha256": "cf2a7c452c0463b17b192bb90b13084c5d4850cddef6d7636893088b8b97153e"
+      },
+      "optimised": {
+        "file": "optimised/s32.glb",
+        "bytes": 489500,
+        "sha256": "9e3cc45513037bdfcbf6b2f7ba87db3de4913f55f22e59a8da11338898b5e6c9"
+      },
+      "mediumModel": {
+        "vertices": 17338,
+        "triangles": 14224,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/s32.glb",
+        "bytes": 280872,
+        "sha256": "8880b944c83f2ab479ca390b58b95ecad9ba44c2fb97bf70b6b1dc10c220503c"
+      }
+    },
+    "b98": {
+      "key": "b98@0",
+      "represents": [
+        "b98"
+      ],
+      "model": {
+        "vertices": 48972,
+        "triangles": 40062,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -49,
+        -3.8,
+        -7.30649,
+        49,
+        25.088,
+        7.30649
+      ],
+      "original": {
+        "file": "original/b98.glb",
+        "bytes": 2471456,
+        "sha256": "3ad88442fb4c3b03aed8b9fc0ba709dc7731d6a81391144cbc5a6c6c5d41e62b"
+      },
+      "optimised": {
+        "file": "optimised/b98.glb",
+        "bytes": 551700,
+        "sha256": "9caa66248f482368eabc63e11088183d88f32b2d395fa78b7405b6bb21020e61"
+      },
+      "mediumModel": {
+        "vertices": 21266,
+        "triangles": 17208,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/b98.glb",
+        "bytes": 298720,
+        "sha256": "72dd68e4dd05a934c181fe4fb5f10b830e602d2b94566dfe25e70ff9aae45895"
+      }
+    },
+    "g101": {
+      "key": "G101@0",
+      "represents": [
+        "g101",
+        "g102",
+        "g103",
+        "g104"
+      ],
+      "model": {
+        "vertices": 43276,
+        "triangles": 35658,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -47.65,
+        -3.8,
+        -6.66125,
+        47.65,
+        24.3968,
+        6.66125
+      ],
+      "original": {
+        "file": "original/g101.glb",
+        "bytes": 2190684,
+        "sha256": "04a539bb8d6c90b2b6f08981bcfb0a83d206f3572bd812f7864f2ad2c4ceb1e5"
+      },
+      "optimised": {
+        "file": "optimised/g101.glb",
+        "bytes": 528180,
+        "sha256": "cb14ad4cb8b3f2c0da66b4672ff6b51e1bfbca0ba49a709b5117dd70097c2186"
+      },
+      "mediumModel": {
+        "vertices": 18974,
+        "triangles": 15540,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/g101.glb",
+        "bytes": 288684,
+        "sha256": "03c59421c37c0804647f9a1581283019387df2e52fdfe3c56ba7ef9a2e24d66b"
+      }
+    },
+    "b112": {
+      "key": "B97@0",
+      "represents": [
+        "b112",
+        "b97",
+        "b109",
+        "b110",
+        "b111"
+      ],
+      "model": {
+        "vertices": 48972,
+        "triangles": 40062,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -49,
+        -3.8,
+        -7.30649,
+        49,
+        25.088,
+        7.30649
+      ],
+      "original": {
+        "file": "original/b112.glb",
+        "bytes": 2471460,
+        "sha256": "1aed8f1ca9ee1d6b621bb920a98a41b249d1501f186e0512a98ef2f6892f32de"
+      },
+      "optimised": {
+        "file": "optimised/b112.glb",
+        "bytes": 551704,
+        "sha256": "710cd98ebc7a50c53c52d2693ce92a5ef9bdf42b984d9358ab901273fae988c0"
+      },
+      "mediumModel": {
+        "vertices": 21266,
+        "triangles": 17208,
+        "nodes": 12,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/b112.glb",
+        "bytes": 298724,
+        "sha256": "450019d86b0ae7030520a4477b57f4e171fdb86d0fe35ec2fc93356da4d86ca6"
+      }
+    },
+    "s53": {
+      "key": "s53@0",
+      "represents": [
+        "s53"
+      ],
+      "model": {
+        "vertices": 37527,
+        "triangles": 30931,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -39.8,
+        -3.6,
+        -4.34211,
+        39.8,
+        20.3776,
+        4.34211
+      ],
+      "original": {
+        "file": "original/s53.glb",
+        "bytes": 1908156,
+        "sha256": "67ed13107fd542ba73ccfb81581e9e16def9f2ee270735032d6decd271ac9dd9"
+      },
+      "optimised": {
+        "file": "optimised/s53.glb",
+        "bytes": 489596,
+        "sha256": "ee128492ad903314527c0e137542406b3a8994d9dea74adeb3295808b434f128"
+      },
+      "mediumModel": {
+        "vertices": 17338,
+        "triangles": 14224,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/s53.glb",
+        "bytes": 280968,
+        "sha256": "5528eb4690d9331e6aa5fcc8d151ce826f1e6628d7d0a6f282771c66953ecc5d"
+      }
+    },
+    "v71": {
+      "key": "V67@0",
+      "represents": [
+        "v71",
+        "v73",
+        "v69"
+      ],
+      "model": {
+        "vertices": 37823,
+        "triangles": 31175,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -41,
+        -3.6,
+        -4.33104,
+        41,
+        20.992,
+        4.33104
+      ],
+      "original": {
+        "file": "original/v71.glb",
+        "bytes": 1922572,
+        "sha256": "27c3e5284274601770a4a53d0c2660a382164877081197897cf69ddc83ffa2a8"
+      },
+      "optimised": {
+        "file": "optimised/v71.glb",
+        "bytes": 492056,
+        "sha256": "d67ba0adde42072270b3d544b8732dad73729aa0e5ecf15f146068c64a2f42ac"
+      },
+      "mediumModel": {
+        "vertices": 17338,
+        "triangles": 14224,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/v71.glb",
+        "bytes": 280664,
+        "sha256": "be901f78c95a12ea26b9d1528e1b6de465f522289ec21a478406d57089b7ddf3"
+      }
+    },
+    "g88": {
+      "key": "G85@0",
+      "represents": [
+        "g88",
+        "g87",
+        "g86"
+      ],
+      "model": {
+        "vertices": 37803,
+        "triangles": 31151,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -41.25,
+        -3.6,
+        -4.33104,
+        41.25,
+        21.12,
+        4.33104
+      ],
+      "original": {
+        "file": "original/g88.glb",
+        "bytes": 1921544,
+        "sha256": "985f054d57e2515b124f722d91cd7358951f70688901d72ceba35b174474f324"
+      },
+      "optimised": {
+        "file": "optimised/g88.glb",
+        "bytes": 492520,
+        "sha256": "0b9dab8a38429847d51668d77a1ff8bb914f7b25a26e00eb32945540fe2c4dca"
+      },
+      "mediumModel": {
+        "vertices": 17326,
+        "triangles": 14212,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/g88.glb",
+        "bytes": 280592,
+        "sha256": "23efd1f7b030511cdf8e0a2ad943b9bdd16480406ded4bf3c8ca9fedd002b72d"
+      }
+    },
+    "v48": {
+      "key": "V48@0",
+      "represents": [
+        "v48"
+      ],
+      "model": {
+        "vertices": 37871,
+        "triangles": 31211,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -41.55,
+        -3.4,
+        -4.33104,
+        41.55,
+        21.2736,
+        4.33104
+      ],
+      "original": {
+        "file": "original/v48.glb",
+        "bytes": 1924952,
+        "sha256": "3a9ea12e72abbfc7a1a9cd5dcaf89b7be172c0ab8e01629844a293fcc52c37a3"
+      },
+      "optimised": {
+        "file": "optimised/v48.glb",
+        "bytes": 492144,
+        "sha256": "bea1a227354bd822fd86b36822aaea51a3ef4366250d81a97c96f582770e979e"
+      },
+      "mediumModel": {
+        "vertices": 17338,
+        "triangles": 14224,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/v48.glb",
+        "bytes": 280444,
+        "sha256": "b8df3ce7c4c88a02072644b7235abcc02d4bef239a212dc0ac9f5de5585c77b6"
+      }
+    },
+    "s54": {
+      "key": "S49@0",
+      "represents": [
+        "s54",
+        "s50",
+        "s51",
+        "s52"
+      ],
+      "model": {
+        "vertices": 37527,
+        "triangles": 30931,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -39.8,
+        -3.6,
+        -4.34211,
+        39.8,
+        20.3776,
+        4.34211
+      ],
+      "original": {
+        "file": "original/s54.glb",
+        "bytes": 1908156,
+        "sha256": "5c2c57d76eae0026b92c434367aeec2d671b62ce9d162d03388a41a444b3585a"
+      },
+      "optimised": {
+        "file": "optimised/s54.glb",
+        "bytes": 489596,
+        "sha256": "406f1955a3cfde67de817b3107bd46d6ebaaea70942a15647882938d133f2bc5"
+      },
+      "mediumModel": {
+        "vertices": 17338,
+        "triangles": 14224,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/s54.glb",
+        "bytes": 280968,
+        "sha256": "5e376451e52805942a9dba81c42a0331fdeac1165833990228aff95ec6346dd5"
+      }
+    },
+    "g42": {
+      "key": "G41@0",
+      "represents": [
+        "g42"
+      ],
+      "model": {
+        "vertices": 37839,
+        "triangles": 31187,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -41.5,
+        -3.4,
+        -4.36794,
+        41.5,
+        21.248,
+        4.36794
+      ],
+      "original": {
+        "file": "original/g42.glb",
+        "bytes": 1923336,
+        "sha256": "9d355ecbcc1e5ce99a3a635b9ec558a681c56d2c4db3aab782d4e6358032ff98"
+      },
+      "optimised": {
+        "file": "optimised/g42.glb",
+        "bytes": 491924,
+        "sha256": "ab677c17d6cddd03ccd3364b1e4d6a8d25c3da9e31e130e0bc69434b0c42445d"
+      },
+      "mediumModel": {
+        "vertices": 17338,
+        "triangles": 14224,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/g42.glb",
+        "bytes": 280416,
+        "sha256": "febfc8ddd5e41cceafba5519b1ff23c4b5278790bc59bd2fec9049182bd48f1c"
+      }
+    },
+    "g11": {
+      "key": "g11@0",
+      "represents": [
+        "g11"
+      ],
+      "model": {
+        "vertices": 32222,
+        "triangles": 26530,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -35.75,
+        -3.2,
+        -4.07274,
+        35.75,
+        18.304,
+        4.07274
+      ],
+      "original": {
+        "file": "original/g11.glb",
+        "bytes": 1646412,
+        "sha256": "05f62c8b70ff66ad56ef391c0df3ba4b1934e184c44fdf643866452a326eb4ba"
+      },
+      "optimised": {
+        "file": "optimised/g11.glb",
+        "bytes": 457148,
+        "sha256": "629a64d1d66d4f868fc2979c9c965e054fe79b1b4042d2b81fe6e7675d6b8648"
+      },
+      "mediumModel": {
+        "vertices": 15512,
+        "triangles": 12736,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/g11.glb",
+        "bytes": 270352,
+        "sha256": "fb64bb68e8841191aebc6b81707592068edc2d6f8995c37daf3aed5bdc4978f4"
+      }
+    },
+    "v2": {
+      "key": "V1@0",
+      "represents": [
+        "v2",
+        "v4",
+        "v6",
+        "v1",
+        "v3",
+        "v5"
+      ],
+      "model": {
+        "vertices": 32154,
+        "triangles": 26470,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -35.55,
+        -3.1,
+        -4.07274,
+        35.55,
+        18.2016,
+        4.07274
+      ],
+      "original": {
+        "file": "original/v2.glb",
+        "bytes": 1643104,
+        "sha256": "5787b88185b4465ed6bda69631dc30573f6edb4b3d4279b8b4005296e6f9a159"
+      },
+      "optimised": {
+        "file": "optimised/v2.glb",
+        "bytes": 456376,
+        "sha256": "99e84c72ac62a39f5dfa5b5899f1a41e47109928e193dd4817019144e78ddeef"
+      },
+      "mediumModel": {
+        "vertices": 15500,
+        "triangles": 12724,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/v2.glb",
+        "bytes": 270040,
+        "sha256": "8a37463cc97812e0fb24fe7fb6a3557dac87fbbea08b07cc57161cd6d6c6cabd"
+      }
+    },
+    "g8": {
+      "key": "G7@0",
+      "represents": [
+        "g8",
+        "g7",
+        "g9",
+        "g10"
+      ],
+      "model": {
+        "vertices": 32222,
+        "triangles": 26530,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -35.75,
+        -3.2,
+        -4.07274,
+        35.75,
+        18.304,
+        4.07274
+      ],
+      "original": {
+        "file": "original/g8.glb",
+        "bytes": 1646408,
+        "sha256": "0c706f1f5d8d6a5a97dc4e61665c03e649613263828e2b59f298650b0e5efc80"
+      },
+      "optimised": {
+        "file": "optimised/g8.glb",
+        "bytes": 457144,
+        "sha256": "fb6221d1a03d81748af4345c75f2f7e79c5fda6315bb9163b06452fb3be3311d"
+      },
+      "mediumModel": {
+        "vertices": 15512,
+        "triangles": 12736,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/g8.glb",
+        "bytes": 270344,
+        "sha256": "3e09d8ef30c7d3d50bae45af488ae5142bf69dcd342e510192ba466fb636e24e"
+      }
+    },
+    "g41": {
+      "key": "g41@0",
+      "represents": [
+        "g41"
+      ],
+      "model": {
+        "vertices": 37839,
+        "triangles": 31187,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -41.5,
+        -3.4,
+        -4.36794,
+        41.5,
+        21.248,
+        4.36794
+      ],
+      "original": {
+        "file": "original/g41.glb",
+        "bytes": 1923336,
+        "sha256": "d98d21f09002cb33aa91ec746b210b773a1661e37c0aa44d1b89a6691c4b2dc0"
+      },
+      "optimised": {
+        "file": "optimised/g41.glb",
+        "bytes": 491924,
+        "sha256": "875cfd1375ef460c6ca39a9bfd0fabae97baabbbd4552da702a89835d1b432ae"
+      },
+      "mediumModel": {
+        "vertices": 17338,
+        "triangles": 14224,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/g41.glb",
+        "bytes": 280416,
+        "sha256": "b2ef6f3ace8f7c8df11bf78263592550235a632670889c7120bad69c5de56582"
+      }
+    },
+    "v44": {
+      "key": "V43@0",
+      "represents": [
+        "v44",
+        "v45",
+        "v46"
+      ],
+      "model": {
+        "vertices": 37527,
+        "triangles": 30931,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -39.8,
+        -3.6,
+        -4.33842,
+        39.8,
+        20.3776,
+        4.33842
+      ],
+      "original": {
+        "file": "original/v44.glb",
+        "bytes": 1908148,
+        "sha256": "d3303a81c73e14191d32e7b50a2547eafea94b5258b8b19a6d54bd6b5659bb47"
+      },
+      "optimised": {
+        "file": "optimised/v44.glb",
+        "bytes": 489584,
+        "sha256": "860f5ad11cb359f98ff3bac56803357a8c826fcc6bd899b9704530b9151fe3cf"
+      },
+      "mediumModel": {
+        "vertices": 17338,
+        "triangles": 14224,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/v44.glb",
+        "bytes": 280968,
+        "sha256": "c8ab515675f80b9b77442accf8c85c4a1b16c6f681a6c6cf85d80b5d16600a4b"
+      }
+    },
+    "s24": {
+      "key": "s24@0",
+      "represents": [
+        "s24"
+      ],
+      "model": {
+        "vertices": 32222,
+        "triangles": 26530,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -35.75,
+        -3.1,
+        -3.99894,
+        35.75,
+        18.304,
+        3.99894
+      ],
+      "original": {
+        "file": "original/s24.glb",
+        "bytes": 1646416,
+        "sha256": "a3f825fcd959e54553934349a3d57e2bc2abd21a2e0fe65dba8024c4814321ca"
+      },
+      "optimised": {
+        "file": "optimised/s24.glb",
+        "bytes": 457168,
+        "sha256": "5eecc18eac69ee4a069d204b01dfe852aa8da6de4a614dacba5036f3b4387a9b"
+      },
+      "mediumModel": {
+        "vertices": 15512,
+        "triangles": 12736,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/s24.glb",
+        "bytes": 270216,
+        "sha256": "253f4471d3abe764d9e377a4c1737ce927492e922e2f78bd8396d18e7814f0fb"
+      }
+    },
+    "s15": {
+      "key": "S13@0",
+      "represents": [
+        "s15",
+        "s17",
+        "s20",
+        "s16",
+        "s18",
+        "s19",
+        "s23"
+      ],
+      "model": {
+        "vertices": 32222,
+        "triangles": 26530,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -35.75,
+        -3.1,
+        -3.99894,
+        35.75,
+        18.304,
+        3.99894
+      ],
+      "original": {
+        "file": "original/s15.glb",
+        "bytes": 1646416,
+        "sha256": "4e3cbaa1493d360844ca611213293c3cc5ae8f7fdc1216712391faab2a9c1bbd"
+      },
+      "optimised": {
+        "file": "optimised/s15.glb",
+        "bytes": 457168,
+        "sha256": "1c15d840750dcf43c4b92a067772ad9ecea785f5b4e44693ce7ed7cd8e04d806"
+      },
+      "mediumModel": {
+        "vertices": 15512,
+        "triangles": 12736,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/s15.glb",
+        "bytes": 270216,
+        "sha256": "79205bdefc04da916308f7a229750b1497c1470c364a64738b2de967e41a3130"
+      }
+    },
+    "v189": {
+      "key": "V189@0",
+      "represents": [
+        "v189"
+      ],
+      "model": {
+        "vertices": 32350,
+        "triangles": 26626,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -36.95,
+        -3.1,
+        -4.18344,
+        36.95,
+        18.9184,
+        4.18344
+      ],
+      "original": {
+        "file": "original/v189.glb",
+        "bytes": 1652692,
+        "sha256": "14bf0416d7f3420e76ea6d45c777a446e7ed1534d5316dc0feb8bb890cffc2de"
+      },
+      "optimised": {
+        "file": "optimised/v189.glb",
+        "bytes": 458276,
+        "sha256": "b406ea83b7b64a86cbd419420c7ef2abaaa3232fcf20e5f0197a30bfe863a04f"
+      },
+      "mediumModel": {
+        "vertices": 15512,
+        "triangles": 12736,
+        "nodes": 8,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/v189.glb",
+        "bytes": 270248,
+        "sha256": "004080e19a9924db181c83cda3058ea435e00cba93cffa17ed82fcb371a21989"
+      }
+    },
+    "v28": {
+      "key": "v28@0",
+      "represents": [
+        "v28"
+      ],
+      "model": {
+        "vertices": 37443,
+        "triangles": 30859,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -39.25,
+        -3.6,
+        -4.33104,
+        39.25,
+        20.096,
+        4.33104
+      ],
+      "original": {
+        "file": "original/v28.glb",
+        "bytes": 1903944,
+        "sha256": "13a27e607e93a550a23852b5a1db9d6b7fe91808f882f4a3391c8efb826a37fd"
+      },
+      "optimised": {
+        "file": "optimised/v28.glb",
+        "bytes": 487576,
+        "sha256": "281ee0cf1cfaf232ca50b7bcfa6c7fa18848e5037cd06453323c76ee29bfaba7"
+      },
+      "mediumModel": {
+        "vertices": 17326,
+        "triangles": 14212,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/v28.glb",
+        "bytes": 280432,
+        "sha256": "f25805927852b19ec22423416fe560ba61583fd9acc68200849a2bb043c2000a"
+      }
+    },
+    "v27": {
+      "key": "V25@0",
+      "represents": [
+        "v27",
+        "v26",
+        "v30",
+        "v29"
+      ],
+      "model": {
+        "vertices": 37443,
+        "triangles": 30859,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -39.25,
+        -3.6,
+        -4.33104,
+        39.25,
+        20.096,
+        4.33104
+      ],
+      "original": {
+        "file": "original/v27.glb",
+        "bytes": 1903944,
+        "sha256": "6486d78ee3ae799ee8b0fcf1ededdf4757a8dd1902ba8c8c2485d1bc0922bf34"
+      },
+      "optimised": {
+        "file": "optimised/v27.glb",
+        "bytes": 487576,
+        "sha256": "39f262384fcbf4008dbfe96014542b410e11236ff63ed6e4fdd4d855a296005a"
+      },
+      "mediumModel": {
+        "vertices": 17326,
+        "triangles": 14212,
+        "nodes": 10,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/v27.glb",
+        "bytes": 280432,
+        "sha256": "708678c04cf162dab4bb68d30b278d97a94e06ef1ba2736bd94cc0d35f715631"
+      }
+    },
+    "fjord": {
+      "key": "Fjord@0",
+      "represents": [
+        "fjord"
+      ],
+      "model": {
+        "vertices": 23794,
+        "triangles": 18200,
+        "nodes": 2,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "boundsMetres": [
+        -40.709,
+        -4.32,
+        -5.5643,
+        39.81499,
+        23.29213,
+        5.5643
+      ],
+      "original": {
+        "file": "original/fjord.glb",
+        "bytes": 1162288,
+        "sha256": "6f5773fb24744df8223621f724c99bfdf8089d73e0a15a73fac01b808fd953c7"
+      },
+      "optimised": {
+        "file": "optimised/fjord.glb",
+        "bytes": 320644,
+        "sha256": "4af42cd0b31eb8e8ec3e764342beff7221cf8379254350f801dcb44985453d8c"
+      },
+      "mediumModel": {
+        "vertices": 11050,
+        "triangles": 7710,
+        "nodes": 2,
+        "omitted": 0,
+        "materialCount": 5
+      },
+      "medium": {
+        "file": "medium/fjord.glb",
+        "bytes": 163808,
+        "sha256": "40b47e3df2738e586e3b2cb6a590a7a20df61850be28745cb42faab7fb37e7c1"
+      }
+    },
+    "short184": {
+      "key": "Short184@0",
+      "represents": [
+        "short184"
+      ],
+      "model": {
+        "vertices": 43588,
+        "triangles": 31442,
+        "nodes": 3,
+        "omitted": 0,
+        "materialCount": 1
+      },
+      "boundsMetres": [
+        -6.19,
+        -0.28709,
+        -9.69078,
+        6.19,
+        4.49319,
+        9.69078
+      ],
+      "original": {
+        "file": "original/short184.glb",
+        "bytes": 2120096,
+        "sha256": "72a486529f03a4e99e0a70d1e25d5ea7c8884ef381e28bdff2a54cde9a943bff"
+      },
+      "optimised": {
+        "file": "optimised/short184.glb",
+        "bytes": 578036,
+        "sha256": "0c1ab754c13e5fc3b05a879949e0d1655c4813a9883501c6926d9aa82bc7f7cd"
+      },
+      "mediumModel": {
+        "vertices": 18627,
+        "triangles": 12751,
+        "nodes": 3,
+        "omitted": 0,
+        "materialCount": 1
+      },
+      "medium": {
+        "file": "medium/short184.glb",
+        "bytes": 257140,
+        "sha256": "cf633a7b723d6b16c2a0d60359fc6f34c600684b9b382ee5f165ab0c57a514e5"
+      }
+    },
+    "l11": {
+      "key": "LZ41@0",
+      "represents": [
+        "l11"
+      ],
+      "model": {
+        "vertices": 35682,
+        "triangles": 21504,
+        "nodes": 6,
+        "omitted": 0,
+        "materialCount": 2
+      },
+      "boundsMetres": [
+        -81.75,
+        -12.59586,
+        -12.93884,
+        81.75,
+        9.3753,
+        12.93368
+      ],
+      "original": {
+        "file": "original/l11.glb",
+        "bytes": 1680804,
+        "sha256": "4c58184eb133f7549a2dc26168400960735936228d00505560e523a4384b9646"
+      },
+      "optimised": {
+        "file": "optimised/l11.glb",
+        "bytes": 488040,
+        "sha256": "f8f196ff10952fb7f971d7030a67f6a1554f0811dfc1613c5544a37f04d05d7a"
+      },
+      "mediumModel": {
+        "vertices": 23698,
+        "triangles": 14884,
+        "nodes": 6,
+        "omitted": 0,
+        "materialCount": 2
+      },
+      "medium": {
+        "file": "medium/l11.glb",
+        "bytes": 333396,
+        "sha256": "ae17f829373a11f4dcefd4b8dbeba14a1cf405b641ce71dbbb91e51d89367aee"
+      }
+    }
+  },
+  "bytes": {
+    "original": 506257724,
+    "optimised": 108516692,
+    "medium": 48342756
+  }
+}
