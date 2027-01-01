@@ -221,7 +221,8 @@ try{
     await page.mouse.down();await page.mouse.move(1180,580,{steps:10});await page.mouse.up()
     assert.equal((await state()).mode,'director')
     assert.equal(await page.evaluate(()=>jutland.director.handle?.id),'lion')
-    await key('d');assert.equal((await state()).mode,'director')
+    await key('d');assert.equal((await state()).mode,'free')
+    await key('r');assert.equal((await state()).mode,'director')
  })
  await check('Time restoration, narrative sequence and diverse effects',async()=>{
     await page.mouse.move(14,20)

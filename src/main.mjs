@@ -170,7 +170,7 @@ class Exhibition{
        this.director.set('follow',id)
        this.sim.seek(this.t,id);this.director.frame(this.t,this.director.cue(this.t))
     }
-    if(key!=='director'&&!mapModes.has(key)&&!stillVisible(this.sim.byId[id],this.t)){
+    if(key!=='director'&&key!=='free'&&!mapModes.has(key)&&!stillVisible(this.sim.byId[id],this.t)){
        this.seek(this.sim.byId[id].lossAt-20)
        this.notify('已定位到该舰损失前 20 秒。')
     }
@@ -440,8 +440,7 @@ class Exhibition{
    window.addEventListener('keydown',e=>this.key(e))
    window.addEventListener('keyup',e=>{
      this.director.keys.delete(e.code)
-     if(e.code==='KeyD'&&this.tapD&&performance.now()-this.tapD<184&&!this.archive.type)this.mode('director')
-     if(e.code==='KeyD')this.tapD=null
+     if(!e.shiftKey)this.director.keys.delete('Shift')
    })
    $('sea').addEventListener('webglcontextlost',e=>{
      e.preventDefault();this.pausedSea=this.sea;this.sea=null;this.play(false)
@@ -507,9 +506,9 @@ class Exhibition{
        }
        return
     }
-    if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))return
+    if(['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName)||e.target.isContentEditable)return
     const hot={
-       Space:'play',KeyH:'clean',KeyF:'fullscreen',KeyM:'mute',KeyD:'film',KeyV:'view',KeyT:this.mapping?'film':'map',
+       Space:'play',KeyH:'clean',KeyF:'fullscreen',KeyM:'mute',KeyR:'film',KeyV:'view',KeyT:this.mapping?'film':'map',
        KeyI:'subject',KeyC:'chapters',KeyL:'layers',Comma:'settings',BracketLeft:'previous',BracketRight:'next'
     }
     if(['ArrowRight','ArrowLeft','ArrowUp','ArrowDown'].includes(code)){
@@ -518,19 +517,22 @@ class Exhibition{
        this.seek(this.t+sign*(e.shiftKey?300:15))
     }else if(code==='Home'||code==='End'){
        e.preventDefault();this.goTo(code==='Home'?this.db.start:this.db.end)
-    }else if(this.director.mode==='free'&&['KeyW','KeyS','KeyD','KeyA','KeyQ','KeyE','ShiftLeft'].includes(code)){
+    }else if(['KeyW','KeyA','KeyS','KeyD'].includes(code)||
+             this.director.mode==='free'&&['KeyQ','KeyE','ShiftLeft','ShiftRight'].includes(code)){
        e.preventDefault()
-       if(code==='KeyD'&&!e.repeat&&!this.director.keys.size){
-          this.tapD=performance.now()
-       }else if(code!=='KeyD')this.tapD=null
-       this.director.keys.add(code)
+       // Let R win over auto-repeats from a movement key still held down.
+       if(e.repeat)return
+       if(this.director.mode!=='free')this.mode('free')
+       if(this.director.mode!=='free')return
+       if(e.shiftKey)this.director.keys.add('Shift')
+       if(!code.startsWith('Shift'))this.director.keys.add(code)
        this.refresh(false)
     }else if(code==='Digit1'||code==='Digit2'||code==='Digit3'||code==='Digit4'){
        this.mode(['director','tactical','follow','bridge'][Number(code.slice(-1))-1])
     }else if(hot[code]&&!e.repeat){
        if(code==='Space'&&e.target.matches('button:focus-visible')&&e.target.id!=='play')return
        e.preventDefault()
-       if(this.clean&&!['Space','KeyF','KeyH','KeyM','KeyT','KeyD','BracketLeft','BracketRight'].includes(code))return
+       if(this.clean&&!['Space','KeyF','KeyH','KeyM','KeyT','KeyR','BracketLeft','BracketRight'].includes(code))return
        this.action(hot[code])
     }
  }
@@ -566,7 +568,7 @@ class Exhibition{
        if(!this.clean)this.notify(titleOf(followed)+'已沉没，已恢复导演视角。')
     }
     const mode=d.mode
-    const cue=d.pinned(d.cue(t),t),aut=mode==='director'
+    const cue=d.cue(t),aut=mode==='director'
     const cmd=mode==='command'
     if(cmd){
        const group=commanders[this.commander]
@@ -589,6 +591,7 @@ class Exhibition{
        this.mapping=map;this.chart.reset();this.controlDirty=true
     }
     if(cut!==this.lastShot){
+       if(aut&&d.handle)this.controlDirty=true
        if(!this.cut&&this.running&&aut&&this.lastShot&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
           const lens=$('lens')
           lens.classList.remove('cut')

@@ -1,0 +1,475 @@
+{
+  "base": "http://127.0.0.1:1918/",
+  "channel": "msedge",
+  "time": "2027-01-01T04:08:49.969Z",
+  "checks": [
+    {
+      "name": "orbit lion",
+      "mode": "director",
+      "t": 57119.55,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": "lion",
+      "position": [
+        -20811.468974154475,
+        221.58840611643427,
+        8999.78244891579
+      ],
+      "look": [
+        -21109.26116529319,
+        14.970865822569078,
+        8686.560225143417
+      ],
+      "camera": "电影导演",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 1
+    },
+    {
+      "name": "cut derfflinger",
+      "mode": "director",
+      "t": 57120.0943,
+      "focus": "derfflinger",
+      "scheduled": "derfflinger",
+      "held": null,
+      "position": [
+        -11328.457238418874,
+        48.60455146070201,
+        708.0970531370128
+      ],
+      "look": [
+        -11600.859860440029,
+        12.8344,
+        926.2672660813676
+      ],
+      "camera": "电影导演",
+      "map": false,
+      "running": true,
+      "keys": [],
+      "pointers": 1
+    },
+    {
+      "name": "orbit after cut",
+      "mode": "director",
+      "t": 57120.371999999996,
+      "focus": "derfflinger",
+      "scheduled": "derfflinger",
+      "held": "derfflinger",
+      "position": [
+        -11375.151435015272,
+        70.47477579207583,
+        665.5888895126091
+      ],
+      "look": [
+        -11600.558038804831,
+        13.230529653685476,
+        927.0514865458922
+      ],
+      "camera": "电影导演",
+      "map": false,
+      "running": true,
+      "keys": [],
+      "pointers": 1
+    },
+    {
+      "name": "orbit queenmary",
+      "mode": "director",
+      "t": 59208.55,
+      "focus": "queenmary",
+      "scheduled": "queenmary",
+      "held": "queenmary",
+      "position": [
+        -11996.612530947958,
+        323.53081153416514,
+        30733.54521309383
+      ],
+      "look": [
+        -11760.467306463805,
+        19.179776325690952,
+        31514.438514942634
+      ],
+      "camera": "电影导演",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "cut tiger",
+      "mode": "director",
+      "t": 59209.05710000001,
+      "focus": "tiger",
+      "scheduled": "tiger",
+      "held": null,
+      "position": [
+        -11913.765504470026,
+        30.59395299749521,
+        31605.3982920145
+      ],
+      "look": [
+        -11678.11853227381,
+        17.3826,
+        31399.562397889837
+      ],
+      "camera": "电影导演",
+      "map": false,
+      "running": true,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "tap w",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23851.03126452004,
+        39.263886470169666,
+        7289.574878376909
+      ],
+      "look": [
+        -23606.613932025542,
+        22.8338,
+        7114.631293761727
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "move w",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23825.201771753782,
+        39.263886470169666,
+        7271.0872203732515
+      ],
+      "look": [
+        -23580.784439259285,
+        22.8338,
+        7096.14363575807
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "tap a",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23852.032962300447,
+        39.263886470169666,
+        7290.291851263477
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "move a",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23871.237593190664,
+        39.263886470169666,
+        7263.460660716791
+      ],
+      "look": [
+        -23626.820260696168,
+        22.8338,
+        7088.517076101609
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "tap s",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23852.032962300447,
+        39.263886470169666,
+        7290.291851263477
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "move s",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23877.876765035,
+        39.263886470169666,
+        7308.789751736942
+      ],
+      "look": [
+        -23633.4594325405,
+        22.8338,
+        7133.84616712176
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "tap d",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23852.032962300447,
+        39.263886470169666,
+        7290.291851263477
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "move d",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23833.535061826988,
+        39.263886470169666,
+        7316.135653998044
+      ],
+      "look": [
+        -23589.11772933249,
+        22.8338,
+        7141.192069382862
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "reset orbit",
+      "mode": "director",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23852.032962300447,
+        39.263886470169666,
+        7290.291851263477
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "camera": "电影导演",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "from chart",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23365.001727497016,
+        35.959009305552186,
+        6919.682822811122
+      ],
+      "look": [
+        -23584.741046050738,
+        13.871,
+        7152.663538008029
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "clean view",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23838.399733805556,
+        39.263886470169666,
+        7312.006458598076
+      ],
+      "look": [
+        -23595.2534504933,
+        22.8338,
+        7137.97263720588
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [
+        "KeyD"
+      ],
+      "pointers": 0
+    },
+    {
+      "name": "R during D repeat",
+      "mode": "director",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23841.232377204113,
+        39.263886470169666,
+        7308.0489133991105
+      ],
+      "look": [
+        -23598.086093891856,
+        22.8338,
+        7134.0150920069145
+      ],
+      "camera": "电影导演",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "time input protected",
+      "mode": "director",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23852.032962300447,
+        39.263886470169666,
+        7290.291851263477
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "camera": "电影导演",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "archive protected",
+      "mode": "director",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23852.032962300447,
+        39.263886470169666,
+        7290.291851263477
+      ],
+      "look": [
+        -23607.61562980595,
+        22.8338,
+        7115.348266648295
+      ],
+      "camera": "电影导演",
+      "map": false,
+      "running": false,
+      "keys": [],
+      "pointers": 0
+    },
+    {
+      "name": "shift first",
+      "mode": "free",
+      "t": 56884,
+      "focus": "lion",
+      "scheduled": "lion",
+      "held": null,
+      "position": [
+        -23857.545459551176,
+        39.263886470169666,
+        7282.590226328957
+      ],
+      "look": [
+        -23613.12812705668,
+        22.8338,
+        7107.646641713775
+      ],
+      "camera": "自由观察",
+      "map": false,
+      "running": false,
+      "keys": [
+        "Shift",
+        "KeyA"
+      ],
+      "pointers": 0
+    }
+  ],
+  "errors": [],
+  "version": "159.0.4402.78",
+  "ok": true
+}

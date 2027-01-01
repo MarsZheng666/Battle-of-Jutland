@@ -1,0 +1,832 @@
+{
+  "version": "159.0.8154.113",
+  "flags": [
+    "--enable-gpu",
+    "--use-angle=d3d11",
+    "--ignore-gpu-blocklist"
+  ],
+  "url": "http://127.0.0.1:1918/?inspect=1&t=57119.5&speed=1",
+  "steps": [
+    {
+      "label": "01-before",
+      "time": 57119.5,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "lion",
+      "handle": null,
+      "cut": "28:2:lion",
+      "pos": [
+        -21461.73709693126,
+        79.86265113336408,
+        8933.772017662464
+      ],
+      "look": [
+        -21107.727016073735,
+        17.072,
+        8689.529592307008
+      ],
+      "range": 437.4251797975018,
+      "ui": "电影导演",
+      "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.0 节　140°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "02-drag",
+      "time": 57119.5,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "lion",
+      "handle": "lion",
+      "cut": "28:2:lion",
+      "pos": [
+        -20858.167916285405,
+        176.2069991040158,
+        8997.68227074329
+      ],
+      "look": [
+        -21109.580196545263,
+        15.004668565259559,
+        8686.099285399774
+      ],
+      "range": 437.4251797975017,
+      "ui": "电影导演",
+      "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.0 节　140°",
+      "button": [
+        "重置取景",
+        "重置当前镜头的取景（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "03-wheel",
+      "time": 57119.5,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "lion",
+      "handle": "lion",
+      "cut": "28:2:lion",
+      "pos": [
+        -20895.565035827138,
+        150.03362493534814,
+        8951.443273406358
+      ],
+      "look": [
+        -21109.580196545263,
+        15.004668565259559,
+        8686.099285399774
+      ],
+      "range": 372.4510700297142,
+      "ui": "电影导演",
+      "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.0 节　140°",
+      "button": [
+        "重置取景",
+        "重置当前镜头的取景（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "04-cut",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424734,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "free-a",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "free",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424735,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "自由观察",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": [
+        "恢复导演",
+        "回到电影导演视角（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "reset-a",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424734,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "free-s",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "free",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424735,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "自由观察",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": [
+        "恢复导演",
+        "回到电影导演视角（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "reset-s",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424734,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "free-d",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "free",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424735,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "自由观察",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": [
+        "恢复导演",
+        "回到电影导演视角（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "reset-d",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424734,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "free-w",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "free",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424735,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "自由观察",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": [
+        "恢复导演",
+        "回到电影导演视角（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "reset-w",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424734,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "held-w",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "free",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11357.544775244609,
+        48.60450394424735,
+        732.2595403234243
+      ],
+      "look": [
+        -11602.720105949227,
+        12.8344,
+        928.6276735103598
+      ],
+      "range": 315.2380948097251,
+      "ui": "自由观察",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": [
+        "恢复导演",
+        "回到电影导演视角（R）",
+        "R"
+      ],
+      "held": [
+        "KeyW"
+      ],
+      "mouse": 0
+    },
+    {
+      "label": "moving-w",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "free",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11408.640180513738,
+        48.60450394424735,
+        773.183353165012
+      ],
+      "look": [
+        -11653.815511218356,
+        12.8344,
+        969.5514863519476
+      ],
+      "range": 250.78716617206075,
+      "ui": "自由观察",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": [
+        "恢复导演",
+        "回到电影导演视角（R）",
+        "R"
+      ],
+      "held": [
+        "KeyW"
+      ],
+      "mouse": 0
+    },
+    {
+      "label": "repeat-after-r",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424734,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "drag-again",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": "derfflinger",
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11799.13541105036,
+        119.20828460833818,
+        698.6529807655162
+      ],
+      "look": [
+        -11604.848017359924,
+        14.3167772134937,
+        920.0407956350459
+      ],
+      "range": 317.75755081204204,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": [
+        "重置取景",
+        "重置当前镜头的取景（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "reset-button",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424734,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "restore-button",
+      "time": 57120.16259999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.554045169189,
+        48.60450394424734,
+        730.665106056869
+      ],
+      "look": [
+        -11600.729375873807,
+        12.8344,
+        927.0332392438046
+      ],
+      "range": 317.7575508120419,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "held-drag",
+      "time": 57119.5,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "lion",
+      "handle": "lion",
+      "cut": "28:2:lion",
+      "pos": [
+        -20858.167916285405,
+        176.2069991040158,
+        8997.68227074329
+      ],
+      "look": [
+        -21109.580196545263,
+        15.004668565259559,
+        8686.099285399774
+      ],
+      "range": 437.4251797975017,
+      "ui": "电影导演",
+      "subject": "狮号\nHMS Lion\n狮级战列巡洋舰\n23.0 节　140°",
+      "button": [
+        "重置取景",
+        "重置当前镜头的取景（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 1
+    },
+    {
+      "label": "cut-while-held",
+      "time": 57120.10789999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.669824336097,
+        48.60454317418855,
+        730.0638194586816
+      ],
+      "look": [
+        -11600.846845004358,
+        12.8344,
+        926.4296653546729
+      ],
+      "range": 317.7574472649618,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": null,
+      "held": [],
+      "mouse": 1
+    },
+    {
+      "label": "continued-drag",
+      "time": 57120.10789999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": "derfflinger",
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11433.983438530764,
+        100.42748572187647,
+        672.2680019691363
+      ],
+      "look": [
+        -11601.747005399558,
+        13.509117420523992,
+        922.7923479621975
+      ],
+      "range": 317.7574472649618,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": [
+        "重置取景",
+        "重置当前镜头的取景（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "reset-manual",
+      "time": 57120.10789999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11355.669824336097,
+        48.60454317418855,
+        730.0638194586816
+      ],
+      "look": [
+        -11600.846845004358,
+        12.8344,
+        926.4296653546729
+      ],
+      "range": 317.7574472649618,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "pause-start",
+      "time": 57120.10789999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": "derfflinger",
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11799.250735236523,
+        119.20829741651632,
+        698.0476983048691
+      ],
+      "look": [
+        -11604.965423169513,
+        14.3167772134937,
+        919.437184449418
+      ],
+      "range": 317.757447264962,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": [
+        "重置取景",
+        "重置当前镜头的取景（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "pause-end",
+      "time": 57120.10789999997,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": "derfflinger",
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11799.250735236523,
+        119.20829741651632,
+        698.0476983048691
+      ],
+      "look": [
+        -11604.965423169513,
+        14.3167772134937,
+        919.437184449418
+      ],
+      "range": 317.757447264962,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.9 节　169°",
+      "button": [
+        "重置取景",
+        "重置当前镜头的取景（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "auto-return-start",
+      "time": 57123.32499999985,
+      "run": true,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": "derfflinger",
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11765.710947763546,
+        113.96372980634003,
+        711.1593220140538
+      ],
+      "look": [
+        -11597.66030632476,
+        14.206689601435885,
+        955.4216625765541
+      ],
+      "range": 317.18184552507074,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.8 节　168°",
+      "button": [
+        "重置取景",
+        "重置当前镜头的取景（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "auto-return-end",
+      "time": 57124.9084999998,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11345.081778978361,
+        48.571611266586146,
+        782.7636344996689
+      ],
+      "look": [
+        -11590.321837924397,
+        12.8344,
+        979.3317001259865
+      ],
+      "range": 317.9260434974147,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.8 节　168°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "hidden-a",
+      "time": 57124.9084999998,
+      "run": false,
+      "speed": 1,
+      "mode": "free",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11345.081778978361,
+        48.57161126658615,
+        782.7636344996689
+      ],
+      "look": [
+        -11590.321837924397,
+        12.8344,
+        979.3317001259865
+      ],
+      "range": 317.9260434974147,
+      "ui": "自由观察",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.8 节　168°",
+      "button": [
+        "恢复导演",
+        "回到电影导演视角（R）",
+        "R"
+      ],
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "hidden-r",
+      "time": 57124.9084999998,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11348.169820826573,
+        48.571611266586146,
+        778.7704700784184
+      ],
+      "look": [
+        -11593.341291202001,
+        12.8344,
+        975.2835596836624
+      ],
+      "range": 317.92604349741526,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.8 节　168°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    },
+    {
+      "label": "guide-d",
+      "time": 57124.9084999998,
+      "run": false,
+      "speed": 1,
+      "mode": "director",
+      "id": "derfflinger",
+      "handle": null,
+      "cut": "29:0:derfflinger",
+      "pos": [
+        -11345.081778978361,
+        48.571611266586146,
+        782.7636344996689
+      ],
+      "look": [
+        -11590.321837924397,
+        12.8344,
+        979.3317001259865
+      ],
+      "range": 317.9260434974147,
+      "ui": "电影导演",
+      "subject": "德弗林格号\nSMS Derfflinger\n德弗林格级战列巡洋舰\n21.8 节　168°",
+      "button": null,
+      "held": [],
+      "mouse": 0
+    }
+  ],
+  "console": [],
+  "errors": [],
+  "guide": "观展指南\nViewing guide\n\n初次进入时，战场停在两列战列巡洋舰开始交火的一刻。选择「从序章播放」可从战前部署开始。\n\n从序章播放 · 约 73 分钟\n控制镜头\n\n在电影导演中，拖动鼠标绕当前舰艇旋转，滚轮或双指缩放。导演会按时切换舰艇和镜头。暂停时保留角度，播放时松手约三秒后逐渐恢复取景。按 W、A、S、D 任一键可直接进入自由观察并移动。右键拖动可平移，Q 下降，E 上升，Shift 加速。按 R 恢复电影导演。\n\n点击舰艇或舰名标签查看详细资料。战术图层中可分别开关炮弹轨迹和鱼雷轨迹。海图可拖动和缩放，用定位键重新跟随焦点。指挥官模式以虚线区域显示有限的敌情报告。\n\n快捷键\n空格\n播放或暂停\n←　→\n前后移动 15 秒，按住 Shift 移动 5 分钟\n[　]\n上一个或下一个历史时点\nHome\n回到序章\nWASD\n进入自由观察并移动\nR\n恢复电影导演或重置取景\nV\n选择视角\nT\n切换战术海图和三维战场\nL\n选择战术图层\nI\n查看当前舰艇\nC\n章节和事件\nM\n开启或关闭声音\nH\n隐藏或显示界面\nF\n切换全屏\nEsc\n退出面板、菜单或纯净观赏\n播放与声音\n\n「导览」随事件自动变速。选择 1× 可按实时时间观察，关闭「手动倍率下慢放沉没过程」可保持恒定速度。点击时钟可以输入日期与秒数。声音控制可分别调节配乐、环境音与战斗音效。"
+}

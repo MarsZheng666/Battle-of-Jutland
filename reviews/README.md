@@ -24,3 +24,7 @@
 ## 修订版复测范围
 
 [修订 618e3fa](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.3.1) 修复爆炸前减速、投影到沉没舰段的火焰、手机互射距离重复、章节编号折行及 G38 电报索引。详见[航速复核](../docs/制作日志.md#第三轮审查后的航速修订)、[12 组浏览器回归](../output/playwright/v3patch/main/report.json)、[Chrome](../output/playwright/v3patch/main/check-chrome.json) 和 [Edge](../output/playwright/v3patch/main/check-msedge.json) 的解包测试。补丁沿用原第三轮评分参考，不另行赋分。
+
+## 导演与自由观察补丁
+
+[独立操作复核](controls.md)包含拖动与滚轮、持续按住鼠标跨越切舰时点、WASD 接管、R 恢复和纯净模式的实际截图。此补丁只调整操作，不改动战役数据库或以往的评分。

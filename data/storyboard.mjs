@@ -82,13 +82,13 @@ export const cutaways=[
 ]
 export const opening=56884.245
 export const viewOptions=[
- ['director','电影导演','Clapperboard','自动取景，拖动可环舰观察'],
+ ['director','电影导演','Clapperboard','R 恢复，环舰时自动切舰'],
  ['strategy','战略全局','Globe2','北海水域与两军部署'],
  ['tactical','战术海图','Map','编队、射线及历史航迹'],
  ['aerial','战术俯瞰','Scan','俯视三维舰队'],
  ['follow','单舰跟随','Ship','绕当前舰艇观察'],
  ['bridge','舰桥视角','Binoculars','站在舰桥向外观察'],
  ['sea','海面低机位','Waves','贴近水面跟拍'],
- ['free','自由观察','Move3d','拖动、滚轮及 WASD'],
+ ['free','自由观察','Move3d','WASD 直接进入并移动'],
  ['command','指挥官视角','Compass','按当时情报限制敌情']
 ]

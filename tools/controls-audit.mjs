@@ -46,7 +46,7 @@ try{
  await page.mouse.wheel(0,207)
  const wheel=await snap('orbital-zoom')
  assert.ok(wheel.radius>turned.radius&&wheel.pin===turned.pin)
- await press('d')
+ await press('r')
  const home=await snap('restored')
  assert.equal(home.pin,null);assert.ok(Math.abs(home.heading-initial.heading)<1e-6)
  assert.equal(await page.locator('#copy .mention').count(),2)

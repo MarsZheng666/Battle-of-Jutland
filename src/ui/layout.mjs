@@ -46,7 +46,7 @@ export function shell(){
  <div id="statusRow">
    <button id="subject" title="打开舰艇详情（I）" data-act="subject"></button>
    <div class="actions">
-     <button id="recover" title="回到电影导演视角（D）" data-act="film">${ic('Clapperboard',16)}<span>恢复导演</span></button>
+     <button id="recover" title="回到电影导演视角（R）" aria-keyshortcuts="R" data-act="film">${ic('Clapperboard',16)}<span>恢复导演</span></button>
      <button id="view" data-act="view" class="glass menuButton" aria-expanded="false"></button>
      <div id="scale" class="glass"><button id="real" data-act="real" title="按实际尺寸显示，不叠加战术标识">真实比例</button><button id="enhance" data-act="enhance" title="按同一比例增加标识与战术信息">战术增强</button></div>
      <div id="mapModes" class="glass" hidden>${idButton('mode','战略','strategy')}${idButton('mode','战术','tactical')}${idButton('mode','指挥官','command')}</div>
@@ -74,7 +74,10 @@ export function controls(app){
  $('mapModes').hidden=!app.mapping
  $('chartTools').hidden=!app.mapping
  for(const b of $('mapModes').children)b.setAttribute('aria-pressed',b.dataset.key===mode)
- $('recover').hidden=mode==='director'&&!app.director.handle||app.mapping||!app.sea
+ const recover=$('recover')
+ recover.hidden=mode==='director'&&!app.director.handle||app.mapping||!app.sea
+ recover.querySelector('span').textContent=mode==='director'?'重置取景':'恢复导演'
+ recover.title=mode==='director'?'重置当前镜头的取景（R）':'回到电影导演视角（R）'
  $('nav-film').classList.toggle('active',mode==='director'||!app.mapping)
  $('nav-map').classList.toggle('active',app.mapping&&mode!=='director')
  $('nav-film').disabled=!app.sea

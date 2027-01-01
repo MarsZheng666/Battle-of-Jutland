@@ -1,5 +1,11 @@
 # 版本记录
 
+## v1.0.0-alpha.3.2
+
+- 电影导演中拖动鼠标、滚轮缩放只调整当前镜头。按住鼠标跨过切镜点也会准时切舰，再拖动便以新舰为中心。界面用「重置取景」表示仍在电影导演中。
+- W、A、S、D 任一键直接进入自由观察，D 只向右移动。按 R 返回电影导演或重置当前构图。纯净观看也支持这些快捷键，输入框和档案面板保留自身的键盘操作。
+- 88 项自动测试和 12 组浏览器回归通过。[Chrome](output/verification/camera-input-chrome.json) 与 [Edge](output/verification/camera-input-msedge.json) 分别检查 20 个步骤，覆盖跨舰、按键重复、海图、纯净模式和文本框保护。
+
 ## v1.0.0-alpha.3.1
 
 [修订源码 618e3fa](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.3.1) · [预构建版 ae59ac7](https://github.com/MarsZheng666/Battle-of-Jutland/tree/viewer-v1.0.0-alpha.3.1) · [交付检查](docs/交付核验.md)

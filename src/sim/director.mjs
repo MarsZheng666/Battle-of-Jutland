@@ -170,13 +170,13 @@ export class Director{
    const s=ship.state,L=Math.max(ship.spec.length,ship.spec.beam)
    const dx=q.position.x-s.x,dz=q.position.z-s.z,h=q.position.y-(ship.air?s.heave:0)
    const radius=Math.hypot(dx,dz,h)
-   const phi=Math.atan2(dx,-dz),t=this.sim.time
+   const phi=Math.atan2(dx,-dz)
    const o=q.look
    this.handle={id:q.id,key:this.currentCut,clock:0,angle:arc(phi-s.bearing),
       rad:radius/L,pitch:Math.atan2(h,Math.hypot(dx,dz)),lens:q.fov,
       side:((o.x-s.x)*Math.cos(phi)+(o.z-s.z)*Math.sin(phi))/L,
       along:((o.x-s.x)*Math.sin(phi)-(o.z-s.z)*Math.cos(phi))/L,
-      up:(o.y-(ship.air?s.heave:0))/L,roll:q.roll,L,at:t}
+      up:(o.y-(ship.air?s.heave:0))/L,roll:q.roll,L}
    return true
  }
  release(now,held){
@@ -188,24 +188,17 @@ export class Director{
    this.handle=null
    return true
  }
- pinned(cue,t){
-   const m=this.handle
-   if(!m||this.mode!=='director')return cue
-   const s=this.sim.byId[m.id]
-   if(s.visitor&&(t<s.from||t>s.to)||t>=s.lossAt+(s.loss?.duration||0)){
-     this.handle=null
-     return cue
-   }
-   if(cue.id===m.id&&cue.name!=='chart')return cue
-   // No interpolated flight between ships kilometres apart. Remain on the
-   // pinned subject until director control resumes with a normal film cut.
-   return {id:m.id,key:m.key,name:'held',k:0}
- }
  adjust(q,cue,ship){
    const m=this.handle
    if(!m)return
+   // A drag belongs to one shot. A new take always gets its own camera,
+   // even with the pointer held down or while easing back to the film.
+   if(m.id!==ship.id||m.key!==cue.key||cue.name==='chart'){
+     this.handle=null
+     return
+   }
    const s=ship.state,L=m.L,base=ship.air?s.heave:0
-   const w=cue.name==='held'?1:1-smooth(2.9,4.8,m.clock)
+   const w=1-smooth(2.9,4.8,m.clock)
    const f=q.position,o=q.look,az=Math.atan2(f.x-s.x,s.z-f.z)
    const a=s.bearing+m.angle,alpha=az+arc(a-az)*w
    const r=m.rad*L
@@ -223,7 +216,7 @@ export class Director{
    this.freeTarget.copy(q.look)
    const d=q.position.clone().sub(q.look)
    this.freeDistance=Math.max(12,d.length());this.freeAzimuth=Math.atan2(d.x,-d.z)
-   this.freeHeight=Math.asin(clamp(d.y/this.freeDistance,-.97,.97))
+   this.freeHeight=Math.atan2(d.y,Math.hypot(d.x,d.z))
    this.manual.zoom=q.fov/36
  }
  orbit(dx,dy,pan=false){
@@ -264,7 +257,7 @@ export class Director{
  move(dt){
    if(this.mode!=='free')return
    const down=k=>+this.keys.has(k)
-   const step=dt*(down('ShiftLeft')?3.9:1)*this.height*.74
+   const step=dt*(down('Shift')?3.9:1)*this.height*.74
    this.pan((down('KeyD')-down('KeyA'))*step,(down('KeyW')-down('KeyS'))*step)
    this.freeTarget.y=clamp(this.freeTarget.y+(down('KeyE')-down('KeyQ'))*dt*this.freeDistance*.4,1,22000)
  }

@@ -30,7 +30,7 @@ try{
  await p.waitForTimeout(240)
  await p.evaluate(()=>window.ext.restoreContext())
  await p.waitForFunction(()=>!!window.jutland.sea)
- await p.keyboard.press('d')
+ await p.keyboard.press('r')
  const after=await pixels()
  await p.keyboard.press('ArrowLeft')
  await p.waitForFunction(()=>window.jutland.t!==56913&&!window.jutland.frameWanted)

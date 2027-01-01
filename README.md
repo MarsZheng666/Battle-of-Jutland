@@ -4,7 +4,7 @@
 
 ![狮号在向南奔驶阶段开火，网页实机截图](docs/screenshots/hero.jpg)
 
-**[下载预构建展览包](https://github.com/MarsZheng666/Battle-of-Jutland/archive/refs/tags/viewer-v1.0.0-alpha.3.1.zip)**　·　[固定源码](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.3.1)　·　[三维模型](https://github.com/MarsZheng666/Battle-of-Jutland/tree/models-v1.0.0-alpha.3)　·　[独立审查](reviews/README.md)
+**[下载预构建展览包](https://github.com/MarsZheng666/Battle-of-Jutland/archive/refs/tags/viewer-v1.0.0-alpha.3.2.zip)**　·　[固定源码](https://github.com/MarsZheng666/Battle-of-Jutland/tree/v1.0.0-alpha.3.2)　·　[三维模型](https://github.com/MarsZheng666/Battle-of-Jutland/tree/models-v1.0.0-alpha.3)　·　[独立审查](reviews/README.md)
 
 解压展览包后，在装有 Node.js 22 或更新版本的 Windows 电脑上双击 **启动展览.cmd**。其他系统可在解压目录运行 `node tools/serve.mjs` 后打开 [本地展览](http://127.0.0.1:1918/)。预构建包无需 npm 安装。网页场景、模型、音效与文字均可离线运行，查看在线史料需要网络。
 
@@ -35,7 +35,7 @@ npm start
 
 - 首屏位于狮号开火前后。用空格从此刻播放，点击左侧 **从序章观看** 可按导览节奏从头开始。按 **C** 打开章节目录。
 - 拖动底部时间轴，左右方向键调整 15 秒，按住 Shift 调整 5 分钟。方括号键跳到前后事件。
-- 导演跟舰时拖动鼠标绕这艘舰观察，滚轮改变距离。轻按 **D** 交回导演，按 **T** 在海图与电影镜头之间切换。
+- 电影导演中拖动鼠标绕舰，滚轮缩放。镜头仍按时间轴自动切舰。按 **W、A、S、D** 任一键直接进入自由观察并移动，**Q / E** 下降或上升，**Shift** 加速。按 **R** 恢复导演或重置取景，**T** 切换海图和电影镜头。
 - 按 **L** 调整图层。战术增强可独立显示炮弹与鱼雷轨迹。按 **I** 查阅焦点舰，点击解说中的舰名或指挥官名可追溯经历与命令。小屏幕的字幕按语意分段，轻触可看全文。
 - **H** 隐藏界面，**M** 静音。音频需用户操作后启动。配乐、环境音与战斗音效有独立音量。中文讲解以文字和字幕显示。
 
